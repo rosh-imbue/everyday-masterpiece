@@ -1,0 +1,93 @@
+{
+ "objectID": 158445,
+ "isHighlight": false,
+ "accessionNumber": "2009.300.3500",
+ "accessionYear": "2009",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ci/original/51.80.50_CP4.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/51.80.50_CP4.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/ci/original/51.80.50_detail1_CP4.jpg",
+  "https://images.metmuseum.org/CRDImages/ci/original/51.80.50_detail2_CP4.jpg",
+  "https://images.metmuseum.org/CRDImages/ci/original/51.80.50_detail3_CP4.jpg"
+ ],
+ "constituents": null,
+ "department": "Costume Institute",
+ "objectName": "Lace",
+ "title": "Lace",
+ "culture": "Flemish",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "1720–40",
+ "objectBeginDate": 1720,
+ "objectEndDate": 1740,
+ "medium": "linen",
+ "dimensions": "",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Length": 30.48006,
+    "Width": 24.765049
+   }
+  }
+ ],
+ "creditLine": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Gift of Charlotte R. Stillman, 1951",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/158445",
+ "tags": [
+  {
+   "term": "Birds",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+  },
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  },
+  {
+   "term": "Women",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+  },
+  {
+   "term": "Peacocks",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300250082",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q201251"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

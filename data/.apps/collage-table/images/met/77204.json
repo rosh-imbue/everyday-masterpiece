@@ -1,0 +1,105 @@
+{
+ "objectID": 77204,
+ "isHighlight": false,
+ "accessionNumber": "2012.522.2",
+ "accessionYear": "2012",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP333860.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP333860.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP333858.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 11986,
+   "role": "Artist",
+   "name": "Kiyohara Yukinobu",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500034433",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q11560527",
+   "gender": "Female"
+  }
+ ],
+ "department": "Asian Art",
+ "objectName": "Hanging scroll",
+ "title": "Waxwings, Cherry Blossoms, and Bamboo",
+ "culture": "Japan",
+ "period": "Edo period (1615–1868)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Kiyohara Yukinobu",
+ "artistDisplayBio": "Japanese, 1643–1682",
+ "artistSuffix": "",
+ "artistAlphaSort": "Kiyohara Yukinobu",
+ "artistNationality": "Japanese",
+ "artistBeginDate": "1643",
+ "artistEndDate": "1682",
+ "artistGender": "Female",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q11560527",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500034433",
+ "objectDate": "late 17th century",
+ "objectBeginDate": 1667,
+ "objectEndDate": 1682,
+ "medium": "Hanging scroll; ink and color on silk",
+ "dimensions": "Image: 39 1/8 x 16 3/8 in. (99.4 x 41.6 cm)\r\nOverall with knobs: 23 1/2 in. (59.7 cm)\r\nOverall with mounting: 71 7/8 x 21 9/16 in. (182.5 x 54.7 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall with knobs",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Width": 59.7
+   }
+  },
+  {
+   "elementName": "Image",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 99.4,
+    "Width": 41.6
+   }
+  },
+  {
+   "elementName": "Overall with mounting",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 182.5,
+    "Width": 54.7
+   }
+  }
+ ],
+ "creditLine": "Fishbein-Bender Collection, Gift of T. Richard Fishbein and Estelle P. Bender, 2012",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Paintings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-10-13T04:51:27.14Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/77204",
+ "tags": [
+  {
+   "term": "Birds",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+  },
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q78664918",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

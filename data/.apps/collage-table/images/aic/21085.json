@@ -1,0 +1,202 @@
+{
+ "data": {
+  "id": 21085,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/21085",
+  "is_boosted": false,
+  "title": "Jeanne (Spring)",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAJSLeqCXhaGYhquikKuikbGolNbNudjPu9rRvNrRvt3Tv9zTwN/Vwt7WwuDYxOHYxOLaxePaxgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAURoGMcC1QESCMARkIMBhM9SggAOw==",
+   "width": 2865,
+   "height": 3941,
+   "alt_text": "A work made of etching and foul-biting in black on ivory laid paper."
+  },
+  "main_reference_number": "1935.48",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1902,
+  "date_end": 1902,
+  "date_display": "1902",
+  "date_qualifier_title": "Printed",
+  "date_qualifier_id": 6,
+  "artist_display": "Henri Charles Guérard (French, 1846-1897)\nafter Édouard Manet (French, 1832-1883)\npublished by Alfred Porcabeuf (French, 19th-20th centuries)",
+  "place_of_origin": "France",
+  "description": null,
+  "short_description": null,
+  "dimensions": "Image: 15.5 × 10.7 cm (6 1/8 × 4 1/4 in.); Plate: 24.3 × 18.2 cm (9 5/8 × 7 3/16 in.); Sheet: 28 × 20.3 cm (11 1/16 × 8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 10,
+    "height": 15,
+    "diameter": null,
+    "clarification": "Image"
+   },
+   {
+    "depth": null,
+    "width": 18,
+    "height": 24,
+    "diameter": null,
+    "clarification": "Plate"
+   },
+   {
+    "depth": null,
+    "width": 20,
+    "height": 28,
+    "diameter": null,
+    "clarification": "Sheet"
+   }
+  ],
+  "medium_display": "Etching and foul-biting in black on ivory laid paper",
+  "inscriptions": null,
+  "credit_line": "Albert H. Wolf Memorial Collection",
+  "catalogue_display": "<p>Moreau-Nélaton 47 II/II</p><p>Guérin 66 only state</p><p>Harris 88 III/V</p>",
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 3,
+  "fiscal_year": 1935,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 12.7505,
+  "color": {
+   "h": 39,
+   "l": 42,
+   "s": 10,
+   "percentage": 0.004601791630874954,
+   "population": 45
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Print",
+  "artwork_type_id": 18,
+  "department_title": "Prints and Drawings",
+  "department_id": "PC-13",
+  "artist_id": 35577,
+  "artist_title": "Édouard Manet",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   35577
+  ],
+  "artist_titles": [
+   "Édouard Manet"
+  ],
+  "category_ids": [
+   "PC-13"
+  ],
+  "category_titles": [
+   "Prints and Drawings"
+  ],
+  "term_titles": [
+   "etching",
+   "paper (fiber product)",
+   "gardens",
+   "print",
+   "prints and drawing"
+  ],
+  "style_id": null,
+  "style_title": null,
+  "alt_style_ids": [],
+  "style_ids": [],
+  "style_titles": [],
+  "classification_id": "TM-18",
+  "classification_title": "etching",
+  "alt_classification_ids": [
+   "TM-17",
+   "TM-4"
+  ],
+  "classification_ids": [
+   "TM-18",
+   "TM-17",
+   "TM-4"
+  ],
+  "classification_titles": [
+   "etching",
+   "print",
+   "prints and drawing"
+  ],
+  "subject_id": "TM-12274",
+  "alt_subject_ids": [],
+  "subject_ids": [
+   "TM-12274"
+  ],
+  "subject_titles": [
+   "gardens"
+  ],
+  "material_id": "TM-2982",
+  "alt_material_ids": [],
+  "material_ids": [
+   "TM-2982"
+  ],
+  "material_titles": [
+   "paper (fiber product)"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "67d6549f-c468-38f5-9cf3-c6a26be709df",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1935.48"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Jeanne (Spring)"
+    ],
+    "weight": 1034,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2024-01-19T10:42:55-06:00",
+  "updated_at": "2026-12-07T23:39:35-06:00",
+  "timestamp": "2026-12-08T06:35:43-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

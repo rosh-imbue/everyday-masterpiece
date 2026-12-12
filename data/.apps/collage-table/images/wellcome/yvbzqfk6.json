@@ -1,0 +1,307 @@
+{
+ "production": [
+  {
+   "label": "[London (no. 53 Fleet Street)] : [printed for R. Sayer & J. Bennet, as the Act directs], [20 July 1776]",
+   "agents": [
+    {
+     "label": "[printed for R. Sayer & J. Bennet, as the Act directs]",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "[20 July 1776]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London (no. 53 Fleet Street)]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : etching, with engraving ; platemark 12.7 x 17.6 cm",
+ "subjects": [
+  {
+   "label": "History, 18th Century",
+   "concepts": [
+    {
+     "id": "nhvtuf2z",
+     "label": "History, 18th Century",
+     "type": "Period"
+    }
+   ],
+   "id": "nhvtuf2z",
+   "type": "Subject"
+  },
+  {
+   "label": "Botany - History",
+   "concepts": [
+    {
+     "id": "svq6uerw",
+     "label": "Botany",
+     "type": "Concept"
+    },
+    {
+     "id": "m7x7qxg6",
+     "label": "History",
+     "type": "Concept"
+    }
+   ],
+   "id": "h2qgdy7w",
+   "type": "Subject"
+  },
+  {
+   "label": "Plants, Ornamental",
+   "concepts": [
+    {
+     "id": "bafwdban",
+     "label": "Plants, Ornamental",
+     "type": "Concept"
+    }
+   ],
+   "id": "bafwdban",
+   "type": "Subject"
+  },
+  {
+   "label": "Flower arrangement",
+   "concepts": [
+    {
+     "id": "fxxg6mr4",
+     "label": "Flower arrangement",
+     "type": "Concept"
+    }
+   ],
+   "id": "fxxg6mr4",
+   "type": "Subject"
+  },
+  {
+   "label": "Cut flowers",
+   "concepts": [
+    {
+     "id": "p74ykw25",
+     "label": "Cut flowers",
+     "type": "Concept"
+    }
+   ],
+   "id": "p74ykw25",
+   "type": "Subject"
+  },
+  {
+   "label": "Flowers",
+   "concepts": [
+    {
+     "id": "nkmh33mk",
+     "label": "Flowers",
+     "type": "Concept"
+    }
+   ],
+   "id": "nkmh33mk",
+   "type": "Subject"
+  },
+  {
+   "label": "Bindweeds",
+   "concepts": [
+    {
+     "id": "kuyzeb38",
+     "label": "Bindweeds",
+     "type": "Concept"
+    }
+   ],
+   "id": "kuyzeb38",
+   "type": "Subject"
+  },
+  {
+   "label": "Carnations",
+   "concepts": [
+    {
+     "id": "kxnj4ujw",
+     "label": "Carnations",
+     "type": "Concept"
+    }
+   ],
+   "id": "kxnj4ujw",
+   "type": "Subject"
+  },
+  {
+   "label": "Double flowers",
+   "concepts": [
+    {
+     "id": "wtqqj2ms",
+     "label": "Double flowers",
+     "type": "Concept"
+    }
+   ],
+   "id": "wtqqj2ms",
+   "type": "Subject"
+  },
+  {
+   "label": "England",
+   "concepts": [
+    {
+     "id": "x2hq58py",
+     "label": "England",
+     "type": "Place"
+    }
+   ],
+   "id": "x2hq58py",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "hegd5g7j",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0044078/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0044078/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "yvbzqfk6",
+ "genres": [
+  {
+   "label": "Book illustrations",
+   "concepts": [
+    {
+     "id": "fpwzsqfm",
+     "label": "Book Illustrations",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Pattern sheets",
+   "concepts": [
+    {
+     "id": "dhmms2zp",
+     "label": "Pattern sheets",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Dodd delin april 21st 1775",
+ "title": "Two sprigs of flowers, including Convolvulus and carnations, meant as designs for embroidery. Etching with engraving after Dodd, 1775.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "ezrkrtyx",
+    "label": "Dodd, active 1775.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "24529i"
+}

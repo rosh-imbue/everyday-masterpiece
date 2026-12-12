@@ -1,0 +1,191 @@
+{
+ "id": "1170034237_object",
+ "created": "2020-03-21T15:09:35Z",
+ "modified": "2025-07-11T17:41:15Z",
+ "acquisition_date": "1896-01-01T00:00:00Z",
+ "acquisition_date_precision": "1896-12-31",
+ "dimensions": [
+  {
+   "notes": "340 x 470 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "34"
+  },
+  {
+   "notes": "340 x 470 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "47"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "51.5"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "64.2"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "6"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "The Bosschaert dynasty: painters of flowers and fruit",
+   "author": "L. J. Bol",
+   "notes": "planche 43b, kat.nr. 70",
+   "shelfmark": "65799",
+   "year_of_publication": "1980"
+  },
+  {
+   "title": "Dutch still-life painting from the 16th to the 18th centuries in Danish collections",
+   "author": "Poul Gammelbo",
+   "notes": "no 31 (afb.)",
+   "shelfmark": "91-136",
+   "year_of_publication": "1960"
+  },
+  {
+   "title": "Stilleben",
+   "author": "Ubekendt",
+   "notes": "kat. nr. 5"
+  },
+  {
+   "title": "Mythologies. The Beginning and End of Civilizations",
+   "author": "Erlend G. Høyersten",
+   "notes": "afb. p. 136",
+   "year_of_publication": "2020"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Blomster og verdenssyn",
+   "date_start": "2013-03-21T00:00:00.000Z",
+   "date_end": "2013-10-19T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Flowers and World Views",
+   "date_start": "2014-05-23T00:00:00.000Z",
+   "date_end": "2014-10-24T00:00:00.000Z",
+   "venue": "Schloss Gottorf"
+  },
+  {
+   "exhibition": "Hollandske og flamske stilleben fra 1600-tallet i dansk eje",
+   "date_start": "1965-01-30T00:00:00.000Z",
+   "date_end": "1965-02-28T00:00:00.000Z",
+   "venue": "Kunstforeningen"
+  },
+  {
+   "exhibition": "\"Mythologies - The Beginning and End of Civilizations\"",
+   "date_start": "2020-04-03T00:00:00.000Z",
+   "date_end": "2020-10-17T00:00:00.000Z",
+   "venue": "ARoS Aarhus Kunstmuseum"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "BVA [monogram]",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "wood"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Ast, Balthasar van der",
+   "creator_forename": "Balthasar van der",
+   "creator_surname": "Ast",
+   "creator_date_of_birth": "1591-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1657-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_lref": "1448_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1605-01-01T00:00:00.000Z",
+   "end": "1657-12-31T00:00:00.000Z",
+   "period": "1605-1657"
+  }
+ ],
+ "techniques": [
+  "Oil on panel"
+ ],
+ "titles": [
+  {
+   "title": "Still Life",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS1519",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS1519",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS1519",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS1519",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS1519",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS1519",
+ "production_dates_notes": [
+  "Værkdatering: Efter 1605",
+  "dendrokronologisk analyse"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/5d86p135d_KMS1519.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/5d86p135d_KMS1519.tif.jp2/info.json",
+   "width": 13823,
+   "height": 11134,
+   "size": 159223438.62068966,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/5d86p135d_KMS1519.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/5d86p135d_KMS1519.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/1r66j4288_KMS1519.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/1r66j4288_KMS1519.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 5946,
+ "image_height": 4225,
+ "image_size": 12007895,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/1r66j4288_KMS1519.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xcjY2ajQyODhfS01TMTUxOS50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTUxOSIsIm51bSI6IiJ9XQ==/KMS1519.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#222222",
+  "#77733d"
+ ],
+ "suggested_bg_color": [
+  "#77733d"
+ ],
+ "entropy": 9.0078945,
+ "contrast": 2.0328827,
+ "saturation": 2.063044,
+ "colortemp": 3.8193874,
+ "brightness": 2.9212472,
+ "artist": [
+  "Balthasar van der Ast"
+ ]
+}

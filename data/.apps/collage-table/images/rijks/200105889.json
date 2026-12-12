@@ -1,0 +1,1950 @@
+{
+ "@context": "https://linked.art/ns/v1/linked-art.json",
+ "id": "https://id.rijksmuseum.nl/200105889",
+ "type": "HumanMadeObject",
+ "assigned_by": [
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300404620",
+           "type": "Type"
+          }
+         ],
+         "content": "25"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/30119878",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300404620",
+           "type": "Type"
+          }
+         ],
+         "content": "49"
+        },
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 175"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/301149108",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300404620",
+           "type": "Type"
+          }
+         ],
+         "content": "80"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/301274270",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300404620",
+           "type": "Type"
+          }
+         ],
+         "content": "88"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/301114892",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 136-137, afb."
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/30143310",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 214-215"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/301100936",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 214-215"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/301101291",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 301-311"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/30198709",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 357"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/30163615",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 67"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/301119551",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 67"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/301131740",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 85"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/30121055",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "content": "Inzoomer object op zaal, 2013 (Nederlands/English)."
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "id": "https://id.rijksmuseum.nl/301233651",
+     "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  }
+ ],
+ "classified_as": [
+  {
+   "id": "https://id.rijksmuseum.nl/2208",
+   "type": "Type",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435443",
+     "type": "Type",
+     "_label": "Type of Work"
+    }
+   ],
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300033618",
+     "type": "Type"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q3305213",
+     "type": "Type"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "painting"
+    },
+    {
+     "@language": "nl",
+     "@value": "schilderij"
+    }
+   ]
+  }
+ ],
+ "current_location": {
+  "type": "Place",
+  "identified_by": [
+   {
+    "type": "Identifier",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435449",
+      "type": "Type"
+     }
+    ],
+    "content": "HG-1.18",
+    "part": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300004188",
+        "type": "Type"
+       }
+      ],
+      "content": "HG"
+     },
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300260522",
+        "type": "Type"
+       }
+      ],
+      "content": "1.18"
+     }
+    ]
+   },
+   {
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300435449",
+      "type": "Type"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ],
+    "part": [
+     {
+      "type": "Name",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300004188",
+        "type": "Type"
+       }
+      ],
+      "content": "Hoofdgebouw",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300260522",
+        "type": "Type"
+       }
+      ],
+      "content": "Haagse School / Amsterdamse impressionisten / Van Gogh en tijdgenoten",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300435449",
+      "type": "Type"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ],
+    "part": [
+     {
+      "type": "Name",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300004188",
+        "type": "Type"
+       }
+      ],
+      "content": "Main building",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300260522",
+        "type": "Type"
+       }
+      ],
+      "content": "The Hague School / Amsterdam impressionists / Van Gogh and contemporaries",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "dimension": [
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22011",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300055644",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "height"
+      },
+      {
+       "@language": "nl",
+       "@value": "hoogte"
+      }
+     ]
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "drager",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379098",
+    "type": "MeasurementUnit"
+   },
+   "value": "90"
+  },
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22012",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300055647",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "width"
+      },
+      {
+       "@language": "nl",
+       "@value": "breedte"
+      }
+     ]
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "drager",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379098",
+    "type": "MeasurementUnit"
+   },
+   "value": "181"
+  },
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/220217",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300056240",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "weight"
+      },
+      {
+       "@language": "nl",
+       "@value": "gewicht (eigenschap)"
+      }
+     ]
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "lijst en drager",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379226",
+    "type": "MeasurementUnit"
+   },
+   "value": "41.8"
+  }
+ ],
+ "equivalent": [
+  {
+   "id": "http://hdl.handle.net/10934/RM0001.COLLECT.7915",
+   "type": "HumanMadeObject"
+  }
+ ],
+ "identified_by": [
+  {
+   "type": "Identifier",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300312355",
+     "type": "Type"
+    },
+    {
+     "id": "https://id.rijksmuseum.nl/22015218",
+     "type": "Type",
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "object number"
+      },
+      {
+       "@language": "nl",
+       "@value": "objectnummer"
+      }
+     ]
+    }
+   ],
+   "content": "SK-A-2670"
+  },
+  {
+   "id": "_:bnode0",
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417207",
+     "type": "Type"
+    }
+   ],
+   "content": "Fishing Pinks in Breaking Waves",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "id": "_:bnode1",
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417207",
+     "type": "Type"
+    }
+   ],
+   "content": "Pinken in de branding",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300417200",
+     "type": "Type"
+    }
+   ],
+   "content": "Pinken in de branding",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  }
+ ],
+ "made_of": [
+  {
+   "id": "https://id.rijksmuseum.nl/22010",
+   "type": "Material",
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300014078",
+     "type": "Material"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200105889"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "2"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "canvas"
+    },
+    {
+     "@language": "nl",
+     "@value": "doek"
+    }
+   ]
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/2209",
+   "type": "Material",
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300015050",
+     "type": "Material"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q296955",
+     "type": "Material"
+    },
+    {
+     "id": "https://data.cultureelerfgoed.nl/term/id/cht/d2070bd1-9a89-4623-b793-81f9ec1f5862",
+     "type": "Material"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200105889"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "oil paint (paint)"
+    },
+    {
+     "@language": "nl",
+     "@value": "olieverf"
+    }
+   ]
+  }
+ ],
+ "member_of": [
+  {
+   "id": "https://id.rijksmuseum.nl/260212",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260214",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260238",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260239",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260251",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/261208",
+   "type": "Set"
+  }
+ ],
+ "produced_by": {
+  "type": "Production",
+  "part": [
+   {
+    "type": "Production",
+    "carried_out_by": [
+     {
+      "id": "https://id.rijksmuseum.nl/2102060",
+      "type": "Person",
+      "equivalent": [
+       {
+        "id": "http://viaf.org/viaf/57417584",
+        "type": "Person"
+       },
+       {
+        "id": "http://vocab.getty.edu/ulan/500014234",
+        "type": "Person"
+       },
+       {
+        "id": "http://www.wikidata.org/entity/Q474238",
+        "type": "Person"
+       },
+       {
+        "id": "https://rkd.nl/artists/55468",
+        "type": "Person"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "Hendrik Willem Mesdag"
+       },
+       {
+        "@language": "nl",
+        "@value": "Hendrik Willem Mesdag"
+       }
+      ]
+     }
+    ],
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404450",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "referred_to_by": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "painter: Hendrik Willem Mesdag",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "schilder: Hendrik Willem Mesdag",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435417",
+        "type": "Type"
+       }
+      ],
+      "content": "Hendrik Willem Mesdag",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435417",
+        "type": "Type"
+       }
+      ],
+      "content": "Hendrik Willem Mesdag",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "technique": [
+     {
+      "id": "https://id.rijksmuseum.nl/2202217",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300025136",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "painter"
+       },
+       {
+        "@language": "nl",
+        "@value": "schilder"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "referred_to_by": [
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435416",
+      "type": "Type"
+     }
+    ],
+    "content": "Hendrik Willem Mesdag",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435416",
+      "type": "Type"
+     }
+    ],
+    "content": "Hendrik Willem Mesdag",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "timespan": {
+   "type": "TimeSpan",
+   "begin_of_the_begin": "1875-01-01T00:00:00Z",
+   "end_of_the_end": "1885-12-31T23:59:59Z",
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "c. 1875 - c. 1885",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "Name",
+     "content": "ca. 1875 - ca. 1885",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "referred_to_by": [
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300026687",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "A.C. Zegwaard Bequest",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300026687",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "Legaat van mevrouw A.C. Zegwaard",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300435452",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "Pinken in de branding. Vissersschepen op het strand en voor de kust. Op het strand staan mannen en vrouwen bij manden met vis. Op de voorgrond steken de ankers in het zand.",
+   "created_by": {
+    "type": "Creation",
+    "timespan": {
+     "type": "TimeSpan",
+     "begin_of_the_begin": "2001-02-19T00:00:00Z",
+     "end_of_the_end": "2001-02-19T23:59:59Z",
+     "identified_by": [
+      {
+       "type": "Name",
+       "content": "2001-02-19",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "Name",
+       "content": "2001-02-19",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435414",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "signature: ‘HW Mesdag’",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435414",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "signatuur, linksonder: ‘HW Mesdag’",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435429",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "oil on canvas",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435429",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "olieverf op doek",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "drager: hoogte 90 cm x breedte 181 cm",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "height 90 cm x width 181 cm",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "lijst en drager: gewicht (eigenschap) 41,8 kg",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "2"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "weight 41.8 kg",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "2"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  }
+ ],
+ "shows": [
+  {
+   "id": "https://id.rijksmuseum.nl/202105889",
+   "type": "VisualItem"
+  }
+ ],
+ "subject_of": [
+  {
+   "type": "LinguisticObject",
+   "digitally_carried_by": [
+    {
+     "type": "DigitalObject",
+     "access_point": [
+      {
+       "id": "https://iiif.micr.io/PbGmB/full/max/0/default.jpg",
+       "type": "DigitalObject"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "_label": "Public Domain",
+       "classified_as": [
+        {
+         "id": "https://vocab.getty.edu/aat/300460240",
+         "type": "Type"
+        }
+       ],
+       "content": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "digitally_carried_by": [
+    {
+     "type": "DigitalObject",
+     "access_point": [
+      {
+       "id": "https://www.rijksmuseum.nl/nl/collectie/object/SK-A-2670--2d31dd25b873dc100793f72386ee33ec",
+       "type": "DigitalObject"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300264578",
+       "type": "Type"
+      }
+     ],
+     "format": "text/html"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417268",
+     "type": "Type"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ],
+   "part": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300048722",
+       "type": "Type"
+      }
+     ],
+     "content": "Mesdag geeft een inkijkje in het leven van de vissers uit het dorp Scheveningen. Hun houten schepen met platte bodem, ‘pinken’, konden bij gebrek aan een haven makkelijk het strand op worden getrokken. Op de voorgrond steken de ankers in het zand. Meteen bij aankomst kochten de toegestroomde vrouwen de verse vis bij opbod. Vervolgens gingen ze met karren langs de huizen om hun waar te verkopen."
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300312075",
+       "type": "Type"
+      }
+     ],
+     "part": [
+      {
+       "type": "LinguisticObject",
+       "content": "Hendrik Willem Mesdag (1831–1915), olieverf op doek, ca. 1875–1885"
+      },
+      {
+       "id": "_:bnode1",
+       "type": "Name",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300404670",
+         "type": "Type",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300418049",
+           "type": "Type",
+           "_label": "brief text"
+          }
+         ]
+        },
+        {
+         "id": "http://vocab.getty.edu/aat/300417207",
+         "type": "Type"
+        }
+       ],
+       "content": "Pinken in de branding",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417268",
+     "type": "Type"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ],
+   "part": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300048722",
+       "type": "Type"
+      }
+     ],
+     "content": "Mesdag affords us a glimpse into the life of fishermen from the village of Scheveningen. Their wooden flatbottomed ships, ‘pinks,’ could easily be pulled onto the beach in the absence of a harbour. Anchors stick out from the sand in the foreground. When the boats arrived, the women flocked to the beach to purchase freshly caught fish at auction, whereupon they went from door to door, selling their wares from carts."
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300312075",
+       "type": "Type"
+      }
+     ],
+     "part": [
+      {
+       "type": "LinguisticObject",
+       "content": "Hendrik Willem Mesdag (1831–1915), oil on canvas, c. 1875–1885"
+      },
+      {
+       "id": "_:bnode0",
+       "type": "Name",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300404670",
+         "type": "Type",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300418049",
+           "type": "Type",
+           "_label": "brief text"
+          }
+         ]
+        },
+        {
+         "id": "http://vocab.getty.edu/aat/300417207",
+         "type": "Type"
+        }
+       ],
+       "content": "Fishing Pinks in Breaking Waves",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://data.rijksmuseum.nl/200105889",
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300379475",
+     "type": "Type"
+    }
+   ],
+   "subject_to": [
+    {
+     "type": "Right",
+     "classified_as": [
+      {
+       "id": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "type": "Type"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

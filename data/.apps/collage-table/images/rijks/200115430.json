@@ -1,0 +1,1830 @@
+{
+ "@context": "https://linked.art/ns/v1/linked-art.json",
+ "id": "https://id.rijksmuseum.nl/200115430",
+ "type": "HumanMadeObject",
+ "assigned_by": [
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300404620",
+           "type": "Type"
+          }
+         ],
+         "content": "110"
+        },
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 368-371 met afb."
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/30144570",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300404620",
+           "type": "Type"
+          }
+         ],
+         "content": "34"
+        },
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 156-157"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/301215978",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 160-161"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/30143772",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 366"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/30126788",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 43."
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/301302793",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  }
+ ],
+ "classified_as": [
+  {
+   "id": "https://id.rijksmuseum.nl/220535",
+   "type": "Type",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435443",
+     "type": "Type",
+     "_label": "Type of Work"
+    }
+   ],
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300205002",
+     "type": "Type"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "tapestry"
+    },
+    {
+     "@language": "nl",
+     "@value": "wandtapijt"
+    }
+   ]
+  }
+ ],
+ "current_location": {
+  "type": "Place",
+  "identified_by": [
+   {
+    "type": "Identifier",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435449",
+      "type": "Type"
+     }
+    ],
+    "content": "HG-1.9",
+    "part": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300004188",
+        "type": "Type"
+       }
+      ],
+      "content": "HG"
+     },
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300260522",
+        "type": "Type"
+       }
+      ],
+      "content": "1.9"
+     }
+    ]
+   },
+   {
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300435449",
+      "type": "Type"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ],
+    "part": [
+     {
+      "type": "Name",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300004188",
+        "type": "Type"
+       }
+      ],
+      "content": "Hoofdgebouw",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300260522",
+        "type": "Type"
+       }
+      ],
+      "content": "Europese hofkunst",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300435449",
+      "type": "Type"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ],
+    "part": [
+     {
+      "type": "Name",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300004188",
+        "type": "Type"
+       }
+      ],
+      "content": "Main building",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300260522",
+        "type": "Type"
+       }
+      ],
+      "content": "European court art",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "dimension": [
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22011",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300055644",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "height"
+      },
+      {
+       "@language": "nl",
+       "@value": "hoogte"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379098",
+    "type": "MeasurementUnit"
+   },
+   "value": "325"
+  },
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22012",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300055647",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "width"
+      },
+      {
+       "@language": "nl",
+       "@value": "breedte"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379098",
+    "type": "MeasurementUnit"
+   },
+   "value": "175"
+  }
+ ],
+ "equivalent": [
+  {
+   "id": "http://hdl.handle.net/10934/RM0001.COLLECT.23591",
+   "type": "HumanMadeObject"
+  }
+ ],
+ "identified_by": [
+  {
+   "type": "Identifier",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300312355",
+     "type": "Type"
+    },
+    {
+     "id": "https://id.rijksmuseum.nl/22015218",
+     "type": "Type",
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "object number"
+      },
+      {
+       "@language": "nl",
+       "@value": "objectnummer"
+      }
+     ]
+    }
+   ],
+   "content": "BK-1961-94"
+  },
+  {
+   "id": "_:bnode0",
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417207",
+     "type": "Type"
+    }
+   ],
+   "content": "Tapestry with Roxane and Atalide",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "id": "_:bnode1",
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417207",
+     "type": "Type"
+    }
+   ],
+   "content": "Wandtapijt met Roxane en Atalide",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300417200",
+     "type": "Type"
+    }
+   ],
+   "content": "Roxana and Atalide",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ],
+   "translation_of": [
+    {
+     "id": "_:bnode2",
+     "type": "Name",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300417200",
+       "type": "Type"
+      }
+     ],
+     "content": "Roxane en Atalide",
+     "identified_by": [
+      {
+       "id": "_:bnode3",
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "1"
+      }
+     ],
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "_:bnode2",
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300417200",
+     "type": "Type"
+    }
+   ],
+   "content": "Roxane en Atalide",
+   "identified_by": [
+    {
+     "id": "_:bnode3",
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22015527",
+     "type": "Type",
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "series title"
+      },
+      {
+       "@language": "nl",
+       "@value": "serietitel"
+      }
+     ]
+    }
+   ],
+   "content": "Scènes d'opera, de tragédies et de comédies",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "2"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  }
+ ],
+ "made_of": [
+  {
+   "id": "https://id.rijksmuseum.nl/220126",
+   "type": "Material",
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300243430",
+     "type": "Material"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q42329",
+     "type": "Material"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200115430"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    },
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200115430"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "2"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "wool"
+    },
+    {
+     "@language": "nl",
+     "@value": "wol"
+    }
+   ]
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/22088",
+   "type": "Material",
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300243428",
+     "type": "Material"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q37681",
+     "type": "Material"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200115430"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "3"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "silk"
+    },
+    {
+     "@language": "nl",
+     "@value": "zijde"
+    }
+   ]
+  }
+ ],
+ "member_of": [
+  {
+   "id": "https://id.rijksmuseum.nl/260212",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260238",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260239",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260251",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/261200",
+   "type": "Set"
+  }
+ ],
+ "produced_by": {
+  "type": "Production",
+  "part": [
+   {
+    "type": "Production",
+    "assigned_by": [
+     {
+      "type": "AttributeAssignment",
+      "assigned": [
+       {
+        "type": "Group",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300026026",
+          "type": "Type"
+         }
+        ],
+        "formed_by": {
+         "type": "Formation",
+         "influenced_by": [
+          {
+           "id": "https://id.rijksmuseum.nl/2104914",
+           "type": "Person",
+           "notation": [
+            {
+             "@language": "en",
+             "@value": "Michel Audran"
+            },
+            {
+             "@language": "nl",
+             "@value": "Michel Audran"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ],
+      "assigned_property": "carried_out_by",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300404274",
+        "type": "Type"
+       }
+      ]
+     }
+    ],
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300379012",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "2"
+     }
+    ],
+    "referred_to_by": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "weaver: workshop of Michel Audran, Paris",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "wever: atelier van Michel Audran, Parijs",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "technique": [
+     {
+      "id": "https://id.rijksmuseum.nl/2205295",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300025367",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "weaver"
+       },
+       {
+        "@language": "nl",
+        "@value": "wever"
+       }
+      ]
+     }
+    ],
+    "took_place_at": [
+     {
+      "id": "https://id.rijksmuseum.nl/230215",
+      "type": "Place",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/tgn/7008038",
+        "type": "Place"
+       },
+       {
+        "id": "http://www.wikidata.org/entity/Q90",
+        "type": "Place"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "Paris"
+       },
+       {
+        "@language": "nl",
+        "@value": "Parijs"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "Production",
+    "assigned_by": [
+     {
+      "type": "AttributeAssignment",
+      "assigned": [
+       {
+        "id": "https://id.rijksmuseum.nl/21013922",
+        "type": "Person"
+       }
+      ],
+      "assigned_property": "influenced_by",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300404286",
+        "type": "Type"
+       }
+      ]
+     }
+    ],
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300379012",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "3"
+     }
+    ],
+    "referred_to_by": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "designer: after Charles-Antoine Coypel, Paris",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "ontwerper: naar Charles-Antoine Coypel, Parijs",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "technique": [
+     {
+      "id": "https://id.rijksmuseum.nl/2205151",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300025190",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "designer"
+       },
+       {
+        "@language": "nl",
+        "@value": "ontwerper"
+       }
+      ]
+     }
+    ],
+    "took_place_at": [
+     {
+      "id": "https://id.rijksmuseum.nl/230215",
+      "type": "Place",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/tgn/7008038",
+        "type": "Place"
+       },
+       {
+        "id": "http://www.wikidata.org/entity/Q90",
+        "type": "Place"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "Paris"
+       },
+       {
+        "@language": "nl",
+        "@value": "Parijs"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "Production",
+    "carried_out_by": [
+     {
+      "id": "https://id.rijksmuseum.nl/2104647",
+      "type": "Group",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/ulan/500115063",
+        "type": "Group"
+       }
+      ],
+      "notation": {
+       "@language": "nl",
+       "@value": "Manufacture Royale des Gobelins"
+      }
+     }
+    ],
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404450",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "referred_to_by": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "weverij: Manufacture Royale des Gobelins, Parijs",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "weverij: Manufacture Royale des Gobelins, Paris",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435417",
+        "type": "Type"
+       }
+      ],
+      "content": "Manufacture Royale des Gobelins",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435417",
+        "type": "Type"
+       }
+      ],
+      "content": "Manufacture Royale des Gobelins",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "technique": [
+     {
+      "id": "https://id.rijksmuseum.nl/2205671",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://www.wikidata.org/entity/Q19984037",
+        "type": "Type"
+       }
+      ],
+      "notation": {
+       "@language": "nl",
+       "@value": "weverij"
+      }
+     }
+    ],
+    "took_place_at": [
+     {
+      "id": "https://id.rijksmuseum.nl/230215",
+      "type": "Place",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/tgn/7008038",
+        "type": "Place"
+       },
+       {
+        "id": "http://www.wikidata.org/entity/Q90",
+        "type": "Place"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "Paris"
+       },
+       {
+        "@language": "nl",
+        "@value": "Parijs"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "referred_to_by": [
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435416",
+      "type": "Type"
+     }
+    ],
+    "content": "Manufacture Royale des Gobelins",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435416",
+      "type": "Type"
+     }
+    ],
+    "content": "Manufacture Royale des Gobelins",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "technique": [
+   {
+    "id": "https://id.rijksmuseum.nl/2201010",
+    "type": "Type",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300061981",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/200115430"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "tapestry"
+     },
+     {
+      "@language": "nl",
+      "@value": "tapijtwerk"
+     }
+    ]
+   }
+  ],
+  "timespan": {
+   "type": "TimeSpan",
+   "begin_of_the_begin": "1776-01-01T00:00:00Z",
+   "end_of_the_end": "1776-12-31T23:59:59Z",
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "1776",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "Name",
+     "content": "1776",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "referred_to_by": [
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300026687",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "Aankoop met steun van de Stichting tot Bevordering van de Belangen van het Rijksmuseum",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300026687",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "Purchased with the support of the Stichting tot Bevordering van de Belangen van het Rijksmuseum",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300435452",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "Wandtapijt met Roxane en Atalide uit de Bajazet (J. Racine, acte IV, scène III). Onderwerp II uit de serie 'Theatres Tragiques'. In het middenveld rechts Roxane staande in de harem en links Atalide die in de armen van haar dienares bij het lezen van Amurets brief bezwijmt. Het tafereel is gevat in een staand ovaal als van een vergulde gesneden cartouche. De cartouche is boven onderbroken door een zonnemasker en beneden door een vrouwemasker. Gedateerd rechts onder 1776.",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435414",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "date: ‘1776’",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435414",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "datum, rechtsonder in het vlechtwerk, ingeweven: ‘1776’",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435429",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "wol, zijde; 8,5 kettingdraden per cm",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "height 325 cm x width 175 cm",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "hoogte 325 cm x breedte 175 cm",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  }
+ ],
+ "shows": [
+  {
+   "id": "https://id.rijksmuseum.nl/202115430",
+   "type": "VisualItem"
+  }
+ ],
+ "subject_of": [
+  {
+   "type": "LinguisticObject",
+   "digitally_carried_by": [
+    {
+     "type": "DigitalObject",
+     "access_point": [
+      {
+       "id": "https://iiif.micr.io/GuQnI/full/max/0/default.jpg",
+       "type": "DigitalObject"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "_label": "Public Domain",
+       "classified_as": [
+        {
+         "id": "https://vocab.getty.edu/aat/300460240",
+         "type": "Type"
+        }
+       ],
+       "content": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "digitally_carried_by": [
+    {
+     "type": "DigitalObject",
+     "access_point": [
+      {
+       "id": "https://www.rijksmuseum.nl/nl/collectie/object/BK-1961-94--26717ce73fc8813cc66134d1e77b2b73",
+       "type": "DigitalObject"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300264578",
+       "type": "Type"
+      }
+     ],
+     "format": "text/html"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417268",
+     "type": "Type"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ],
+   "part": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300048722",
+       "type": "Type"
+      }
+     ],
+     "content": "De voorstelling toont een scène uit het toneelstuk Bajazet van de 17de-eeuwse auteur Jean Racine. Het tapijt is deel van een serie met voorstellingen uit opera’s, komedies en tragedies. Coypel ontwierp deze reeks in 1748. In totaal werden zes series geweven. Dit tapijt behoorde tot de laatste reeks die is uitgevoerd. Dergelijke series dienden ter decoratie van representatieve ruimtes, met name in paleizen."
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300312075",
+       "type": "Type"
+      }
+     ],
+     "part": [
+      {
+       "type": "LinguisticObject",
+       "content": "Manufacture Royale des Gobelins, atelier van Michel Audran (1701-1771), Parijs, 1776, naar ontwerp van Charles Coypel (1694-1752), wol, zijde"
+      },
+      {
+       "id": "_:bnode1",
+       "type": "Name",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300404670",
+         "type": "Type",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300418049",
+           "type": "Type",
+           "_label": "brief text"
+          }
+         ]
+        },
+        {
+         "id": "http://vocab.getty.edu/aat/300417207",
+         "type": "Type"
+        }
+       ],
+       "content": "Wandtapijt met Roxane en Atalide",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417268",
+     "type": "Type"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ],
+   "part": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300048722",
+       "type": "Type"
+      }
+     ],
+     "content": "Depicted here is a scene from Bajazet, a play by the 17th-century French writer Jean Racine. This tapestry is part of a series with scenes from operas, comedies and tragedies designed by Coypel in 1748. Six sets were woven in total. This tapestry belongs to the last set. Such series served as decoration for formal rooms, particularly in palaces."
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300312075",
+       "type": "Type"
+      }
+     ],
+     "part": [
+      {
+       "type": "LinguisticObject",
+       "content": "Manufacture Royale des Gobelins, workshop of Michel Audran (1701-1771), Paris, 1776, designed by Charles Coypel (1694-1752), wool, silk"
+      },
+      {
+       "id": "_:bnode0",
+       "type": "Name",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300404670",
+         "type": "Type",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300418049",
+           "type": "Type",
+           "_label": "brief text"
+          }
+         ]
+        },
+        {
+         "id": "http://vocab.getty.edu/aat/300417207",
+         "type": "Type"
+        }
+       ],
+       "content": "Tapestry with Roxane and Atalide",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://data.rijksmuseum.nl/200115430",
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300379475",
+     "type": "Type"
+    }
+   ],
+   "subject_to": [
+    {
+     "type": "Right",
+     "classified_as": [
+      {
+       "id": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "type": "Type"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

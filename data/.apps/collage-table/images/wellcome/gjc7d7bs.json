@@ -1,0 +1,272 @@
+{
+ "production": [
+  {
+   "label": "[London], c. 1794.",
+   "agents": [],
+   "dates": [
+    {
+     "label": "c. 1794",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Production",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London],",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 drawing : pencil",
+ "subjects": [
+  {
+   "label": "Head",
+   "concepts": [
+    {
+     "id": "day6tn8s",
+     "label": "Head",
+     "type": "Concept"
+    }
+   ],
+   "id": "day6tn8s",
+   "type": "Subject"
+  },
+  {
+   "label": "Face",
+   "concepts": [
+    {
+     "id": "wpaneq4k",
+     "label": "Face",
+     "type": "Concept"
+    }
+   ],
+   "id": "wpaneq4k",
+   "type": "Subject"
+  },
+  {
+   "label": "Characters and characteristics",
+   "concepts": [
+    {
+     "id": "pncywd32",
+     "label": "Characters and characteristics",
+     "type": "Concept"
+    }
+   ],
+   "id": "pncywd32",
+   "type": "Subject"
+  },
+  {
+   "label": "Eye",
+   "concepts": [
+    {
+     "id": "ygfxprvw",
+     "label": "Eye",
+     "type": "Concept"
+    }
+   ],
+   "id": "ygfxprvw",
+   "type": "Subject"
+  },
+  {
+   "label": "Physiognomy",
+   "concepts": [
+    {
+     "id": "nwwg5mn3",
+     "label": "Physiognomy",
+     "type": "Concept"
+    }
+   ],
+   "id": "nwwg5mn3",
+   "type": "Subject"
+  },
+  {
+   "label": "Eyebrows",
+   "concepts": [
+    {
+     "id": "uwk2mcfs",
+     "label": "Eyebrows",
+     "type": "Concept"
+    }
+   ],
+   "id": "uwk2mcfs",
+   "type": "Subject"
+  },
+  {
+   "label": "Oppyck.",
+   "concepts": [
+    {
+     "id": "ad8x6tfk",
+     "label": "Oppyck.",
+     "type": "Person"
+    }
+   ],
+   "id": "ad8x6tfk",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Published engraving contained in a chapter on eyes, in a subsection on eyebrows</p>\n<p>Lavater suggests that we should assign to these eyebrows clear and sound reasoning powers</p>",
+ "items": [
+  {
+   "id": "dfe5gyxf",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0009244EL/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0009244EL/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "gjc7d7bs",
+ "genres": [
+  {
+   "label": "Portrait drawings",
+   "concepts": [
+    {
+     "id": "nzy99zd4",
+     "label": "Portrait drawings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Pencil works",
+   "concepts": [
+    {
+     "id": "pu6yx4yp",
+     "label": "Pencil works",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Drawings",
+   "concepts": [
+    {
+     "id": "yf2kfvzy",
+     "label": "Drawings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Oppyck",
+ "title": "Oppyck: portrait. Drawing, c. 1794.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "mwryqb2r",
+    "label": "Johann Kaspar Lavater",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "n6cztkmx",
+    "label": "Thomas Holloway",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "30898i"
+}

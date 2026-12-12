@@ -1,0 +1,899 @@
+{
+ "@context": "https://linked.art/ns/v1/linked-art.json",
+ "id": "https://id.rijksmuseum.nl/200140903",
+ "type": "HumanMadeObject",
+ "assigned_by": [
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 41, afb. IVb"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/30122538",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "id": "https://id.rijksmuseum.nl/301302765",
+     "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  }
+ ],
+ "classified_as": [
+  {
+   "id": "https://id.rijksmuseum.nl/2202306",
+   "type": "Type",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435443",
+     "type": "Type",
+     "_label": "Type of Work"
+    }
+   ],
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300411607",
+     "type": "Type"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "tile tableau"
+    },
+    {
+     "@language": "nl",
+     "@value": "tegeltableau"
+    }
+   ]
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/220449",
+   "type": "Type",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435443",
+     "type": "Type",
+     "_label": "Type of Work"
+    }
+   ],
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300379948",
+     "type": "Type"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "tile"
+    },
+    {
+     "@language": "nl",
+     "@value": "tegel"
+    }
+   ]
+  }
+ ],
+ "dimension": [
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22011",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300055644",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "height"
+      },
+      {
+       "@language": "nl",
+       "@value": "hoogte"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379098",
+    "type": "MeasurementUnit"
+   },
+   "value": "171"
+  },
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22012",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300055647",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "width"
+      },
+      {
+       "@language": "nl",
+       "@value": "breedte"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379098",
+    "type": "MeasurementUnit"
+   },
+   "value": "435.5"
+  }
+ ],
+ "equivalent": [
+  {
+   "id": "http://hdl.handle.net/10934/RM0001.COLLECT.53381",
+   "type": "HumanMadeObject"
+  }
+ ],
+ "identified_by": [
+  {
+   "type": "Identifier",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300312355",
+     "type": "Type"
+    },
+    {
+     "id": "https://id.rijksmuseum.nl/22015218",
+     "type": "Type",
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "object number"
+      },
+      {
+       "@language": "nl",
+       "@value": "objectnummer"
+      }
+     ]
+    }
+   ],
+   "content": "BK-1955-86"
+  },
+  {
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417200",
+     "type": "Type"
+    }
+   ],
+   "content": "Tegeltableau ANNO 1707",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  }
+ ],
+ "made_of": [
+  {
+   "id": "https://id.rijksmuseum.nl/220114",
+   "type": "Material",
+   "equivalent": [
+    {
+     "id": "http://www.wikidata.org/entity/Q1377111",
+     "type": "Material"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200140903"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "earthenware"
+    },
+    {
+     "@language": "nl",
+     "@value": "aardewerk (materiaal)"
+    }
+   ]
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/2201227",
+   "type": "Material",
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300233436",
+     "type": "Material"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200140903"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "2"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "tin glaze"
+    },
+    {
+     "@language": "nl",
+     "@value": "tinglazuur"
+    }
+   ]
+  }
+ ],
+ "member_of": [
+  {
+   "id": "https://id.rijksmuseum.nl/260238",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260239",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260251",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/261231",
+   "type": "Set"
+  }
+ ],
+ "produced_by": {
+  "type": "Production",
+  "part": [
+   {
+    "type": "Production",
+    "carried_out_by": [
+     {
+      "id": "https://id.rijksmuseum.nl/2108101",
+      "type": "Person",
+      "equivalent": [
+       {
+        "id": "http://viaf.org/viaf/57422836",
+        "type": "Person"
+       },
+       {
+        "id": "http://vocab.getty.edu/ulan/500121668",
+        "type": "Person"
+       },
+       {
+        "id": "http://www.wikidata.org/entity/Q56006833",
+        "type": "Person"
+       },
+       {
+        "id": "https://rkd.nl/artists/95036",
+        "type": "Person"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "Willem van der Kloet"
+       },
+       {
+        "@language": "nl",
+        "@value": "Willem van der Kloet"
+       }
+      ]
+     }
+    ],
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404450",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "referred_to_by": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "tegelbakker: Willem van der Kloet, Amsterdam",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "tegelbakker: Willem van der Kloet, Amsterdam",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435417",
+        "type": "Type"
+       }
+      ],
+      "content": "Willem van der Kloet",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435417",
+        "type": "Type"
+       }
+      ],
+      "content": "Willem van der Kloet",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "technique": [
+     {
+      "id": "https://id.rijksmuseum.nl/2206923",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://www.wikidata.org/entity/Q70926233",
+        "type": "Type"
+       }
+      ],
+      "notation": {
+       "@language": "nl",
+       "@value": "tegelbakker"
+      }
+     }
+    ],
+    "took_place_at": [
+     {
+      "id": "https://id.rijksmuseum.nl/23029985",
+      "type": "Place",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/tgn/7006952",
+        "type": "Place"
+       },
+       {
+        "id": "http://www.wikidata.org/entity/Q727",
+        "type": "Place"
+       },
+       {
+        "id": "https://sws.geonames.org/2759794/",
+        "type": "Place"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "Amsterdam"
+       },
+       {
+        "@language": "nl",
+        "@value": "Amsterdam"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "referred_to_by": [
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435416",
+      "type": "Type"
+     }
+    ],
+    "content": "Willem van der Kloet",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435416",
+      "type": "Type"
+     }
+    ],
+    "content": "Willem van der Kloet",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "technique": [
+   {
+    "id": "https://id.rijksmuseum.nl/2202093",
+    "type": "Type",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300021170",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/200140903"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "maiolica"
+     },
+     {
+      "@language": "nl",
+      "@value": "majolica"
+     }
+    ]
+   }
+  ],
+  "timespan": {
+   "type": "TimeSpan",
+   "begin_of_the_begin": "1707-01-01T00:00:00Z",
+   "end_of_the_end": "1707-12-31T23:59:59Z",
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "1707",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "Name",
+     "content": "1707",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "referred_to_by": [
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300435452",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "Tegeltableau van 429 tegels (13 x 33) met een blauw geschilderd gezelschap van drie vrouwen en een man aan tafel op een terras omgeven door drie bediendes. Rechts twee tuinvazen aan weerskanten van een trap en links een huis met tussen de ramen, het opschrift: ANNO 1707.",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "height 171 cm x width 435.5 cm",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "hoogte 171 cm x breedte 435,5 cm",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  }
+ ],
+ "shows": [
+  {
+   "id": "https://id.rijksmuseum.nl/202140903",
+   "type": "VisualItem"
+  }
+ ],
+ "subject_of": [
+  {
+   "type": "LinguisticObject",
+   "digitally_carried_by": [
+    {
+     "type": "DigitalObject",
+     "access_point": [
+      {
+       "id": "https://iiif.micr.io/iFYDF/full/max/0/default.jpg",
+       "type": "DigitalObject"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "_label": "Public Domain",
+       "classified_as": [
+        {
+         "id": "https://vocab.getty.edu/aat/300460240",
+         "type": "Type"
+        }
+       ],
+       "content": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "digitally_carried_by": [
+    {
+     "type": "DigitalObject",
+     "access_point": [
+      {
+       "id": "https://www.rijksmuseum.nl/nl/collectie/object/BK-1955-86--28e7865a525235fb89cf1c429a8ff99c",
+       "type": "DigitalObject"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300264578",
+       "type": "Type"
+      }
+     ],
+     "format": "text/html"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417268",
+     "type": "Type"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ],
+   "part": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300048722",
+       "type": "Type"
+      }
+     ],
+     "content": "Tegeltableau met een gezelschap op een terras. Aardewerk bedekt met tinglazuur. Amsterdam, tegelbakkerij 'De Twee Romeinen' eigendom van Willem van der Kloet, ca. 1707. Deze ongebruikelijk grote tegeltableaus werden in Amsterdam voor de Portugese markt ontworpen. Dit exemplaar voor het Paleis Galvao Mexia te Lissabon."
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417268",
+     "type": "Type"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ],
+   "part": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300048722",
+       "type": "Type"
+      }
+     ],
+     "content": "Tile picture with a company on a terrace. Tin-glazed earthenware. Amsterdam, Willem van der Kloet's tile factory 'De twee Romeinen' (The Two Romans), c. 1707. Exceptionally large tile pictures like this were made in Amsterdam for the Portuguese market. This example was for the Galvao Mexia Palace in Lisbon."
+    }
+   ]
+  },
+  {
+   "id": "https://data.rijksmuseum.nl/200140903",
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300379475",
+     "type": "Type"
+    }
+   ],
+   "subject_to": [
+    {
+     "type": "Right",
+     "classified_as": [
+      {
+       "id": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "type": "Type"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

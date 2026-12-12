@@ -1,0 +1,80 @@
+{
+ "id": "1170069008_object",
+ "created": "2020-03-21T21:39:11Z",
+ "modified": "2025-07-11T17:58:18Z",
+ "acquisition_date": "1897-01-01T00:00:00Z",
+ "acquisition_date_precision": "1897-12-31",
+ "materials": [
+  "plaster"
+ ],
+ "object_names": [
+  {
+   "name": "Statue"
+  }
+ ],
+ "techniques": [
+  "Plaster cast, painted"
+ ],
+ "titles": [
+  {
+   "title": "Horses Head from The Horses of St. Mark's",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KAS362",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KAS362",
+ "frontend_url": "https://open.smk.dk/artwork/image/KAS362",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KAS362",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KAS362",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KAS362",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1350,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/24aa7acb-304e-4229-b01d-3c87325e37c9.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/24aa7acb-304e-4229-b01d-3c87325e37c9.jpg",
+ "colors": [
+  "#b97438",
+  "#555555",
+  "#666666",
+  "#000000",
+  "#444444",
+  "#b7ac3e",
+  "#bbbbbb"
+ ],
+ "suggested_bg_color": [
+  "#b97438"
+ ],
+ "entropy": 9.790053,
+ "contrast": 2.805703,
+ "saturation": 2.3858516,
+ "colortemp": 3.8557265,
+ "brightness": 4.2754703,
+ "artist": [
+  "Unknown"
+ ],
+ "original": [
+  {
+   "object_number": "ORIG1004",
+   "titles": [
+    ""
+   ],
+   "technique": [
+    "Bronze"
+   ],
+   "notes": [
+    "Friederichs & Wolters 1885, nr. 1698. - Cf. KAS 2108"
+   ],
+   "object_history_note": [
+    "Italien, Venezia, Basilica San Marco (1204 ex Istanbul)"
+   ],
+   "production_date_notes": [
+    "Romersk"
+   ]
+  }
+ ]
+}

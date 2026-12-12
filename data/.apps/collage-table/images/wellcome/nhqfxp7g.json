@@ -1,0 +1,284 @@
+{
+ "production": [
+  {
+   "label": "June 1773.",
+   "agents": [],
+   "dates": [
+    {
+     "label": "June 1773",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": []
+  }
+ ],
+ "physicalDescription": "1 print : etching ; platemark 12.6 x 20.1 cm",
+ "subjects": [
+  {
+   "label": "Vomiting",
+   "concepts": [
+    {
+     "id": "xnmvp8nu",
+     "label": "Vomiting",
+     "type": "Concept"
+    }
+   ],
+   "id": "xnmvp8nu",
+   "type": "Subject"
+  },
+  {
+   "label": "Sick",
+   "concepts": [
+    {
+     "id": "ge6z7gj6",
+     "label": "Sick",
+     "type": "Concept"
+    }
+   ],
+   "id": "ge6z7gj6",
+   "type": "Subject"
+  },
+  {
+   "label": "Tobacco Smoking",
+   "concepts": [
+    {
+     "id": "jbgfduwx",
+     "label": "Tobacco Smoking",
+     "type": "Concept"
+    }
+   ],
+   "id": "jbgfduwx",
+   "type": "Subject"
+  },
+  {
+   "label": "Smoking Pipes",
+   "concepts": [
+    {
+     "id": "ba9f4ptw",
+     "label": "Smoking Pipes",
+     "type": "Concept"
+    }
+   ],
+   "id": "ba9f4ptw",
+   "type": "Subject"
+  },
+  {
+   "label": "Smoking paraphernalia",
+   "concepts": [
+    {
+     "id": "dwyptt8w",
+     "label": "Smoking paraphernalia",
+     "type": "Concept"
+    }
+   ],
+   "id": "dwyptt8w",
+   "type": "Subject"
+  },
+  {
+   "label": "Wigs",
+   "concepts": [
+    {
+     "id": "dk2w4zmw",
+     "label": "Wigs",
+     "type": "Concept"
+    }
+   ],
+   "id": "dk2w4zmw",
+   "type": "Subject"
+  },
+  {
+   "label": "Tobacco - Physiological effect",
+   "concepts": [
+    {
+     "id": "v3uvkw5m",
+     "label": "Tobacco",
+     "type": "Concept"
+    },
+    {
+     "id": "wh4hqpzm",
+     "label": "Physiological effect",
+     "type": "Concept"
+    }
+   ],
+   "id": "v92hcugt",
+   "type": "Subject"
+  },
+  {
+   "label": "Drug paraphernalia",
+   "concepts": [
+    {
+     "id": "muup5bz6",
+     "label": "Drug paraphernalia",
+     "type": "Concept"
+    }
+   ],
+   "id": "muup5bz6",
+   "type": "Subject"
+  },
+  {
+   "label": "Snuff boxes and bottles",
+   "concepts": [
+    {
+     "id": "a3v9hkg7",
+     "label": "Snuff boxes and bottles",
+     "type": "Concept"
+    }
+   ],
+   "id": "a3v9hkg7",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "tcxkb5vq",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0019471/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0019471/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "nhqfxp7g",
+ "genres": [
+  {
+   "label": "Caricatures",
+   "concepts": [
+    {
+     "id": "e5drba69",
+     "label": "Caricature",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Tim Bob. inv. et pinx publish'd as the Act directs June 1773 T. Sanders sculp\n\nBears number: \"1\" in top right",
+ "title": "One man vomits into a bowl as his companion lifts his wig and steadies the bowl. Etching by T. Sandars, 1773, after J. Collier.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "bj6kxtzk",
+    "label": "John Collier",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "z25knsyy",
+    "label": "Sanders, Thomas (Engraver)",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "26315i"
+}

@@ -1,0 +1,854 @@
+{
+ "@context": "https://linked.art/ns/v1/linked-art.json",
+ "id": "https://id.rijksmuseum.nl/200115047",
+ "type": "HumanMadeObject",
+ "classified_as": [
+  {
+   "id": "https://id.rijksmuseum.nl/220363",
+   "type": "Type",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435443",
+     "type": "Type",
+     "_label": "Type of Work"
+    }
+   ],
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300033973",
+     "type": "Type"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q93184",
+     "type": "Type"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "drawing"
+    },
+    {
+     "@language": "nl",
+     "@value": "tekening"
+    }
+   ]
+  }
+ ],
+ "dimension": [
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22011",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300055644",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "height"
+      },
+      {
+       "@language": "nl",
+       "@value": "hoogte"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379097",
+    "type": "MeasurementUnit"
+   },
+   "value": "256"
+  },
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22012",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300055647",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "width"
+      },
+      {
+       "@language": "nl",
+       "@value": "breedte"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379097",
+    "type": "MeasurementUnit"
+   },
+   "value": "199"
+  }
+ ],
+ "equivalent": [
+  {
+   "id": "http://hdl.handle.net/10934/RM0001.COLLECT.22014",
+   "type": "HumanMadeObject"
+  }
+ ],
+ "identified_by": [
+  {
+   "type": "Identifier",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300312355",
+     "type": "Type"
+    },
+    {
+     "id": "https://id.rijksmuseum.nl/22015218",
+     "type": "Type",
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "object number"
+      },
+      {
+       "@language": "nl",
+       "@value": "objectnummer"
+      }
+     ]
+    }
+   ],
+   "content": "RP-T-1948-62"
+  },
+  {
+   "id": "_:bnode0",
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type"
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417207",
+     "type": "Type"
+    }
+   ],
+   "content": "Lelie",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "id": "_:bnode1",
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type"
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417207",
+     "type": "Type"
+    }
+   ],
+   "content": "Lily",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300417200",
+     "type": "Type"
+    }
+   ],
+   "content": "Lelie",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  }
+ ],
+ "made_of": [
+  {
+   "id": "https://id.rijksmuseum.nl/2202822",
+   "type": "Material",
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300015071",
+     "type": "Material"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200115047"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "2"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "deck paint"
+    },
+    {
+     "@language": "nl",
+     "@value": "dekverf"
+    }
+   ]
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/220381",
+   "type": "Material",
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300011851",
+     "type": "Material"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q226697",
+     "type": "Material"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200115047"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "parchment (animal material)"
+    },
+    {
+     "@language": "nl",
+     "@value": "perkament"
+    }
+   ]
+  }
+ ],
+ "member_of": [
+  {
+   "id": "https://id.rijksmuseum.nl/260238",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260239",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260251",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/26133",
+   "type": "Set"
+  }
+ ],
+ "produced_by": {
+  "type": "Production",
+  "part": [
+   {
+    "type": "Production",
+    "carried_out_by": [
+     {
+      "id": "https://id.rijksmuseum.nl/2104796",
+      "type": "Person",
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "F. L. Hoffmann"
+       },
+       {
+        "@language": "nl",
+        "@value": "F. L. Hoffmann"
+       }
+      ]
+     }
+    ],
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404450",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "referred_to_by": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "draftsman (artist): F. L. Hoffmann",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "tekenaar: F. L. Hoffmann",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435417",
+        "type": "Type"
+       }
+      ],
+      "content": "F. L. Hoffmann",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435417",
+        "type": "Type"
+       }
+      ],
+      "content": "F. L. Hoffmann",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "technique": [
+     {
+      "id": "https://id.rijksmuseum.nl/2202371",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300112172",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "draftsman (artist)"
+       },
+       {
+        "@language": "nl",
+        "@value": "tekenaar"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "referred_to_by": [
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435416",
+      "type": "Type"
+     }
+    ],
+    "content": "F. L. Hoffmann",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435416",
+      "type": "Type"
+     }
+    ],
+    "content": "F. L. Hoffmann",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "technique": [
+   {
+    "id": "https://id.rijksmuseum.nl/2202953",
+    "type": "Type",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300054216",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/200115047"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "brush"
+     },
+     {
+      "@language": "nl",
+      "@value": "penseel"
+     }
+    ]
+   }
+  ],
+  "timespan": {
+   "type": "TimeSpan",
+   "begin_of_the_begin": "1775-01-01T00:00:00Z",
+   "end_of_the_end": "1775-12-31T23:59:59Z",
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "1775",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "Name",
+     "content": "1775",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "referred_to_by": [
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435429",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "penseel in dekverf op perkament",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "height 256 mm x width 199 mm",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "hoogte 256 mm x breedte 199 mm",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  }
+ ],
+ "shows": [
+  {
+   "id": "https://id.rijksmuseum.nl/202115047",
+   "type": "VisualItem"
+  }
+ ],
+ "subject_of": [
+  {
+   "type": "LinguisticObject",
+   "digitally_carried_by": [
+    {
+     "type": "DigitalObject",
+     "access_point": [
+      {
+       "id": "https://iiif.micr.io/fRpym/full/max/0/default.jpg",
+       "type": "DigitalObject"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "_label": "Public Domain",
+       "classified_as": [
+        {
+         "id": "https://vocab.getty.edu/aat/300460240",
+         "type": "Type"
+        }
+       ],
+       "content": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "digitally_carried_by": [
+    {
+     "type": "DigitalObject",
+     "access_point": [
+      {
+       "id": "https://www.rijksmuseum.nl/nl/collectie/object/RP-T-1948-62--32e3982564a8535c5fb63b1b06c3b44a",
+       "type": "DigitalObject"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300264578",
+       "type": "Type"
+      }
+     ],
+     "format": "text/html"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type"
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417268",
+     "type": "Type"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ],
+   "part": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300048722",
+       "type": "Type"
+      }
+     ],
+     "content": "Botanisch tekenen werd in de 18de eeuw gezien als een wetenschap, die door mannen en vrouwen werd beoefend. De populaire en kostbare tekeningen werden vaak op perkament uitgevoerd. Wie Hoffmann was, is nog onbekend. In april 1775 bezocht ene Johann Leonhard Hoffmann het stadje Altdorf bij Neurenberg. Vermoedelijk om de vermaarde botanische tuin met rond de 2.500 plantensoorten te bezoeken.  Wellicht was hij de maker van deze tekening."
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300312075",
+       "type": "Type"
+      }
+     ],
+     "part": [
+      {
+       "type": "LinguisticObject",
+       "content": "J.L. Hoffmann, penseel in dekverf op perkament, 1775"
+      },
+      {
+       "id": "_:bnode0",
+       "type": "Name",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300404670",
+         "type": "Type"
+        },
+        {
+         "id": "http://vocab.getty.edu/aat/300417207",
+         "type": "Type"
+        }
+       ],
+       "content": "Lelie",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type"
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417268",
+     "type": "Type"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ],
+   "part": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300048722",
+       "type": "Type"
+      }
+     ],
+     "content": "Regarded as a science in the 18th century, botanical drawing was practised by both men and women. These popular and expensive drawings were often made on parchment. Who exactly Hoffmann was is still unknown. In April 1775, a certain Johann Leonhard Hoffmann visited the small town of Altdorf near Nuremberg, presumably to see the renowned botanical garden which boasted around 2500 plant species. He may  well have been the maker of this drawing."
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300312075",
+       "type": "Type"
+      }
+     ],
+     "part": [
+      {
+       "type": "LinguisticObject",
+       "content": "J.L. Hoffmann, gouache on parchment, 1775"
+      },
+      {
+       "id": "_:bnode1",
+       "type": "Name",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300404670",
+         "type": "Type"
+        },
+        {
+         "id": "http://vocab.getty.edu/aat/300417207",
+         "type": "Type"
+        }
+       ],
+       "content": "Lily",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://data.rijksmuseum.nl/200115047",
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300379475",
+     "type": "Type"
+    }
+   ],
+   "subject_to": [
+    {
+     "type": "Right",
+     "classified_as": [
+      {
+       "id": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "type": "Type"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

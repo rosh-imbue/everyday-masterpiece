@@ -1,0 +1,177 @@
+{
+ "id": "1170020517_object",
+ "created": "2020-03-21T12:22:20Z",
+ "modified": "2025-07-11T17:35:08Z",
+ "acquisition_date": "1923-01-01T00:00:00Z",
+ "acquisition_date_precision": "1923-12-31",
+ "dimensions": [
+  {
+   "notes": "575 x 900 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "57.5"
+  },
+  {
+   "notes": "575 x 900 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "90"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "87"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "119.3"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "10.8"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Melbye - Maler des Meeres, painter of the ocean",
+   "author": "Anja Dauschek",
+   "notes": "Afb. p. 169, 192",
+   "year_of_publication": "2017"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Pissarro. Et møde på Skt. Thomas",
+   "date_start": "2017-03-10T00:00:00.000Z",
+   "date_end": "2017-07-02T00:00:00.000Z",
+   "venue": "Ordrupgaard"
+  },
+  {
+   "exhibition": "”Melbye. Maler des Meeres”",
+   "date_start": "2017-09-19T00:00:00.000Z",
+   "date_end": "2018-02-03T00:00:00.000Z",
+   "venue": "Altonaer Museum in Hamburg"
+  },
+  {
+   "exhibition": "Zolotoj vek datskoj zivopisi",
+   "date_start": "1989-08-10T00:00:00.000Z",
+   "date_end": "1989-09-17T00:00:00.000Z",
+   "venue": "The Pushkin Museum of Fine Arts"
+  },
+  {
+   "exhibition": "Mod fjerne horisonter, Anton Melbye – 200 år",
+   "date_start": "2018-03-09T00:00:00.000Z",
+   "date_end": "2018-06-17T00:00:00.000Z",
+   "venue": "Den Hirschsprungske Samling"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "fntv: Anton Melbye 1866",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Melbye, Anton",
+   "creator_forename": "Anton",
+   "creator_surname": "Melbye",
+   "creator_date_of_birth": "1818-02-13T00:00:00.000Z",
+   "creator_date_of_death": "1875-01-10T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Anton Melbye var den ældste af 3 brødre, der alle blev marinemalere og levede en stor del af deres professionelle liv uden for Danmark. M. måtte på grund af nærsynethed opgive at blive sømand og valgte at gå i lære som skibsbygger på Nyholm. Han afbrød dog uddannelsen, og efter et intermezzo som musiker besluttede M., efter at have rådført sig med C.W. Eckersberg, sig for at blive marinemaler. I 1840rne foretog M. sejladser i Østersøen med korvetten Flora og i Nordsøen med linieskibet Christian VIII, og i 1844 sejlede han med Hekla til Marokko. Samme år fik han mulighed for at sejle med Gefion, der skulle til Livorno for at indskibe Thorvaldsens sidste værker. Sejladserne var en nødvendig inspiration, men de tidlige billeder bærer præg af Eckersbergs klare og nøgterne gengivelse af stolte skibe for fulde sejl. I maleriet Eddystone Fyrtårn, inspireret af rejsen til Marokko, angav han med dramatiske effekter i himmel, hav og belysning den romantiske stemning, der kom til at præge hans værk som marinemaler. På sit første rejsestipendium fra Akademiet opholdt M. sig først i Stockholm, hvor han gjorde studier i Skærgården. Turen gik dernæst til skibsfartsbyen Hamborg, hvis handelshuse og købmænd var potentielle kunder til M.s marinebilleder. Fra det tidspunkt synes han tillige at have deltaget i det tyske udstillingsliv, bl.a. på akademiudstillingerne i Berlin. Rejsens mål, Paris, blev fra slutningen af 1847 M.s faste tilholdssted de næste 10 år. Det var under indtryk af både det franske og det tyske marinemaleri, at han optog og dyrkede den romantiske genre med dramatiske lys- og vejrligseffekter, der gjorde ham til en af tidens efterspurgte marinemalere. I Paris lærte M. landskabsmaleren Camille Corot at kende, hvis påvirkning synes at præge enkelte, tidlige flodlandskaber. Gennem broderen Fritz traf han, sandsynligvis i 1855, Camille Pissarro og blev for en tid hans lærer. Denne udstillede på Salonen i 1859 som elev af M. I 1853 rejste M. med den franske ekspedition til Orienten. Under sit ophold i Konstantinopel udarbejdede han en del studier og skal tillige have fået 2 bestillinger på malerier fra Sultanen, Linieskibet Mahmudie og Admiralskib til ankers ved Bujudire. Senere udførte han både et stort billede til Napoleon III, muligvis Dampskibet Napoleon under damp gående op mod en svær sø, og et album med tegninger af Orient-motiver til kejserinden. Christian VIII bestilte En episode af søslaget ved Køge Bugt 1677. Den fornemme bestillerkreds styrkede hans internationale anseelse og efterspørgslen på hans værker. M.s mariner ændrede sig med tiden til romantiske naturscenerier, præget af stemningsbefordrende vejrlig som uvejr, havblik, høj sø, måneskin, solnedgang eller dæmrende daggry, så skibene fik sekundær betydning. Lejlighedsvis lykkedes det ham at indfange en stemning, der er beslægtet med den tyske romantiker C.D. Friedrichs panteistiske billedunivers. Fra 1858, hvor M. blev medlem af Kunstakademiet i København, opholdt han sig skiftevis i København, Paris og Hamburg. Specielt i Hamburg var hans anseelse stor, ligesom han synes at have haft indflydelse på byens yngre malere. M.s danske søstykker fra denne periode viser en tilnærmelse til hans oprindelige Eckersbergpåvirkede malemåde, men har dog stadig den karakteristiske romantiske fylde på grænsen til det melankolske. M. beskæftigede sig som den første danske kunstner med daguerreotypien, som han i slutningen af 1840rne lærte af Louis Daguerre i Paris.",
+   "creator_lref": "332_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1866-01-01T00:00:00.000Z",
+   "end": "1866-12-31T00:00:00.000Z",
+   "period": "1866"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "French River Landscape with a Bridge",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS3619",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS3619",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS3619",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS3619",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS3619",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS3619",
+ "production_dates_notes": [
+  "Værkdatering: 1866"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/3197xm993_KMSKMS3619.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/3197xm993_KMSKMS3619.tif.jp2/info.json",
+   "width": 6144,
+   "height": 4096,
+   "size": 26044817.24137931,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/3197xm993_KMSKMS3619.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/3197xm993_KMSKMS3619.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/1z40kw850_KMSKMS3619.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/1z40kw850_KMSKMS3619.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 4789,
+ "image_height": 3028,
+ "image_size": 8151193,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/1z40kw850_KMSKMS3619.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xejQwa3c4NTBfS01TS01TMzYxOS50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMzYxOSIsIm51bSI6IiJ9XQ==/KMS3619.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#cee6c9",
+  "#5a5527",
+  "#e2f1de",
+  "#382510",
+  "#888888",
+  "#908d41",
+  "#140604"
+ ],
+ "suggested_bg_color": [
+  "#908d41"
+ ],
+ "entropy": 9.559141,
+ "contrast": 4.650235,
+ "saturation": 2.8495026,
+ "colortemp": 3.6061528,
+ "brightness": 5.845331,
+ "artist": [
+  "Anton Melbye"
+ ]
+}

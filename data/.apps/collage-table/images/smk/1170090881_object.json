@@ -1,0 +1,127 @@
+{
+ "id": "1170090881_object",
+ "created": "2020-03-22T01:51:07Z",
+ "modified": "2025-07-11T18:09:30Z",
+ "acquisition_date": "1833-01-01T00:00:00Z",
+ "acquisition_date_precision": "1833-12-31",
+ "dimensions": [
+  {
+   "notes": "1110 x 950 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "111"
+  },
+  {
+   "notes": "1110 x 950 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "95"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "C.Løvmand 1832.",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Løvmand, Christine",
+   "creator_forename": "Christine",
+   "creator_surname": "Løvmand",
+   "creator_date_of_birth": "1803-03-19T00:00:00.000Z",
+   "creator_date_of_death": "1872-04-10T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "FEMALE",
+   "creator_history": "Christine Løvmand var søster til arkitekten Albert Løvmand og blomstermaleren Frederikke Løvmand. Hun malede dels traditionelle opstillinger, hvor blomsterne eller frugterne blev kombineret med kostbare genstande og placeret på et marmorbord eller en piedestal, dels mere frie sammensætninger af mark- og skovblomster. L. var en af tidens få professionelle kvindelige kunstnere og blev anerkendt, bl.a. gennem salg til Den kongelige Malerisamling, det senere Statens Museum for Kunst. Hun havde et tegne- og malekursus i sit hjem, og blandt hendes elever var skuespilleren Johanne Louise Heiberg, forfatteren Benedicte Arnesen-Kall og den senere landskabsmaler Eleonore Christine Tscherning.",
+   "creator_lref": "2851_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1832-01-01T00:00:00.000Z",
+   "end": "1832-12-31T00:00:00.000Z",
+   "period": "1832"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "A Basket of Fruit in a Landscape",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS227",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS227",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS227",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS227",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS227",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS227",
+ "production_dates_notes": [
+  "Værkdatering: 1832"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/6h440t33q_kms227.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/6h440t33q_kms227.tif.jp2/info.json",
+   "width": 9232,
+   "height": 11610,
+   "size": 110888720,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/6h440t33q_kms227.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/6h440t33q_kms227.tif.jp2/full/full/0/native.jpg",
+   "orientation": "portrait"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/hh63t0028_kms227.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/hh63t0028_kms227.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 4189,
+ "image_height": 5089,
+ "image_size": 14643145,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/hh63t0028_kms227.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9oaDYzdDAwMjhfa21zMjI3LnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVMyMjciLCJudW0iOiIifV0=/KMS227.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#ffcfa5",
+  "#999999",
+  "#593d1c",
+  "#000000",
+  "#140604",
+  "#191909",
+  "#382510",
+  "#956830",
+  "#ffe7c9"
+ ],
+ "suggested_bg_color": [
+  "#956830"
+ ],
+ "entropy": 9.750092,
+ "contrast": 4.268304,
+ "saturation": 4.0523477,
+ "colortemp": 4.4259586,
+ "brightness": 4.8961697,
+ "artist": [
+  "Christine Løvmand"
+ ]
+}

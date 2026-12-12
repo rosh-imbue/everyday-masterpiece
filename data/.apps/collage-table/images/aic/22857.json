@@ -1,0 +1,329 @@
+{
+ "data": {
+  "id": 22857,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/22857",
+  "is_boosted": false,
+  "title": "The Garden of Paradise",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhCAAFAPUAAF5NHV1OIFpNLV1QJkpONVxONF1fPmBNI2FPJmJRI2dSIGFRJGNSLGZWLWRYKXNdJnBZKGZfMWtdN2VdPm1hNHZlOHtrOmNfRGpnS2ZxVGlxVIJrM4JrTIt0Qo19V3WHcI2HYY2WfZKafpCfio+gjZ21pK/Arq/EswAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAIAAUAAAYlwNIppMmMTKSPqAIYCEATB8VzwRQSjAOkY5FwGguCIaJAbB6BIAA7",
+   "width": 3000,
+   "height": 1972,
+   "alt_text": "A work made of oil on panel."
+  },
+  "main_reference_number": "1936.239",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1495,
+  "date_end": 1525,
+  "date_display": "c. 1500–c. 1520",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Workshop of Hieronymus Bosch (Netherlandish, c. 1450–1516)",
+  "place_of_origin": "Netherlands",
+  "description": null,
+  "short_description": null,
+  "dimensions": "27 × 40.6 cm (10 5/8 × 15 15/16 in.); Framed: 40.7 × 54.3 × 4.5 cm (16 × 21 3/8 × 1 3/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 40,
+    "height": 27,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 4,
+    "width": 54,
+    "height": 40,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on panel",
+  "inscriptions": null,
+  "credit_line": "Robert A. Waller Memorial Fund",
+  "catalogue_display": null,
+  "publication_history": "H. M. Smith, “Flemish Paintings at Worcester and Philadelphia,” Art in America 27 (1933), p. 92.\n\n AIC Annual Report 1936, p. 41. \n\n“Report for the Year 1936,” Art Institute of Chicago Bulletin 31 (1937), pp. 19 (ill.), 41. \n\nCharles de Tolnay, Hieronymus Bosch, Basel, 1937, p. 104, no. 53; Eng. ed., New York, 1966, p. 384, no. 53.\n \nMax J. Friedländer, Die altniederländische Malerei, vol. 14, Berlin and Leiden, 1937, p. 101; rev. English ed., Early Netherlandish Painting, vol. 5, Brussels and Leiden, 1969, p. 90, Supp. 128, pl. 112.\n\n J. B. Neumann, Living Art: Old Masters, New York, 1937, n.pag. (ill.). \n\nLeo van Puyvelde, “The Character of Flemish Art,” Art News 37, 22 (1939), p. 52 (ill.).\n\n Dorothy Odenheimer, “The Garden of Paradise by Bosch,” Art Institute of Chicago Bulletin 34 (1940), pp. 106–07 (cover ill.). \n\n“When Bosch Dreamed of Paradise,” Art Digest 15, 6 (1940), p. 13 (ill.). \n\n“A Tour of the World of Art in 150 Masterpieces,” Masterpieces 1 (1950), p. 62 (ill.). \n\nWilhelm Fränger, The Millenium of Hieronymus Bosch, trans. Eithne Wilkins and Ernst Kaiser, Chicago, 1951, pp. 49–50, pl. 6. \n\nThe Art Institute of Chicago, Paintings in The Art Institute of Chicago: A Catalogue of the Picture Collection, Chicago, 1961, pp. 28, 143 (ill.). \n\nHerbert Kessler, “The Solitary Bird in Van der Goes’ Garden of Eden,” Journal of the Warburg and Courtauld Institutes 28 (1965), p. 328, pls. 50a–b. \n\nMia Cinotti, The Complete Paintings of Bosch, New York, 1966, pp. 101–102, no. 31, ill. \n\nWilhelm Fränger, Hieronymous Bosch, Dresden, 1975, pp. 34–35, p. 504, no. 35 (Engl. ed. trans. Helen Sebba, New York, 1983, pp. 34–35, 508).  \n. \nSandra Orienti and René de Solier, Hieronymous Bosch, Milan, 1976; Eng. ed., New York, 1979, p. 81,ill.\n\nJacques Chailley, Jérôme Bosch et ses symboles: Essai de décryptage, Brussels, 1978, p. 190, no. 31. \n\nGerd Unverfehrt, Hieronymus Bosch: Die Rezeption seiner Kunst im frühen 16. Jahrhundert, Berlin, 1980, pp. 148–50, 246, no. 17, fig. 95. \n\nD. Bax, Hieronymus Bosch and Lucas Cranach: Two Last Judgment Triptychs, Amsterdam, Oxford, and New York, 1983, pp. 61, 70, 339–40, 343, 357, 384. \n \nKarl Schütz, in Das Capriccio als Kunstprinzip: Zur Vorgeschichte der Moderne von Arcimboldo und Callot bis Tiepolo und Goya, exh. cat., ed. Ekkehard Mai, Cologne, Wallraf-Richartz-Museum, 1996, p. 200. \n\nPeter Klein, “Dendrochronological Analysis of Works by Bosch and His Followers,” in Hieronymus Bosch: New Insights into His Life and Work, ed. Jos Koldeweij and Bernard Vermet, Rotterdam, 2001, p. 124. \n\nFrédéric Elsig, “Hieronymus Bosch’s Workshop and the Issue of Chronology,” in Hieronymus Bosch: New Insights into His Life and Work, ed. Jos Koldeweij and Bernard Vermet, Rotterdam, 2001, p. 98. \n\nJos Koldeweij, Paul Vandenbroeck, and Bernard Vermet, Hieronymus Bosch: The Complete Paintings and Drawings, Amsterdam, Rotterdam, and New York, 2001, p. 102. \n\nSusan Frances Jones, “The ‘Garden of Paradise’ at the Art Institute of Chicago and Its Relationship to the Work of Hieronymus Bosch,” in Le Dessin sous-jacent dans la peinture Colloque XIV, ed. Roger van Schoute and Hélène Verougstraete (Louvain-la-Neuve: Uitgeverij Press, 2003), 140–49, fig. 1. \n\nFrédéric Elsig, Jheronimus Bosch: La Question de la chronologie, Geneva, 2004, p. 227, fig. 51.\n\nSusan Frances Jones in Martha Wolff et al., Northern European and Spanish Paintings before 1600 in the Art Institute of Chicago, Chicago, 2008, pp. 140-44 (ill.).\n\nMarc Rudolf de Vrij, Jheronimus Bosch, an exercise in common sense, Hilversum, 2012, pp. 298, 310 n. 131, 494-95, no. C. 1, fig. 192.",
+  "exhibition_history": "Rotterdam, Museum Boymans, Jeroen Bosch: Noord-Nederlandsche Primitieven, 1936, cat. 49.\n\nWorcester, MA, Worcester Art Museum, Exhibition of Flemish Paintings, Feb. 23–Mar. 12, 1939, cat. 40; Philadelphia Museum of Art, Mar. 25–Apr. 26, 1939.\n\nArt Institute of Chicago, Masterpiece of the Month, November 1942. \n\nBrooklyn Museum, Landscape: An Exhibition of Paintings, Nov. 8, 1945–Jan. 1, 1946, cat. 13. \n\nIndianapolis, John Herron Art Museum, Holbein and His Contemporaries, Oct. 22–Dec. 45, 1950, cat. 6. \n\nArt Institute of Chicago, The Artist Looks at the Landscape, 1974, no cat.",
+  "provenance_text": "Max Bondi sale, Galleria Lurati, Milan, December 9–20, 1929, no. 59. K. Postma, Carlton Hotel, Amsterdam, by January 1936 [according to a photograph in the Friedländer Archive, Rijksbureau voor Kunsthistorische Documentatie, The Hague]; sold to Kunsthandel P. de Boer, Amsterdam, January 1936 [according to letter and stockcard kindly supplied by Hilde de Boer,  November 15, 2000]; sold to J. B. Neumann Gallery, New York, December 1936 [according to De Boer stockcard cited above]; sold to the Art Institute, December 1936.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1937,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 37.6799,
+  "color": {
+   "h": 39,
+   "l": 35,
+   "s": 53,
+   "percentage": 0.05524365019206804,
+   "population": 258
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 119568,
+  "artist_title": "Workshop of Hieronymus Bosch",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   119568
+  ],
+  "artist_titles": [
+   "Workshop of Hieronymus Bosch"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "oil on panel",
+   "panel (wood)",
+   "panel painting",
+   "16th Century",
+   "water",
+   "oil paintings (visual works)",
+   "paint",
+   "oil paint (paint)",
+   "organic material",
+   "paint",
+   "painting",
+   "wood (plant material)",
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "northern renaissance",
+   "Renaissance",
+   "angels",
+   "animals",
+   "bird",
+   "birds",
+   "fantastic beasts",
+   "figures",
+   "fruit",
+   "garden",
+   "heaven",
+   "man",
+   "men",
+   "nudes",
+   "religion",
+   "religious",
+   "symbolism",
+   "woman",
+   "women",
+   "painting",
+   "european painting"
+  ],
+  "style_id": "TM-13772",
+  "style_title": "16th Century",
+  "alt_style_ids": [
+   "TM-5921",
+   "TM-5891"
+  ],
+  "style_ids": [
+   "TM-13772",
+   "TM-5921",
+   "TM-5891"
+  ],
+  "style_titles": [
+   "16th Century",
+   "northern renaissance",
+   "Renaissance"
+  ],
+  "classification_id": "TM-80",
+  "classification_title": "oil on panel",
+  "alt_classification_ids": [
+   "TM-78",
+   "TM-10387",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-80",
+   "TM-78",
+   "TM-10387",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "oil on panel",
+   "oil paintings (visual works)",
+   "paint",
+   "painting",
+   "european painting"
+  ],
+  "subject_id": "TM-8681",
+  "alt_subject_ids": [
+   "TM-12268",
+   "TM-12218",
+   "TM-13572",
+   "TM-11211",
+   "TM-15314",
+   "TM-15161",
+   "TM-11204",
+   "TM-15203",
+   "TM-14722",
+   "TM-14974",
+   "TM-10121",
+   "TM-8649",
+   "TM-11421",
+   "TM-14384",
+   "TM-12249",
+   "TM-13813",
+   "TM-8735"
+  ],
+  "subject_ids": [
+   "TM-8681",
+   "TM-12268",
+   "TM-12218",
+   "TM-13572",
+   "TM-11211",
+   "TM-15314",
+   "TM-15161",
+   "TM-11204",
+   "TM-15203",
+   "TM-14722",
+   "TM-14974",
+   "TM-10121",
+   "TM-8649",
+   "TM-11421",
+   "TM-14384",
+   "TM-12249",
+   "TM-13813",
+   "TM-8735"
+  ],
+  "subject_titles": [
+   "water",
+   "angels",
+   "animals",
+   "bird",
+   "birds",
+   "fantastic beasts",
+   "figures",
+   "fruit",
+   "garden",
+   "heaven",
+   "man",
+   "men",
+   "nudes",
+   "religion",
+   "religious",
+   "symbolism",
+   "woman",
+   "women"
+  ],
+  "material_id": "TM-3644",
+  "alt_material_ids": [
+   "TM-2451",
+   "TM-2601",
+   "TM-2577",
+   "TM-13502",
+   "TM-2431"
+  ],
+  "material_ids": [
+   "TM-3644",
+   "TM-2451",
+   "TM-2601",
+   "TM-2577",
+   "TM-13502",
+   "TM-2431"
+  ],
+  "material_titles": [
+   "panel (wood)",
+   "oil paint (paint)",
+   "organic material",
+   "paint",
+   "painting",
+   "wood (plant material)"
+  ],
+  "technique_id": "TM-3975",
+  "alt_technique_ids": [
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_ids": [
+   "TM-3975",
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_titles": [
+   "panel painting",
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques"
+  ],
+  "theme_titles": [],
+  "image_id": "3e82db48-5f93-ada3-7ab2-f97328ccc1bd",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1936.239"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "The Garden of Paradise"
+    ],
+    "weight": 8234,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-07-08T16:36:24-05:00",
+  "updated_at": "2026-10-22T17:20:02-05:00",
+  "timestamp": "2026-12-08T06:27:55-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

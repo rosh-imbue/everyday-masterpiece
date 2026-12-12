@@ -1,0 +1,88 @@
+{
+ "objectID": 194433,
+ "isHighlight": false,
+ "accessionNumber": "17.190.2046",
+ "accessionYear": "1917",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP320566.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP320566.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/es/original/DP320567.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP320568.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP-138-001.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP322161.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP322162.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 40668,
+   "role": "Manufactory",
+   "name": "Medici Porcelain Manufactory",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500055295",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3908452",
+   "gender": ""
+  }
+ ],
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Ewer",
+ "title": "Ewer (Brocca)",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Manufactory",
+ "artistPrefix": "",
+ "artistDisplayName": "Medici Porcelain Manufactory",
+ "artistDisplayBio": "Italian, Florence, ca. 1575–ca. 1587",
+ "artistSuffix": "",
+ "artistAlphaSort": "Medici Porcelain Manufactory",
+ "artistNationality": "Italian",
+ "artistBeginDate": "1570",
+ "artistEndDate": "1592",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3908452",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500055295",
+ "objectDate": "ca. 1575–80",
+ "objectBeginDate": 1570,
+ "objectEndDate": 1585,
+ "medium": "Soft-paste porcelain",
+ "dimensions": "Height: 11 5/8 in. (29.5 cm)",
+ "measurements": [
+  {
+   "elementName": "Height",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 29.52756
+   }
+  }
+ ],
+ "creditLine": "Gift of J. Pierpont Morgan, 1917",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics-Porcelain",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-11-05T04:58:16.893Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/194433",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116310521",
+ "isTimelineWork": false,
+ "GalleryNumber": "503"
+}

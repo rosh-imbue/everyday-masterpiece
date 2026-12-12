@@ -1,0 +1,436 @@
+{
+ "id": "1170017107_object",
+ "created": "2020-03-21T11:45:07Z",
+ "modified": "2026-11-06T07:39:45Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1763-05-18T00:00:00Z",
+ "acquisition_date_precision": "1763-05-18",
+ "content_person_full": [
+  {
+   "full_name": "Lorenzo Cybo",
+   "forename": "Lorenzo",
+   "surname": "Cybo",
+   "gender": "UNKNOWN"
+  }
+ ],
+ "dimensions": [
+  {
+   "notes": "1265 x 1045 mm",
+   "type": "height",
+   "unit": "cm",
+   "value": "126.5"
+  },
+  {
+   "notes": "1265 x 1045 mm",
+   "type": "width",
+   "unit": "cm",
+   "value": "104.5"
+  },
+  {
+   "notes": "1526 x 1316 x 162 mm",
+   "type": "height",
+   "unit": "cm",
+   "value": "152.8"
+  },
+  {
+   "notes": "1526 x 1316 x 162 mm",
+   "type": "width",
+   "unit": "cm",
+   "value": "131.6"
+  },
+  {
+   "notes": "1526 x 1316 x 162 mm",
+   "type": "depth",
+   "unit": "cm",
+   "value": "16.2"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Il Parmigianino",
+   "author": "Giovanni Copertini",
+   "notes": "vol. I: p. 201, 218; vol. Ii. p. 141",
+   "shelfmark": "11375",
+   "year_of_publication": "1932"
+  },
+  {
+   "title": "Italiensk kunst og kunstindustri",
+   "author": "Erik Zahle",
+   "notes": "p. 22f, afb. p. 35, 79",
+   "shelfmark": "11782",
+   "year_of_publication": "1934"
+  },
+  {
+   "title": "Pitture italiane del rinascimento: catalogo dei principali artisti e delle loro opere con un indice dei luoghi",
+   "author": "Bernhard (Bernard) Berenson",
+   "notes": "p. 372",
+   "shelfmark": "13538",
+   "year_of_publication": "1936"
+  },
+  {
+   "title": "Arte italiana in Danimarca e artisti danesi in Italia",
+   "author": "Guido Vitaletti",
+   "notes": "p. 980, afb. p. 981",
+   "shelfmark": "14250",
+   "year_of_publication": "1936"
+  },
+  {
+   "title": "Om farvekomposition hos de gamle mestre",
+   "author": "Vilhelm Wanscher",
+   "notes": "p. 146",
+   "shelfmark": "14750",
+   "year_of_publication": "1915"
+  },
+  {
+   "title": "Den kongelige Malerisamlings Tilblivelse",
+   "author": "Peter Hertz",
+   "notes": "p. 383",
+   "shelfmark": "15619",
+   "year_of_publication": "1924"
+  },
+  {
+   "title": "Kunstværker fra dronning Caroline Mathildes hof",
+   "author": "V. Thorlacius-Ussing",
+   "notes": "p. 185",
+   "shelfmark": "17244",
+   "year_of_publication": "1945"
+  },
+  {
+   "title": "Il Parmigianino",
+   "author": "Armando Ottaviano Quintavalle",
+   "notes": "p. 18, 82, no. 48, p. 195",
+   "shelfmark": "18630",
+   "year_of_publication": "1948"
+  },
+  {
+   "title": "Parmigianino: His works in painting",
+   "author": "Sydney J. Freedberg",
+   "notes": "p. 102, 108ff, 146 n.5, 203f, 210, fig. 124",
+   "shelfmark": "19557",
+   "year_of_publication": "1950"
+  },
+  {
+   "title": "Italian paintings",
+   "author": "Ubekendt",
+   "notes": "under kat. nr. 41, hvor en anden version af billedet er gengivet.",
+   "shelfmark": "19606",
+   "year_of_publication": "1947"
+  },
+  {
+   "title": "Parmigianino: the paintings",
+   "author": "Mary Vaccaro",
+   "notes": "Omt. p. 36 og p. 196-97, kat.nr. 42. Afb. plate LXXX og LXXXI (detalje)",
+   "shelfmark": "2003-208",
+   "year_of_publication": "2002"
+  },
+  {
+   "title": "SMK highlights: Statens Museum for Kunst",
+   "author": "Sven Bjerkhof",
+   "notes": "omt. og afb. p. 26",
+   "shelfmark": "2005-071",
+   "year_of_publication": "2005"
+  },
+  {
+   "title": "Ritratto di una collezione: Pannini e la Galleria del Cardinale Silvio Valenti Gonzaga",
+   "author": "Ubekendt",
+   "notes": "Omt. p. 49 og 188, Afb. p. 50 og 189",
+   "shelfmark": "2006-338",
+   "year_of_publication": "2005"
+  },
+  {
+   "title": "Et malet galleri af Pannini: Kardinal Silvio Valenti Gonzagas Samling",
+   "author": "Harald Olsen",
+   "notes": "p. 95+96",
+   "shelfmark": "20183",
+   "year_of_publication": "1951"
+  },
+  {
+   "title": "Italienske Billeder i Danmark",
+   "author": "Mario Krohn",
+   "notes": "p.101ff (afb.)",
+   "shelfmark": "2586",
+   "year_of_publication": "1910"
+  },
+  {
+   "title": "Italienske Billeder i Danmark",
+   "author": "Mario Krohn",
+   "notes": "p.101ff (afb.)",
+   "shelfmark": "2586",
+   "year_of_publication": "1910"
+  },
+  {
+   "title": "Italian paintings and sculpture in Denmark",
+   "author": "Harald Olsen",
+   "notes": "p.27, p.82, afb. planche XXIXb",
+   "shelfmark": "28349",
+   "year_of_publication": "1961"
+  },
+  {
+   "title": "Catalogus of naamlyst van schilderyen met derzelver pryzen zedert een langen reeks van Jaaren zoo in Holland als op anderen Plaatzen in het openbaar Verkogt: Benevens een Verzameling van Lysten van Verscheyden nog in wesen zynde Cabinetten",
+   "author": "Gerard Hoet",
+   "notes": "vol. III: p. 304 nr. 82",
+   "shelfmark": "30",
+   "year_of_publication": "1752-1770"
+  },
+  {
+   "title": "Il Parmigianino: un saggio sull'ermetismo nel cinquecento",
+   "author": "Maurizio Fagiolo dell Arco",
+   "notes": "p. 264 (\"... essendo la scritta certo apocrifa si puo pensare a un periodo piu tardo, certo verso la fine del periodo romano\")",
+   "shelfmark": "35682",
+   "year_of_publication": "1970"
+  },
+  {
+   "title": "L'opera completa del Parmigianino",
+   "author": "Paola Rossi",
+   "notes": "p.94, note 28 (datering 1525/26)",
+   "shelfmark": "63932",
+   "year_of_publication": "1980"
+  },
+  {
+   "title": "Parmigianino",
+   "author": "Cecil Gould",
+   "notes": "pp.42, 60, 107, 183 (kat.175), 18 ill., farve pp.54 (det.), 56: Gould anser den påmalede datering (1523) som en \"error\", og foreslår ca. 1524-26. Sammenlignes med Rosso Fiorentinos portræt af en ung mand (c.1523-24); Cappodemonte, Napoli, ill (s/h) p.59",
+   "shelfmark": "96-370",
+   "year_of_publication": "1994"
+  },
+  {
+   "title": "Renæssancen i 1500-tallet",
+   "author": "Nils Ohrt",
+   "notes": "p.6, kat.nr.13, afb p.7",
+   "shelfmark": "96-749",
+   "year_of_publication": "1996"
+  },
+  {
+   "title": "Italian paintings of the seventeenth and eighteenth centuries",
+   "author": "Ubekendt",
+   "notes": "Artikel af Freedberg, Sydney J. kaldet \"Parmigianino Problems in the exhibition\" p.42, fig.79 (datering 1525-26)",
+   "shelfmark": "97-114",
+   "year_of_publication": "1996"
+  },
+  {
+   "title": "Statens Museum for Kunst: 1827-1952",
+   "author": "Villads Villadsen",
+   "notes": "omtalt p.32",
+   "shelfmark": "98-419",
+   "year_of_publication": "1998"
+  },
+  {
+   "title": "Parmigianino e il manierismo europeo",
+   "author": "Ubekendt",
+   "notes": "Omt. p. 194, kat.nr. 2.2.9., afb. p. 195",
+   "shelfmark": "C 26834 B",
+   "year_of_publication": "2003"
+  },
+  {
+   "title": "Gainsborough's vision",
+   "author": "Amal Asfour",
+   "notes": "Omt. p. 194, kat.nr. 2.2.9., afb. p. 195",
+   "shelfmark": "C 26834 B",
+   "year_of_publication": "1999"
+  },
+  {
+   "title": "Alterthümer und Schätze der Kunst zu Copenhagen und in Zeeland überhaupt",
+   "author": "Rumohr",
+   "notes": "p. 346"
+  },
+  {
+   "title": "Parmigianino und der europäische Manierismus",
+   "author": "Ubekendt",
+   "notes": "p. 234, kat. II.2.11, gengivet p. 235",
+   "year_of_publication": "2003"
+  },
+  {
+   "title": "Anmeldelse af Lili Frölich-Bum: \"Parmigianino und der Manierismus\"",
+   "author": "Ludwig Baldass",
+   "notes": "p. 66"
+  },
+  {
+   "title": "Parmigianino",
+   "author": "Lili Frölich-Bum",
+   "notes": "p. 309"
+  },
+  {
+   "title": "Udklip klistret ind i kataloget under KMSsp73",
+   "author": "G. M. Richter",
+   "notes": "\"On the other hand, I do not believe that the attribution of the very decorative double portrait of Laurentius Cybo with his Page of 1523 to Parmigianino can be upheld. (Plate V.) In that year Parmigianino was only 22 years old, and it seems impossible to connect the style of this portrait with his early works. The author is in my oppinion, Girolamo Mazola, called Bedoli. The head of the page is very closely related to many similar heads in Bedoli's pictures, and I think it will be sufficient to recall the head of a child in the well-known Conception in Parma. The background of leaves is also very characteristic of this master. This double portrait is certainly one of the most important portraits - not only of Bedoli, but of the whole School of Parma.\""
+  },
+  {
+   "title": "Il 'Carlo V' del Parmigianino",
+   "author": "Ferdinando Bologna",
+   "notes": "p. 10, 15 (note 22) (inskriptionen... til 1527?)"
+  },
+  {
+   "title": "Parmigianino Problems in the Exhibition",
+   "author": "Sydney J. Freedberg",
+   "notes": "p. 42, fig. 79 (datering 1525-26)",
+   "year_of_publication": "1987"
+  },
+  {
+   "title": "Parmigianino: i disegni",
+   "author": "Sylvie Béguin",
+   "notes": "p. 14",
+   "shelfmark": "k2001-247",
+   "year_of_publication": "2000"
+  },
+  {
+   "title": "Selvfremstillingens kunst i 1500-tallets Italien: Ph.d.-afhandling om forholdet mellem portrætmaleri og selvfremstillingsformer i høj- og senrenæssancens Italien, cirka 1490-1600, belyst med udgangspunkt i syv værker fra Statens Museum for Kunst og Nivaagaards Malerisamling",
+   "author": "Jeppe Priess Gersbøll",
+   "notes": "afb. p. 161, omt. pp. 142-160"
+  },
+  {
+   "title": "Correggio and Parmigianino",
+   "author": "David Ekserdjian",
+   "notes": "afb. p. 120",
+   "year_of_publication": "2016"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Parmigianino e il Manierismo europeo",
+   "date_start": "2003-02-08T00:00:00.000Z",
+   "date_end": "2003-05-15T00:00:00.000Z",
+   "venue": "National Gallery of Parma"
+  },
+  {
+   "exhibition": "Parmigianino e il Manierismo europeo",
+   "date_start": "2003-06-03T00:00:00.000Z",
+   "date_end": "2003-09-13T00:00:00.000Z",
+   "venue": "Kunsthistorisches Museum"
+  },
+  {
+   "exhibition": "Renæssancen i 1500-tallet",
+   "date_start": "1996-10-26T00:00:00.000Z",
+   "date_end": "1997-03-09T00:00:00.000Z",
+   "venue": "Nivaagaards Malerisamling"
+  },
+  {
+   "exhibition": "Correggio e Parmigianino. Arte a parma nel cinquecento",
+   "date_start": "2016-03-14T00:00:00.000Z",
+   "date_end": "2016-06-25T00:00:00.000Z",
+   "venue": "Scuderie del Quirinale, Rom"
+  },
+  {
+   "exhibition": "At krydse grænser - Spot på Europæisk Kunst 1300-1800",
+   "date_start": "2017-08-12T00:00:00.000Z",
+   "date_end": "2017-11-26T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "ROMA CAPTA",
+   "date_start": "2027-10-06T00:00:00.000Z",
+   "date_end": "2028-01-30T00:00:00.000Z",
+   "venue": "Scuderie del Quirinale, Rom"
+  }
+ ],
+ "inscriptions": [
+  {
+   "type": "Inscription"
+  }
+ ],
+ "labels": [
+  {
+   "type": "OTHERTEXT",
+   "date": "2005-01-01T00:00:00.000Z"
+  },
+  {
+   "type": "OTHERTEXT",
+   "date": "2005-01-01T00:00:00.000Z"
+  }
+ ],
+ "materials": [
+  "wood"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Parmigianino",
+   "creator_surname": "Parmigianino",
+   "creator_date_of_birth": "1503-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1540-01-01T00:00:00.000Z",
+   "creator_nationality": "Italian",
+   "creator_gender": "MALE",
+   "creator_history": "se: Mazzola, Francesco",
+   "creator_lref": "1709_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1523-01-01T00:00:00.000Z",
+   "end": "1523-12-31T00:00:00.000Z",
+   "period": "1523"
+  }
+ ],
+ "techniques": [
+  "Oil on panel"
+ ],
+ "titles": [
+  {
+   "title": "Portrait of Lorenzo Cybo",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSsp73",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSsp73",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSsp73",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSsp73",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSsp73",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSsp73",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "size": 10700233.103448275,
+   "orientation": "na"
+  },
+  {
+   "mime_type": "image/tiff",
+   "size": 9415126.206896553,
+   "orientation": "na"
+  },
+  {
+   "mime_type": "image/tiff",
+   "size": 6217692.413793104,
+   "cropped": [
+    "true"
+   ],
+   "orientation": "na"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_width": 823,
+ "image_height": 1000,
+ "image_size": 10492088,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/3520fce7-b702-4dee-a24e-0d595fa65430.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/3520fce7-b702-4dee-a24e-0d595fa65430.jpg",
+ "image_orientation": "na",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#111111",
+  "#222222",
+  "#555555",
+  "#aaaaaa"
+ ],
+ "suggested_bg_color": [
+  "#555555"
+ ],
+ "entropy": 9.7031355,
+ "contrast": 1.9924688,
+ "saturation": 2.199084,
+ "colortemp": 3.8157449,
+ "brightness": 2.9924242,
+ "has_text": true,
+ "artist": [
+  "Parmigianino"
+ ]
+}

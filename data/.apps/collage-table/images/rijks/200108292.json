@@ -1,0 +1,1590 @@
+{
+ "@context": "https://linked.art/ns/v1/linked-art.json",
+ "id": "https://id.rijksmuseum.nl/200108292",
+ "type": "HumanMadeObject",
+ "assigned_by": [
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 137"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/3015253",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 205"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/30166465",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "type": "LinguisticObject",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300311705",
+         "type": "Type"
+        }
+       ],
+       "part": [
+        {
+         "type": "Identifier",
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300445022",
+           "type": "Type"
+          }
+         ],
+         "content": "p. 96, pl. 38"
+        }
+       ]
+      }
+     ],
+     "part_of": [
+      {
+       "id": "https://id.rijksmuseum.nl/301107690",
+       "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+      }
+     ]
+    }
+   ],
+   "assigned_property": "referred_to_by",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300311954",
+     "type": "Type"
+    }
+   ]
+  }
+ ],
+ "attributed_by": [
+  {
+   "type": "AttributeAssignment",
+   "carried_out_by": [
+    {
+     "type": "Actor",
+     "identified_by": [
+      {
+       "type": "Name",
+       "content": "P. Klein"
+      }
+     ]
+    }
+   ],
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22015552",
+     "type": "Type",
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "dendrochronology"
+      },
+      {
+       "@language": "nl",
+       "@value": "dendrochronologie"
+      }
+     ]
+    }
+   ],
+   "timespan": {
+    "type": "TimeSpan",
+    "begin_of_the_begin": "2008-06-02T00:00:00Z",
+    "end_of_the_end": "2008-06-02T23:59:59Z",
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "2008-06-02",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "content": "2008-06-02",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "AttributeAssignment",
+   "carried_out_by": [
+    {
+     "type": "Actor",
+     "identified_by": [
+      {
+       "type": "Name",
+       "content": "Z. Benders"
+      }
+     ]
+    }
+   ],
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22015550",
+     "type": "Type",
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "technical report"
+      },
+      {
+       "@language": "nl",
+       "@value": "technisch rapport"
+      }
+     ]
+    }
+   ],
+   "timespan": {
+    "type": "TimeSpan",
+    "begin_of_the_begin": "2008-05-15T00:00:00Z",
+    "end_of_the_end": "2008-05-15T23:59:59Z",
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "2008-05-15",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "content": "2008-05-15",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "AttributeAssignment",
+   "carried_out_by": [
+    {
+     "type": "Actor",
+     "identified_by": [
+      {
+       "type": "Name",
+       "content": "Z. Benders"
+      }
+     ]
+    }
+   ],
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22015553",
+     "type": "Type",
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "infrared photography"
+      },
+      {
+       "@language": "nl",
+       "@value": "infraroodfotografie"
+      }
+     ]
+    }
+   ],
+   "timespan": {
+    "type": "TimeSpan",
+    "begin_of_the_begin": "2008-05-15T00:00:00Z",
+    "end_of_the_end": "2008-05-15T23:59:59Z",
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "2008-05-15",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "content": "2008-05-15",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "AttributeAssignment",
+   "carried_out_by": [
+    {
+     "type": "Actor",
+     "identified_by": [
+      {
+       "type": "Name",
+       "content": "Z. Benders"
+      }
+     ]
+    }
+   ],
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22015557",
+     "type": "Type",
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "paint samples"
+      },
+      {
+       "@language": "nl",
+       "@value": "verfmonsteronderzoek"
+      }
+     ]
+    }
+   ],
+   "timespan": {
+    "type": "TimeSpan",
+    "begin_of_the_begin": "2008-06-24T00:00:00Z",
+    "end_of_the_end": "2008-06-24T23:59:59Z",
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "2008-06-24",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "content": "2008-06-24",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "AttributeAssignment",
+   "assigned": [
+    {
+     "id": "https://id.rijksmuseum.nl/20071338",
+     "type": "HumanMadeObject"
+    }
+   ],
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300444120",
+     "type": "Type"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "object | former frame",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "Name",
+     "content": "object | voormalige lijst",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "classified_as": [
+  {
+   "id": "https://id.rijksmuseum.nl/2208",
+   "type": "Type",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435443",
+     "type": "Type",
+     "_label": "Type of Work"
+    }
+   ],
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300033618",
+     "type": "Type"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q3305213",
+     "type": "Type"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "painting"
+    },
+    {
+     "@language": "nl",
+     "@value": "schilderij"
+    }
+   ]
+  }
+ ],
+ "dimension": [
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22011",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300055644",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "height"
+      },
+      {
+       "@language": "nl",
+       "@value": "hoogte"
+      }
+     ]
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "drager",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "Name",
+     "content": "support",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379098",
+    "type": "MeasurementUnit"
+   },
+   "value": "37.2"
+  },
+  {
+   "type": "Dimension",
+   "classified_as": [
+    {
+     "id": "https://id.rijksmuseum.nl/22012",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300055647",
+       "type": "Type"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "width"
+      },
+      {
+       "@language": "nl",
+       "@value": "breedte"
+      }
+     ]
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "drager",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "Name",
+     "content": "support",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "unit": {
+    "id": "http://vocab.getty.edu/aat/300379098",
+    "type": "MeasurementUnit"
+   },
+   "value": "50.1"
+  }
+ ],
+ "equivalent": [
+  {
+   "id": "http://hdl.handle.net/10934/RM0001.COLLECT.6192",
+   "type": "HumanMadeObject"
+  }
+ ],
+ "identified_by": [
+  {
+   "type": "Identifier",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300312355",
+     "type": "Type"
+    },
+    {
+     "id": "https://id.rijksmuseum.nl/22015218",
+     "type": "Type",
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "object number"
+      },
+      {
+       "@language": "nl",
+       "@value": "objectnummer"
+      }
+     ]
+    }
+   ],
+   "content": "SK-C-110"
+  },
+  {
+   "id": "_:bnode0",
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417200",
+     "type": "Type"
+    }
+   ],
+   "content": "Italiaans landschap met muilezeldrijver",
+   "identified_by": [
+    {
+     "id": "_:bnode1",
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "Name",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417200",
+     "type": "Type"
+    }
+   ],
+   "content": "Italian Landscape with Mule Driver",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ],
+   "translation_of": [
+    {
+     "id": "_:bnode0",
+     "type": "Name",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300404670",
+       "type": "Type",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300418049",
+         "type": "Type",
+         "_label": "brief text"
+        }
+       ]
+      },
+      {
+       "id": "http://vocab.getty.edu/aat/300417200",
+       "type": "Type"
+      }
+     ],
+     "content": "Italiaans landschap met muilezeldrijver",
+     "identified_by": [
+      {
+       "id": "_:bnode1",
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "1"
+      }
+     ],
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "made_of": [
+  {
+   "id": "https://id.rijksmuseum.nl/220116",
+   "type": "Material",
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300014657",
+     "type": "Material"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200108292"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "panel"
+    },
+    {
+     "@language": "nl",
+     "@value": "paneel"
+    }
+   ]
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/2209",
+   "type": "Material",
+   "equivalent": [
+    {
+     "id": "http://vocab.getty.edu/aat/300015050",
+     "type": "Material"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q296955",
+     "type": "Material"
+    },
+    {
+     "id": "https://data.cultureelerfgoed.nl/term/id/cht/d2070bd1-9a89-4623-b793-81f9ec1f5862",
+     "type": "Material"
+    }
+   ],
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        "https://id.rijksmuseum.nl/200108292"
+       ],
+       "assigned_property": "influenced_by"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "2"
+    }
+   ],
+   "notation": [
+    {
+     "@language": "en",
+     "@value": "oil paint (paint)"
+    },
+    {
+     "@language": "nl",
+     "@value": "olieverf"
+    }
+   ]
+  }
+ ],
+ "member_of": [
+  {
+   "id": "https://id.rijksmuseum.nl/260238",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260239",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/260251",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/261208",
+   "type": "Set"
+  },
+  {
+   "id": "https://id.rijksmuseum.nl/26121",
+   "type": "Set"
+  }
+ ],
+ "modified_by": [
+  {
+   "type": "Modification",
+   "carried_out_by": [
+    "https://id.rijksmuseum.nl/21059655"
+   ],
+   "referred_to_by": [
+    {
+     "type": "LinguisticObject",
+     "content": "cleaned, retouched and revarnished; reverse of plank impregnated",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "timespan": {
+    "type": "TimeSpan",
+    "begin_of_the_begin": "1964-01-01T00:00:00Z",
+    "end_of_the_end": "1964-12-31T23:59:59Z",
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "1964",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "content": "1964",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "produced_by": {
+  "type": "Production",
+  "part": [
+   {
+    "type": "Production",
+    "assigned_by": [
+     {
+      "type": "AttributeAssignment",
+      "assigned": [
+       {
+        "id": "https://id.rijksmuseum.nl/21042770",
+        "type": "Person"
+       }
+      ],
+      "assigned_property": "carried_out_by",
+      "motivated_by": [
+       {
+        "type": "LinguisticObject",
+        "carried_by": [
+         "https://id.rijksmuseum.nl/200108292"
+        ],
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300028702",
+          "type": "Type"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404450",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "referred_to_by": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "painter: Jan Both (mentioned on object)",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435416",
+        "type": "Type"
+       }
+      ],
+      "content": "schilder: Jan Both (vermeld op object)",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435417",
+        "type": "Type"
+       }
+      ],
+      "content": "Jan Both (mentioned on object)",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300435417",
+        "type": "Type"
+       }
+      ],
+      "content": "Jan Both (vermeld op object)",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "technique": [
+     {
+      "id": "https://id.rijksmuseum.nl/2202217",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300025136",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "painter"
+       },
+       {
+        "@language": "nl",
+        "@value": "schilder"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "referred_to_by": [
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435416",
+      "type": "Type"
+     }
+    ],
+    "content": "Jan Both (mentioned on object)",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435416",
+      "type": "Type"
+     }
+    ],
+    "content": "Jan Both (vermeld op object)",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "timespan": {
+   "type": "TimeSpan",
+   "begin_of_the_begin": "1645-01-01T00:00:00Z",
+   "end_of_the_end": "1650-12-31T23:59:59Z",
+   "identified_by": [
+    {
+     "type": "Name",
+     "content": "c. 1645 - c. 1650",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "Name",
+     "content": "ca. 1645 - ca. 1650",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "referred_to_by": [
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300026687",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "Bruikleen van de gemeente Amsterdam (legaat A. van der Hoop)",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300026687",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "On loan from the City of Amsterdam (A. van der Hoop Bequest)",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300435452",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "Italiaans landschap met een muilezeldrijver.",
+   "created_by": {
+    "type": "Creation",
+    "timespan": {
+     "type": "TimeSpan",
+     "begin_of_the_begin": "2000-12-14T00:00:00Z",
+     "end_of_the_end": "2000-12-14T23:59:59Z",
+     "identified_by": [
+      {
+       "type": "Name",
+       "content": "2000-12-14",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "Name",
+       "content": "2000-12-14",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435414",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "signature, lower right (J and B ligated): ‘JBoth’",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435414",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "signatuur, rechtsonder (J en B in ligatuur): ‘JBoth’",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435429",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "oil on panel",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435429",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "olieverf op paneel",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "drager: hoogte 37,2 cm x breedte 50,1 cm",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300435430",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "support: height 37.2 cm x width 50.1 cm",
+   "identified_by": [
+    {
+     "type": "Identifier",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300456575",
+       "type": "Type"
+      }
+     ],
+     "content": "1"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300444174",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "content": "…; ? sale, Catharina Bullens († 1777), widow of Justus Oosterdijk (c. 1707-1773/76, Amsterdam), Amsterdam (J. Posthumus et al.), 23 July 1777, no. 4 (‘Een ongemeene warme Avondstond, zynde een bergachtig Landschap waar in uitmuntende Stoffagie van Beeldjes en Beesjes, […] Hoog 14½ duim, breet 19½ duim [36.3 x 48.8 cm], P.’), fl. 450, to Hope;{Copy RKD; Buvelot in Q. Buvelot, M. Hilaire and O. Zeder, _<em>Tableaux flamands et hollandais du Musée Fabre de Montpellier</em>_, coll. cat. Montpellier 1998, p. 275.}…; sale, H.G. Oosterdijk (1731-1795, Amsterdam) and H.A. van den Heuvel (†, Utrecht), Amsterdam (P. van der Schley et al.), 8 October 1800, no. 1, as J. and A. Both (‘hoog 15, breed 20 duim [37.5 x 50 cm], paneel. Een behaaglijk boomrijk en zonachtig Landschap, met een bergachtig verschiet, de voorgrond gestoffeerd met een Man op een Ezel, en een Jongen met een Os […]’), fl. 485, to B. Kooij;{Copy RKD; Buvelot in Q. Buvelot, M. Hilaire and O. Zeder, _<em>Tableaux flamands et hollandais du Musée Fabre de Montpellier</em>_, coll. cat. Montpellier 1998, p. 275.}…; sale, Charles Maurice de Talleyrand-Périgord, Prince de Bénévent (1754-1838, Paris), Paris (C.P. Henry et al.), 9 July 1817, no. 6 (‘Bois. Hauteur 14 pouces, largeur 18 pouces 6 lignes [37.9 x 50.1 cm]. Vue prise dans un pays montagneux. Au milieu et sur la droite du spectateur se groupent ensemble plusieurs grands arbres qui croissent aux deux côtés d’une butte, parmi des broussailles et des rochers. A gauche est un chemin tournant où passent, en se croisant, un valet de ferme menant une vache, et un autre villageois conduisant deux mulets, sur l’un desquels il est affourché. On aperçoit plus loin un troisième personnage. Au-delà de ces objets sont plusieurs éminences couvertes de bois et aboutissant à des montagnes lointaines. […]’), with the rest of the collection, fr. 360,000, to the dealer William Buchanan, {W. Buchanan, _<em>Memoirs of Painting: With a Chronological History of the Importation of Pictures by the Great Masters into England since the French Revolution</em>_, II, London 1824, p. 320.} no. 6, valued at fr. 4,000,{Copy RKD.} fr. 4,650,{Copy Hermitage; GPI, F-536.} and 150 gns,{W. Buchanan, _<em>Memoirs of Painting: With a Chronological History of the Importation of Pictures by the Great Masters into England since the French Revolution</em>_, II, London 1824, p. 320.} to Gray and Allnut;{J. Smith, _<em>A Catalogue Raisonné of the Works of the Most Eminent Dutch, Flemish and French Painters</em>_, VI, London 1835, p. 178, no. 19.}…; sale, James-Alexandre (1776-1855, Paris), Comte de Pourtalès-Gorgier et al., London (H. Phillips), 19 May 1826 _<em>sqq.</em>_, no. 49 (‘A grand mountainous Landscape, intersected by a winding road, on which are passing a peasant with two mules, and a boy driving a cow; opposite to which are masses of trees […] from the collection of the Prince Talleyrand’), 205 gns, to Maud of Bath;{GPI, Br-12626.} anonymous sale, Bath (auction house not known), 1828, 250 gns;{J. Smith, _<em>A Catalogue Raisonné of the Works of the Most Eminent Dutch, Flemish and French Painters</em>_, VI, London 1835, p. 178, no. 19. The sale catalogue has not been located.}…; ? sale, Alexis Delahante et al., London (H. Phillips), 29 June 1830 _<em>sqq.</em>_, no. 82 (‘A singularly rich and beautifully composed Landscape and Figures, with effect of Evening, when Sun is retiring behind the distant mountainous scenery […] formerly adorned the gallery of Prince Talleyrand’), £357, to Ramsay, or bought in;{GPI, Br-13238.}…; purchased for 160 gns by the dealer John Smith, London, 1833;{J. Smith, _<em>A Catalogue Raisonné of the Works of the Most Eminent Dutch, Flemish and French Painters</em>_, VI, London 1835, p. 178, no. 19.} from whom, fl. 2,000, to Adriaan van der Hoop (1778-1854), Amsterdam, 1833;{_<em>Lijst van schilderijen, beelden en teekeningen van Adriaan van der Hoop te Amsterdam</em>_, NHA, ARS, no. 388 (copy in Rijksmuseum Research Library), p. 6, no. 63: ‘Een landschap door Both van idem [John Smith]’.} by whom bequeathed to the City of Amsterdam, with 223 other paintings, 1854;{_<em>Taxatie van schilderijen, teekeningen en beeldhouwwerken gedaan door Pieter E.H. Praetorius en Gerrit de Vries Jz., executeuren van het testament van A. van der Hoop [...] 29 april 1854</em>_, NHA, ARS, no. 388 (copy in Rijksmuseum Research Library), p. 1, no. 63: ‘Boomrijk landschap met in vallend zonlicht’.} on loan from the City of Amsterdam to the museum since 30 June 1885{Provenance from 1817 to the present reconstructed in A. Pollmer, ‘Catalogus van de schilderijen in de verzameling van Adriaan van der Hoop’, in E. Bergvelt et al., _<em>De Hollandse meesters van een Amsterdamse bankier: De verzameling van Adriaan van der Hoop (1778-1854)</em>_, exh. cat. Amsterdam (Amsterdams Historisch Museum; Rijksmuseum) 2004-05, pp. 135-95, esp. p. 141, no. 21.}",
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "id": "https://www.rijksmuseum.nl/collection/SK-C-110/catalogue-entry",
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300027267",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    }
+   ],
+   "created_by": {
+    "type": "Creation",
+    "part": [
+     {
+      "type": "AttributeAssignment",
+      "assigned": [
+       {
+        "type": "Name",
+        "content": "Italian Landscape with Mule Driver"
+       }
+      ],
+      "assigned_property": "identified_by",
+      "assigned_to": "https://id.rijksmuseum.nl/200108292"
+     }
+    ],
+    "timespan": {
+     "type": "TimeSpan",
+     "begin_of_the_begin": "2022-01-01T00:00:00Z",
+     "end_of_the_end": "2022-12-31T23:59:59Z",
+     "identified_by": [
+      {
+       "type": "Name",
+       "content": "2022",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "Name",
+       "content": "2022",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "part_of": [
+    {
+     "id": "https://www.rijksmuseum.nl/en/research/collection-catalogues/dutch-paintings-of-the-seventeenth-century-in-the-rijksmuseum",
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300417819",
+       "type": "Type"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "shows": [
+  {
+   "id": "https://id.rijksmuseum.nl/202108292",
+   "type": "VisualItem"
+  }
+ ],
+ "subject_of": [
+  {
+   "type": "LinguisticObject",
+   "digitally_carried_by": [
+    {
+     "type": "DigitalObject",
+     "access_point": [
+      {
+       "id": "https://iiif.micr.io/rjPSU/full/max/0/default.jpg",
+       "type": "DigitalObject"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "_label": "Public Domain",
+       "classified_as": [
+        {
+         "id": "https://vocab.getty.edu/aat/300460240",
+         "type": "Type"
+        }
+       ],
+       "content": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "digitally_carried_by": [
+    {
+     "type": "DigitalObject",
+     "access_point": [
+      {
+       "id": "https://www.rijksmuseum.nl/nl/collectie/object/SK-C-110--7d2b67edce051538241765ef40b2f9ad",
+       "type": "DigitalObject"
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300264578",
+       "type": "Type"
+      }
+     ],
+     "format": "text/html"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417268",
+     "type": "Type"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388256",
+     "type": "Language"
+    }
+   ],
+   "part": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300048722",
+       "type": "Type"
+      }
+     ],
+     "content": "Jan Both (ca. 1615 - 1652). Landschap met muilezeldrijver, ca. 1650. Zonbeschenen bomen en bergen bepalen de sfeer in Boths Italiaans geïnspireerde landschappen. Legaat A. van der Hoop, 1854. Bruikleen van de Stad Amsterdam, 1885."
+    }
+   ]
+  },
+  {
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300404670",
+     "type": "Type",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300418049",
+       "type": "Type",
+       "_label": "brief text"
+      }
+     ]
+    },
+    {
+     "id": "http://vocab.getty.edu/aat/300417268",
+     "type": "Type"
+    }
+   ],
+   "language": [
+    {
+     "id": "http://vocab.getty.edu/aat/300388277",
+     "type": "Language"
+    }
+   ],
+   "part": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300048722",
+       "type": "Type"
+      }
+     ],
+     "content": "Jan Both (c. 1615 - 1652). Italian landscape with mule driver, c. 1650. Trees and mountains, caught by the rays of the sun, determine the atmosphere in Both's Italianizing landscapes. Bequest of A. van der Hoop, 1854. On loan from the city of Amsterdam, 1885."
+    }
+   ]
+  },
+  {
+   "id": "https://data.rijksmuseum.nl/200108292",
+   "type": "LinguisticObject",
+   "classified_as": [
+    {
+     "id": "http://vocab.getty.edu/aat/300379475",
+     "type": "Type"
+    }
+   ],
+   "subject_to": [
+    {
+     "type": "Right",
+     "classified_as": [
+      {
+       "id": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "type": "Type"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

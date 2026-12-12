@@ -1,0 +1,216 @@
+{
+ "production": [
+  {
+   "label": "[London] :",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1846",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : wood engraving ; image and border 13.6 x 18.2 cm",
+ "subjects": [
+  {
+   "label": "Architecture",
+   "concepts": [
+    {
+     "id": "vvettj6k",
+     "label": "Architecture",
+     "type": "Concept"
+    }
+   ],
+   "id": "vvettj6k",
+   "type": "Subject"
+  },
+  {
+   "label": "Locks and keys",
+   "concepts": [
+    {
+     "id": "wpczxd5p",
+     "label": "Locks and keys",
+     "type": "Concept"
+    }
+   ],
+   "id": "wpczxd5p",
+   "type": "Subject"
+  },
+  {
+   "label": "Iron",
+   "concepts": [
+    {
+     "id": "nqnsehcv",
+     "label": "Iron",
+     "type": "Concept"
+    }
+   ],
+   "id": "nqnsehcv",
+   "type": "Subject"
+  },
+  {
+   "label": "Church buildings",
+   "concepts": [
+    {
+     "id": "djzn5cj7",
+     "label": "Church buildings",
+     "type": "Concept"
+    }
+   ],
+   "id": "djzn5cj7",
+   "type": "Subject"
+  },
+  {
+   "label": "Dickleburgh (Norfolk, England)",
+   "concepts": [
+    {
+     "id": "f7rx8jdb",
+     "label": "Dickleburgh (Norfolk, England)",
+     "type": "Place"
+    }
+   ],
+   "id": "f7rx8jdb",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>From Dickleburgh in south Norfolk, near the border with Suffolk</p>",
+ "items": [
+  {
+   "id": "b2syp55y",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0024301/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0024301/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "qezz2rqb",
+ "genres": [
+  {
+   "label": "Wood engravings",
+   "concepts": [
+    {
+     "id": "hjzzh4gd",
+     "label": "Wood engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Ancient iron work from Dickleburgh Church. ; C. D. Laing",
+ "title": "Architecture: a lock and key with gothic ornament. Wood engraving by C. D. Laing.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "b4r46rym",
+    "label": "Laing, C. D. (Charles D.), active 1838-1853",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "44363i"
+}

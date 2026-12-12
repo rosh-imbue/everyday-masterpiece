@@ -1,0 +1,105 @@
+{
+ "objectID": 459070,
+ "isHighlight": false,
+ "accessionNumber": "1975.1.128",
+ "accessionYear": "1975",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/rl/original/DP-19531-096.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-19531-096.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/rl/original/DT3091.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 162103,
+   "role": "Artist",
+   "name": "Simon Marmion",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500121728",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q676247",
+   "gender": ""
+  }
+ ],
+ "department": "Robert Lehman Collection",
+ "objectName": "Painting",
+ "title": "The Lamentation of Christ",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Simon Marmion",
+ "artistDisplayBio": "French, Amiens ca. 1425–1489 Valenciennes",
+ "artistSuffix": "",
+ "artistAlphaSort": "Marmion, Simon",
+ "artistNationality": "French",
+ "artistBeginDate": "1425",
+ "artistEndDate": "1489",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q676247",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500121728",
+ "objectDate": "ca. 1473",
+ "objectBeginDate": 1468,
+ "objectEndDate": 1478,
+ "medium": "Oil and tempera(?) on oak panel",
+ "dimensions": "20 3/8 x 12 7/8 in. (51.8 x 32.7 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 51.8,
+    "Width": 32.7
+   }
+  }
+ ],
+ "creditLine": "Robert Lehman Collection, 1975",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Paintings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-10-27T04:49:19.113Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/459070",
+ "tags": [
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  },
+  {
+   "term": "Women",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+  },
+  {
+   "term": "Christ",
+   "AAT_URL": "http://vocab.getty.edu/page/ia/901000087",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q642420"
+  },
+  {
+   "term": "Virgin Mary",
+   "AAT_URL": "http://vocab.getty.edu/page/ia/901000032",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q345"
+  },
+  {
+   "term": "Lamentation",
+   "AAT_URL": "http://vocab.getty.edu/page/ia/901001196",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q3155356"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q20181898",
+ "isTimelineWork": true,
+ "GalleryNumber": "953"
+}

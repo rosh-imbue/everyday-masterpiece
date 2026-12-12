@@ -1,0 +1,184 @@
+{
+ "production": [
+  {
+   "label": "1700-1799",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1700-1799",
+     "type": "Period"
+    }
+   ],
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "No place, unknown, or undetermined",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : etching ; platemark 25.4 x 35.5 cm",
+ "subjects": [
+  {
+   "label": "Fishers",
+   "concepts": [
+    {
+     "id": "jdj6hnpw",
+     "label": "Fishers",
+     "type": "Concept"
+    }
+   ],
+   "id": "jdj6hnpw",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "t2s9a3wj",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0039536/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0039536/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "ptz8akr9",
+ "genres": [
+  {
+   "label": "Seascapes",
+   "concepts": [
+    {
+     "id": "a6q54mte",
+     "label": "Seascapes",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "The fishers. Vernet pinxt.",
+ "title": "Men in fishing boats near a harbour. Etching attributed to F. Vivares after C.J. Vernet.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "cfv2bcpq",
+    "label": "Joseph Vernet",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "qzcm5z3g",
+    "label": "François Vivares",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "29858i"
+}

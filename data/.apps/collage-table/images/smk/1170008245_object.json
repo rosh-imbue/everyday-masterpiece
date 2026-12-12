@@ -1,0 +1,121 @@
+{
+ "id": "1170008245_object",
+ "created": "2020-03-21T10:00:00Z",
+ "modified": "2025-07-11T17:29:44Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1774-01-01T00:00:00Z",
+ "acquisition_date_precision": "1873-12-31",
+ "dimensions": [
+  {
+   "notes": "474 x 350 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "271"
+  },
+  {
+   "notes": "474 x 350 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "201"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Roman Drawings before 1800. Italian Drawings in the Department of Prints and Drawings, Statens Museum for Kunst",
+   "author": "Ursula Verena Fischer Pace",
+   "notes": "nr. 153",
+   "year_of_publication": "2014"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "f.n. midtfor, med blyant, meget svagt, med Thieles hånd: “Fra Bartolomeo”",
+   "language": "English",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Arpino, Cavaliere d'",
+   "creator_forename": "Cavaliere d'",
+   "creator_surname": "Arpino",
+   "creator_date_of_birth": "1568-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1640-01-01T00:00:00.000Z",
+   "creator_nationality": "Italian",
+   "creator_gender": "MALE",
+   "creator_role": "after",
+   "creator_lref": "32089_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1568-01-01T00:00:00.000Z",
+   "end": "1640-12-31T00:00:00.000Z",
+   "period": "1568-1640"
+  }
+ ],
+ "techniques": [
+  "Red and black chalk"
+ ],
+ "titles": [
+  {
+   "title": "Fish and two slices of fish, counterproof",
+   "type": "oeuvre catalog",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb5796 verso",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb5796 verso",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb5796 verso",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb5796 verso",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb5796 verso",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb5796 verso",
+ "production_dates_notes": [
+  "Værkdatering: 1568-1640",
+  "Datering følger Arpinos leveår, da værket er udateret"
+ ],
+ "work_status": [
+  "contre épreuve"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/dj52w845s_KKSgb5796_verso.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/dj52w845s_KKSgb5796_verso.tif.jp2/info.json",
+ "image_width": 3756,
+ "image_height": 4963,
+ "image_size": 19294973,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/dj52w845s_KKSgb5796_verso.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9kajUydzg0NXNfS0tTZ2I1Nzk2X3ZlcnNvLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjU3OTYgdmVyc28iLCJudW0iOiIifV0=/KKSgb5796 verso.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#ffe7c9",
+  "#fdcec7"
+ ],
+ "suggested_bg_color": [
+  "#111111"
+ ],
+ "entropy": 9.783732,
+ "contrast": 0.88300425,
+ "saturation": 1.657349,
+ "colortemp": 3.5484545,
+ "brightness": 8.654242,
+ "artist": [
+  "Unknown"
+ ]
+}

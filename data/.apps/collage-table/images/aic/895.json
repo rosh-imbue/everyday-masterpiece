@@ -1,0 +1,285 @@
+{
+ "data": {
+  "id": 895,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/895",
+  "is_boosted": false,
+  "title": "Man with Lance Riding through the Snow",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAC8kIExDOVFLPlhRRFRYS1ZdTVVfUVJiVlRmWVtpWFhoWlxpWFxrW2RqVWdqVWRqVmhuWn13XHp5X3x7Yn1/Zox+XoJ+ZY2IbpSIZ5CMcJKNdZ6Uc56ZfaGbf6Gcf5ydgaKegqqhgbWwkgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhQAXiYEgwFo4HREAoNCifASAwkXhEmkvGEulwQKENphIEADs=",
+   "width": 3000,
+   "height": 2182,
+   "alt_text": "A hunched figure on horseback holds a thin shaft as he makes his way through windy, snowy weather suggested by strokes of white, gray, and brown."
+  },
+  "main_reference_number": "1894.1067",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1875,
+  "date_end": 1885,
+  "date_display": "c. 1880",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Adolphe Schreyer (German, 1828–1899)",
+  "place_of_origin": "Germany",
+  "description": null,
+  "short_description": null,
+  "dimensions": "17.2 × 23.5 cm (6 3/4 × 9 1/4 in.); Framed: 33.4 × 40.7 × 7.7 cm (13 1/8 × 16 × 3 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 23,
+    "height": 17,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 7,
+    "width": 40,
+    "height": 33,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": "Inscribed lower right: Ad.Schreyer",
+  "credit_line": "Henry Field Memorial Collection",
+  "catalogue_display": null,
+  "publication_history": "“Drift of the Dog Days,” The Collector 4, 16 (1893), p. 247.\n\nArt Institute of Chicago, Catalogue of Paintings, Sculpture, and Other Objects in the Museum (Chicago: Art Institute of Chicago, 1894), p. 57, no. 35.\n\n“The Henry Field Memorial Collection,” Art Amateur 31, 6 (1894), p. 115. \n\n“Art Institute of Chicago: II – Modern Paintings: The Henry Field Collection,” Art Amateur 32, 1 (1894), p. 19. \n\nArt Institute of Chicago, Annual Report of the Trustees for the Year Ending June 4, 1895 (Chicago: Art Institute of Chicago, 1895), p. 37, no. 35.\n\nArt Institute of Chicago, Catalogue of Objects in the Museum (Chicago: Art Institute of Chicago, 1895), p. 67, no. 35.\n\nArt Institute of Chicago, Catalogue of Objects in the Museum (Chicago: Art Institute of Chicago, 1896), p. 74, no. 35.\n\nArt Institute of Chicago, Catalogue of Objects in the Museum (Chicago: Art Institute of Chicago, 1898), p. 94, no. 35.\n\n“Chicago, ILL.: The Art Institute of Chicago,” in American Art Annual 1898 (London: Macmillan & Co., 1899), p. 140, no. 35.\n\nArt Institute of Chicago, General Catalogue of Objects in the Museum (Chicago: Art Institute of Chicago, 1901), p. 163, no. 135.\n\nFrederick Clifton Pierce, Field Genealogy, vol. 2 (Chicago: Hammond Press, 1901), p. 713, no. 35.  \n\n\nArt Institute of Chicago, General Catalogue of Objects in the Museum (Chicago: Art Institute of Chicago, 1904), p. 168, no. 135.\n\nArt Institute of Chicago, General Catalogue of Sculpture, Paintings and Other Objects (Chicago: Art Institute of Chicago, 1907), p. 180, no. 135.\n\nArt Institute of Chicago, General Catalogue of Sculpture, Paintings and Other Objects (Chicago: Art Institute of Chicago, 1910), p. 171, no. 135.\n\nArt Institute of Chicago, General Catalogue of Paintings, Sculpture, and Other Objects in the Museum (Chicago: Art Institute of Chicago, 1913), p. 115, no. 135.\n\nArt Institute of Chicago, General Catalogue of Paintings, Sculpture and Other Objects in the Museum (Chicago: Art Institute of Chicago, 1914), p. 119, no. 135.\n\nArt Institute of Chicago, Catalogue of Paintings, Drawings, Sculpture, and Architecture (Chicago: Art Institute of Chicago, 1917), p. 119, no. 135.\n\nArt Institute of Chicago, Handbook of Sculpture, Architecture, Paintings, and Drawings (Chicago: Art Institute of Chicago, 1920), p. 25, no. 135.\n\nArt Institute of Chicago, Handbook of Sculpture, Architecture, and Paintings (Chicago: Art Institute of Chicago, 1922), p. 25, no. 135.\n\nArt Institute of Chicago, Handbook of Sculpture, Architecture, and Paintings (Chicago: Art Institute of Chicago, 1923), p. 25, no. 135.\n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection (Chicago: Art Institute of Chicago, 1925), p. 152, no. 135.\n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection (Chicago: Art Institute of Chicago, 1932), p. 170. \n\nArt Institute of Chicago, Paintings in the Art Institute of Chicago: A Catalogue of the Picture Collection (Chicago: Art Institute of Chicago, 1961), p. 412.",
+  "exhibition_history": "The Arts Club of Chicago, The Horse as Motif, 1200 B.C. – 1966 A.D., January 15–February 22, 1975, cat. 52.",
+  "provenance_text": "Henry Field (died 1890), Chicago; his widow Mrs. Florence Lathrop Field; given to the Art Institute, 1894.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1894,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 21.6659,
+  "color": {
+   "h": 52,
+   "l": 48,
+   "s": 12,
+   "percentage": 0.19699705278476037,
+   "population": 1018
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 36577,
+  "artist_title": "Adolphe Schreyer",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   36577
+  ],
+  "artist_titles": [
+   "Adolphe Schreyer"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "painting",
+   "nineteenth century",
+   "oil painting",
+   "oil paint (paint)",
+   "weather/seasons",
+   "19th century",
+   "painting techniques",
+   "painting (image making)",
+   "painting",
+   "painting",
+   "paint",
+   "canvas",
+   "paint",
+   "oil paintings (visual works)",
+   "oil on canvas",
+   "german",
+   "snow",
+   "landscape",
+   "winter",
+   "man",
+   "spears",
+   "weapons",
+   "horse",
+   "horses",
+   "animals",
+   "european painting"
+  ],
+  "style_id": "TM-15636",
+  "style_title": "nineteenth century",
+  "alt_style_ids": [
+   "TM-13203"
+  ],
+  "style_ids": [
+   "TM-15636",
+   "TM-13203"
+  ],
+  "style_titles": [
+   "nineteenth century",
+   "19th century"
+  ],
+  "classification_id": "TM-9",
+  "classification_title": "painting",
+  "alt_classification_ids": [
+   "TM-10387",
+   "TM-78",
+   "TM-66",
+   "TM-15671",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-9",
+   "TM-10387",
+   "TM-78",
+   "TM-66",
+   "TM-15671",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "painting",
+   "paint",
+   "oil paintings (visual works)",
+   "oil on canvas",
+   "german",
+   "european painting"
+  ],
+  "subject_id": "TM-10095",
+  "alt_subject_ids": [
+   "TM-12159",
+   "TM-14145",
+   "TM-12160",
+   "TM-14974",
+   "TM-12636",
+   "TM-12304",
+   "TM-14272",
+   "TM-8804",
+   "TM-12218"
+  ],
+  "subject_ids": [
+   "TM-10095",
+   "TM-12159",
+   "TM-14145",
+   "TM-12160",
+   "TM-14974",
+   "TM-12636",
+   "TM-12304",
+   "TM-14272",
+   "TM-8804",
+   "TM-12218"
+  ],
+  "subject_titles": [
+   "weather/seasons",
+   "snow",
+   "landscape",
+   "winter",
+   "man",
+   "spears",
+   "weapons",
+   "horse",
+   "horses",
+   "animals"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-13502",
+   "TM-2577",
+   "TM-3124"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-13502",
+   "TM-2577",
+   "TM-3124"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "painting",
+   "paint",
+   "canvas"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-3971",
+   "TM-3891",
+   "TM-14210"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-3971",
+   "TM-3891",
+   "TM-14210"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting techniques",
+   "painting (image making)",
+   "painting"
+  ],
+  "theme_titles": [],
+  "image_id": "fa96ef54-c3b1-8f4d-390a-219f7bc64c4a",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1894.1067"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Man with Lance Riding through the Snow"
+    ],
+    "weight": 21221,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-08-07T16:05:28-05:00",
+  "updated_at": "2026-10-22T16:04:23-05:00",
+  "timestamp": "2026-12-08T06:29:17-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

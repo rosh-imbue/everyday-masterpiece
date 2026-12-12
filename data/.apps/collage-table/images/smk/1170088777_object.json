@@ -1,0 +1,131 @@
+{
+ "id": "1170088777_object",
+ "created": "2020-03-22T01:20:54Z",
+ "modified": "2025-07-11T18:08:13Z",
+ "acquisition_date": "1732-01-01T00:00:00Z",
+ "acquisition_date_precision": "1732-12-31",
+ "dimensions": [
+  {
+   "notes": "975 x 1345 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "97.5"
+  },
+  {
+   "notes": "975 x 1345 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "134.5"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Samlinger til dansk Bygnings- og Kunsthistorie",
+   "author": "F. R. Friis",
+   "notes": "p. 101 nr. 56 (uden kunstnernavn) (Fort. over Malerier, der i Sept. 1868 er fluttet fra Frederiksberg Slot til Christiansborg)",
+   "shelfmark": "1381",
+   "year_of_publication": "1878"
+  },
+  {
+   "title": "Det kongelige danske Kunstkammer 1737",
+   "author": "Bente Gundestrup",
+   "notes": "vol. I: p. 359 nr. 783/606-610 ill.",
+   "shelfmark": "91-342",
+   "year_of_publication": "1991"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Tamm, Franz Werner",
+   "creator_forename": "Franz Werner",
+   "creator_surname": "Tamm",
+   "creator_date_of_birth": "1658-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1724-01-01T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "MALE",
+   "creator_lref": "1974_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1673-01-01T00:00:00.000Z",
+   "end": "1724-12-31T00:00:00.000Z",
+   "period": "1673-1724"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Flower Piece",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS1029",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS1029",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS1029",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS1029",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS1029",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS1029",
+ "production_dates_notes": [
+  "Værkdatering"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/3x816n49b_KMS1029.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/3x816n49b_KMS1029.tif.jp2/info.json",
+   "width": 2031,
+   "height": 2736,
+   "size": 5759551.0344827585,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/3x816n49b_KMS1029.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/3x816n49b_KMS1029.tif.jp2/full/full/0/native.jpg",
+   "orientation": "portrait"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/pr76f7348_KMS1029_crop.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/pr76f7348_KMS1029_crop.tif.jp2/info.json",
+ "image_width": 1692,
+ "image_height": 2353,
+ "image_size": 4127081,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/pr76f7348_KMS1029_crop.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9wcjc2ZjczNDhfS01TMTAyOV9jcm9wLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVMxMDI5IiwibnVtIjoiIn1d/KMS1029.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#331728",
+  "#333333",
+  "#444444",
+  "#956830"
+ ],
+ "suggested_bg_color": [
+  "#956830"
+ ],
+ "entropy": 9.76547,
+ "contrast": 2.1434429,
+ "saturation": 2.678248,
+ "colortemp": 4.1256638,
+ "brightness": 3.2130537,
+ "artist": [
+  "Franz Werner Tamm"
+ ]
+}

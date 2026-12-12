@@ -1,0 +1,141 @@
+{
+ "id": "1170091929_object",
+ "created": "2020-03-22T02:10:04Z",
+ "modified": "2026-11-13T07:01:18Z",
+ "acquisition_date": "1883-04-09T00:00:00Z",
+ "acquisition_date_precision": "1883-04-09",
+ "dimensions": [
+  {
+   "notes": "1215 x 910 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "121.5"
+  },
+  {
+   "notes": "1215 x 910 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "91"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Hollandsk malerkunst",
+   "author": "Karl Madsen",
+   "notes": "209",
+   "shelfmark": "1105",
+   "year_of_publication": "1891"
+  },
+  {
+   "title": "Masters of Dutch painting: the Detroit Institute of Arts",
+   "author": "Ubekendt",
+   "notes": "omtalt p. 158 n2 (kvindens armbånd går igen i et portræt i Detroit, kat. 65)",
+   "shelfmark": "2005-018",
+   "year_of_publication": "2004"
+  },
+  {
+   "title": "Nicolaes Eliasz Pickenoy (1588-1650/56) : og den amsterdamske portrætkunst, ca. 1620-45",
+   "author": "David Burmeister Kaaring",
+   "notes": "omt. p. 65ff, ill. p. 67",
+   "year_of_publication": "2006"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Anno 1635",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "wood"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Pickenoy, Nicolaes Eliasz.",
+   "creator_forename": "Nicolaes Eliasz.",
+   "creator_surname": "Pickenoy",
+   "creator_date_of_birth": "1588-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1650-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_role": "attributed to",
+   "creator_lref": "34879_person"
+  },
+  {
+   "creator": "Mierevelt, Michiel Jansz. van",
+   "creator_forename": "Michiel Jansz. van",
+   "creator_surname": "Mierevelt",
+   "creator_date_of_birth": "1566-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1641-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_role": "earlier ascribed to",
+   "creator_lref": "30334_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1635-01-01T00:00:00.000Z",
+   "end": "1635-12-31T00:00:00.000Z",
+   "period": "1635"
+  }
+ ],
+ "techniques": [
+  "Oil on panel"
+ ],
+ "titles": [
+  {
+   "title": "Portrait of a Lady",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS1221",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS1221",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS1221",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS1221",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS1221",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS1221",
+ "production_dates_notes": [
+  "Værkdatering: 1635"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_width": 737,
+ "image_height": 1000,
+ "image_size": 12273962,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/138bca82-ed0e-40d8-b89c-4219a3439a8e.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/138bca82-ed0e-40d8-b89c-4219a3439a8e.jpg",
+ "image_orientation": "na",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#111111",
+  "#222222",
+  "#000000",
+  "#ffffff",
+  "#666666",
+  "#888888"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 9.467715,
+ "contrast": 3.631142,
+ "saturation": 1.1972408,
+ "colortemp": 3.4034646,
+ "brightness": 1.8807815,
+ "artist": [
+  "Nicolaes Eliasz. Pickenoy"
+ ]
+}

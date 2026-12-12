@@ -1,0 +1,71 @@
+{
+ "id": "1170067723_object",
+ "created": "2020-03-21T21:28:22Z",
+ "modified": "2025-07-11T17:57:48Z",
+ "acquisition_date": "1910-01-01T00:00:00Z",
+ "acquisition_date_precision": "1910-12-31",
+ "materials": [
+  "plaster"
+ ],
+ "object_names": [
+  {
+   "name": "Relief"
+  }
+ ],
+ "techniques": [
+  "Plaster cast"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KAS1736",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KAS1736",
+ "frontend_url": "https://open.smk.dk/artwork/image/KAS1736",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KAS1736",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KAS1736",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KAS1736",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 950,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/f8a71d5d-88ef-4680-b78c-ca7404782109.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/f8a71d5d-88ef-4680-b78c-ca7404782109.jpg",
+ "colors": [
+  "#666666",
+  "#555555",
+  "#aaaaaa",
+  "#000000",
+  "#080614"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 8.999784,
+ "contrast": 3.2827895,
+ "colortemp": 3.1102805,
+ "brightness": 5.4842005,
+ "titles": [
+  {
+   "title": "Apisdyrkelse",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Unknown"
+ ],
+ "original": [
+  {
+   "object_number": "ORIG97",
+   "titles": [
+    "Original til KAS : Apisdyrkelse"
+   ],
+   "object_history_note": [
+    "Egypten"
+   ],
+   "production_date_notes": [
+    "Egyptisk"
+   ]
+  }
+ ]
+}

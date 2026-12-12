@@ -1,0 +1,79 @@
+{
+ "objectID": 8524,
+ "isHighlight": false,
+ "accessionNumber": "1977.373.3",
+ "accessionYear": "1977",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP252058.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP252058.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/ad/original/DP252062.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 1227,
+   "role": "Maker",
+   "name": "J. and J. G. Low Art Tile Works",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500276336",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "The American Wing",
+ "objectName": "Tile",
+ "title": "Tile",
+ "culture": "American",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Maker",
+ "artistPrefix": "",
+ "artistDisplayName": "J. and J. G. Low Art Tile Works",
+ "artistDisplayBio": "American, Chelsea, Massachusetts, 1877–1903",
+ "artistSuffix": "",
+ "artistAlphaSort": "Low Art Tile Works, J. and J. G.",
+ "artistNationality": "American",
+ "artistBeginDate": "1877",
+ "artistEndDate": "1903",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500276336",
+ "objectDate": "ca. 1882–84",
+ "objectBeginDate": 1879,
+ "objectEndDate": 1884,
+ "medium": "Earthenware",
+ "dimensions": "6 1/8 x 3 1/8 in. (15.6 x 7.9 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 15.6,
+    "Width": 7.9
+   }
+  }
+ ],
+ "creditLine": "Purchase, Bequest of Adeline R. Brown, by exchange, 1977",
+ "geographyType": "Made in",
+ "city": "Chelsea",
+ "state": "Massachusetts",
+ "county": "",
+ "country": "United States",
+ "region": "New England",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-03-31T09:41:00.23Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/8524",
+ "tags": null,
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116341803",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

@@ -1,0 +1,96 @@
+{
+ "objectID": 64484,
+ "isHighlight": false,
+ "accessionNumber": "2001.738",
+ "accessionYear": "2001",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP154006.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP154006.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP154007.jpg",
+  "https://images.metmuseum.org/CRDImages/as/original/DP154008.jpg",
+  "https://images.metmuseum.org/CRDImages/as/original/2001_738_Bm.jpg"
+ ],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Bowl",
+ "title": "Bowl with children in a garden",
+ "culture": "China",
+ "period": "Ming dynasty (1368–1644), Jiajing mark and period (1522–66)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "mid-16th century",
+ "objectBeginDate": 1534,
+ "objectEndDate": 1566,
+ "medium": "Porcelain painted in underglaze cobalt blue (Jingdezhen ware)",
+ "dimensions": "H. 6 in. (15.2 cm); Diam. of mouth 12 1/4 in. (31.1 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "Diam. of mouth",
+   "elementMeasurements": {
+    "Diameter": 31.1151
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 15.24
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "Diam. of foot",
+   "elementMeasurements": {
+    "Diameter": 18.0975
+   }
+  }
+ ],
+ "creditLine": "Gift of Denise and Andrew Saul, 2001",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-10-22T04:50:15.297Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/64484",
+ "tags": [
+  {
+   "term": "Gardens",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300008090",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q1107656"
+  },
+  {
+   "term": "Playing",
+   "AAT_URL": null,
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q1150958"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116313174",
+ "isTimelineWork": false,
+ "GalleryNumber": "204"
+}

@@ -1,0 +1,87 @@
+{
+ "objectID": 199761,
+ "isHighlight": false,
+ "accessionNumber": "46.114",
+ "accessionYear": "1946",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP326525.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP326525.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/es/original/DP332069.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP332068.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP332065.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 40668,
+   "role": "Manufactory",
+   "name": "Medici Porcelain Manufactory",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500055295",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3908452",
+   "gender": ""
+  }
+ ],
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Dish",
+ "title": "Dish",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Manufactory",
+ "artistPrefix": "",
+ "artistDisplayName": "Medici Porcelain Manufactory",
+ "artistDisplayBio": "Italian, Florence, ca. 1575–ca. 1587",
+ "artistSuffix": "",
+ "artistAlphaSort": "Medici Porcelain Manufactory",
+ "artistNationality": "Italian",
+ "artistBeginDate": "1570",
+ "artistEndDate": "1592",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3908452",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500055295",
+ "objectDate": "ca. 1575–87",
+ "objectBeginDate": 1570,
+ "objectEndDate": 1592,
+ "medium": "Soft-paste porcelain decorated in underglaze blue",
+ "dimensions": "Overall: 1 5/8 × 11 1/2 in. (4.1 × 29.2 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 29.210058,
+    "Height": 4.127508
+   }
+  }
+ ],
+ "creditLine": "Gift of Mrs. Joseph V. McMullen, and Fletcher Fund, 1946",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics-Porcelain",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-11-05T04:58:16.893Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/199761",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116308881",
+ "isTimelineWork": false,
+ "GalleryNumber": "503"
+}

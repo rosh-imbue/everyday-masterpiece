@@ -1,0 +1,93 @@
+{
+ "objectID": 386520,
+ "isHighlight": false,
+ "accessionNumber": "38.37.255",
+ "accessionYear": "1938",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP807427.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP807427.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 91393,
+   "role": "Artist",
+   "name": "Anonymous, British, 19th century",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500397994",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q4233718",
+   "gender": ""
+  }
+ ],
+ "department": "Drawings and Prints",
+ "objectName": "Drawing ; Ornament and Architecture",
+ "title": "Design for a Canopied Bed with Pale Blue and White Hangings",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Anonymous, British, 19th century",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "Anonymous, British, 19th century",
+ "artistNationality": "British",
+ "artistBeginDate": "1800",
+ "artistEndDate": "1900",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q4233718",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500397994",
+ "objectDate": "early 19th century",
+ "objectBeginDate": 1800,
+ "objectEndDate": 1850,
+ "medium": "Pen and ink, brush and wash, watercolor",
+ "dimensions": "sheet: 8 9/16 x 12 5/16 in. (21.7 x 31.3 cm)",
+ "measurements": [
+  {
+   "elementName": "Sheet",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 21.7,
+    "Width": 31.3
+   }
+  }
+ ],
+ "creditLine": "Harris Brisbane Dick Fund, 1938",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Drawings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/386520",
+ "tags": [
+  {
+   "term": "Interiors",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300391239",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q2998430"
+  },
+  {
+   "term": "Curtains",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300037564",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q49005"
+  },
+  {
+   "term": "Beds",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300038697",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q42177"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

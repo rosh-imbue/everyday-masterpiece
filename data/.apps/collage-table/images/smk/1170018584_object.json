@@ -1,0 +1,143 @@
+{
+ "id": "1170018584_object",
+ "created": "2020-03-21T12:00:17Z",
+ "modified": "2025-07-11T17:34:19Z",
+ "distinguishing_features": [
+  "Indhold / Kollation: På 36 blade. Dateret 1908, men indeholder også tegninger fra 1909 og -10. Frø fra storbladet elm indlagt ml blad 4 og 5 samt 12 og 13",
+  "Omslag: Papbind overtrukkket med gråligt lærred"
+ ],
+ "acquisition_date": "1937-01-01T00:00:00Z",
+ "acquisition_date_precision": "1988-12-31",
+ "dimensions": [
+  {
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "120"
+  },
+  {
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "205"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Signeret og dateret med blyant på forperm: \"Agnes Slott-Møller. Gl. Strand 42.- / Maj 1908\"",
+   "language": "English",
+   "type": "signature"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Drawing"
+  }
+ ],
+ "parts": [
+  "KKSgb14072/1",
+  "KKSgb14072/2",
+  "KKSgb14072/3",
+  "KKSgb14072/4",
+  "KKSgb14072/5",
+  "KKSgb14072/6",
+  "KKSgb14072/7",
+  "KKSgb14072/8",
+  "KKSgb14072/9",
+  "KKSgb14072/10",
+  "KKSgb14072/11",
+  "KKSgb14072/12",
+  "KKSgb14072/13",
+  "KKSgb14072/14",
+  "KKSgb14072/15",
+  "KKSgb14072/16",
+  "KKSgb14072/17",
+  "KKSgb14072/18",
+  "KKSgb14072/19",
+  "KKSgb14072/20",
+  "KKSgb14072/21",
+  "KKSgb14072/22",
+  "KKSgb14072/23",
+  "KKSgb14072/24",
+  "KKSgb14072/25",
+  "KKSgb14072/26",
+  "KKSgb14072/27",
+  "KKSgb14072/27 verso",
+  "KKSgb14072/28",
+  "KKSgb14072/29",
+  "KKSgb14072/30",
+  "KKSgb14072/31",
+  "KKSgb14072/32",
+  "KKSgb14072/32 verso",
+  "KKSgb14072/33",
+  "KKSgb14072/33 verso",
+  "KKSgb14072/34",
+  "KKSgb14072/34 verso",
+  "KKSgb14072/35",
+  "KKSgb14072/35 verso",
+  "KKSgb14072/36"
+ ],
+ "production": [
+  {
+   "creator": "Slott-Møller, Agnes",
+   "creator_forename": "Agnes",
+   "creator_surname": "Slott-Møller",
+   "creator_date_of_birth": "1862-06-10T00:00:00.000Z",
+   "creator_date_of_death": "1937-06-11T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "FEMALE",
+   "creator_history": "Agnes Slott-Møllers kunstneriske samhørighed med ægtefællen Harald Slott-Møller har ofte bevirket, at de er blevet vurderet som par, hvilket hverken yder deres individuelle personligheder eller kunstneriske arbejder fuld retfærdighed. I 1880erne var S.-M.s malerier præget af P.S. Krøyers lys- og stemningsskildring med inspiration i fransk naturalisme, hvilket bl.a. ses i Sommerdagen. I løbet af 1890erne opstod hendes idé om, at kunsten skulle udtrykke fædrelandskærlighed, nationalfølelse og historisk bevidsthed, hvilket især kom til udtryk i motiver fra danske folkeviser. Hendes vigtigste inspirationskilde blev dansk historie og middelalderkunst, og, ligesom de engelske prærafaelitter, italiensk malerkunst fra 13.-15. århundrede. Det ses f.eks. i Niels Ebbesen, hvor Simone Martinis ryttermotiv blev omdannet til dansk national kunst i form af en rytter på en bryggerhest i et dansk landskab. Blandt ægteparret S.-M.s nærmeste venner var førende kulturradikale personer som Georg Brandes, Emil Hannover og Johan Rohde. Da sidstnævnte tog initiativ til dannelsen af Den frie Udstilling, støttede parret det ivrigt. Men i en fælles stræben mod et stilsøgende, intellektuelt maleri bragte de to kunstnere sig senere i 1890erne i opposition til de øvrige medlemmer, hvilket resulterede i et brud med Den frie Udstilling. S.-M. hævder i sin bog Folkevise Billeder, at hun blev en dansk prærafaelit uden at kende til den engelske bevægelse, hvilket må bestrides, da der findes adskillige eksempler på hendes grundige kendskab til prærafaelismen og The Arts and Crafts Movement, ligesom tidsskrifterne The Studio og Magazine of Arts hørte til den intellektuelle samtids kendte inspirationskilder. Motiver og mønstre herfra har S.-M. kopieret og benyttet som inspiration især til de dekorative gipsarbejder og ornamentale rammemotiver. Modstand, kritik og kampen for tilværelsen gjorde kunstnerparret S.-M. mere og mere stridbart, og efter den såkaldte bondemalerstrid i 1907, hvor de især lagde sig ud med Fynboerne, blev de helt isoleret i det officielle kunstliv. På trods af S.-M.s ønske om at skabe en national kunst, blev udsmykningen på Københavns Rådhus deres eneste nationale opgave.",
+   "creator_lref": "2156_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1908-01-01T00:00:00.000Z",
+   "end": "1910-12-31T00:00:00.000Z",
+   "period": "1908-1910"
+  }
+ ],
+ "techniques": [
+  "Pencil, a little brush and watercolour"
+ ],
+ "object_number": "KKSgb14072",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb14072",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb14072",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb14072",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb14072",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb14072",
+ "production_dates_notes": [
+  "Værkdatering: 1908-1910"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1031,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/b61cdc00-c644-472a-b185-a3e7b314996a.JPG",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/b61cdc00-c644-472a-b185-a3e7b314996a.JPG",
+ "colors": [
+  "#77733d",
+  "#ffffff"
+ ],
+ "suggested_bg_color": [
+  "#77733d"
+ ],
+ "entropy": 9.617871,
+ "contrast": 4.1068144,
+ "saturation": 2.566659,
+ "colortemp": 3.7823286,
+ "brightness": 4.541235,
+ "titles": [
+  {
+   "title": "Skitsebog. 1908-10",
+   "type": "beskrivelse",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Agnes Slott-Møller"
+ ]
+}

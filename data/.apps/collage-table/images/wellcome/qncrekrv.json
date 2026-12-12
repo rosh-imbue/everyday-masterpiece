@@ -1,0 +1,167 @@
+{
+ "production": [
+  {
+   "label": "[London] :",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1850",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : wood engraving ; image and border 13.6 x 18.2 cm",
+ "subjects": [
+  {
+   "label": "Norway",
+   "concepts": [
+    {
+     "id": "crfwuq63",
+     "label": "Norway",
+     "type": "Place"
+    }
+   ],
+   "id": "crfwuq63",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "t8zp85ca",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0024321/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0024321/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "qncrekrv",
+ "genres": [
+  {
+   "label": "Wood engravings",
+   "concepts": [
+    {
+     "id": "hjzzh4gd",
+     "label": "Wood engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Norwegian spoon handles",
+ "title": "Woodwork: two spoon handles with carved folk ornament. Wood engraving by C. D. Laing, 1850.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "b4r46rym",
+    "label": "Laing, C. D. (Charles D.), active 1838-1853",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "44401i"
+}

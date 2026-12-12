@@ -1,0 +1,489 @@
+{
+ "id": "1170017487_object",
+ "created": "2020-03-21T11:50:20Z",
+ "modified": "2025-07-11T17:33:51Z",
+ "content_description": [
+  "Related work: Drawing (perspective construction) in the Collection of Prints and Drawings, SMK (KKS1982-391)"
+ ],
+ "current_location_name": "Sal 219",
+ "current_location_date": "2021-03-22T00:00:00Z",
+ "acquisition_date": "1998-06-11T00:00:00Z",
+ "acquisition_date_precision": "1998-06-11",
+ "content_person_full": [
+  {
+   "full_name": "Albertine Waagepetersen",
+   "forename": "Albertine",
+   "surname": "Waagepetersen",
+   "gender": "UNKNOWN"
+  },
+  {
+   "full_name": "Conrad Frederik Trepka Waagepetersen",
+   "forename": "Conrad Frederik Trepka",
+   "surname": "Waagepetersen",
+   "gender": "UNKNOWN"
+  },
+  {
+   "full_name": "Louise Juliane Albertine Waagepetersen",
+   "forename": "Louise Juliane Albertine",
+   "surname": "Waagepetersen",
+   "gender": "UNKNOWN"
+  },
+  {
+   "full_name": "Christian Waagepetersen",
+   "forename": "Christian",
+   "surname": "Waagepetersen",
+   "gender": "UNKNOWN"
+  }
+ ],
+ "dimensions": [
+  {
+   "notes": "995 x 885 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "99.5"
+  },
+  {
+   "notes": "995 x 885 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "88.5"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "118.8"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "107.5"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "10.1"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "København: Interiører og Prospekter 1800-1860",
+   "author": "Jørgen B. Hartmann",
+   "notes": "nr. 70, XVI-XVII",
+   "shelfmark": "18347",
+   "year_of_publication": "1948"
+  },
+  {
+   "title": "Maleren W. Bendz",
+   "author": "Andreas Røder",
+   "notes": "pp. 31-35, 45",
+   "shelfmark": "1900",
+   "year_of_publication": "1905"
+  },
+  {
+   "title": "Two golden ages: masterpieces of Dutch and Danish painting",
+   "author": "Lene Bøgh Rønberg",
+   "notes": "afb. p. 73 (f), afb. p. 91 nr. 54 (f), omt. p. 92, omt. p. 94-95 (kvindefremstillingen undersøges), omt. p. 134, p. 172 kat. 54 ill. (f), omt. p. 179",
+   "shelfmark": "2001-085",
+   "year_of_publication": "2001"
+  },
+  {
+   "title": "Wilhelm Bendz",
+   "author": "Klaus P. Mortensen",
+   "notes": "afb. p. 37 fig. 19 (f), p. 35-37, omt. p. 40 og 57",
+   "shelfmark": "2001-483",
+   "year_of_publication": "2001"
+  },
+  {
+   "title": "Krydsfelt: ånd og natur i guldalderen",
+   "author": "Ubekendt",
+   "notes": "afb. p. 9 med kort billedtekst p. 8",
+   "shelfmark": "2001-485",
+   "year_of_publication": "2000"
+  },
+  {
+   "title": "Danske portrætter",
+   "author": "Steffen Heiberg",
+   "notes": "afb. p. 115, omt. p. 113",
+   "shelfmark": "2003-275",
+   "year_of_publication": "2003"
+  },
+  {
+   "title": "Clinch: danske kunstnere markerer Kunstakademiets 250 års jubilæum på Statens Museum for Kunst",
+   "author": "Sven Bjerkhof",
+   "notes": "Omtalt p. 30-31. Ill. p. 28: udstillingsfotografi",
+   "shelfmark": "2004-276",
+   "year_of_publication": "2004"
+  },
+  {
+   "title": "Wilhelm Ferdinand Bendz",
+   "author": "Ubekendt",
+   "notes": "omt. p. 28, ill. p. 29",
+   "shelfmark": "2004-348",
+   "year_of_publication": "1998"
+  },
+  {
+   "title": "SMK highlights: Statens Museum for Kunst",
+   "author": "Sven Bjerkhof",
+   "notes": "omt. og afb. p. 83",
+   "shelfmark": "2005-071",
+   "year_of_publication": "2005"
+  },
+  {
+   "title": "Maleren Wilhelm Bendz: Særtryk af Fynske Aarbøger",
+   "author": "Henrik Hertig",
+   "notes": "p. 185",
+   "shelfmark": "21932",
+   "year_of_publication": "1954"
+  },
+  {
+   "title": "Hverdagsbilleder: dansk guldalder",
+   "author": "Kasper Monrad",
+   "notes": "pp. 65-68 (fig. 52), 120, 235",
+   "shelfmark": "89-586",
+   "year_of_publication": "1989"
+  },
+  {
+   "title": "The golden age of Danish painting",
+   "author": "Kasper Monrad",
+   "notes": "Kat.nr. 6",
+   "shelfmark": "93-757",
+   "year_of_publication": "c1993"
+  },
+  {
+   "title": "Dansk guldalder: hovedværker på Statens Museum for Kunst",
+   "author": "Kasper Monrad",
+   "notes": "p. 17f.",
+   "shelfmark": "94-370",
+   "year_of_publication": "1994"
+  },
+  {
+   "title": "Wilhelm Bendz",
+   "author": "Ejner Johansson",
+   "notes": "pp. 73-76, 101",
+   "shelfmark": "96-203",
+   "year_of_publication": "1995"
+  },
+  {
+   "title": "Klassicisme i København: arkitekturen på C.F. Hansens tid",
+   "author": "Ubekendt",
+   "notes": "p. 171.",
+   "shelfmark": "C 23340",
+   "year_of_publication": "1998"
+  },
+  {
+   "title": "Dansk kunst",
+   "author": "Ubekendt",
+   "notes": "Dansk Kunst 2000, omt. og afb. p. 23",
+   "shelfmark": "C 26792 ti",
+   "year_of_publication": "1984-"
+  },
+  {
+   "title": "Fra gullalder til cobra: dansk kunst i 150 år",
+   "author": "Knut Ljøgodt",
+   "notes": "afb. p. 13, omt. p. 14",
+   "shelfmark": "C 30890",
+   "year_of_publication": "2005"
+  },
+  {
+   "title": "Rammens kunst",
+   "author": "Henrik Bjerre",
+   "notes": "ill. p. 131",
+   "shelfmark": "C 39796",
+   "year_of_publication": "2008"
+  },
+  {
+   "title": "Tolkninger af det intime: udvalgte interiørbilleder i dansk litteratur og malerkunst 1885 - 1910",
+   "author": "Malene Rehr",
+   "notes": "fig. nr. 6",
+   "shelfmark": "C 42054",
+   "year_of_publication": "2007"
+  },
+  {
+   "title": "C.W. Eckersbergs dagbøger",
+   "author": "Ubekendt",
+   "notes": "bd. 1, p. 394.",
+   "shelfmark": "C 44048",
+   "year_of_publication": "2009"
+  },
+  {
+   "title": "13 år med Allis",
+   "author": "Lisbeth Bonde",
+   "notes": "ill. p. 114",
+   "shelfmark": "D 33194",
+   "year_of_publication": "2007"
+  },
+  {
+   "title": "Balti biidermeier. Panoraame ja lähivaatlusi",
+   "author": "Ubekendt",
+   "notes": "afb. p. 122 (fig. 6), omt. p. 111 (tekst af K. Monrad).",
+   "shelfmark": "D 54734",
+   "year_of_publication": "2011"
+  },
+  {
+   "title": "Kjøbenhavnsposten",
+   "author": "Anonym",
+   "notes": "15. marts",
+   "year_of_publication": "1833"
+  },
+  {
+   "title": "Kunst i enevældens sidste århundrede - sådan set",
+   "author": "Henrik Bramsen",
+   "notes": "p. 157",
+   "year_of_publication": "1990"
+  },
+  {
+   "title": "Fra rokoko til guldalder: Ny dansk kunsthistorie, bd. 3",
+   "author": "Henrik Bramsen",
+   "notes": "p. 173f.",
+   "year_of_publication": "1994"
+  },
+  {
+   "title": "The Golden Age of Danish Painting",
+   "author": "Kasper Monrad",
+   "notes": "kat. 6.",
+   "year_of_publication": "1993"
+  },
+  {
+   "title": "Gyldne dage og mørke nætter: Omkring Kongens Nytorv",
+   "author": "Hans Edvard Nørregård-Nielsen",
+   "notes": "p. 98f (afb.)",
+   "year_of_publication": "1994"
+  },
+  {
+   "title": "Guldalderens verden",
+   "author": "Bente Scavenius",
+   "notes": "Thorkild Kjærgaard, \"Det disciplinerede land\", p. 24 (afb.)",
+   "year_of_publication": "1996"
+  },
+  {
+   "title": "Artemis S. A. 1997-98: Consolidated Audited Annual Report",
+   "author": "Ubekendt",
+   "notes": "p. 28f, kat.nr. 11",
+   "year_of_publication": "1999"
+  },
+  {
+   "title": "Fortegnelse over de ved det Kongelige Academie for de skjönne Kunster offentligen udstillede Kunstværker",
+   "author": "Ubekendt",
+   "notes": "Kat.nr. 58 (med titlen 'Et Familie-Malerie')",
+   "year_of_publication": "1830"
+  },
+  {
+   "title": "Wilhelm Bendz: et ungt kunstnerliv 1804-1832",
+   "author": "Marianne Saabye",
+   "notes": "p. 104, kat.nr. 39",
+   "shelfmark": "k1996-324",
+   "year_of_publication": "1996"
+  },
+  {
+   "title": "Dansk Guldalder: Lyset, landskabet og hverdagslivet",
+   "author": "Kasper Monrad",
+   "notes": "afb. p. 78 (fig. 52), omt. p. 82f",
+   "year_of_publication": "2013"
+  },
+  {
+   "author": "Henriette Steiner",
+   "notes": "afb. og omt. p. 96",
+   "shelfmark": "D 58.127",
+   "year_of_publication": "2014"
+  },
+  {
+   "title": "Den hollandske linie i dansk guldaldermaleri: en undersøgelse af indflydelsen fra hollandsk malerkunst fra det 17. århundrede på dansk malerkunst ca. 1800-1850",
+   "author": "Lene Bøgh Rønberg",
+   "notes": "fig. 82, omt. p. 180-182, 184",
+   "shelfmark": "2002-627",
+   "year_of_publication": "2002"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "500 års danske portrætter",
+   "date_start": "2003-04-05T00:00:00.000Z",
+   "date_end": "2003-06-05T00:00:00.000Z",
+   "venue": "Frederiksborg slot, Det Nationalhistoriske Museum"
+  },
+  {
+   "exhibition": "Nordic Highlights",
+   "date_start": "2017-04-08T00:00:00.000Z",
+   "date_end": "2017-08-13T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Charlottenborg 1830",
+   "date_start": "1830-03-31T00:00:00.000Z",
+   "venue": "Charlottenborg"
+  },
+  {
+   "exhibition": "Clinch!",
+   "date_start": "2004-04-01T00:00:00.000Z",
+   "date_end": "2004-11-28T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Dansk Guldalder: Verdenskunst mellem to katastrofer",
+   "date_start": "2019-08-24T00:00:00.000Z",
+   "date_end": "2019-12-08T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "\"Danish Golden Age\" Petit Palais",
+   "date_start": "2020-04-27T00:00:00.000Z",
+   "date_end": "2020-08-25T00:00:00.000Z",
+   "venue": "Petit Palais"
+  },
+  {
+   "exhibition": "Dansk guldålder / The Danish Golden Age",
+   "date_start": "2019-02-28T00:00:00.000Z",
+   "date_end": "2019-07-21T00:00:00.000Z",
+   "venue": "Nationalmuseum, Stockholm"
+  },
+  {
+   "exhibition": "I lyset af Holland: mesterværker fra hollandsk og dansk guldalder",
+   "date_start": "2001-01-26T00:00:00.000Z",
+   "date_end": "2001-06-15T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "I lyset af Holland: mesterværker fra hollandsk og dansk guldalder",
+   "date_start": "2001-06-14T00:00:00.000Z",
+   "date_end": "2001-09-15T00:00:00.000Z",
+   "venue": "Rijksmuseum, Amsterdam"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "W. F. Bendz 18 7X4 30",
+   "type": "signature"
+  }
+ ],
+ "labels": [
+  {
+   "text": "The busy businessman looks up briefly from his work when his wife and two of the couple’s children enter his office within the family’s home on Store Strandstræde in Copenhagen.\r\n\r\nThe Danish middle class\r\nWith its clear demonstration of the pressures of work handled by the head of the family, the picture illustrates the fundamental values for the Danish middle classes circa 1830: Family and work. The home is sparingly furnished with no unnecessary ornamentation, reflecting the thriftiness prevalent in Denmark during the hard years that followed the Napoleonic wars.\r\n\r\nChristian Waagepetersen\r\nThe head of the family shown in the picture is the wine merchant Christian Waagepetersen, one of the men who clearly marked that the middle classes had become the dominant group within Danish society after the aristocracy’s centuries of dominance.Waagepetersen was keenly interested in art and music. He frequently threw musical soirees in his home, where the leading Danish composers and musicians attended alongside painters and sculptors.\r\n\r\nWaagepetersen also commissioned several pictures addressing themes from his own life and work like this piece.\r\n\r\n",
+   "type": "OTHERTEXT",
+   "source": "KMO"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Bendz, Wilhelm",
+   "creator_forename": "Wilhelm",
+   "creator_surname": "Bendz",
+   "creator_date_of_birth": "1804-03-20T00:00:00.000Z",
+   "creator_date_of_death": "1832-11-14T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Wilhelm Bendz afsluttede sine fire år på Akademiet med den obligate store sølvmedalje. For så vidt var han udlært. Men desuden havde han fra maj 1822 været elev hos Eckersberg, men formentlig kun et års tid, for i maj 1827 skriver Eckersberg, at B. \"er kommet tilbage efter fire Aars Forløb\". Men i dette årstid havde han lært alt om oliemaleriets teknik og malede en del småbilleder og 1824 sit første mesterværk, portrættet af Pastor Hornsyld. Så var han moden til guldmedaljekonkurrencen i 1825, som han deltog i uden at vinde nogen medalje. Det fik ham til at opgive alle ambitioner i retning af det favoriserede fag, historiemaleriet, og søge nye veje. Han valgte så at specialisere sig i det nye, moderne fag, genremaleriet, som for ham især betød samtidsskildringer uden handling, og som han berigede med komplicerede kompositioner og interessante belysningseffekter. Her er kun lidt eller intet af Eckersberg, snarere synes han at have hentet inspiration hos malere fra baroktiden. Han udstillede 1826, 1827 og 1828 en række billeder, som er hans væsentligste indsats som maler og dem, hvorpå hans berømmelse faktisk hviler. Dyrmaler Holm, En ung kunstner betragtende en skitse i et spejl og Modelskolen på Kunstakademiet, alle 1826. Dernæst i 1827 En billedhugger arbejdende efter levende model. Dette billedes monumentale format er endnu et udtryk for hans ambitioner og fantasi og kan tages som en demonstration til hævdelse af den nye genres ligeværdighed i forhold til historiemaleriet. B. fik succes, tre af billederne fra 1826-27 købtes af Den kgl. Malerisamling. Det sidste i rækken og måske det mest spændende, Tobaksselskabet, udstillet 1828, måtte vente mere end 100 år med at komme på museum. Da han vendte tilbage til Eckersberg, var det som udlært kunstner og mesterens medhjælp. Det betød rutinearbejde som en rekonstruktion af Abildgaards ødelagte kongebilleder til Christiansborg, kopier efter Eckersberg m.m. Der blev dog tid til privatarbejde, nogle fine små portrætter og et vinterlandskab. Han malede også 1830 to familiestykker med en blomstrende kolorit. Desuden et lille billede med hans to brødre i en stue i Amaliegade, som ikke nærmere kan tidsbestemmes. Det har en særlig ro og blidhed, der ikke ellers var hans sag, og som kan skyldes indtryk fra Eckersberg og Constantin Hansen og måske også Christen Købke, som i disse år trådte frem med sine første mesterværker. B. nævnes i Eckersbergs dagbog i november 1830, og på det tidspunkt havde han fået besked om, at han havde fået rejsestipendium fra Fonden ad Usus Publicos. Han rejste næste sommer fra sin fødeby Odense over Hamborg, Berlin og Dresden til München, det nye kunstnernes Mekka, hvor han blev et helt år, optaget af at male billedet af kunstnere på kaffehus, et omhyggeligt gennemarbejdet, noget tørt maleri med et utal af figurer og i interessant clair-obscur belysning. Det har vel skullet hjælpe ham til en fremtid som maler i München, han kan tænkes at have håbet på salg til den da spendable mæcen, kong Ludwig. Det blev der dog ikke noget af. Billedet blev taget med til Italien, hvor han over Venezia nåede frem til Vicenza, hvor hans liv brat afsluttedes.",
+   "creator_lref": "254_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1830-04-07T00:00:00.000Z",
+   "end": "1830-04-07T00:00:00.000Z",
+   "period": "1830"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "The Waagepetersen Family",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS8003",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS8003",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS8003",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS8003",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS8003",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS8003",
+ "production_dates_notes": [
+  "Værkdatering: 07-04-1830",
+  "Signatur",
+  "Signature"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": true,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/c247dt084_KMS8003.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/c247dt084_KMS8003.tif.jp2/info.json",
+   "width": 4134,
+   "height": 4566,
+   "size": 19536353.103448275,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/c247dt084_KMS8003.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/c247dt084_KMS8003.tif.jp2/full/full/0/native.jpg",
+   "orientation": "portrait"
+  },
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/mw22v875x_KMS8003.tif.reconstructed.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/mw22v875x_KMS8003.tif.reconstructed.tif.jp2/info.json",
+   "width": 3820,
+   "height": 4308,
+   "size": 10938472.413793104,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/mw22v875x_KMS8003.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/mw22v875x_KMS8003.tif.reconstructed.tif.jp2/full/full/0/native.jpg",
+   "cropped": [
+    "true"
+   ],
+   "orientation": "portrait"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/5m60qw54b_KMS8003_crop.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/5m60qw54b_KMS8003_crop.tif.jp2/info.json",
+ "image_width": 3820,
+ "image_height": 4300,
+ "image_size": 10930297,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/5m60qw54b_KMS8003_crop.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi81bTYwcXc1NGJfS01TODAwM19jcm9wLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVM4MDAzIiwibnVtIjoiIn1d/KMS8003.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#908d41",
+  "#555555",
+  "#475c2b",
+  "#191909",
+  "#b7ac3e",
+  "#a9c97f",
+  "#77974b",
+  "#000000",
+  "#5a5527",
+  "#fcf1a6",
+  "#77221d",
+  "#956830"
+ ],
+ "suggested_bg_color": [
+  "#77974b"
+ ],
+ "entropy": 9.764887,
+ "contrast": 3.270953,
+ "saturation": 4.314359,
+ "colortemp": 4.357088,
+ "brightness": 4.34841,
+ "geo_location": "55.681078651925404,12.588689802005009",
+ "has_text": true,
+ "artist": [
+  "Wilhelm Bendz"
+ ]
+}

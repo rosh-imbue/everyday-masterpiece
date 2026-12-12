@@ -1,0 +1,82 @@
+{
+ "objectID": 236506,
+ "isHighlight": false,
+ "accessionNumber": "2008.543.3a, b",
+ "accessionYear": "2008",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP-29561-001.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-29561-001.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/es/original/DP169329.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP-29561-002.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP-29561-003.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/SF2008_543_3ab_marks.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 45635,
+   "role": "Maker",
+   "name": "Georg Rühl",
+   "constituentULAN_URL": "",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Double beaker",
+ "title": "Double beaker",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Maker",
+ "artistPrefix": "",
+ "artistDisplayName": "Georg Rühl",
+ "artistDisplayBio": "master 1598, died 1625",
+ "artistSuffix": "",
+ "artistAlphaSort": "Rühl, Georg",
+ "artistNationality": "",
+ "artistBeginDate": "1598",
+ "artistEndDate": "1625",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "1593/94–1602",
+ "objectBeginDate": 1593,
+ "objectEndDate": 1602,
+ "medium": "Gilded silver, mother-of-pearl",
+ "dimensions": "Overall (confirmed): H. 6 15/16 x W. 3 3/4 in. (17.6 x 9.5 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "confirmed",
+   "elementMeasurements": {
+    "Height": 17.6213,
+    "Width": 9.525
+   }
+  }
+ ],
+ "creditLine": "Gift of Mrs. Charles Wrightsman, 2008",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Metalwork-Silver",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-11-21T10:05:27.96Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/236506",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": "520"
+}

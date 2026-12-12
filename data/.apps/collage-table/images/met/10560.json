@@ -1,0 +1,92 @@
+{
+ "objectID": 10560,
+ "isHighlight": false,
+ "accessionNumber": "64.221",
+ "accessionYear": "1964",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/ap64.221.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/ap64.221.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 161793,
+   "role": "Artist",
+   "name": "Kenyon Cox",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500015454",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q933739",
+   "gender": ""
+  }
+ ],
+ "department": "The American Wing",
+ "objectName": "Painting",
+ "title": "Landscape",
+ "culture": "American",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Kenyon Cox",
+ "artistDisplayBio": "American, Warren, Ohio 1856–1919 New York",
+ "artistSuffix": "",
+ "artistAlphaSort": "Cox, Kenyon",
+ "artistNationality": "American",
+ "artistBeginDate": "1856",
+ "artistEndDate": "1919",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q933739",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500015454",
+ "objectDate": "1883",
+ "objectBeginDate": 1883,
+ "objectEndDate": 1883,
+ "medium": "Oil on canvas",
+ "dimensions": "16 x 30 in. (40.6 x 76.2 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 40.6,
+    "Width": 76.2
+   }
+  },
+  {
+   "elementName": "Framed",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Depth": 9.8425,
+    "Height": 63.8176,
+    "Width": 99.3777
+   }
+  }
+ ],
+ "creditLine": "Gift of Leonard Opdycke, 1964",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-03-31T09:41:00.23Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/10560",
+ "tags": [
+  {
+   "term": "Landscapes",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q20175930",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

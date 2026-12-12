@@ -1,0 +1,207 @@
+{
+ "data": {
+  "id": 44065,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/44065",
+  "is_boosted": false,
+  "title": "Just Dessert",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBgAFAPQAACEdGiIgGyciHSssHjIxHjo1HyolISwqIC4qIS0oIjAvJD8rIjUyIzcwJT87IkswH0szHkYuIUkxJEU5K0w9LVExIlk9KEFBKVpFJVxJIVlAKE9KOW9gNHdlRgAAAAAAACH5BAAAAAAALAAAAAAGAAUAAAUYIBAQw6EYTeEwSLJdmCZQHZdZ01I9UCSFADs=",
+   "width": 5146,
+   "height": 4315,
+   "alt_text": "A work made of oil on canvas."
+  },
+  "main_reference_number": "1942.50",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1891,
+  "date_end": 1891,
+  "date_display": "1891",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "William Michael Harnett (American, born Ireland, 1848–1892)",
+  "place_of_origin": "United States",
+  "description": "<p>One of only three works William Michael Harnett painted in the year before his death, <em>Just Dessert</em> offers the viewer a display of foodstuffs sumptuously arranged on a marble surface. The traditional tabletop composition is one that Harnett often employed in his still lifes. In <em>Just Dessert</em>, the exotic clashes with the quotidian—Maraschino liqueur, half a coconut, and Smyrna figs rest alongside a copper<br>pitcher, pewter tankard, and ginger jar. Small crumbs of cork are visible on the grapes and fig seeds are smashed on the side of the wooden box, indicating that the dessert has been eaten, as well as highlighting Harnett’s skillful renderings in trompe l’oeil (fool-the-eye) painting.</p>\n",
+  "short_description": null,
+  "dimensions": "56.6 × 68 cm (22 1/4 × 26 3/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 68,
+    "height": 56,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": "Signed, lower right: \"Harnett / 1891\"",
+  "credit_line": "Friends of American Art Collection",
+  "catalogue_display": null,
+  "publication_history": "Wolfgang Born, Still Life Painting in America (Oxford University Press, 1947), fig. 80.\n\nArt Institute of Chicago, Masterpieces in The Art Institute of Chicago (Hillison and Etten Co., 1952).\n\nAlfred Frankenstein, After the Hunt, William Harnett and other American Still Life Painters, 1870–1900 (University of California Press, 1953), 67, 92, 173–74, cat. 124.\n\nArt Institute of Chicago, Paintings in The Art Institute of Chicago (Art Institute of Chicago, 1961), 210 (ill.).\n\nArt Institute of Chicago, Paintings in The Art Institute of Chicago (Art Institute of Chicago, 1968), 216, 386 (ill.).\n\nJohn Maxon, The Art Institute of Chicago (Abrams, 1970), 107 (ill.).\n\nDavid Hanks, “American Paintings at The Art Institute of Chicago, Part II, The Nineteenth Century,” Magazine Antiques 104, 5 (Nov. 1973), 895–905 (ill.).\n\nDoreen Bolger, Marc Simpson, and John Wilmerding, William M. Harnett (Abrams, 1992), 82, 166, 187, 189, 219, pl. 47.\n\nJudith A. Barter, et al., American Arts at The Art Institute of Chicago: From Colonial Times to World War I (Art Institute of Chicago, 1998), 256–59, no. 125.\n\nJudith Barter et al., <em>Art and Appetite: American Painting, Culture, and Cuisine</em>, exh. cat. (Art Institute of Chicago, 2013), 123–25, 223, cat. 24, fig. 19 (ill.).\n\nJulie L'Enfant, \"Other Realities: The Art of Paul S. Kramer\" (Afton Press, 2013), (ill.).",
+  "exhibition_history": "WI, Milwaukee Art Institute, <em>Nineteenth Century American Masters</em>, Feb. 20–Mar. 28, 1948, no. 22.\n\nNew York, Downtown Gallery, Harnett Centennial Exhibition, Apr. 13–May 1, 1948, cat. 18.\n\nIL, Durand Art Institute, Lake Forest College, <em>A Century of American Painting: Masterpieces Loaned by The Art Institute of Chicago</em>, June 10–16, 1957, no. 11.\n\nArt Institute of Chicago, <a href=\"https://www.artic.edu/exhibitions/4071/two-centuries-of-american-art-1750-1950\"><em>Two Centuries of American Art, 1750-1950</em></a>, Oct. 1, 1959–Jan. 10, 1960, no cat. [downloadable checklist available].\n\nArt Institute of Chicago, <a href=\"https://www.artic.edu/exhibitions/6679/junior-museum-america-and-the-artist\"><em>Junior Museum: America and the Artist</em></a>, Aug. 1, 1975–July 9, 1978, no cat.\n\nNew York, M. Knoedler and Company, Apr–May 1958.\nNew York, Metropolitan Museum of Art, The Still–Life Paintings of William M. Harnett, Mar. 16–June 14, 1992; Fort Worth, Amon Carter Museum, July 17– Oct. 18, 1992, Fine Arts Museum of San Francisco, Nov. 14, 1992–Feb. 14, 1993, Washington, DC, National Gallery of Art, Mar. 14–June 13, 1993.\n\nNagaoka, Japan, Niigata Prefectural Museum of Modern Art, <em>Shikago Bijutsukan Ten: Kindai Kaiga no 100–nen</em> [Masterworks of Modern Art from the Art Institute of Chicago], Apr. 20–May 29, 1994, cat.; Nagoya, Aichi Prefectural Museum of Art, June 10–July 24, 1994; Yokohama Museum of Art, Aug. 6–Sept. 25, 1994.\n\nArt Institute of Chicago, <a href=\"https://www.artic.edu/exhibitions/1399/art-and-appetite-american-painting-culture-and-cuisine\"><em>Art and Appetite: American Painting, Culture, and Cuisine</em></a>, Nov. 10, 2013–Jan. 27, 2014, cat. 24; Fort Worth, Amon Carter Museum of American Art, Feb. 22–May 18, 2014.",
+  "provenance_text": "Private collection, Philadelphia, by 1942. Downtown Gallery, New York City, by 1942; sold to the Art Institute of Chicago, 1942.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 21,
+  "fiscal_year": 1942,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 30.7978,
+  "color": {
+   "h": 41,
+   "l": 55,
+   "s": 36,
+   "percentage": 0.005062188991763818,
+   "population": 30
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Arts of the Americas",
+  "department_id": "PC-3",
+  "artist_id": 10930,
+  "artist_title": "William Michael Harnett",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   10930
+  ],
+  "artist_titles": [
+   "William Michael Harnett"
+  ],
+  "category_ids": [
+   "PC-832",
+   "PC-3"
+  ],
+  "category_titles": [
+   "Drinking and Dining",
+   "Arts of the Americas"
+  ],
+  "term_titles": [
+   "painting",
+   "oil paint (paint)",
+   "Realism",
+   "still life",
+   "organic material",
+   "american arts",
+   "dining",
+   "drinking"
+  ],
+  "style_id": "TM-7548",
+  "style_title": "Realism",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-7548"
+  ],
+  "style_titles": [
+   "Realism"
+  ],
+  "classification_id": "TM-9",
+  "classification_title": "painting",
+  "alt_classification_ids": [
+   "TM-2191"
+  ],
+  "classification_ids": [
+   "TM-9",
+   "TM-2191"
+  ],
+  "classification_titles": [
+   "painting",
+   "american arts"
+  ],
+  "subject_id": "TM-8937",
+  "alt_subject_ids": [
+   "TM-12076",
+   "TM-12077"
+  ],
+  "subject_ids": [
+   "TM-8937",
+   "TM-12076",
+   "TM-12077"
+  ],
+  "subject_titles": [
+   "still life",
+   "dining",
+   "drinking"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-2601"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-2601"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "organic material"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [
+   "Drinking and Dining"
+  ],
+  "image_id": "e49ad195-1f62-2fd4-f4df-61f0f0f4951f",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1942.50"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Just Dessert"
+    ],
+    "weight": 4781,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-08-10T14:55:43-05:00",
+  "updated_at": "2026-10-22T16:03:41-05:00",
+  "timestamp": "2026-12-08T06:30:18-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

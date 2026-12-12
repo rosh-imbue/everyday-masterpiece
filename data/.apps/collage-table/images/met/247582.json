@@ -1,0 +1,89 @@
+{
+ "objectID": 247582,
+ "isHighlight": false,
+ "accessionNumber": "06.1169",
+ "accessionYear": "1906",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DP1224.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DP1224.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/gr/original/DP1224_06.1169.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 49108,
+   "role": "Artist",
+   "name": "Attributed to the Woman Painter",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500084033",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "Greek and Roman Art",
+ "objectName": "Lekythos",
+ "title": "Terracotta lekythos (oil flask)",
+ "culture": "Greek, Attic",
+ "period": "Classical",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "Attributed to the",
+ "artistDisplayName": "Woman Painter",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "Woman Painter",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500084033",
+ "objectDate": "ca. 420–400 BCE",
+ "objectBeginDate": -420,
+ "objectEndDate": -400,
+ "medium": "Terracotta",
+ "dimensions": "H. 16 in. (40.6 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 40.64
+   }
+  }
+ ],
+ "creditLine": "Rogers Fund, 1906",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Vases",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-02-24T04:58:17.317Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/247582",
+ "tags": [
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  },
+  {
+   "term": "Women",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116289687",
+ "isTimelineWork": false,
+ "GalleryNumber": "159"
+}

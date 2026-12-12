@@ -1,0 +1,93 @@
+{
+ "objectID": 436166,
+ "isHighlight": false,
+ "accessionNumber": "29.100.189",
+ "accessionYear": "1929",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DT253888.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DT253888.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 161821,
+   "role": "Artist",
+   "name": "Edgar Degas",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+   "gender": ""
+  }
+ ],
+ "department": "European Paintings",
+ "objectName": "Drawing",
+ "title": "Two Dancers",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Edgar Degas",
+ "artistDisplayBio": "French, Paris 1834–1917 Paris",
+ "artistSuffix": "",
+ "artistAlphaSort": "Degas, Edgar",
+ "artistNationality": "French",
+ "artistBeginDate": "1834",
+ "artistEndDate": "1917",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+ "objectDate": "ca. 1879",
+ "objectBeginDate": 1874,
+ "objectEndDate": 1879,
+ "medium": "Charcoal and white chalk on green commercially coated wove paper",
+ "dimensions": "25 1/8 x 19 1/4 in. (63.8 x 48.9 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 63.8,
+    "Width": 48.9
+   }
+  }
+ ],
+ "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Drawings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-08-21T04:55:11.907Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/436166",
+ "tags": [
+  {
+   "term": "Girls",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300247581",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q3031"
+  },
+  {
+   "term": "Dancers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025653",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q5716684"
+  },
+  {
+   "term": "Ballet",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300054145",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q41425"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19914011",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

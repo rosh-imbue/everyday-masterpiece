@@ -1,0 +1,138 @@
+{
+ "id": "1170090976_object",
+ "created": "2020-03-22T01:52:19Z",
+ "modified": "2025-07-11T18:09:34Z",
+ "acquisition_date": "1773-01-01T00:00:00Z",
+ "acquisition_date_precision": "1872-12-31",
+ "dimensions": [
+  {
+   "notes": "450 x 550 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "45"
+  },
+  {
+   "notes": "450 x 550 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "55"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "fntv: F.Thomsen, på ziratrammen: Jutta",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Thomsen, Fritz",
+   "creator_forename": "Fritz",
+   "creator_surname": "Thomsen",
+   "creator_date_of_birth": "1819-04-30T00:00:00.000Z",
+   "creator_date_of_death": "1891-05-13T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Fritz Thomsen var lille dreng, da familien flyttede til Sønderborg. Her lærte han som halvstor malerfaget hos faderen. Under opvæksten fik han sin lyst til kunstnerisk udfoldelse i staldene på Augustenborg, hvor han havde sin gang og flittigt malede hestene. 18 år gammel rejste han til København. Her fik han undervisning i Akademiets skoler, samtidig med at han virkede som malersvend for at sende penge hjem til forældrenes underhold. T. blev mest kendt for sine mange hestebilleder, malet for Christian VIII, hertug Christian August af Augustenborg og kronprins Frederik (VII) i 1840rne. Som C.D. Gebauer gjorde han meget ud af at gengive hestens rette anatomi og forlenede samtidig sine dyr med en næsten utopisk skønhed. Det fryder enhver hestekender, men kan på andre virke lidt køligt. Også Thorvaldsen bestilte et maleri hos T. (forestillende et hestemarked) og lovede ham varigt arbejde ved museet. Det skete ulykkeligvis få dage før Thorvaldsen døde 1844, inden arbejdet var påbegyndt. De sidste mange år af sit liv led T. gentagne gange af alvorlig psykisk sygdom. I gode perioder malede han dog fortsat, nu mest landskabsbilleder.",
+   "creator_lref": "2708_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1834-01-01T00:00:00.000Z",
+   "end": "1872-12-31T00:00:00.000Z",
+   "period": "1834-1872"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS1039",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS1039",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS1039",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS1039",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS1039",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS1039",
+ "production_dates_notes": [
+  "Værkdatering: 1834-1872",
+  "Påbegyndt: baseret på kunstnerens årstal afsluttet: tilgået museet"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/02870w63k_KMS1039.TIF.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/02870w63k_KMS1039.TIF.jp2/info.json",
+   "width": 5193,
+   "height": 4096,
+   "size": 22013895.172413792,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/02870w63k_KMS1039.TIF.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/02870w63k_KMS1039.TIF.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  },
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/zs25xc75f_KMS1039.TIF.reconstructed.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/zs25xc75f_KMS1039.TIF.reconstructed.tif.jp2/info.json",
+   "width": 4239,
+   "height": 3568,
+   "size": 7045424.137931035,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/zs25xc75f_KMS1039.TIF.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/zs25xc75f_KMS1039.TIF.reconstructed.tif.jp2/full/full/0/native.jpg",
+   "cropped": [
+    "true"
+   ],
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/j098zf27h_KMS1039-cropped.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/j098zf27h_KMS1039-cropped.tif.jp2/info.json",
+ "image_width": 4195,
+ "image_height": 3528,
+ "image_size": 15318987,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/j098zf27h_KMS1039-cropped.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9qMDk4emYyN2hfS01TMTAzOS1jcm9wcGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVMxMDM5IiwibnVtIjoiIn1d/KMS1039.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#170e06",
+  "#3a351f",
+  "#191909",
+  "#666666",
+  "#5a5527"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 9.560892,
+ "contrast": 2.206812,
+ "saturation": 3.732256,
+ "colortemp": 4.458687,
+ "brightness": 3.6162255,
+ "titles": [
+  {
+   "title": "Jutta",
+   "type": "museumstitel",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Fritz Thomsen"
+ ]
+}

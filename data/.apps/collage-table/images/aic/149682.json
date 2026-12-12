@@ -1,0 +1,266 @@
+{
+ "data": {
+  "id": 149682,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/149682",
+  "is_boosted": false,
+  "title": "\"Attus\" Amip (Man's Coat)",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBQAFAPQAACUlKWlSO21VPVdPSVRTVWFWTmZbUXdtZHZtZnNubXpzb3JvcHh0c353dHh4eoFmR4tnQIx3YpF7Y5B/bo5/coB9fYSEhoaHjI2OkwAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAFAAUAAAUVoHIQSGMIQFBU0hMt2ARRl5UMjBMCADs=",
+   "width": 4617,
+   "height": 4574,
+   "alt_text": "A work made of elm tree bark fiber, plain weave; center back and outer edges appliquéd with cotton, plain weave; underlaid with cotton, plain weave; embroidered with cotton in laid work and couching."
+  },
+  "main_reference_number": "1998.4",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1850,
+  "date_end": 1870,
+  "date_display": "c. 1860",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "Ainu\nJapan, Hokkaido Island",
+  "place_of_origin": "Japan",
+  "description": "<p>The Ainu people of northern Japan and eastern Russia are an aboriginal group that maintains<br>a way of life separate from that of the mainstream culture in Japan. They have their own language, religion, and material culture, all of which had been suppressed until the later 20th century—even though anthropologists,<br>ethnographers, and art historians have long been interested in studying and preserving their traditions. The Ainu are best known for their visually striking coats as well as carved and decorated wooden implements and headbands, baskets, mats, and other weavings.</p>\n<p>The fiber of this coat, seen here in its natural color, is made from the inner bark of the <em>ohyō</em> tree, a member of the elm family. The geometric patterns are made of indigo-dyed cotton attached with an appliquéd techinque.</p>\n",
+  "short_description": null,
+  "dimensions": "140.3 × 132.8 cm (55 1/4 × 52 1/4 in.); Loom width of ground fabric: W.: 34.6 cm (13 5/8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 132,
+    "height": 140,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": null,
+    "width": 34,
+    "height": null,
+    "diameter": null,
+    "clarification": "Loom width of ground fabric"
+   }
+  ],
+  "medium_display": "Elm tree bark fiber, plain weave; center back and outer edges appliquéd with cotton, plain weave; underlaid with cotton, plain weave; embroidered with cotton in laid work and couching",
+  "inscriptions": null,
+  "credit_line": "Robert Allerton Endowment",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": "Art Institute of Chicago, Elizabeth F. Cheney and Agnes Allerton Textile Galleries, Gift, Bequest, and Purchase: 1998–2003,” Oct. 22, 2004–Apr. 17, 2005.\n\nArt Institute of Chicago, Asian Art, Gallery 108, Jan. 23, 2015-Apr. 15, 2015.\n\nArt Institute of Chicago, Chinese, Japanese and Korean Art, Gallery 108, rotation, Nov. 9, 2017-Jan. 8, 2018\n\nArt Institute of Chicago, Arts of the Asia, Gallery 108, Jun. 13-Sep. 13, 2023.",
+  "provenance_text": "Private collection, Fukushima Prefecture, Japan, since 1920s [recorded on invoice from Douglas Dawson Gallery, Feb. 21, 1998]; sold to Douglas Dawson Gallery, Chicago, by Feb. 21, 1998 [invoice no. 7758, object no. 7187, Feb. 21, 1998; copy in curatorial object file]; sold to the Art Institute of Chicago, 1998.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 4,
+  "fiscal_year": 1998,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 31.1114,
+  "color": {
+   "h": 313,
+   "l": 54,
+   "s": 0,
+   "percentage": 0.5493639056406759,
+   "population": 3867
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Textile",
+  "artwork_type_id": 5,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": 77923,
+  "artist_title": "Ainu",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   77923
+  ],
+  "artist_titles": [
+   "Ainu"
+  ],
+  "category_ids": [
+   "PC-14"
+  ],
+  "category_titles": [
+   "Textiles"
+  ],
+  "term_titles": [
+   "ainu",
+   "textile",
+   "bark",
+   "weaving",
+   "geometric motif",
+   "Japanism",
+   "East Asian",
+   "asian",
+   "late edo",
+   "costume",
+   "costume - embroidery",
+   "costume - weaving",
+   "embroidery",
+   "weaving",
+   "cotton (fiber)",
+   "indigo",
+   "appliqué (technique)",
+   "couching (embroidering)",
+   "embroidering",
+   "laid work",
+   "plain weaving"
+  ],
+  "style_id": "TM-8572",
+  "style_title": "ainu",
+  "alt_style_ids": [
+   "TM-5181",
+   "TM-4695",
+   "TM-4694",
+   "TM-5222"
+  ],
+  "style_ids": [
+   "TM-8572",
+   "TM-5181",
+   "TM-4695",
+   "TM-4694",
+   "TM-5222"
+  ],
+  "style_titles": [
+   "ainu",
+   "Japanism",
+   "East Asian",
+   "asian",
+   "late edo"
+  ],
+  "classification_id": "TM-69",
+  "classification_title": "textile",
+  "alt_classification_ids": [
+   "TM-81",
+   "TM-11669",
+   "TM-2317",
+   "TM-158",
+   "TM-159"
+  ],
+  "classification_ids": [
+   "TM-69",
+   "TM-81",
+   "TM-11669",
+   "TM-2317",
+   "TM-158",
+   "TM-159"
+  ],
+  "classification_titles": [
+   "textile",
+   "costume",
+   "costume - embroidery",
+   "costume - weaving",
+   "embroidery",
+   "weaving"
+  ],
+  "subject_id": "TM-12392",
+  "alt_subject_ids": [],
+  "subject_ids": [
+   "TM-12392"
+  ],
+  "subject_titles": [
+   "geometric motif"
+  ],
+  "material_id": "TM-3485",
+  "alt_material_ids": [
+   "TM-3081",
+   "TM-3398"
+  ],
+  "material_ids": [
+   "TM-3485",
+   "TM-3081",
+   "TM-3398"
+  ],
+  "material_titles": [
+   "bark",
+   "cotton (fiber)",
+   "indigo"
+  ],
+  "technique_id": "TM-4292",
+  "alt_technique_ids": [
+   "TM-3915",
+   "TM-4243",
+   "TM-3914",
+   "TM-10458",
+   "TM-10513"
+  ],
+  "technique_ids": [
+   "TM-4292",
+   "TM-3915",
+   "TM-4243",
+   "TM-3914",
+   "TM-10458",
+   "TM-10513"
+  ],
+  "technique_titles": [
+   "weaving",
+   "appliqué (technique)",
+   "couching (embroidering)",
+   "embroidering",
+   "laid work",
+   "plain weaving"
+  ],
+  "theme_titles": [],
+  "image_id": "51cfad87-28f9-2048-13d7-23b1af1044c0",
+  "alt_image_ids": [
+   "e5e6d2ef-cb89-9bf0-1a5e-876bf95e3fce"
+  ],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1998.4"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "\"Attus\" Amip (Man's Coat)"
+    ],
+    "weight": 1219,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-09-14T00:10:19-05:00",
+  "updated_at": "2026-10-22T15:28:17-05:00",
+  "timestamp": "2026-12-08T06:31:38-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

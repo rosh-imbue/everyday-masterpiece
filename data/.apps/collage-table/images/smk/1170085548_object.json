@@ -1,0 +1,143 @@
+{
+ "id": "1170085548_object",
+ "created": "2020-03-22T00:41:18Z",
+ "modified": "2025-07-11T18:06:29Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1839-01-01T00:00:00Z",
+ "acquisition_date_precision": "1839",
+ "dimensions": [
+  {
+   "notes": "277 x 351 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "277"
+  },
+  {
+   "notes": "277 x 351 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "351"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Tegninger af Jens Juel: illustreret katalog",
+   "author": "Ellen Poulsen",
+   "notes": "kat.nr.31",
+   "shelfmark": "44803",
+   "year_of_publication": "1975"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Med blyant f.n.t.h.: \"J.Juel\"",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Juel, Jens",
+   "creator_forename": "Jens",
+   "creator_surname": "Juel",
+   "creator_date_of_birth": "1745-05-12T00:00:00.000Z",
+   "creator_date_of_death": "1802-12-27T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Jens Juels bevarede malerier fra Hamburgtiden viser, at han har studeret den nordtyske kunst, (bl.a. Balth. Denner, J.H. Tischbein og Th. Stein), og hollandske malere (van der Neer og Jan van Huysum). Under akademitiden i København modtog han påvirkning, først og fremmest fra Carl Gustav Pilo og Louis Tocqué, førstnævntes farvesans, sidstes præcise portrætstil, men også Cornelius Høyer og, i mindre grad, Peder Als har haft betydning for ham ligesom adgangen til A.G. Moltkes og den kongelige malerisamling. Historiemaleri dyrkede han, som det synes, nødtvungent og med mindre held. Efter flere forgæves forsøg vandt han guldmedaljen i 1771, men det dermed forbundne rejsestipendium fik han ikke. I stedet modtog han 1772 fra en anonym kreds af private 400 rigsdaler årligt i 4 år til en studierejse. Nu vendte han for bestandig historiemaleriet ryggen. Under rejsen modtog han indtryk fra Anton Graffs portrætkunst i Dresden, Selvportrættet 1773-74 og den ukendte dame i Eremitagen. Af Pompeo Battoni i Rom, af Duplessis og anden fransk portrætkunst i Paris, Otto Blome, Charles Bonnet og af Jean Étienne Liotard i Genève, Suzanne de la Rive og Mathilde de Prangins. Også engelsk portrætkunst har han, formentlig i Schweiz, stiftet bekendtskab med. Personerne er siden Schweizerårene oftere gengivet med landskabsbaggrund, og gruppeportrætter er til tider formet som Conversation Pieces. Karakteristisk for ham var hans receptivitet, men samtidig hans sans for det ægte og naturlige kunstneriske udtryk, der fik ham til, trods alle påvirkninger udefra, at forblive sig selv. Hans portrætkunst efter hjemkomsten indeholder forbavsende mange højdepunkter. Af særlig interesse er hans store kompositioner af to eller flere personer, nogle i legemsstørrelse. Allerede inden rejsen, det Reventlowske dobbeltportræt (1772), flere efter 1787, kulminerende i de Rabenske og Rybergske familiebilleder (1796 og 1797), og det mindre, men fremragende af fru Neergaard med sønnen Henrik. J.s portrætter var af samtiden anset for at have god lighed. Denne har formentlig, især hvad angår kvindeportrætter, været flatterende; karikaturer indlod han sig sjældent på. En særlig evne havde han for at male børns rene og åbne ansigter. Til flere af hans portrætter er der bevaret tegnede detailstudier udført i sortkridt, gjort med stor følsomhed. Fra 1780erne og med større og større hyppighed i løbet af 1790erne malede han pasteller, også her med fremragende resultat. Årene i Schweiz vakte på ny den lyst, han havde haft i de unge år til at male landskaber, dels schweiziske motiver og store, dramatiske naturscenerier, som han også udførte efter hjemkomsten, dels stemningsrige billeder af fynsk og sjællandsk natur. Ved disse blev han en foregangsmand for skildringen af det danske landskab. At J. kunne imødekomme de krav, der stilledes ham fra den store kundekreds, der foruden hoffet og adelen indbefattede den florissante periodes matadorer, skyldtes hans lethed ved at arbejde, og at han havde medhjælp i sit atelier, først Chr. Rafn, senere Herman Koefoed. Hans kunst blev et grundlag for den blomstring i den dansk-norske kunst, som indtraf i det 19. århundrede med bl.a. C.W. Eckersberg og I.C. Dahl.",
+   "creator_lref": "1092_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1777-01-01T00:00:00.000Z",
+   "end": "1777-12-31T00:00:00.000Z",
+   "period": "1777"
+  }
+ ],
+ "techniques": [
+  "Black and white chalk on blue paper"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb4437",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb4437",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb4437",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb4437",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb4437",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb4437",
+ "production_dates_notes": [
+  "Værkdatering: Genève 1777"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/xk81jn00r_pc4-14-03-2005_046.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/xk81jn00r_pc4-14-03-2005_046.tif.jp2/info.json",
+   "width": 3725,
+   "height": 3146,
+   "size": 12375278.965517242,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/xk81jn00r_pc4-14-03-2005_046.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/xk81jn00r_pc4-14-03-2005_046.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  },
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/pr76f660p_pc4-14-03-2005_-_046.tif.reconstructed.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/pr76f660p_pc4-14-03-2005_-_046.tif.reconstructed.tif.jp2/info.json",
+   "width": 3230,
+   "height": 2568,
+   "size": 6969915.172413793,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/pr76f660p_pc4-14-03-2005_-_046.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/pr76f660p_pc4-14-03-2005_-_046.tif.reconstructed.tif.jp2/full/full/0/native.jpg",
+   "cropped": [
+    "true"
+   ],
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/p8418r78m_pc4-14-03-2005_-_046.tif.reconstructed-cropped.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/p8418r78m_pc4-14-03-2005_-_046.tif.reconstructed-cropped.tif.jp2/info.json",
+ "image_width": 3114,
+ "image_height": 2441,
+ "image_size": 6499165,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/p8418r78m_pc4-14-03-2005_-_046.tif.reconstructed-cropped.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9wODQxOHI3OG1fcGM0LTE0LTAzLTIwMDVfLV8wNDYudGlmLnJlY29uc3RydWN0ZWQtY3JvcHBlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTZ2I0NDM3IiwibnVtIjoiIn1d/KKSgb4437.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#69b498",
+  "#848bba"
+ ],
+ "suggested_bg_color": [
+  "#848bba"
+ ],
+ "entropy": 9.792253,
+ "contrast": 0.5488646,
+ "saturation": 2.4274297,
+ "colortemp": 2.5683796,
+ "brightness": 7.462121,
+ "titles": [
+  {
+   "title": "Herrevest i silke, studie til portrættet af Jean-Alphonse Turrettini",
+   "type": "beskrivelse",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Jens Juel"
+ ]
+}

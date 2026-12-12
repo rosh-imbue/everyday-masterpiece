@@ -1,0 +1,94 @@
+{
+ "objectID": 466712,
+ "isHighlight": false,
+ "accessionNumber": "28.225.1",
+ "accessionYear": "1928",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/md/original/temp282251r.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/md/web-large/temp282251r.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/md/original/temp282251v.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/temp282251rdet2.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/temp282251rdet1.jpg"
+ ],
+ "constituents": null,
+ "department": "Medieval Art",
+ "objectName": "Antiphonary; Manuscript leaf",
+ "title": "Manuscript Leaf with the Initial V, from an Antiphonary",
+ "culture": "German",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 1425–50",
+ "objectBeginDate": 1425,
+ "objectEndDate": 1450,
+ "medium": "Tempera, ink, and metal leaf on parchment",
+ "dimensions": "Overall: 18 15/16 x 14 1/8 in. (48.1 x 35.9 cm)\r\nInitial: 6 5/16 x 6 5/16 in. (16 x 16 cm)\r\nMat size: 27 15/16 x 21 15/16 in. (71 x 55.8 cm)",
+ "measurements": [
+  {
+   "elementName": "Other",
+   "elementDescription": "Mat size",
+   "elementMeasurements": {
+    "Height": 71,
+    "Width": 55.8
+   }
+  },
+  {
+   "elementName": "Other",
+   "elementDescription": "Initial",
+   "elementMeasurements": {
+    "Height": 16,
+    "Width": 16
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 48.1,
+    "Width": 35.9
+   }
+  }
+ ],
+ "creditLine": "Gift of Miss Alice M. Dike, in memory of her father, Henry A. Dike, 1928",
+ "geographyType": "Made in",
+ "city": "Mainz",
+ "state": "",
+ "county": "",
+ "country": "Germany",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Manuscripts and Illuminations",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-07-10T04:49:59.567Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/466712",
+ "tags": [
+  {
+   "term": "Music",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300435214",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q638"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

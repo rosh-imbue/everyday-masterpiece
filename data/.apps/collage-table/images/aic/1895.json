@@ -1,0 +1,202 @@
+{
+ "data": {
+  "id": 1895,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/1895",
+  "is_boosted": false,
+  "title": "Panel",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAJZrbJhtbppwcJ9ydJ90dZZ6eZp+fKZ6eqF/f6OEgKOEgamIhKmIh6uLh6GMibCPjKqRjauWk7WSkLuhngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAUR4MQg0EMEiXQMSyMASmQUTggAOw==",
+   "width": 1950,
+   "height": 2250,
+   "alt_text": "Textile with a cream-colored floral motif on red fabric, vines arranged in repeating diamond shapes, a large flourish or blossom within each one."
+  },
+  "main_reference_number": "1895.664",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1501,
+  "date_end": 1600,
+  "date_display": "16th century",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "Italy",
+  "place_of_origin": "Italy",
+  "description": null,
+  "short_description": null,
+  "dimensions": "69.2 × 58.4 cm (27 1/4 × 23 in.); Repeat: 36.5 × 28.3 cm (14 3/8 × 11 1/8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 58,
+    "height": 69,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": null,
+    "width": 28,
+    "height": 36,
+    "diameter": null,
+    "clarification": "Repeat"
+   }
+  ],
+  "medium_display": "Silk and linen, satin damask weave",
+  "inscriptions": null,
+  "credit_line": "Gift of Martin A. Ryerson through the Antiquarian Society",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": "The Art Institute of Chicago, The Elizabeth F. Cheney and Agnes Allerton Textile Galleries, Renaissance Velvets and Silks, December 18, 2002–April 13, 2003",
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 4,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 30.3886,
+  "color": {
+   "h": 347,
+   "l": 39,
+   "s": 36,
+   "percentage": 0.09302166807479284,
+   "population": 763
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Textile",
+  "artwork_type_id": 5,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": null,
+  "artist_title": null,
+  "alt_artist_ids": [],
+  "artist_ids": [],
+  "artist_titles": [],
+  "category_ids": [
+   "PC-14"
+  ],
+  "category_titles": [
+   "Textiles"
+  ],
+  "term_titles": [
+   "Renaissance",
+   "satin weaving",
+   "silk (textile)",
+   "textile",
+   "weaving",
+   "damask",
+   "linen (material)"
+  ],
+  "style_id": "TM-5891",
+  "style_title": "Renaissance",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-5891"
+  ],
+  "style_titles": [
+   "Renaissance"
+  ],
+  "classification_id": "TM-69",
+  "classification_title": "textile",
+  "alt_classification_ids": [
+   "TM-159"
+  ],
+  "classification_ids": [
+   "TM-69",
+   "TM-159"
+  ],
+  "classification_titles": [
+   "textile",
+   "weaving"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": "TM-2579",
+  "alt_material_ids": [
+   "TM-3093"
+  ],
+  "material_ids": [
+   "TM-2579",
+   "TM-3093"
+  ],
+  "material_titles": [
+   "silk (textile)",
+   "linen (material)"
+  ],
+  "technique_id": "TM-10501",
+  "alt_technique_ids": [
+   "TM-10575"
+  ],
+  "technique_ids": [
+   "TM-10501",
+   "TM-10575"
+  ],
+  "technique_titles": [
+   "satin weaving",
+   "damask"
+  ],
+  "theme_titles": [],
+  "image_id": "f17aa6ce-bda2-53b2-1be7-07fed381715a",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1895.664"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Panel"
+    ],
+    "weight": 35272,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-10-13T13:45:28-05:00",
+  "updated_at": "2026-10-22T14:43:22-05:00",
+  "timestamp": "2026-12-08T06:31:50-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "production": [
+  {
+   "label": "1878",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1878",
+     "type": "Period"
+    }
+   ],
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "No place, unknown, or undetermined",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 painting : watercolour, with bodycolour",
+ "subjects": [
+  {
+   "label": "Botany",
+   "concepts": [
+    {
+     "id": "x9jeq24f",
+     "label": "Botany",
+     "type": "Concept"
+    }
+   ],
+   "id": "x9jeq24f",
+   "type": "Subject"
+  },
+  {
+   "label": "Plants",
+   "concepts": [
+    {
+     "id": "wyjyu7gv",
+     "label": "Plants",
+     "type": "Concept"
+    }
+   ],
+   "id": "wyjyu7gv",
+   "type": "Subject"
+  },
+  {
+   "label": "Flowers",
+   "concepts": [
+    {
+     "id": "nkmh33mk",
+     "label": "Flowers",
+     "type": "Concept"
+    }
+   ],
+   "id": "nkmh33mk",
+   "type": "Subject"
+  },
+  {
+   "label": "Flower arrangement",
+   "concepts": [
+    {
+     "id": "fxxg6mr4",
+     "label": "Flower arrangement",
+     "type": "Concept"
+    }
+   ],
+   "id": "fxxg6mr4",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "s5cxyxpg",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0043473/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0043473/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "xdg9w2xg",
+ "genres": [
+  {
+   "label": "Still lifes",
+   "concepts": [
+    {
+     "id": "xzvc6rc3",
+     "label": "Still lifes",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Watercolors",
+   "concepts": [
+    {
+     "id": "ay8fy8p4",
+     "label": "Watercolor painting",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Laura Handy[?] 1878",
+ "title": "Flowers and leaves in a still-life. Watercolour by L. Handy(?), 1878.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "pthp84sr",
+    "label": "Handy, Laura.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "22060i"
+}

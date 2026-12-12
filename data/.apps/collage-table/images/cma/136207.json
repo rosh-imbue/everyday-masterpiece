@@ -1,0 +1,264 @@
+{
+ "id": 136207,
+ "accession_number": "1960.108",
+ "share_license_status": "CC0",
+ "tombstone": "Flowers in a Glass, 1606. Ambrosius Bosschaert (Dutch, 1573–1621). Oil on copper; framed: 60.3 x 52.8 x 6.4 cm (23 3/4 x 20 13/16 x 2 1/2 in.); unframed: 35.6 x 29.3 cm (14 x 11 9/16 in.). The Cleveland Museum of Art, Gift of Carrie Moss Halle in memory of Salmon Portland Halle, 1960.108",
+ "current_location": "213 Dutch Painting",
+ "title": "Flowers in a Glass",
+ "creation_date": "1606",
+ "creation_date_earliest": 1606,
+ "creation_date_latest": 1606,
+ "artists_tags": [
+  "male"
+ ],
+ "culture": [
+  "Netherlands"
+ ],
+ "technique": "oil on copper",
+ "support_materials": [],
+ "department": "European Painting and Sculpture",
+ "collection": "P - Netherlandish-Dutch",
+ "type": "Painting",
+ "measurements": "Framed: 60.3 x 52.8 x 6.4 cm (23 3/4 x 20 13/16 x 2 1/2 in.); Unframed: 35.6 x 29.3 cm (14 x 11 9/16 in.)",
+ "dimensions": {
+  "framed": {
+   "height": 0.603,
+   "height_inch": 23,
+   "height_inch_fraction": 0.75,
+   "width": 0.528,
+   "width_inch": 20,
+   "width_inch_fraction": 0.8125,
+   "depth": 0.064,
+   "depth_inch": 2,
+   "depth_inch_fraction": 0.5
+  },
+  "unframed": {
+   "height": 0.356,
+   "height_inch": 14,
+   "height_inch_fraction": 0.0,
+   "width": 0.293,
+   "width_inch": 11,
+   "width_inch_fraction": 0.5625
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [
+  {
+   "inscription": "Signed lower left: \"AB 1606. [AB ligated]\"",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 300794,
+    "title": "Year in Review: 1965",
+    "description": "<i>Year in Review: 1965</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 27-November 14, 1965).",
+    "opening_date": "1965-10-27T04:00:00"
+   },
+   {
+    "id": 310012,
+    "title": "The Magic of Still Life",
+    "description": "<i>The Magic of Still Life</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 4, 1986-February 1, 1987).",
+    "opening_date": "1986-11-04T05:00:00"
+   },
+   {
+    "id": 191843,
+    "title": "Still-Life Paintings from the Netherlands, 1550-1720",
+    "description": "<i>Still-Life Paintings from the Netherlands, 1550-1720</i>. Rijksmuseum, Amsterdam, Netherlands (June 19-September 19, 1999); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 31, 1999-January 9, 2000).",
+    "opening_date": "1999-10-31T00:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "provenance": [
+  {
+   "description": "Carrie Moss Halle [1872-1965], Cleveland, OH, by gift to the Cleveland Museum of Art1",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->1Although there are a handful of paintings by Bosschaert listed in 18th-, 19th-, and 20th-century auction catalogues that appear similar to this painting in terms of description, medium, and approximate dimensions, the absence of reproductions and lack of later provenance make it difficult to determine whether any of them are indeed the CMA picture.</div>"
+   ],
+   "date": "Until 1960",
+   "sortorder": 1
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, Ohio",
+   "citations": [],
+   "footnotes": null,
+   "date": "1960-",
+   "sortorder": 2
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "Snails, butterflies, moths, dragonflies, and other insects make this \"still life\" come alive!",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "One of the first artists to specialize in flower painting, Ambrosius Bosschaert may have been inspired by the botanical gardens and scientific collections in his hometown of Middelburg. The flowers in this bouquet might be common today, but in the 1600s they were costly rarities. Bosschaert captured their fragile beauty with luminous colors and exquisite detail.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q20669019"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1960.108-flowers-in-a-glass"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "\"Accessions of American and Canadian Museums.\" <em>The Art Quarterly</em> 28, no. 3 (Autumn 1965): 209-224.",
+   "page_number": "Reproduced: p. 215",
+   "url": null
+  },
+  {
+   "citation": "Lee, Sherman E. \"Year in Review.\" <em>The Bulletin of the Cleveland Museum of Art</em> 52, no. 9 (1965): 124-57.",
+   "page_number": "Referenced: cat. no. 91, p. 154, Reproduced: p. 130",
+   "url": "http://www.jstor.org/stable/25152069."
+  },
+  {
+   "citation": "Stechow, Wolfgang. \"Ambrosius Bosschaert Still LIfe.\" <em>The Bulletin of the Cleveland Museum of Art</em> 53, no. 3 (March 1966): 59-65.",
+   "page_number": "Mentioned: p. 60-65; reproduced: cover",
+   "url": null
+  },
+  {
+   "citation": "Davidson, Ruth. \"In the Museum, Paintings.\" <em>The Magazine Antique </em>89 (March 1966): 416-431.",
+   "page_number": "Reproduced: p. 416",
+   "url": null
+  },
+  {
+   "citation": "<em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Entry by Jean Kubota Cassill. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+   "page_number": "Reproduced: p. 225; Mentioned: p. 224",
+   "url": null
+  },
+  {
+   "citation": "Bergström, Ingvar. \"Composition in Flower Pieces of 1605-1609 by Ambrosius Bosschaert the Elder.\" <em>Tableau</em> 5, no. 2 (November-December 1982): 174-178.",
+   "page_number": "Reproduced: p. 176",
+   "url": null
+  },
+  {
+   "citation": "Bakker, Noortje, Ingvar Bergström, Guido Jansen, Simon H Levie, and Sam Segal. <em>Masters of Middelburg: Exhibition in the Honour of Laurens J. Bol.</em> Amsterdam: Kunsthandel K. &amp; V. Waterman, 1984.",
+   "page_number": "Reproduced: p. 33, pl. 2; Mentioned: p. 31-41",
+   "url": null
+  },
+  {
+   "citation": "Neet, Jane. “Mondrian’s ‘Chrysanthemum.’” <em>The Bulletin of the Cleveland Museum of Art</em> 74, no. 7 (September 1987): 282–303.",
+   "page_number": "Mentioned and reproduced: p. 291, fig. 11",
+   "url": "http://www.jstor.org/stable/25159997"
+  },
+  {
+   "citation": "Chong, Alan. <em>European &amp; American Painting in the Cleveland Museum of</em> <em>Art: A Summary Catalogue.</em> Cleveland, OH: Cleveland Museum of Art, 1993.",
+   "page_number": "Reproduced: p. 18",
+   "url": null
+  },
+  {
+   "citation": "Chong, Alan, W T. Kloek, and Celeste Brusati. <em>Still-life Paintings from the Netherlands, 1550-1720</em>. Zwolle: Waanders Publishers, 1999.",
+   "page_number": "Referenced: cat. no. 5, p. 117-119",
+   "url": null
+  },
+  {
+   "citation": "Alpers, Svetlana. <em>The Vexations of Art: Velázquez and Others</em>. New Haven, CT: Yale University Press, 2005.",
+   "page_number": "Reproduced: p. 22, fig. 14",
+   "url": null
+  },
+  {
+   "citation": "Runia, Epco. <em>Flowers</em>. The Hague: Royal Picture Gallery, Mauritshuis, 2007.",
+   "page_number": "Reproduced: p. 7",
+   "url": null
+  },
+  {
+   "citation": "Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 53 no. 01, January/February 2013",
+   "page_number": "Mentioned & reproduced: p. 13",
+   "url": "https://archive.org/details/CMAMM2013-01/page/12"
+  },
+  {
+   "citation": "De Clippel, Karolien and David van der Linden. \"The genesis of the Netherlandish flower piece: Jan Brueghel, Abrosius Bosschaert and Middelburg.\" <em>Simiolus </em>38, no. 1/2 (2015-2016): 73-86",
+   "page_number": "Mentioned and reproduced: pp. 78-79, fig. 6",
+   "url": ""
+  },
+  {
+   "citation": "De Clippel, Karolien and David van der Linden. \"The Genesis of the Netherlandish Flower Piece: Jan Brueghel, Ambrosius Bosschaert and Middelburg.\" <em>Simiolus</em> 38, no. 1/2 (2015-2016): 73-86.",
+   "page_number": "Reproduced: P. 79, fig. 6",
+   "url": null
+  },
+  {
+   "citation": "Brüderle-Krug, Nicole and Anna Roemers Visscher. <em>An Engraved Römer for Huygens. </em>Amsterdam: Rijksmuseum Amsterdam, 2018.",
+   "page_number": "Reproduced; p. 16, fig. 11",
+   "url": null
+  },
+  {
+   "citation": "Segal, Sam, and Klara Alen. Dutch and Flemish Flower Pieces: Paintings, Drawings and Prints Up to the Nineteenth Century. 2020.",
+   "page_number": "Reproduced and mentions; pp. 156-157, Fig. 5.26 (D2)",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1960.108",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1960.108/1960.108_web.jpg",
+   "width": "747",
+   "height": "893",
+   "filesize": "472240",
+   "filename": "1960.108_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1960.108/1960.108_print.jpg",
+   "width": "2845",
+   "height": "3400",
+   "filesize": "5826550",
+   "filename": "1960.108_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1960.108/1960.108_full.tif",
+   "width": "3987",
+   "height": "4764",
+   "filesize": "57015268",
+   "filename": "1960.108_full.tif"
+  }
+ },
+ "alternate_images": [],
+ "creditline": "Gift of Carrie Moss Halle in memory of Salmon Portland Halle",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": "The Harold C. Schott Foundation Gallery",
+ "athena_id": 136207,
+ "creators": [
+  {
+   "id": 2653,
+   "description": "Ambrosius Bosschaert (Dutch, 1573–1621)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1573",
+   "death_year": "1621",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1960-04-25T00:00:00",
+ "sortable_date": 1606,
+ "date_added_to_oa": null,
+ "date_text": "1606",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": true,
+ "impression": null,
+ "alternate_titles": [],
+ "is_highlight": false,
+ "updated_at": "2026-07-14 11:14:36.281000"
+}

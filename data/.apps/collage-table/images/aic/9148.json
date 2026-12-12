@@ -1,0 +1,293 @@
+{
+ "data": {
+  "id": 9148,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/9148",
+  "is_boosted": false,
+  "title": "Ballet Dancers",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBQAFAPQAAE9rXU9yX1VxV191XHB8dneFf4KIboGJfYyPe4qQd46QepaUdaCYdaWcf7CofomMgZmagZ2YgZ+cjaifiKKmkaull62llK6mlKqokQAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAFAAUAAAUV4AAEglEcSGQRj1RdCURhk7I0DhMCADs=",
+   "width": 2229,
+   "height": 2250,
+   "alt_text": "A diagonal line of leaping ballet dancers recedes from a starkly lit dancer partially visible at bottom left. All are broadly painted against a blue-green ground above them, pale pink below. They have obscured features and are highlighted in yellow and green. A conductor's hands emerge at bottom."
+  },
+  "main_reference_number": "1931.571",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1885,
+  "date_end": 1886,
+  "date_display": "1885–86",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Henri de Toulouse-Lautrec (French, 1864–1901)",
+  "place_of_origin": "France",
+  "description": null,
+  "short_description": null,
+  "dimensions": "153.5 × 152.5 cm (60 3/8 × 60 in.); Framed: 167.7 × 167.7 cm (66 × 66 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 152,
+    "height": 153,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": null,
+    "width": 167,
+    "height": 167,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on plaster, transferred to canvas",
+  "inscriptions": null,
+  "credit_line": "Helen Birch Bartlett Memorial Collection",
+  "catalogue_display": "<p>Dortu P. 241</p>",
+  "publication_history": "Théodore Duret, Lautrec (Paris: Bernheim-Jeune, 1920), 119–20.\n\nMaurice Joyant, Henri de Toulouse-Lautrec (1864–1901) (Paris: H. Floury, 1926), vol. 2, 206.\n\nDaniel Catton Rich, Bulletin of the Art Institute of Chicago 26, no. 1 (Jan. 1932): 2–3, (ill.).\n\nJacques Lassaigne, Lautres, trans. by Stuart Gilbert (Skira, 1953), 29 (ill.)\n\nM. G. Dortu, Toulouse-Lautrec et son oeuvre (New York: Collectors Editions, 1971), 104–5, no. 241 (ill.).\n\nDaniel and Eugenis D. Robbins, Henri de Toulouse-Lautrec: A Selection of Works from The Art Institute of Chicago (Chicago: Art Institute, 1980), 8–9, pl. 6.\n\nRichard R. Brettell, “The Bartletts and the ‘Grande Jatte:’  Collecting Modern Painting in the 1920s,” Art Institute of Chicago Museum Studies 12, no. 2 (1986), 103-13.\n\nCourtney Graham Donnell, “Frederic Clay and Helen Birch Bartlett:  the Collectors,” Art Institute of Chicago Museum Studies 12, no. 2 (1986)\". 85-101.\n\nGale B. Murray, Toulouse-LAutrec: The Formative Years, 1878–1891 (Oxford: Claredon Press, 1991), 96–98, fig. 62.\n\nGale B. Murray, ed. \"Toulouse-Lautrec: A Retrospective\" (New York: Hugh Lauter Levin Associates, Inc., 1992), illustrated in color, 65.\n\nFrancesca Casadio and Faye Wrubel, “Conservation/Revelation: Henri de Toulouse-Lautrec’s Ballet Dancers Finds Renewed Harmony,” Art Institute of Chicago Museum Studies 31,2 (2005), pp. 46-53, figs. 1-9.",
+  "exhibition_history": "Art Institute of Chicago, A Century of Progress, June 1–Nov. 1, 1934, cat. 326.\n\nArt Institute of Chicago, Toulouse-Lautrec: Paintings, 1979, cat. 22\n\nWashington, D.C., National Gallery, Toulouse-Lautrec and Montmartre, Mar. 20–June 20, 2005, cat. 121; Art Institute of Chicago, July 16–Oct. 10, 2005 (Chicago only).",
+  "provenance_text": "Painted as part of a series of murals for Pere Ancelin's inn, Villieres-sur-Morin, France, c. 1885–86 until before 1920 [see Murray 1991, Duret 1920]. Christian Tetzen-Lund, Copenhagen. L. C. Hodebert, Paris. Etienne Bignou, Paris. Frederic C. Bartlett (1873–1953); given to the Art Institute of Chicago, 1931.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1932,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": true,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 27.3174,
+  "color": {
+   "h": 54,
+   "l": 40,
+   "s": 80,
+   "percentage": 0.0008363616595088049,
+   "population": 6
+  },
+  "latitude": 41.8795615273356,
+  "longitude": -87.6228811964392,
+  "latlon": "41.879561527336,-87.622881196439",
+  "is_on_view": true,
+  "on_loan_display": null,
+  "gallery_title": "Gallery 242",
+  "gallery_id": 2147479704,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 40869,
+  "artist_title": "Henri de Toulouse-Lautrec",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   40869
+  ],
+  "artist_titles": [
+   "Henri de Toulouse-Lautrec"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "painting",
+   "ballet",
+   "Post-Impressionism",
+   "oil painting",
+   "oil paint (paint)",
+   "yellow (color)",
+   "women",
+   "woman",
+   "white (color)",
+   "performers",
+   "performance",
+   "green (color)",
+   "dancers",
+   "dance",
+   "nineteenth century",
+   "19th century",
+   "painting techniques",
+   "painting (image making)",
+   "painting",
+   "plaster",
+   "painting",
+   "paint",
+   "canvas",
+   "paint",
+   "oil paintings (visual works)",
+   "french",
+   "european painting"
+  ],
+  "style_id": "TM-7547",
+  "style_title": "Post-Impressionism",
+  "alt_style_ids": [
+   "TM-15636",
+   "TM-13203"
+  ],
+  "style_ids": [
+   "TM-7547",
+   "TM-15636",
+   "TM-13203"
+  ],
+  "style_titles": [
+   "Post-Impressionism",
+   "nineteenth century",
+   "19th century"
+  ],
+  "classification_id": "TM-9",
+  "classification_title": "painting",
+  "alt_classification_ids": [
+   "TM-10387",
+   "TM-78",
+   "TM-14976",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-9",
+   "TM-10387",
+   "TM-78",
+   "TM-14976",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "painting",
+   "paint",
+   "oil paintings (visual works)",
+   "french",
+   "european painting"
+  ],
+  "subject_id": "TM-8684",
+  "alt_subject_ids": [
+   "TM-11842",
+   "TM-8735",
+   "TM-15749",
+   "TM-11841",
+   "TM-12346",
+   "TM-12949",
+   "TM-11849",
+   "TM-10119",
+   "TM-14180"
+  ],
+  "subject_ids": [
+   "TM-8684",
+   "TM-11842",
+   "TM-8735",
+   "TM-15749",
+   "TM-11841",
+   "TM-12346",
+   "TM-12949",
+   "TM-11849",
+   "TM-10119",
+   "TM-14180"
+  ],
+  "subject_titles": [
+   "ballet",
+   "yellow (color)",
+   "women",
+   "woman",
+   "white (color)",
+   "performers",
+   "performance",
+   "green (color)",
+   "dancers",
+   "dance"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-2439",
+   "TM-13502",
+   "TM-2577",
+   "TM-3124"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-2439",
+   "TM-13502",
+   "TM-2577",
+   "TM-3124"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "plaster",
+   "painting",
+   "paint",
+   "canvas"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-3971",
+   "TM-3891",
+   "TM-14210"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-3971",
+   "TM-3891",
+   "TM-14210"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting techniques",
+   "painting (image making)",
+   "painting"
+  ],
+  "theme_titles": [],
+  "image_id": "43249182-2ef0-8d18-3d32-0b9af3606ed3",
+  "alt_image_ids": [],
+  "document_ids": [
+   "a0d46404-18e7-4fda-4354-aaf375e96768"
+  ],
+  "sound_ids": [
+   "a0d46404-18e7-4fda-4354-aaf375e96768"
+  ],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1931.571"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Ballet Dancers"
+    ],
+    "weight": 13254,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-11-30T11:05:22-06:00",
+  "updated_at": "2026-12-07T23:38:27-06:00",
+  "timestamp": "2026-12-08T06:28:36-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

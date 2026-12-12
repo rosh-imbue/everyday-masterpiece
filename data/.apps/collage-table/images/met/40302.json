@@ -1,0 +1,79 @@
+{
+ "objectID": 40302,
+ "isHighlight": false,
+ "accessionNumber": "2015.500.2.12",
+ "accessionYear": "2015",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP704227.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP704227.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP704228.jpg"
+ ],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Bowl",
+ "title": "Footed Bowl",
+ "culture": "Japan",
+ "period": "Momoyama period (1573–1615)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "late 16th–early 17th century",
+ "objectBeginDate": 1567,
+ "objectEndDate": 1633,
+ "medium": "Negoro ware; red lacquer over black lacquer",
+ "dimensions": "H. 6 in.(15.2 cm); Diam.15 3/4 in.(40 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 40.0051,
+    "Height": 15.2
+   }
+  },
+  {
+   "elementName": "Storage",
+   "elementDescription": "wood box",
+   "elementMeasurements": {
+    "Depth": 43.1801,
+    "Height": 21.1667,
+    "Width": 43.1801
+   }
+  }
+ ],
+ "creditLine": "Gift of Florence and Herbert Irving, 2015",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Lacquer",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/40302",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

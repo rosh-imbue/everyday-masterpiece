@@ -1,0 +1,138 @@
+{
+ "id": 163512,
+ "accession_number": "2004.70",
+ "share_license_status": "CC0",
+ "tombstone": "Tile Spandrel with Floral Sprays, c. 1570–75. Turkey, Iznik, Ottoman period (1299–1922). Fritware with red slip and underglaze design; overall: 76 x 29.9 x 2.5 cm (29 15/16 x 11 3/4 x 1 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 2004.70",
+ "current_location": "116 Islamic",
+ "title": "Tile Spandrel with Floral Sprays",
+ "creation_date": "c. 1570–75",
+ "creation_date_earliest": 1565,
+ "creation_date_latest": 1580,
+ "artists_tags": [],
+ "culture": [
+  "Turkey, Iznik, Ottoman period (1299–1922)"
+ ],
+ "technique": "Fritware with red slip and underglaze design",
+ "support_materials": [],
+ "department": "Islamic Art",
+ "collection": "Islamic Art",
+ "type": "Ceramic",
+ "measurements": "Overall: 76 x 29.9 x 2.5 cm (29 15/16 x 11 3/4 x 1 in.)",
+ "dimensions": {
+  "overall": {
+   "height": 0.76,
+   "height_inch": 29,
+   "height_inch_fraction": 0.9375,
+   "width": 0.299,
+   "width_inch": 11,
+   "width_inch_fraction": 0.75,
+   "depth": 0.025,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.0
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 396857,
+    "title": "Art of the Islamic World (Islamic art rotation)",
+    "description": "<i>Art of the Islamic World (Islamic art rotation)</i>. The Cleveland Museum of Art (organizer) (May 21, 2021-May 31, 2022).",
+    "opening_date": "2021-05-21T04:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "provenance": [
+  {
+   "description": "(Momtaz Islamic Art, London, England, sold to the Cleveland Museum of Art)",
+   "citations": [],
+   "footnotes": null,
+   "date": "?–2004",
+   "sortorder": 1
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "2004–",
+   "sortorder": 2
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "The tile's radiant floral sprays evoke eternal spring and visions of paradise.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "This spandrel, along with its missing right half, would have formed a decorative archway over a niche, window, or door. It reveals the artistic and technical height achieved in Iznik, a town in northwest Turkey. Craftspeople from Iznik were renowned for their production of brilliantly colored tiles for the Ottoman sultans, rulers of one of the most powerful empires in history. The intense red on this spandrel was a technical triumph achieved with a thick iron-rich clay slip. Here, it forms red roses intertwined with leaves and other blossoms.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q79989703"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-2004.70-tile-spandrel-with-f"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "\"Major Acquisitions 2000-2005.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 45, no. 6 (July/August 2005): 6–17.",
+   "page_number": "Mentioned and Reproduced: pp. 16–17",
+   "url": "https://archive.org/details/CMAMM2005-06/page/10/mode/2up"
+  }
+ ],
+ "url": "https://clevelandart.org/art/2004.70",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/2004.70/2004.70_web.jpg",
+   "width": "567",
+   "height": "893",
+   "filesize": "340143",
+   "filename": "2004.70_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/2004.70/2004.70_print.jpg",
+   "width": "2157",
+   "height": "3400",
+   "filesize": "4029737",
+   "filename": "2004.70_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/2004.70/2004.70_full.tif",
+   "width": "3172",
+   "height": "5000",
+   "filesize": "47607932",
+   "filename": "2004.70_full.tif"
+  }
+ },
+ "alternate_images": [],
+ "creditline": "Dudley P. Allen Fund",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 163512,
+ "creators": [],
+ "legal_status": "accessioned",
+ "accession_date": "2004-09-07T00:00:00",
+ "sortable_date": 1565,
+ "date_added_to_oa": null,
+ "date_text": "c. 1570–75",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [],
+ "is_highlight": false,
+ "updated_at": "2026-05-29 08:29:30.984000"
+}

@@ -1,0 +1,190 @@
+{
+ "data": {
+  "id": 129,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/129",
+  "is_boosted": false,
+  "title": "Articulated Dragon",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPQAAHt5eIiGhYqIh5+enbm4uMC+vcPDwsfGxcfGxsvKydPT0tTT09bU0tXV1NXV1dfX1tjY19jY2NrZ2dra2Nzc3N3d3d/e3d/f3+Dg3+Dg4OPi4uTk4+Xl5Ofm5ujn5+np6CH5BAAAAAAALAAAAAAHAAUAAAUdIFRFz8MoFRJVWvVwgQAMBYMRBoIkkfZ5Hs6mEgIAOw==",
+   "width": 8490,
+   "height": 6367,
+   "alt_text": "Small iron sculpture of a dragon with a serpentine body, legs with talons, and long tail, all made of moveable joints."
+  },
+  "main_reference_number": "1888.146",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1870,
+  "date_end": 1890,
+  "date_display": "c. 1880",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Myochin School\nJapanese, active late 19th century",
+  "place_of_origin": "Japan",
+  "description": null,
+  "short_description": null,
+  "dimensions": null,
+  "dimensions_detail": [],
+  "medium_display": "Wrought iron",
+  "inscriptions": null,
+  "credit_line": "Gift of Martin A. Ryerson and C. L. Hutchinson",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 8,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": true,
+  "colorfulness": 0,
+  "color": {
+   "h": 41,
+   "l": 52,
+   "s": 37,
+   "percentage": 5.5498176607407565e-06,
+   "population": 3
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": true,
+  "on_loan_display": null,
+  "gallery_title": "Gallery 108",
+  "gallery_id": 2147480089,
+  "nomisma_id": null,
+  "artwork_type_title": "Metalwork",
+  "artwork_type_id": 35,
+  "department_title": "Arts of Asia",
+  "department_id": "PC-7",
+  "artist_id": 46370,
+  "artist_title": "School of Myochin",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   46370
+  ],
+  "artist_titles": [
+   "School of Myochin"
+  ],
+  "category_ids": [
+   "PC-7"
+  ],
+  "category_titles": [
+   "Arts of Asia"
+  ],
+  "term_titles": [
+   "iron",
+   "iron (metal)",
+   "Japanese (culture or style)",
+   "metal",
+   "decorative object/ornament",
+   "asian art",
+   "decorative arts"
+  ],
+  "style_id": "TM-13407",
+  "style_title": "Japanese (culture or style)",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-13407"
+  ],
+  "style_titles": [
+   "Japanese (culture or style)"
+  ],
+  "classification_id": "TM-31",
+  "classification_title": "iron",
+  "alt_classification_ids": [
+   "TM-33",
+   "TM-30",
+   "TM-26",
+   "TM-1678"
+  ],
+  "classification_ids": [
+   "TM-31",
+   "TM-33",
+   "TM-30",
+   "TM-26",
+   "TM-1678"
+  ],
+  "classification_titles": [
+   "iron",
+   "metal",
+   "decorative object/ornament",
+   "asian art",
+   "decorative arts"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": "TM-2526",
+  "alt_material_ids": [],
+  "material_ids": [
+   "TM-2526"
+  ],
+  "material_titles": [
+   "iron (metal)"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "24f95cb3-6020-6476-806e-dfd00e9c4369",
+  "alt_image_ids": [
+   "1b86bb7c-7fbe-805f-3529-4fac2d1cbcc0"
+  ],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1888.146"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Articulated Dragon"
+    ],
+    "weight": 81630,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-09-22T10:39:55-05:00",
+  "updated_at": "2026-12-07T23:19:27-06:00",
+  "timestamp": "2026-12-08T06:32:15-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

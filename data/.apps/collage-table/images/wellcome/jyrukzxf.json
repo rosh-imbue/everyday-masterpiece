@@ -1,0 +1,253 @@
+{
+ "production": [],
+ "physicalDescription": "1 drawing : watercolour ; image 60 x 44.7 cm",
+ "subjects": [
+  {
+   "label": "Afghan Wars",
+   "concepts": [
+    {
+     "id": "qrsvppav",
+     "label": "Afghan Wars",
+     "type": "Concept"
+    }
+   ],
+   "id": "qrsvppav",
+   "type": "Subject"
+  },
+  {
+   "label": "Mountain passes",
+   "concepts": [
+    {
+     "id": "v7jy6rst",
+     "label": "Mountain passes",
+     "type": "Concept"
+    }
+   ],
+   "id": "v7jy6rst",
+   "type": "Subject"
+  },
+  {
+   "label": "Rocks",
+   "concepts": [
+    {
+     "id": "a6msf5th",
+     "label": "Rocks",
+     "type": "Concept"
+    }
+   ],
+   "id": "a6msf5th",
+   "type": "Subject"
+  },
+  {
+   "label": "Firearms",
+   "concepts": [
+    {
+     "id": "z878fxzc",
+     "label": "Firearms",
+     "type": "Concept"
+    }
+   ],
+   "id": "z878fxzc",
+   "type": "Subject"
+  },
+  {
+   "label": "Rifles",
+   "concepts": [
+    {
+     "id": "m3q3ng66",
+     "label": "Rifles",
+     "type": "Concept"
+    }
+   ],
+   "id": "m3q3ng66",
+   "type": "Subject"
+  },
+  {
+   "label": "Shooting",
+   "concepts": [
+    {
+     "id": "kpsd4zct",
+     "label": "Shooting",
+     "type": "Concept"
+    }
+   ],
+   "id": "kpsd4zct",
+   "type": "Subject"
+  },
+  {
+   "label": "Horsemanship",
+   "concepts": [
+    {
+     "id": "mp4j3hwb",
+     "label": "Horsemanship",
+     "type": "Concept"
+    }
+   ],
+   "id": "mp4j3hwb",
+   "type": "Subject"
+  },
+  {
+   "label": "Rivers",
+   "concepts": [
+    {
+     "id": "yptbddy4",
+     "label": "Rivers",
+     "type": "Concept"
+    }
+   ],
+   "id": "yptbddy4",
+   "type": "Subject"
+  },
+  {
+   "label": "Afghanistan",
+   "concepts": [
+    {
+     "id": "cxkqfj8b",
+     "label": "Afghanistan",
+     "type": "Place"
+    }
+   ],
+   "id": "cxkqfj8b",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>In the foreground are two men, one of whom is shooting towards a group of three men on horseback. The two horseriders to the right appear to be shooting at each other, whilst the third, on the right, returns the fire of the man in the foreground. The man on the right in the foreground is holding a firearm which he appears to be reloading</p>",
+ "items": [
+  {
+   "id": "vcj9m34j",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0050454/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0050454/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "jyrukzxf",
+ "genres": [
+  {
+   "label": "Landscape drawings",
+   "concepts": [
+    {
+     "id": "ev23vevb",
+     "label": "Landscape drawings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Watercolors",
+   "concepts": [
+    {
+     "id": "ay8fy8p4",
+     "label": "Watercolor painting",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Mount bears number  : 3",
+ "title": "Shooting skirmish below mountains, Afghanistan. Watercolour.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "27038i"
+}

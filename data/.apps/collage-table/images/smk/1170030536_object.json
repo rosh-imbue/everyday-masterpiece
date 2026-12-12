@@ -1,0 +1,134 @@
+{
+ "id": "1170030536_object",
+ "created": "2020-03-21T14:22:00Z",
+ "modified": "2025-07-11T17:39:31Z",
+ "acquisition_date": "1942-01-01T00:00:00Z",
+ "acquisition_date_precision": "1943-12-31",
+ "dimensions": [
+  {
+   "notes": "161 x 242 mm",
+   "part": "plademaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "161"
+  },
+  {
+   "notes": "161 x 242 mm",
+   "part": "plademaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "242"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Carl Lochers Raderinger",
+   "author": "Hans Frandsen (boghandler Th. Linds Eftf.)",
+   "notes": "p. 8",
+   "shelfmark": "47924",
+   "year_of_publication": "[1919]"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Etching"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "part_of": [
+  "KKS14709"
+ ],
+ "production": [
+  {
+   "creator": "Locher, Carl",
+   "creator_forename": "Carl",
+   "creator_surname": "Locher",
+   "creator_date_of_birth": "1851-11-21T00:00:00.000Z",
+   "creator_date_of_death": "1915-12-20T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Carl Locher voksede op med interessen for skibe og fik sin første undervisning af faderen. Efter hans død førte L. en kort tid hans virksomhed som skibsportrættør videre. Flere gange rejste L. på langfart med flådens skibe. Togtet til Vestindien 1870-71 blev afgørende for hans senere motivvalg, idet han fik et indtryk af Atlanterhavets vælde, som aldrig forlod ham. Trods anden undervisning regnede L. sig for elev af Holger Drachmann, hvis poetiske naturalisme til stadighed inspirerede L. På Drachmanns foranledning tog han i 1872 til Skagen, hvor han fandt motiver og maleriske udfordringer, der stemte overens med hans temperament. Han var et af den voksende kunstnerkolonis tidligste medlemmer, og kammeratskabet og den gensidige udveksling af ideer og erfaringer med især Karl Madsen gav L. den selvtillid og tro på egne kunstneriske virkemidler, som bragte ham videre. Studieophold i Paris 1875-76 og 1878-79 blev afgørende for L.s maleriske udvikling. Undervisningen hos Léon Bonnat og indtryk af arbejder af ældre franske kunstnere som C. Corot og G. Courbet bevirkede, at L. lod den pertentlige malemåde fare til fordel for den totale koloristiske virkning. Hans to første successer, Ageposten mellem Frederikshavn og Skagen, 1876, og Redningsbåden går ud, 1877, er begge Skagensmotiver og begge malet i Paris. Afstanden i tid og sted skabte den forenkling i udtrykket, som er begge billeders styrke. Julius Lange kaldte det \"Erindringens Kunst\". Siden hen gik redningsbåden ud mange gange fra L.s atelier og var vel medvirkende til en nedvurdering af hans kunstneriske eftermæle. L.s kunstneriske styrke er hans uovertrufne evne til at indfange vejrliget over havet og gengive det i alle dets skiftende farvetoner. Han optog tidligt indtryk af impressionisterne, især Claude Monet, og i sine bedste billeder som Stormvejr ved Højen, 1895, og Skagen Sønderstrand sidst i november efter solnedgang, 1905, nåede L. en ærlighed og et kunstnerisk raffinement i skildringen, som er usædvanlig i dansk kunst. Både på Skagen og i Hornbæk knyttede L. sig mere til fiskerne end til kunstnerne. Med fiskerne havde han havet til fælles, blandt kunstnerne var han en enspænder. Tilskyndet af Carl Bloch begyndte L. i 1880erne at radere. På et statsstipendium studerede han raderkunst i Berlin 1893-96, men det professorat, der af Kultusministeriet var stillet ham i udsigt, blev opgivet. I stedet fik L. statsstøtte til at oprette en privat raderskole, som blev søgt af bl.a. P.S. Krøyer, Anna og Michael Ancher, Louis Moe og Peter Ilsted. L. udførte omkring 60 raderinger med motiver fra hav og strand, enkelte meget store, og alle fri for den sentimentalitet, der ellers karakteriserer tidens raderkunst. Hans blade i vernis-mou- teknikken, udført efter 1897, blev i samtiden meget rost for deres skitseagtige friskhed og sikrede ham en udmærkelse på verdensudstillingen i Paris 1900.",
+   "creator_lref": "1349_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1887-01-01T00:00:00.000Z",
+   "end": "1887-12-31T00:00:00.000Z",
+   "period": "1887"
+  }
+ ],
+ "techniques": [
+  "Etching and roulette"
+ ],
+ "object_number": "KKS14709m",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKS14709m",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKS14709m",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKS14709m",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKS14709m",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKS14709m",
+ "production_dates_notes": [
+  "Værkdatering: 1887"
+ ],
+ "work_status": [
+  "trial proof"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/bn999729s_kks14709m.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/bn999729s_kks14709m.tif.jp2/info.json",
+   "width": 3950,
+   "height": 3109,
+   "size": 12711178.965517242,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/bn999729s_kks14709m.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/bn999729s_kks14709m.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/9593tx74h_kks14709m.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/9593tx74h_kks14709m.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 3950,
+ "image_height": 3109,
+ "image_size": 7100079,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/9593tx74h_kks14709m.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi85NTkzdHg3NGhfa2tzMTQ3MDltLnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1MxNDcwOW0iLCJudW0iOiIifV0=/KKS14709m.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#dddddd",
+  "#bbbbbb",
+  "#cccccc",
+  "#140604",
+  "#191909",
+  "#666666"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 9.302168,
+ "contrast": 4.236588,
+ "saturation": 1.3114564,
+ "colortemp": 3.4682875,
+ "brightness": 6.6175547,
+ "geo_location": "56.09129294541402,12.458215034918231",
+ "titles": [
+  {
+   "title": "Hornbæk kirke, sommeraften",
+   "type": "museumstitel",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Carl Locher"
+ ]
+}

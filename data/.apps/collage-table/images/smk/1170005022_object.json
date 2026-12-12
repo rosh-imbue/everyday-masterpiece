@@ -1,0 +1,122 @@
+{
+ "id": "1170005022_object",
+ "created": "2020-03-21T09:22:38Z",
+ "modified": "2025-07-11T17:28:14Z",
+ "acquisition_date": "1787-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887-12-31",
+ "dimensions": [
+  {
+   "part": "plademaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "124"
+  },
+  {
+   "part": "plademaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "155"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "The Illustrated Bartsch 1, Netherlandish Artists, van Laer, Vlieger, Potter, de Bije m.fl.",
+   "author": "Leonard J. Slatkes",
+   "notes": "13",
+   "shelfmark": "C 36164",
+   "year_of_publication": "1978"
+  },
+  {
+   "title": "Hollstein's Dutch and Flemish etchings, engravings and woodcuts 1450-1700 (vol. VI), Douffet - Floris",
+   "author": "F.W.H. Hollstein",
+   "notes": "13 II",
+   "shelfmark": "C 38945",
+   "year_of_publication": "1952"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Grafikers og inventors navn anført i trykpladen. Nummereret f.n.t.h.: \"13\"",
+   "language": "English"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Etching"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Jardin, Karel Du",
+   "creator_forename": "Karel Du",
+   "creator_surname": "Jardin",
+   "creator_date_of_birth": "1626-09-27T00:00:00.000Z",
+   "creator_date_of_death": "1678-11-20T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_history": "Tegninger: Tu 45a, 82e Grafik: le-f Fødested: Kunstneren er formentlig født i Amsterdam.",
+   "creator_lref": "30307_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1626-01-01T00:00:00.000Z",
+   "end": "1678-12-31T00:00:00.000Z",
+   "period": "1626-1678"
+  }
+ ],
+ "techniques": [
+  "Etching"
+ ],
+ "titles": [
+  {
+   "title": "The Four Goats",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb18179",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb18179",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb18179",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb18179",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb18179",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb18179",
+ "production_dates_notes": [
+  "Værkdatering: 1626-1678",
+  "Dateringen følger kunstnerens leveår, da værket er udateret"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/6682x827f_kksgb18179.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/6682x827f_kksgb18179.tif.jp2/info.json",
+ "image_width": 5799,
+ "image_height": 4580,
+ "image_size": 27484161,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/6682x827f_kksgb18179.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi82NjgyeDgyN2Zfa2tzZ2IxODE3OS50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTZ2IxODE3OSIsIm51bSI6IiJ9XQ==/KKSgb18179.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#fff1dc",
+  "#888888"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 9.718186,
+ "contrast": 2.7823696,
+ "saturation": 1.2208766,
+ "colortemp": 3.4050775,
+ "brightness": 7.875896,
+ "artist": [
+  "Karel Du Jardin"
+ ]
+}

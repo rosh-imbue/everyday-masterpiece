@@ -1,0 +1,152 @@
+{
+ "id": "1170087595_object",
+ "created": "2020-03-22T01:05:46Z",
+ "modified": "2025-07-11T18:07:37Z",
+ "acquisition_date": "1937-01-01T00:00:00Z",
+ "acquisition_date_precision": "1937-12-31",
+ "dimensions": [
+  {
+   "notes": "60 x 120 x 47 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "6"
+  },
+  {
+   "notes": "60 x 120 x 47 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "12"
+  },
+  {
+   "notes": "60 x 120 x 47 mm",
+   "part": "Netto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "4.7"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Against All Odds - Historical Women and New Algorithms",
+   "author": "Emilie Boe Bierlich",
+   "notes": "p. 201",
+   "year_of_publication": "2024"
+  },
+  {
+   "title": "Against All Odds - Historiske kvinder og nye algoritmer",
+   "author": "Emilie Boe Bierlich",
+   "notes": "p. 201",
+   "year_of_publication": "2024"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Against All Odds. Historiske kvinder og nye algoritmer",
+   "date_start": "2024-08-31T00:00:00.000Z",
+   "date_end": "2024-12-08T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "A M C-N",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "bronze"
+ ],
+ "object_names": [
+  {
+   "name": "Group of statuettes"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Carl Nielsen, Anne Marie",
+   "creator_forename": "Anne Marie",
+   "creator_surname": "Carl Nielsen",
+   "creator_date_of_birth": "1863-06-21T00:00:00.000Z",
+   "creator_date_of_death": "1945-02-21T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "FEMALE",
+   "creator_history": "Anne Marie Carl Nielsen voksede op på landet, og den nære kontakt med dyrene fik på lang sigt stor betydning for hendes kunst. Hun begyndte at modellere, da hun var ganske ung, og hendes dyrestatuetter er en klar demonstration af en nøje iagttagelsesevne og indlevelse i dyrenes væsen og bevægelser. En kalv, der klør sig, og En kalv, der slikker sig bag øret, begge 1887, er typiske. De levende, oplevede dyreskulpturer var hele livet igennem et vægtigt tema i hendes kunstneriske arbejde. Neuhausens Præmie muliggjorde hendes første udlandsrejse i 1889, og med rejsestipendium fra Kunstakademiet kom hun til Paris og Italien i 1890-91. I Paris havde hun forbindelse med Willumsen, og i samme by mødte hun komponisten Carl Nielsen. De giftede sig i 1891, et ægteskab mellem to stærke, individuelle kunstnernaturer, som ikke var uden problemer. I 1903 rejste parret til Grækenland, og i 1904-05 var C.N. atter i Athen, hvor hun arbejdede med at kopiere græske antikker. Især blev hendes kopier af Poros-skulpturerne fremhævet af samtiden. Igennem årene fik hun mange, store bestillinger, bronzedørene til Ribe Domkirke, statuen af Dronning Dagmar, og ikke mindst hendes største arbejde, Rytterstatuen af Chr. IX på Christiansborg Slots ridebane. Hun vandt konkurrencen om monumentet i 1908, og efter mange års intenst arbejde med studier og valg af hestetype, samt omarbejdelse af det oprindelige forslags sokkel, blev rytterstatuen endelig færdig og opstillet i 1928. Fremhæves må tillige hendes Carl Nielsen monument på Grønningen fra 1939-40. På det oprindelige udkast fra 1932-33 var hesten en vinget Pegasus, men vingerne blev taget bort på den endelige skulptur, hvor en levende, spændstig dyrekrop næsten løfter sig fra jorden, og derved symbolsk fremhæver inspirationen og understreger, at den unge, lyttende rytter med panfløjten hører musikkens toner komme ned til ham fra oven. Lige siden sine unge år udførte C. N. mange buster og portrætrelieffer, først og fremmest flere buster af sin berømte mand, men også mange andre fremtrædende personligheder blev udsat for hendes indlevede karakterskildring. Hun var mangeårigt medlem og flittig udstiller på Den frie Udstilling, hvor hun som personlighed og kunstner gjorde stærkt og uudsletteligt indtryk på yngre generationer.",
+   "creator_lref": "3820_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1883-01-01T00:00:00.000Z",
+   "end": "1883-12-31T00:00:00.000Z",
+   "period": "1883"
+  }
+ ],
+ "techniques": [
+  "Bronze"
+ ],
+ "titles": [
+  {
+   "title": "Cat with a Rat",
+   "notes": "Engelsk titel i henhold til kataloget Nyere Dansk Skulptur, Statens Museum for Kunst 1974",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS5948",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS5948",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS5948",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS5948",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS5948",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS5948",
+ "production_dates_notes": [
+  "Værkdatering: 1883"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/5712m753m_kms5948.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/5712m753m_kms5948.tif.jp2/info.json",
+   "width": 3160,
+   "height": 2119,
+   "size": 6937245.517241379,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/5712m753m_kms5948.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/5712m753m_kms5948.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/1z40kz32c_kms5948.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/1z40kz32c_kms5948.tif.jp2/info.json",
+ "image_width": 8543,
+ "image_height": 5284,
+ "image_size": 46710521,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/1z40kz32c_kms5948.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xejQwa3ozMmNfa21zNTk0OC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TNTk0OCIsIm51bSI6IiJ9XQ==/KMS5948.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#444444",
+  "#fff1dc",
+  "#eaf3d9",
+  "#fee1dc",
+  "#333333"
+ ],
+ "suggested_bg_color": [
+  "#444444"
+ ],
+ "entropy": 7.007138,
+ "contrast": 5.291846,
+ "saturation": 0.8528073,
+ "colortemp": 3.2416103,
+ "brightness": 6.991515,
+ "artist": [
+  "Anne Marie Carl Nielsen"
+ ]
+}

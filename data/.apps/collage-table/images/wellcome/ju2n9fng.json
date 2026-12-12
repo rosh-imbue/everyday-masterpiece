@@ -1,0 +1,169 @@
+{
+ "production": [],
+ "physicalDescription": "1 photograph : photoprint ; image 12 x 16.5 cm",
+ "subjects": [
+  {
+   "label": "Bézu St. Eloi (Eure, France)",
+   "concepts": [
+    {
+     "id": "j7ftsfvx",
+     "label": "Bézu St. Eloi (Eure, France)",
+     "type": "Place"
+    }
+   ],
+   "id": "j7ftsfvx",
+   "type": "Subject"
+  },
+  {
+   "label": "Alexandre Brongniart",
+   "concepts": [
+    {
+     "id": "uabmr258",
+     "label": "Alexandre Brongniart",
+     "type": "Person"
+    }
+   ],
+   "id": "uabmr258",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Brongniart was director of the Sèvres Porcelain Manufactory from 1800 to 1847</p>",
+ "items": [
+  {
+   "id": "cngdng88",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0018966/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0018966/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "ju2n9fng",
+ "genres": [
+  {
+   "label": "Photographic prints",
+   "concepts": [
+    {
+     "id": "fdj6k69u",
+     "label": "Photographic prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Photographs",
+   "concepts": [
+    {
+     "id": "gcrtbhvk",
+     "label": "Photographs",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Lettering on verso: 14163",
+ "title": "Favourite home of Alexandre Brongniart, in Bézu St. Eloi, Eure; Brongniart depicted in the foreground, holding a walking stick and a hat. Photoprint.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "uabmr258",
+    "label": "Alexandre Brongniart",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "561901i"
+}

@@ -1,0 +1,223 @@
+{
+ "production": [
+  {
+   "label": "[Rome] : [between 1768 and 1778]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[between 1768 and 1778]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Rome]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : etching ; platemark 39 x 26 cm",
+ "subjects": [
+  {
+   "label": "Vases",
+   "concepts": [
+    {
+     "id": "cmkee5t3",
+     "label": "Vases",
+     "type": "Concept"
+    }
+   ],
+   "id": "cmkee5t3",
+   "type": "Subject"
+  },
+  {
+   "label": "Sphinxes (Mythology)",
+   "concepts": [
+    {
+     "id": "ww9nwy88",
+     "label": "Sphinxes (Mythology)",
+     "type": "Concept"
+    }
+   ],
+   "id": "ww9nwy88",
+   "type": "Subject"
+  },
+  {
+   "label": "Albani, Alessandro, 1692-1779 Archaeological collections.",
+   "concepts": [
+    {
+     "id": "yzmdgshu",
+     "label": "Albani, Alessandro, 1692-1779",
+     "type": "Person"
+    },
+    {
+     "label": "Archaeological collections.",
+     "type": "Concept"
+    }
+   ],
+   "id": "yzme83pm",
+   "type": "Subject"
+  },
+  {
+   "label": "Villa Albani (Rome, Italy)",
+   "concepts": [
+    {
+     "id": "pvusbuwm",
+     "label": "Villa Albani (Rome, Italy)",
+     "type": "Organisation"
+    }
+   ],
+   "id": "pvusbuwm",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>A vase with dolphin handles, placed on a base guarded by winged sphinxes</p>",
+ "items": [
+  {
+   "id": "zq92c4af",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/L0074691/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/L0074691/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "fpxtjt8r",
+ "genres": [
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Al sig. Guglielmo Bekford cavaliere inglese amatore, e seguace delle belle arti in atto d'ossequio il cavaliere Gio Batt.a Piranesi D.D.D. Vaso antico che si vede nella villa di sua eminenza il sig.r cardinale Alesandro Albani fuori di Porta Salara.\n\nPorta Salara: Porta Salaria, site of the later Piazza Fiume",
+ "title": "A marble vase. Etching by G.B. Piranesi, ca. 1770.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "u5q85whk",
+    "label": "Giovanni Battista Piranesi",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "msy329dg",
+    "label": "William Beckford",
+    "type": "Person"
+   },
+   "roles": [
+    {
+     "label": "dedicatee",
+     "type": "ContributionRole"
+    }
+   ],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "756988i"
+}

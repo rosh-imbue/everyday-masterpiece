@@ -1,0 +1,155 @@
+{
+ "id": "1170034242_object",
+ "created": "2020-03-21T15:09:43Z",
+ "modified": "2025-07-11T17:41:16Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1700-01-01T00:00:00Z",
+ "acquisition_date_precision": "1800-01-01",
+ "dimensions": [
+  {
+   "notes": "625 x 530 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "62.5"
+  },
+  {
+   "notes": "625 x 530 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "53"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "74.9"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "66"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "5.2"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Dutch still-life painting from the 16th to the 18th centuries in Danish collections",
+   "author": "Poul Gammelbo",
+   "notes": "no. 163 (afb.)",
+   "shelfmark": "91-136",
+   "year_of_publication": "1960"
+  },
+  {
+   "title": "Boeketten uit de gouden eeuw: bouquets from the golden age",
+   "author": "Beatrijs Brenninkmeyer-De Rooij",
+   "notes": "Afb. p. 28",
+   "shelfmark": "92-268",
+   "year_of_publication": "c1992"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Flowers and World Views",
+   "date_start": "2014-05-23T00:00:00.000Z",
+   "date_end": "2014-10-24T00:00:00.000Z",
+   "venue": "Schloss Gottorf"
+  },
+  {
+   "exhibition": "Blomster og verdenssyn",
+   "date_start": "2013-03-21T00:00:00.000Z",
+   "date_end": "2013-10-19T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Elias van den Broeck [ikke synlig]",
+   "notes": "Signatur angivet i henhold til oplysning fra Stroe",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Broeck, Elias van den",
+   "creator_forename": "Elias van den",
+   "creator_surname": "Broeck",
+   "creator_date_of_birth": "1647-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1708-01-01T00:00:00.000Z",
+   "creator_nationality": "Flemish",
+   "creator_gender": "MALE",
+   "creator_lref": "1513_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1672-01-01T00:00:00.000Z",
+   "end": "1708-12-31T00:00:00.000Z",
+   "period": "1672-1708"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "A Bowl of Flowers",
+   "language": "engelsk"
+  }
+ ],
+ "microclimate_frame": true,
+ "number_of_parts": 1,
+ "object_number": "KMSst241",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSst241",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSst241",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSst241",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSst241",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSst241",
+ "production_dates_notes": [
+  "Værkdatering"
+ ],
+ "work_status": [
+  "pendant"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1391,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/bd3180a1-9c71-45f8-a7c6-e568f52399e2.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/bd3180a1-9c71-45f8-a7c6-e568f52399e2.jpg",
+ "colors": [
+  "#111111",
+  "#222222"
+ ],
+ "suggested_bg_color": [
+  "#222222"
+ ],
+ "entropy": 9.444913,
+ "contrast": 0.8858601,
+ "saturation": 1.1995672,
+ "colortemp": 3.4990685,
+ "brightness": 3.572314,
+ "artist": [
+  "Elias van den Broeck"
+ ]
+}

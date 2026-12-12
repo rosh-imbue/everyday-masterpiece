@@ -1,0 +1,263 @@
+{
+ "data": {
+  "id": 68769,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/68769",
+  "is_boosted": true,
+  "title": "Vase (Vase étrusque à rouleau)",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAGJeVWJfV2ZiV2hjWGtpY2tpZHR0dXR0doByXIF0X5J9UpWAVJuGYpyIZJGJdpKKepKUmKSlqAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9MC40NTQ1NDUALAAAAAAEAAUAAAUR4BAEQrEohME0BpQgUPQ4UQgAOw==",
+   "width": 9258,
+   "height": 12346,
+   "alt_text": "Gold porcelain vase with flowers, birds, profile heads on handles."
+  },
+  "main_reference_number": "1987.1",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1813,
+  "date_end": 1813,
+  "date_display": "1813",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Sèvres Porcelain Manufactory (1756–present)\nModel designed by Charles Percier (born France, 1764–1838)\nDecoration designed by Alexandre-Theodore Brogniart (born France, 1739–1813)\nFlowers and ornament painted by Gilbert Drouet (active France, 1785–1825)\nBirds painted by Christophe-Ferdinand Caron (active France, 1792–1815)\nSèvres, France",
+  "place_of_origin": "Sèvres",
+  "description": "<p>The design for this monumental vase was begun around 1810 during the reign of Napoleon I, but it was not completed and released from the Sèvres Porcelain Manufactory until 1814, after the emperor’s defeat and the restoration of the Bourbon monarchy. Recognizing the diplomatic potential of such a magnificent vase, King Louis XVIII presented it to the British foreign secretary, Viscount Castlereagh, 2nd Marquess of Londonderry. The gift was likely a strategic attempt by the French to gain British favor, as Castlereagh played a key role in rebalancing power in Europe during the Congress of Vienna following Napoleon’s defeat.</p>\n",
+  "short_description": "This vase epitomizes the achievements of the royal porcelain factory at Sèvres during the Napoleonic period. Commissioned by Napoleon in 1805 but produced only in 1813, this vase was still at the factory when Napoleon was exiled in 1814. It served as a diplomatic gift from his successor, King Louis XVIII, to Viscount Castlereagh, the British foreign secretary, and, later, the 2nd Marquess of Londonderry.",
+  "dimensions": "137.2 × 83.2 cm (54 × 32 3/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 83,
+    "height": 137,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Enameled and gilded hard-paste porcelain and\ngilded bronze",
+  "inscriptions": "Mark: Sèvres mark for 1813-1815; (in gold) 30 Mars B. T. Drouet, 1813",
+  "credit_line": "Harold L. Stewart and Harry and Maribel G. Blum endowment funds",
+  "catalogue_display": null,
+  "publication_history": "Janet Kutner, \"Three Eshibits Worth Trip to Crescent,\" <em>Dallas Morning News</em>, October 29, 1986, 1–2F (ill.).\n\nLynn Springer Roberts, \"The Londonderry Vase: A Royal Gift to Curry Favor,\" <em>Art Institute of Chicago Museum Studies</em>, 15:1 (1989): 68–81 (ill.), 88.\n\nIan Wardropper and Lynn Springer Roberts, <em>European Decorative Arts in the Art Institute of Chicago</em> (Chicago: Art Institute of Chicago, 1991), 90 (detail), 91–92, 95 (ill.).\n\nThe Art Institute of Chicago, <em>The Essential Guide</em>, 4th Edition (Chicago: The Art Institute of Chicago, 2015), 137 (ill.).\n\nJean-Philippe Garric, ed., <em>Charles Percier: Architecture and Design in an Age of Revolutions</em> (New York: Bard Graduate Center Gallery, 2016), 190, fig. 9.3 (ill.).",
+  "exhibition_history": "Dallas, The Crescent Gallery, <em>A Natural Selection: Paintings, Furniture, and Decorative Arts inspired by Floral Motifs, 1650–1850</em>, organized by Deborah Gage and Philip Hewat-Jaboor, October 3–November 12, 1986.",
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 6,
+  "fiscal_year": 1987,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": true,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 0,
+  "color": {
+   "h": 42,
+   "l": 52,
+   "s": 45,
+   "percentage": 0.0001854780032362062,
+   "population": 212
+  },
+  "latitude": 41.8799459560873,
+  "longitude": -87.6239098235964,
+  "latlon": "41.879945956087,-87.623909823596",
+  "is_on_view": true,
+  "on_loan_display": null,
+  "gallery_title": "Galleries 231-233",
+  "gallery_id": 32536,
+  "nomisma_id": null,
+  "artwork_type_title": "Ceramics",
+  "artwork_type_id": 36,
+  "department_title": "Applied Arts of Europe",
+  "department_id": "PC-9",
+  "artist_id": 36507,
+  "artist_title": "Manufacture nationale de Sèvres",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   36507
+  ],
+  "artist_titles": [
+   "Manufacture nationale de Sèvres"
+  ],
+  "category_ids": [
+   "PC-9",
+   "PC-109",
+   "PC-831"
+  ],
+  "category_titles": [
+   "Applied Arts of Europe",
+   "Art Institute Icons",
+   "Essentials"
+  ],
+  "term_titles": [
+   "vase",
+   "soft-paste porcelain",
+   "empire",
+   "gilding",
+   "flowers",
+   "vessel",
+   "porcelain",
+   "porcelain",
+   "ceramic",
+   "inorganic material",
+   "ceramics",
+   "european decorative arts",
+   "enameling",
+   "cameos",
+   "plant-derived motif",
+   "plants",
+   "birds"
+  ],
+  "style_id": "TM-7615",
+  "style_title": "empire",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-7615"
+  ],
+  "style_titles": [
+   "empire"
+  ],
+  "classification_id": "TM-11826",
+  "classification_title": "vase",
+  "alt_classification_ids": [
+   "TM-27",
+   "TM-38",
+   "TM-46",
+   "TM-1394"
+  ],
+  "classification_ids": [
+   "TM-11826",
+   "TM-27",
+   "TM-38",
+   "TM-46",
+   "TM-1394"
+  ],
+  "classification_titles": [
+   "vase",
+   "vessel",
+   "porcelain",
+   "ceramics",
+   "european decorative arts"
+  ],
+  "subject_id": "TM-10482",
+  "alt_subject_ids": [
+   "TM-12586",
+   "TM-11839",
+   "TM-12058",
+   "TM-11211"
+  ],
+  "subject_ids": [
+   "TM-10482",
+   "TM-12586",
+   "TM-11839",
+   "TM-12058",
+   "TM-11211"
+  ],
+  "subject_titles": [
+   "flowers",
+   "cameos",
+   "plant-derived motif",
+   "plants",
+   "birds"
+  ],
+  "material_id": "TM-2447",
+  "alt_material_ids": [
+   "TM-2448",
+   "TM-2432",
+   "TM-2600"
+  ],
+  "material_ids": [
+   "TM-2447",
+   "TM-2448",
+   "TM-2432",
+   "TM-2600"
+  ],
+  "material_titles": [
+   "soft-paste porcelain",
+   "porcelain",
+   "ceramic",
+   "inorganic material"
+  ],
+  "technique_id": "TM-3887",
+  "alt_technique_ids": [
+   "TM-4001"
+  ],
+  "technique_ids": [
+   "TM-3887",
+   "TM-4001"
+  ],
+  "technique_titles": [
+   "gilding",
+   "enameling"
+  ],
+  "theme_titles": [
+   "Art Institute Icons",
+   "Essentials"
+  ],
+  "image_id": "b6a9355f-aca4-b264-772f-a86ec22731e5",
+  "alt_image_ids": [
+   "3924e066-c7cd-c35d-c495-c995bc20cf51",
+   "8ded36fc-b3ef-6e3c-a102-780d1375f44a",
+   "0149558a-4e6b-663d-a718-a9fd5add0c56",
+   "2a133e3a-2f4b-435e-62e5-caf18df98b9b",
+   "86edb742-c992-e207-9507-73fa0030f745",
+   "91859b20-a187-f2e5-6c28-570ffa0ea066",
+   "7fb51f2f-4932-e389-5fdf-45509c59705a",
+   "606aa6b5-290e-ba8e-aea4-420853ff2e5b",
+   "3fe7aad2-a1f2-c56e-026c-5a936ec39d04"
+  ],
+  "document_ids": [
+   "2cbc7414-eed2-79a0-826f-022ac401c9db"
+  ],
+  "sound_ids": [
+   "2cbc7414-eed2-79a0-826f-022ac401c9db"
+  ],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_boosted": "Vase (Vase étrusque à rouleau)",
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1987.1"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Vase (Vase étrusque à rouleau)"
+    ],
+    "weight": 8662,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-10-30T12:29:02-05:00",
+  "updated_at": "2026-10-30T15:40:38-05:00",
+  "timestamp": "2026-12-08T06:30:47-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

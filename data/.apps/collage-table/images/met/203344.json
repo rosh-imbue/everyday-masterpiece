@@ -1,0 +1,113 @@
+{
+ "objectID": 203344,
+ "isHighlight": false,
+ "accessionNumber": "64.101.474",
+ "accessionYear": "1964",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP-12587-003.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-12587-003.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/es/original/DP-12587-010.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP-12587-011.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP252833.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP252834.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 35094,
+   "role": "Factory",
+   "name": "Chelsea Porcelain Manufactory",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500371694",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q2072152",
+   "gender": ""
+  },
+  {
+   "constituentID": 39217,
+   "role": "Modeler",
+   "name": "Joseph Willems",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500087696",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Group",
+ "title": "Chinese musicians",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Factory",
+ "artistPrefix": "",
+ "artistDisplayName": "Chelsea Porcelain Manufactory",
+ "artistDisplayBio": "British, 1745–1784, Red Anchor Period, ca. 1753–58",
+ "artistSuffix": "",
+ "artistAlphaSort": "Chelsea Porcelain Manufactory",
+ "artistNationality": "British",
+ "artistBeginDate": "1744",
+ "artistEndDate": "1784",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q2072152",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500371694",
+ "objectDate": "ca. 1755",
+ "objectBeginDate": 1750,
+ "objectEndDate": 1760,
+ "medium": "Soft-paste porcelain",
+ "dimensions": "Overall (confirmed): 14 1/2 × 14 1/2 × 14 5/8 in., 30.2 lb. (36.8 × 36.8 × 37.1 cm, 13.7 kg)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "confirmed",
+   "elementMeasurements": {
+    "Depth": 37.147575,
+    "Height": 36.830074,
+    "Weight": 13.69863,
+    "Width": 36.830074
+   }
+  }
+ ],
+ "creditLine": "Gift of Irwin Untermyer, 1964",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics-Porcelain",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-08-06T04:51:07.753Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/203344",
+ "tags": [
+  {
+   "term": "Boys",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300247598",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q3010"
+  },
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  },
+  {
+   "term": "Women",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+  },
+  {
+   "term": "Musicians",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025666",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q639669"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116310461",
+ "isTimelineWork": false,
+ "GalleryNumber": "512"
+}

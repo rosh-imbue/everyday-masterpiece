@@ -1,0 +1,99 @@
+{
+ "id": "1170067425_object",
+ "created": "2020-03-21T21:26:06Z",
+ "modified": "2025-07-11T17:57:41Z",
+ "acquisition_date": "1917-01-01T00:00:00Z",
+ "acquisition_date_precision": "1917-12-31",
+ "dimensions": [
+  {
+   "notes": "950 x 720 x 120 mm",
+   "part": "brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "95"
+  },
+  {
+   "notes": "950 x 720 x 120 mm",
+   "part": "brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "72"
+  },
+  {
+   "notes": "950 x 720 x 120 mm",
+   "part": "brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "12"
+  }
+ ],
+ "materials": [
+  "plaster"
+ ],
+ "object_names": [
+  {
+   "name": "Crucifix"
+  }
+ ],
+ "techniques": [
+  "Plaster cast"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KAS1967",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KAS1967",
+ "frontend_url": "https://open.smk.dk/artwork/image/KAS1967",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KAS1967",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KAS1967",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KAS1967",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1254,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/69f0d6be-acfe-4571-9d37-7abae89539d2.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/69f0d6be-acfe-4571-9d37-7abae89539d2.jpg",
+ "colors": [
+  "#000000",
+  "#f38d84",
+  "#b7ac3e",
+  "#ffffff",
+  "#908d41"
+ ],
+ "suggested_bg_color": [
+  "#908d41"
+ ],
+ "entropy": 9.772006,
+ "contrast": 5.3010683,
+ "saturation": 3.3661056,
+ "colortemp": 4.2318892,
+ "brightness": 2.0082645,
+ "titles": [
+  {
+   "title": "Krucifiks",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Unknown"
+ ],
+ "original": [
+  {
+   "object_number": "ORIG1461",
+   "titles": [
+    "Original til KAS : Krucifiks"
+   ],
+   "notes": [
+    "Koechlin 1924, nr. 15. Liebgott, Niels-Knud, Elfenben fra Danmarks Middelalder, København 1985, 33, figs. 27-28. Til originalen er korset bag figuren forsvundet, til afstøbningen er tilsat eet af træ. Værket er inspireret af den tidlige franske unggotik. Den omkring 70 cm lange figur svajer let i kroppen, der dermed udnytter stødtandens krumning."
+   ],
+   "object_history_note": [
+    "Danmark, Næstved, Herlufsholm Klosterkirke"
+   ],
+   "production_date_notes": [
+    "Ca. 1220-1230",
+    "Gotisk"
+   ]
+  }
+ ]
+}

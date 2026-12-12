@@ -1,0 +1,175 @@
+{
+ "production": [
+  {
+   "label": "1981",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1981",
+     "type": "Period"
+    }
+   ],
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "No place, unknown, or undetermined",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 photograph : photoprint : stereograph",
+ "subjects": [
+  {
+   "label": "Jiangsu Sheng (China)",
+   "concepts": [
+    {
+     "id": "fy4dar2t",
+     "label": "Jiangsu Sheng (China)",
+     "type": "Place"
+    }
+   ],
+   "id": "fy4dar2t",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>An enormous overturned cupola with a man standing by it. Rubble all around. A remnant of the Porcelain Pagoda, destroyed in 1853 by invaders</p>",
+ "items": [
+  {
+   "id": "wrvq9nkm",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0037255/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0037255/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "v3a49cc4",
+ "genres": [
+  {
+   "label": "Gelatin silver prints",
+   "concepts": [
+    {
+     "id": "jfyujnfk",
+     "label": "Gelatin silver prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Photographs",
+   "concepts": [
+    {
+     "id": "gcrtbhvk",
+     "label": "Photographs",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Bronze top of the (porcelain ?) pagoda\n\nBears Thomson's negative number: \"804\"",
+ "title": "Nanking, Kiangsu province, China. Photograph, 1981, from a negative by John Thomson, 1871.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "usqyr9ur",
+    "label": "John Thomson",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "19875i"
+}

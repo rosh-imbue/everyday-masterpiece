@@ -1,0 +1,198 @@
+{
+ "production": [
+  {
+   "label": "[London] (Fleet Street) : G. Kearsley, 1 September 1808.",
+   "agents": [
+    {
+     "label": "G. Kearsley",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "1 September 1808",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London] (Fleet Street)",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving ; platemark 12.5 x 20.5 cm",
+ "subjects": [
+  {
+   "label": "Machinery",
+   "concepts": [
+    {
+     "id": "a54bzn5g",
+     "label": "Machinery",
+     "type": "Concept"
+    }
+   ],
+   "id": "a54bzn5g",
+   "type": "Subject"
+  },
+  {
+   "label": "Textile fabrics",
+   "concepts": [
+    {
+     "id": "xke7auea",
+     "label": "Textile fabrics",
+     "type": "Concept"
+    }
+   ],
+   "id": "xke7auea",
+   "type": "Subject"
+  },
+  {
+   "label": "Lathes",
+   "concepts": [
+    {
+     "id": "mfp844uy",
+     "label": "Lathes",
+     "type": "Concept"
+    }
+   ],
+   "id": "mfp844uy",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "tmz8wbrx",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0024138/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0024138/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [
+  "Previous title, replaced June 2023 : Textiles: a lathe used in comb manufacture. Engraving, 1808, by Russell."
+ ],
+ "id": "w999qtbp",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Machinery: comb cutting ; Mutlow sc. Russell co.t.\n\nBears number: Pl.33",
+ "title": "Textiles: a lathe used in comb manufacture. Engraving, 1808, by H. Mutlow.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "skhspqar",
+    "label": "Mutlow, H.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "43772i"
+}

@@ -1,0 +1,87 @@
+{
+ "objectID": 54084,
+ "isHighlight": false,
+ "accessionNumber": "2000.211",
+ "accessionYear": "2000",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP156663.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP156663.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP156662.jpg"
+ ],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Jar",
+ "title": "Jar",
+ "culture": "Japan",
+ "period": "late Heian period (ca. 900–1185)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "2nd half of the 12th century",
+ "objectBeginDate": 1100,
+ "objectEndDate": 1150,
+ "medium": "Earthenware (Suzu ware)",
+ "dimensions": "H. 16 in. (40.6 cm)",
+ "measurements": [
+  {
+   "elementName": "Other",
+   "elementDescription": "at the widest",
+   "elementMeasurements": {
+    "Diameter": 34.9
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "CSR Survey",
+   "elementMeasurements": {
+    "Height": 40.00508,
+    "Weight": 8.787
+   }
+  },
+  {
+   "elementName": "Storage",
+   "elementDescription": "CSR Survey",
+   "elementMeasurements": {
+    "Depth": 38.417576,
+    "Height": 45.720093,
+    "Weight": 3.084,
+    "Width": 38.417576
+   }
+  }
+ ],
+ "creditLine": "Purchase, Friends of Asian Art Gifts, in honor of Wen C. Fong, 2000",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-10-06T04:51:04.6Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/54084",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

@@ -1,0 +1,196 @@
+{
+ "production": [
+  {
+   "label": "[London] (Newgate Street) : J. Hinton,",
+   "agents": [
+    {
+     "label": "J. Hinton",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "1700-1799",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London] (Newgate Street)",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving ; image and border 10.2 x 17 cm",
+ "subjects": [
+  {
+   "label": "Textile fabrics",
+   "concepts": [
+    {
+     "id": "xke7auea",
+     "label": "Textile fabrics",
+     "type": "Concept"
+    }
+   ],
+   "id": "xke7auea",
+   "type": "Subject"
+  },
+  {
+   "label": "Silk",
+   "concepts": [
+    {
+     "id": "vmebtcn7",
+     "label": "Silk",
+     "type": "Concept"
+    }
+   ],
+   "id": "vmebtcn7",
+   "type": "Subject"
+  },
+  {
+   "label": "Spinning",
+   "concepts": [
+    {
+     "id": "thg62uq9",
+     "label": "Spinning",
+     "type": "Concept"
+    }
+   ],
+   "id": "thg62uq9",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "azwbq597",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0024103/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0024103/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "mh8mf6zf",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "An improved silk-reel.",
+ "title": "Textiles: a silk-spinning frame. Engraving.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "r3fsfm2s",
+    "label": "Benjamin Cole",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "43590i"
+}

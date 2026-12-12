@@ -1,0 +1,86 @@
+{
+ "objectID": 310745,
+ "isHighlight": false,
+ "accessionNumber": "1978.412.302",
+ "accessionYear": "1978",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ao/original/DT5117.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ao/web-large/DT5117.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/ao/original/DP104816.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 232963,
+   "role": "Artist",
+   "name": "Ìgbèsànmwà (ivory- and wood- carving guild) artists",
+   "constituentULAN_URL": "",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "The Michael C. Rockefeller Wing",
+ "objectName": "Female figure",
+ "title": "Female figure",
+ "culture": "Edo peoples",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Ìgbèsànmwà (ivory- and wood- carving guild) artists",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "Ìgbèsànmwà (ivory- and wood- carving guild) artists",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "18th century",
+ "objectBeginDate": 1700,
+ "objectEndDate": 1800,
+ "medium": "Ivory, iron",
+ "dimensions": "H. 13 x W. 3 7/8 x D. 3 5/8 in. (33 x 9.9 x 9.2 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Depth": 9.19,
+    "Height": 33.02,
+    "Width": 9.86
+   }
+  }
+ ],
+ "creditLine": "The Michael C. Rockefeller Memorial Collection, Gift of Nelson A. Rockefeller, 1972",
+ "geographyType": "",
+ "city": "Court of Benin",
+ "state": "",
+ "county": "",
+ "country": "Nigeria",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Bone/Ivory-Sculpture",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-04-01T04:56:50.163Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/310745",
+ "tags": [
+  {
+   "term": "Female Nudes",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300189568",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q40446"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": true,
+ "GalleryNumber": "342"
+}

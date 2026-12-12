@@ -1,0 +1,265 @@
+{
+ "production": [
+  {
+   "label": "[A Paris (rue de Lancry)] : [chez [Jazet]], [1830]",
+   "agents": [
+    {
+     "label": "[chez [Jazet]]",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "[1830]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[A Paris (rue de Lancry)]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : aquatint, with mezzotint ; image 49 x 65.9 cm",
+ "subjects": [
+  {
+   "label": "Death",
+   "concepts": [
+    {
+     "id": "rxa2pk4j",
+     "label": "Death",
+     "type": "Concept"
+    }
+   ],
+   "id": "rxa2pk4j",
+   "type": "Subject"
+  },
+  {
+   "label": "Exiles",
+   "concepts": [
+    {
+     "id": "jtm97u8s",
+     "label": "Exiles",
+     "type": "Concept"
+    }
+   ],
+   "id": "jtm97u8s",
+   "type": "Subject"
+  },
+  {
+   "label": "Wallpaper",
+   "concepts": [
+    {
+     "id": "ahpvdyp8",
+     "label": "Wallpaper",
+     "type": "Concept"
+    }
+   ],
+   "id": "ahpvdyp8",
+   "type": "Subject"
+  },
+  {
+   "label": "François Antommarchi",
+   "concepts": [
+    {
+     "id": "cwmmbchq",
+     "label": "François Antommarchi",
+     "type": "Person"
+    }
+   ],
+   "id": "cwmmbchq",
+   "type": "Subject"
+  },
+  {
+   "label": "Archibald Arnott",
+   "concepts": [
+    {
+     "id": "xfefsvct",
+     "label": "Archibald Arnott",
+     "type": "Person"
+    }
+   ],
+   "id": "xfefsvct",
+   "type": "Subject"
+  },
+  {
+   "label": "Napoleon",
+   "concepts": [
+    {
+     "id": "ccpxbuvb",
+     "label": "Napoleon",
+     "type": "Person"
+    }
+   ],
+   "id": "ccpxbuvb",
+   "type": "Subject"
+  },
+  {
+   "label": "Burton, Francis, 1784-1828",
+   "concepts": [
+    {
+     "id": "sdmbpms9",
+     "label": "Burton, Francis, 1784-1828",
+     "type": "Person"
+    }
+   ],
+   "id": "sdmbpms9",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "w222h53k",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0006858/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0006858/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "wk7y3n7s",
+ "genres": [
+  {
+   "label": "Aquatints",
+   "concepts": [
+    {
+     "id": "uvwmd743",
+     "label": "Aquatint",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Group portraits",
+   "concepts": [
+    {
+     "id": "fnmpvt78",
+     "label": "Portraits, Group",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Mort de Napoléon. (15 Mai 1821) ; Peint par Steuben ; Gravé par Jazet",
+ "title": "The death of Napoleon Bonaparte at St Helena in 1821. Intaglio print by J.P.M. Jazet, 1830, after Baron Steuben.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "aqguw6e7",
+    "label": "Steuben, Charles Auguste Guillaume Henri François Louis, Baron von Steuben, 1788-1858.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "c5wdtv8h",
+    "label": "Jazet, Jean Pierre Marie, 1788-1871.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "546230i"
+}

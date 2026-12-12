@@ -1,0 +1,161 @@
+{
+ "id": "1170057899_object",
+ "created": "2020-03-21T19:48:10Z",
+ "modified": "2025-07-11T17:52:33Z",
+ "current_location_name": "Sal 225",
+ "current_location_date": "2024-10-07T00:00:00Z",
+ "acquisition_date": "2010-01-14T00:00:00Z",
+ "acquisition_date_precision": "2010-01-14",
+ "dimensions": [
+  {
+   "notes": "320 x 395 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "32"
+  },
+  {
+   "notes": "320 x 395 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "39.5"
+  },
+  {
+   "notes": "520 x 595 mm",
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "45.8"
+  },
+  {
+   "notes": "520 x 595 mm",
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "54.2"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "5.2"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Gauguin und die Schule von Pont-Aven",
+   "author": "Ronald Pickvance",
+   "notes": "kat. 61.",
+   "shelfmark": "C 22860 B",
+   "year_of_publication": "1997"
+  },
+  {
+   "title": "Gauguin og hans venner",
+   "author": "André Cariou",
+   "notes": "afb. p. 93 kat. 45",
+   "year_of_publication": "2022"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Gauguin og hans venner",
+   "date_start": "2022-01-25T00:00:00.000Z",
+   "date_end": "2022-05-01T00:00:00.000Z",
+   "venue": "Ordrupgaard"
+  }
+ ],
+ "materials": [
+  "textile"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Clement, G.F.",
+   "creator_forename": "G.F.",
+   "creator_surname": "Clement",
+   "creator_date_of_birth": "1867-07-09T00:00:00.000Z",
+   "creator_date_of_death": "1933-01-07T00:00:00.000Z",
+   "creator_gender": "MALE",
+   "creator_history": "G.F. Clements tidlige kunst bærer præg af mødet omkring 1890 med symbolistiske malere som Ludvig Find og Mogens Ballin. Interessen for symbolismen skærpedes, da han i begyndelsen af 1890erne sammen med Ballin traf Paul Gauguin og hans malervenner i Frankrig. Han kom til at stå i nær kontakt med kredsen omkring symbolismens hjemlige litterære talerør, tidsskriftet Taarnet med Johannes Jørgensen som det dynamiske midtpunkt. C.s kunstneriske tilhørsforhold til symbolismen med dens orientering mod en mere dekorativ kunst i enkle farver og med store linier blev dog af kort varighed. Allerede på Italiensrejserne i 1890erne blev han inspireret af den ældre italienske kunst og kopierede værker af Masaccio og Lorenzo di Credo. Disse renæssancekunstneres klarhed i udtrykket, renhed i farverne og stræben efter at nå den indre form fik indflydelse på C.s billeder, bl.a. i hovedværker som portrætterne af Pastor Vaupell og Fru Bertha Brandstrup Efter århundredskiftet fjernede C. sig fra den stramme komposition og liniernes stringens mod et mere naturalistisk formsprog og en bredere motivkreds. Partier fra Skagen og italienske landskaber og folklore var i perioder C.s foretrukne motiver. Dertil kom blomster, figurer i interiør og adskillige barneportrætter, hvor de bedste viser, at C. uden sentimentalitet formåede at ramme det barnlige særpræg. Igennem 1920rne og -30rne var C. en velrenommeret portrætmaler, og denne periode karakteriseres af en lang række portrætter af kendte og ukendte personer (bl.a. xylograf Hendriksen, 1922 og skuespilleren Poul Reumert, 1928). Billederne efter 1900 er udført i en friere teknik med brede, mere pastose penselstrøg og en lysere kolorit end i tidligere værker. Billederne blev malet under indflydelse af den beundring C. meget tidligt nærede for den franske impressionisme og ikke mindst for Cézanne, hvis malemåde og farver ofte ses afspejlet i C.s malerier og vidner om, at han tidligt var åben over for det moderne maleri herhjemme.",
+   "creator_lref": "6372_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1892-01-01T00:00:00.000Z",
+   "end": "1892-12-31T00:00:00.000Z",
+   "period": "1892"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Village in Brittany",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS8611",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS8611",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS8611",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS8611",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS8611",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS8611",
+ "production_dates_notes": [
+  "Værkdatering: (1892)",
+  "Maleriet er uden tvivl udført, mens Clement opholdt sig i Bretagne i sommeren 1892."
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": true,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/mk61rh80c_KMS8611.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/mk61rh80c_KMS8611.tif.jp2/info.json",
+   "width": 4992,
+   "height": 4096,
+   "size": 21164190.34482759,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/mk61rh80c_KMS8611.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/mk61rh80c_KMS8611.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/6108vf84d_KMS8611.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/6108vf84d_KMS8611.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 4533,
+ "image_height": 3635,
+ "image_size": 10952599,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/6108vf84d_KMS8611.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi82MTA4dmY4NGRfS01TODYxMS50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TODYxMSIsIm51bSI6IiJ9XQ==/KMS8611.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#333333",
+  "#aaaaaa",
+  "#233a21",
+  "#77733d"
+ ],
+ "suggested_bg_color": [
+  "#77733d"
+ ],
+ "entropy": 9.789032,
+ "contrast": 2.6628282,
+ "saturation": 2.0004015,
+ "colortemp": 3.530071,
+ "brightness": 4.8775177,
+ "artist": [
+  "G.F. Clement"
+ ]
+}

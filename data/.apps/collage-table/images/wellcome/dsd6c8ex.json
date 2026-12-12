@@ -1,0 +1,222 @@
+{
+ "production": [
+  {
+   "label": "London : R. Ackermann, [1833]",
+   "agents": [
+    {
+     "label": "R. Ackermann",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "[1833]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "London",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving ; image 7.7 x 11 cm",
+ "subjects": [
+  {
+   "label": "Selling - Jewelry",
+   "concepts": [
+    {
+     "id": "dzpet3rt",
+     "label": "Selling",
+     "type": "Concept"
+    },
+    {
+     "id": "v22efn72",
+     "label": "Jewelry",
+     "type": "Concept"
+    }
+   ],
+   "id": "zaamf7bv",
+   "type": "Subject"
+  },
+  {
+   "label": "Peddlers",
+   "concepts": [
+    {
+     "id": "u99fw4fx",
+     "label": "Peddlers",
+     "type": "Concept"
+    }
+   ],
+   "id": "u99fw4fx",
+   "type": "Subject"
+  },
+  {
+   "label": "Autolycus (Fictitious character from Shakespeare)",
+   "concepts": [
+    {
+     "id": "zaamyxbq",
+     "label": "Autolycus (Fictitious character from Shakespeare)",
+     "type": "Person"
+    }
+   ],
+   "id": "zaamyxbq",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>No such episode occurs in Mary Shelley's story of Count Egmont's jewels. In that story, the captor of Count Egmont \"was struck by seeing a gold chain and some jewels in the hands of a family of peasants, evidently unacquainted with their value. The peasants were gathered in front of one of their cottages, and were playing with them as toys.\" The publisher has used Leslie's depiction of Autolycus</p>",
+ "items": [
+  {
+   "id": "qaw5hj5y",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0039551/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0039551/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "dsd6c8ex",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Count Egmont's jewels. Drawn by J. Holmes from a sketch by C.R. Leslie R.A. Eng.d by S. Davenport.",
+ "title": "A pedlar of jewelry reads from a sheet, ladies inspect his wares, and a shepherd looks delighted. Engraving by S. Davenport after J. Holmes after C.R. Leslie.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "f57k4k7y",
+    "label": "Charles Robert Leslie",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "nz84wexg",
+    "label": "Samuel Davenport",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "x53rz76b",
+    "label": "Mary Shelley",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "29906i"
+}

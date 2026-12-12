@@ -1,0 +1,81 @@
+{
+ "objectID": 910532,
+ "isHighlight": false,
+ "accessionNumber": "2024.319.5",
+ "accessionYear": "2024",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DP-35866-002.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-35866-002.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/gr/original/DP-35866-001.jpg",
+  "https://images.metmuseum.org/CRDImages/gr/original/DP-35866-005.jpg",
+  "https://images.metmuseum.org/CRDImages/gr/original/DP-35866-004.jpg",
+  "https://images.metmuseum.org/CRDImages/gr/original/DP-35866-003.jpg"
+ ],
+ "constituents": null,
+ "department": "Greek and Roman Art",
+ "objectName": "Calyx-krater",
+ "title": "Red-figure calyx-krater",
+ "culture": "Greek, Boeotian (or Attic)",
+ "period": "Classical",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 360–350 BCE (4th Century BCE)",
+ "objectBeginDate": 350,
+ "objectEndDate": 360,
+ "medium": "Terracotta",
+ "dimensions": "8 1/4 × 7 1/16 in., 1.2oz. (21 × 18 cm, 0.034023 mg)\r\nDiam. of foot: 33 3/4 in. (85.7 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 18,
+    "Height": 21,
+    "Weight": 0.034023248
+   }
+  },
+  {
+   "elementName": "Diam. of foot",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 85.7
+   }
+  }
+ ],
+ "creditLine": "Gift of André and William Spears, 2024",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Terracottas",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-09-13T04:52:11.177Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/910532",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

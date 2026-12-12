@@ -1,0 +1,324 @@
+{
+ "production": [],
+ "physicalDescription": "1 drawing : pencil",
+ "subjects": [
+  {
+   "label": "Plants",
+   "concepts": [
+    {
+     "id": "wyjyu7gv",
+     "label": "Plants",
+     "type": "Concept"
+    }
+   ],
+   "id": "wyjyu7gv",
+   "type": "Subject"
+  },
+  {
+   "label": "Birds",
+   "concepts": [
+    {
+     "id": "th87nk3m",
+     "label": "Birds",
+     "type": "Concept"
+    }
+   ],
+   "id": "th87nk3m",
+   "type": "Subject"
+  },
+  {
+   "label": "Animals",
+   "concepts": [
+    {
+     "id": "hsftgefb",
+     "label": "Animals",
+     "type": "Concept"
+    }
+   ],
+   "id": "hsftgefb",
+   "type": "Subject"
+  },
+  {
+   "label": "Marine animals",
+   "concepts": [
+    {
+     "id": "f2z87rpb",
+     "label": "Marine animals",
+     "type": "Concept"
+    }
+   ],
+   "id": "f2z87rpb",
+   "type": "Subject"
+  },
+  {
+   "label": "Ocean",
+   "concepts": [
+    {
+     "id": "af6bdqgt",
+     "label": "Ocean",
+     "type": "Concept"
+    }
+   ],
+   "id": "af6bdqgt",
+   "type": "Subject"
+  },
+  {
+   "label": "Anchors, Sea",
+   "concepts": [
+    {
+     "id": "xhdjnxwu",
+     "label": "Anchors, Sea",
+     "type": "Concept"
+    }
+   ],
+   "id": "xhdjnxwu",
+   "type": "Subject"
+  },
+  {
+   "label": "Quercus",
+   "concepts": [
+    {
+     "id": "uju5tqzh",
+     "label": "Quercus",
+     "type": "Concept"
+    }
+   ],
+   "id": "uju5tqzh",
+   "type": "Subject"
+  },
+  {
+   "label": "Acorns",
+   "concepts": [
+    {
+     "id": "z54esp25",
+     "label": "Acorns",
+     "type": "Concept"
+    }
+   ],
+   "id": "z54esp25",
+   "type": "Subject"
+  },
+  {
+   "label": "Spheniscidae",
+   "concepts": [
+    {
+     "id": "t5p8gks3",
+     "label": "Spheniscidae",
+     "type": "Concept"
+    }
+   ],
+   "id": "t5p8gks3",
+   "type": "Subject"
+  },
+  {
+   "label": "Polar bear",
+   "concepts": [
+    {
+     "id": "syd54gxb",
+     "label": "Polar bear",
+     "type": "Concept"
+    }
+   ],
+   "id": "syd54gxb",
+   "type": "Subject"
+  },
+  {
+   "label": "Boats and boating",
+   "concepts": [
+    {
+     "id": "tytxf58u",
+     "label": "Boats and boating",
+     "type": "Concept"
+    }
+   ],
+   "id": "tytxf58u",
+   "type": "Subject"
+  },
+  {
+   "label": "Sailboats",
+   "concepts": [
+    {
+     "id": "squus7as",
+     "label": "Sailboats",
+     "type": "Concept"
+    }
+   ],
+   "id": "squus7as",
+   "type": "Subject"
+  },
+  {
+   "label": "Emperor penguin",
+   "concepts": [
+    {
+     "id": "m28j88nk",
+     "label": "Emperor penguin",
+     "type": "Concept"
+    }
+   ],
+   "id": "m28j88nk",
+   "type": "Subject"
+  },
+  {
+   "label": "Antarctic Ocean",
+   "concepts": [
+    {
+     "id": "engy9gw4",
+     "label": "Antarctic Ocean",
+     "type": "Place"
+    }
+   ],
+   "id": "engy9gw4",
+   "type": "Subject"
+  },
+  {
+   "label": "Sea Islands",
+   "concepts": [
+    {
+     "id": "ks2zyegv",
+     "label": "Sea Islands",
+     "type": "Place"
+    }
+   ],
+   "id": "ks2zyegv",
+   "type": "Subject"
+  },
+  {
+   "label": "Antarctica",
+   "concepts": [
+    {
+     "id": "vaxuz584",
+     "label": "Antarctica",
+     "type": "Place"
+    }
+   ],
+   "id": "vaxuz584",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "x6aeyzhh",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0043026ER/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0043026ER/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "gqvtu67a",
+ "genres": [
+  {
+   "label": "Pencil works",
+   "concepts": [
+    {
+     "id": "pu6yx4yp",
+     "label": "Pencil works",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Drawings",
+   "concepts": [
+    {
+     "id": "yf2kfvzy",
+     "label": "Drawings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "Ornamented borders of Tartary oak (Quercus McCormickii), anchors and a polar bear round circular images of the Antarctic Ocean with penguin and boat. Pencil drawing by E. Wilson?, c.1844.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "18613i"
+}

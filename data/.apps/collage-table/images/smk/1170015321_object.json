@@ -1,0 +1,190 @@
+{
+ "id": "1170015321_object",
+ "created": "2020-03-21T11:24:44Z",
+ "modified": "2026-07-27T12:42:36Z",
+ "acquisition_date": "1971-11-16T00:00:00Z",
+ "acquisition_date_precision": "1971-11-16",
+ "dimensions": [
+  {
+   "notes": "500 x 410 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "50"
+  },
+  {
+   "notes": "500 x 410 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "41"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "60.5"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "51.5"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "5"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "The paintings of Thomas de Keyser (1596/7-1667): a study of portraiture in seventeenth century Amsterdam",
+   "author": "Ann Jensen Adams",
+   "notes": "vol. II: pp. 320f, vol. III, kat. 34, vol. IV fig. 34 (afb)",
+   "shelfmark": "87-141",
+   "year_of_publication": "1985"
+  },
+  {
+   "title": "Tentoonstelling van Oude Kunst",
+   "author": "Ubekendt",
+   "notes": "kat. no. 81 (afb.)"
+  },
+  {
+   "title": "Catholic elements in 17th Century Dutch Paintings: Apropos of a Children's Portrait by Thomas de Keyser",
+   "author": "P.J.J. van Thiel",
+   "notes": "p. 43 omtale pga. forhængenes lighed med andre portrætterede fra 1631, herunder pendanten til vort portræt (dengang i privateje, nu KMS8151)."
+  },
+  {
+   "title": "Notable works of art, now on the market",
+   "author": "(u.f.)",
+   "notes": "planche XXIV"
+  },
+  {
+   "title": "Supplement a la Gazette des Beaux-Arts",
+   "author": "(u.f.)",
+   "notes": "p. 93, kat. no. 336"
+  },
+  {
+   "title": "Nicolaes Eliasz Pickenoy (1588-1650/56) : og den amsterdamske portrætkunst, ca. 1620-45",
+   "author": "David Burmeister Kaaring",
+   "notes": "pp. 76-78 (afb.)",
+   "year_of_publication": "2006"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Becoming Rembrandt: Creativity and Competition in Amsterdam",
+   "date_start": "2020-12-08T00:00:00.000Z",
+   "date_end": "2021-04-04T00:00:00.000Z",
+   "venue": "Städel Museum"
+  },
+  {
+   "exhibition": "Becoming Rembrandt: Creativity and Competition in Amsterdam",
+   "date_start": "2021-05-13T00:00:00.000Z",
+   "date_end": "2021-09-05T00:00:00.000Z",
+   "venue": "National Gallery of Canada"
+  }
+ ],
+ "materials": [
+  "wood"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Keyser, Thomas de",
+   "creator_forename": "Thomas de",
+   "creator_surname": "Keyser",
+   "creator_date_of_birth": "1596-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1667-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_history": "Tegninger: Tu 85box Født: 1596/97",
+   "creator_lref": "794_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1631-01-01T00:00:00.000Z",
+   "end": "1631-12-31T00:00:00.000Z",
+   "period": "1631"
+  }
+ ],
+ "techniques": [
+  "Oil on panel"
+ ],
+ "titles": [
+  {
+   "title": "Portrait of a Young Woman",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_history_note": [
+  "1971 Bought on the 16th of November from the company G. Cramer, Oude Art, Haag (Art Dealer Hans M. Cramer)"
+ ],
+ "object_number": "KMS6703",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS6703",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS6703",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS6703",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS6703",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS6703",
+ "production_dates_notes": [
+  "1631. Dokumenteret"
+ ],
+ "work_status": [
+  "pendant"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/vx021g06q_KMS30-03-06_006.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/vx021g06q_KMS30-03-06_006.tif.jp2/info.json",
+   "width": 2236,
+   "height": 2778,
+   "size": 6434618.9655172415,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/vx021g06q_KMS30-03-06_006.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/vx021g06q_KMS30-03-06_006.tif.jp2/full/full/0/native.jpg",
+   "orientation": "portrait"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/t148fm18t_KMS30-03-06_-_006.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/t148fm18t_KMS30-03-06_-_006.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 2236,
+ "image_height": 2776,
+ "image_size": 4202868,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/t148fm18t_KMS30-03-06_-_006.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi90MTQ4Zm0xOHRfS01TMzAtMDMtMDZfLV8wMDYudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNUzY3MDMiLCJudW0iOiIifV0=/KMS6703.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#111111",
+  "#593d1c",
+  "#908d41",
+  "#222222",
+  "#77221d"
+ ],
+ "suggested_bg_color": [
+  "#908d41"
+ ],
+ "entropy": 9.714317,
+ "contrast": 2.550847,
+ "saturation": 3.7209516,
+ "colortemp": 5.2196,
+ "brightness": 3.284806,
+ "artist": [
+  "Thomas de Keyser"
+ ]
+}

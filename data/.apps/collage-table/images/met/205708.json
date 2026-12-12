@@ -1,0 +1,85 @@
+{
+ "objectID": 205708,
+ "isHighlight": false,
+ "accessionNumber": "1974.196",
+ "accessionYear": "1974",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP-13656-034.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-13656-034.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/es/original/DP-13656-035.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP-13656-036.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 165200,
+   "role": "Artist",
+   "name": "John Henry Foley",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500248701",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1925736",
+   "gender": ""
+  }
+ ],
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Statuette",
+ "title": "A Youth at a Stream",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "John Henry Foley",
+ "artistDisplayBio": "Irish, Dublin 1818–1874 London",
+ "artistSuffix": "",
+ "artistAlphaSort": "Foley, John Henry",
+ "artistNationality": "Irish",
+ "artistBeginDate": "1818",
+ "artistEndDate": "1874",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1925736",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500248701",
+ "objectDate": "1844",
+ "objectBeginDate": 1844,
+ "objectEndDate": 1844,
+ "medium": "Lead with golden brown lacquer patination",
+ "dimensions": "Height: 21 1/2 in. (54.6 cm)",
+ "measurements": [
+  {
+   "elementName": "Height",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 54.610107
+   }
+  }
+ ],
+ "creditLine": "Purchase, Fanny Shapiro Bequest and Rogers Fund, 1974",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Sculpture",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-31T04:54:36.6Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/205708",
+ "tags": [
+  {
+   "term": "Male Nudes",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300189568",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q40446"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116240694",
+ "isTimelineWork": false,
+ "GalleryNumber": "554"
+}

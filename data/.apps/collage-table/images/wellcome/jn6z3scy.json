@@ -1,0 +1,196 @@
+{
+ "production": [
+  {
+   "label": "[Paris] :",
+   "agents": [],
+   "dates": [],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Paris]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving ; image and border 11.5 x 19.7 cm",
+ "subjects": [
+  {
+   "label": "Pottery",
+   "concepts": [
+    {
+     "id": "ahseb6cz",
+     "label": "Pottery",
+     "type": "Concept"
+    }
+   ],
+   "id": "ahseb6cz",
+   "type": "Subject"
+  },
+  {
+   "label": "Manufacturing and Industrial Facilities",
+   "concepts": [
+    {
+     "id": "epbvvwat",
+     "label": "Manufacturing and Industrial Facilities",
+     "type": "Concept"
+    }
+   ],
+   "id": "epbvvwat",
+   "type": "Subject"
+  },
+  {
+   "label": "Paris",
+   "concepts": [
+    {
+     "id": "pmxn76xq",
+     "label": "Paris",
+     "type": "Place"
+    }
+   ],
+   "id": "pmxn76xq",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "r2r9y4uv",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0024048/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0024048/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "jn6z3scy",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "[Fayencerie, ouvrages. ; Lucotte del. ; Defehrt fecit.]\n\nBears number: Pl. II",
+ "title": "Pottery: a large workshop with drying racks for porcelain articles. Engraving by Deferht after Lucotte.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "yrj7ug2c",
+    "label": "Lucotte, Jacques-Raymond, approximately 1733-1804.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "sys2ef4w",
+    "label": "Defehrt, A.-J., 1723-1774.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "42989i"
+}

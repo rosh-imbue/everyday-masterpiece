@@ -1,0 +1,106 @@
+{
+ "id": "1170089280_object",
+ "created": "2020-03-22T01:28:25Z",
+ "modified": "2025-07-11T18:08:33Z",
+ "acquisition_date": "1848-01-01T00:00:00Z",
+ "acquisition_date_precision": "1848-12-31",
+ "dimensions": [
+  {
+   "notes": "600 x 460 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "60"
+  },
+  {
+   "notes": "600 x 460 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "46"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "På blændrammen står skrevet: \"G. Giorgione N.V. Dorph\"",
+   "type": "Inscription"
+  },
+  {
+   "content": "Giorgione da Castelfranco",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Giorgione",
+   "creator_surname": "Giorgione",
+   "creator_date_of_birth": "1475-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1510-01-01T00:00:00.000Z",
+   "creator_nationality": "Italian",
+   "creator_gender": "MALE",
+   "creator_lref": "3089_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1492-01-01T00:00:00.000Z",
+   "end": "1510-12-31T00:00:00.000Z",
+   "period": "1492-1510"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Portrait of a Young Man",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS553",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS553",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS553",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS553",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS553",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS553",
+ "production_dates_notes": [
+  "Værkdatering"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1208,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/9737cfec-d9f2-4165-8675-85be8a73f115.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/9737cfec-d9f2-4165-8675-85be8a73f115.jpg",
+ "colors": [
+  "#333333",
+  "#111111",
+  "#222222",
+  "#444444",
+  "#aaaaaa",
+  "#999999"
+ ],
+ "suggested_bg_color": [
+  "#444444"
+ ],
+ "entropy": 9,
+ "contrast": 3.3417008,
+ "colortemp": 3.1102805,
+ "brightness": 2.66101,
+ "has_text": true,
+ "artist": [
+  "Giorgione"
+ ]
+}

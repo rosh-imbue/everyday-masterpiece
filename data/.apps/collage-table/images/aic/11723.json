@@ -1,0 +1,313 @@
+{
+ "data": {
+  "id": 11723,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/11723",
+  "is_boosted": true,
+  "title": "Woman at Her Toilette",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAE9MQV1XRl5YRmNdT2JgVGplV3RtW3JsX35wXW9rYHl3cX17eYJ4a4+Hd4GBfoaDf4iEfY6JgYmKhZuXjZWSkJaSkJydlpqZmZqamp+dmpqbnamelqCemqShk6Cgm6ujnK6nn7m0rbSzsgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhwABDYnBYOgTFAvHAcA6JyIZyyQwAFZHGMykIPiEQpBEEADs=",
+   "width": 4946,
+   "height": 3703,
+   "alt_text": "Painted portrait dominated by loose, large brushstrokes of a woman, seen from the back, wearing a gauzy white off-the-shoulder dress and black choker, blond hair swept up, examining herself in a mirror at left. The background is a feathered swirl suggesting floral pattern in cool pale tones of gray, purple, pink, and blue."
+  },
+  "main_reference_number": "1924.127",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1870,
+  "date_end": 1880,
+  "date_display": "1875–80",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Berthe Morisot (French, 1841–1895)",
+  "place_of_origin": "France",
+  "description": "<p><em>In Woman at Her Toilette</em>, Berthe Morisot provided a glimpse into the private life of a Parisienne—one of the fashionable, urban women who epitomized modernity in late nineteenth-century France. The ﬁgure is shown at her vanity table after a ball, still wearing her earrings and a velvet ribbon around her neck as she reaches up to take down her chignon hairstyle. In the background, Morisot’s soft, feathery brushstrokes suggest a ﬂ oral-patterned bedspread and wallpaper. The artist applied the same gauzy technique to the mirror, obscuring the ﬁ gure’s reﬂection and thus disrupting the trope of women gazing into mirrors as a symbol of vanity. Morisot signed her name along the bottom of the mirror, an enigmatic detail that may suggest that the ﬁgure is a stand-in for the artist herself.</p>\n<p>Consistent with the Impressionist aesthetic that Morisot fervently espoused, <em>In Woman at Her Toilette</em> attempts to capture the essence of modern life in summary, understated terms. Morisot exhibited in seven of the eight Impressionist group shows; in 1880 this painting was included in the ﬁfth exhibition, where her work received high acclaim. In addition to domestic interiors such as this one, Morisot’s pictorial realm included studies of women and children, gardens, ﬁelds, and vacation homes by the sea.</p>\n",
+  "short_description": "Rendered with feathery brushstrokes in shades of lavender, pink, blue, white, and gray, this Impressionist painting captures a subject often explored by male artists of the day but seldom broached by the period's few women artists. Morisot presents a decidely female perspective, intimate yet not eroticized. She signed her name along the bottom of the mirror, as if to suggest that the image in her painting is as ephemeral as a silvery reﬂection.",
+  "dimensions": "60.3 × 80.4 cm (23 3/4 × 31 5/8 in.); Framed: 85.8 × 105.5 × 10.5 cm (33 3/4 × 41 1/2 × 4 1/8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 80,
+    "height": 60,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 10,
+    "width": 105,
+    "height": 85,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": "Inscribed lower left: Berthe Morisot",
+  "credit_line": "Stickney Fund",
+  "catalogue_display": null,
+  "publication_history": "W. Dewhurst, “Impressionist Painting: Its Genesis and Development,” International Studio 19 (May, 1903), pp. 165, 168 (ill.).\n\nRoger Marx, “Les Femmes Peintres et l’impressionisme, Berthe Morisot,” Gazette des Beaux-Arts, per. 3, vol. 38 (December 1907), pp. 497 (ill.), 498.\n\nThe Art Institute of Chicago Annual Report 1924 (Chicago, 1924), ill.\n\nR.M.F., “ A Painting by Berthe Morisot,” The Art Institute of Chicago Bulletin 18 (1924), pp. 50, 51, (ill.)\n\nThe Art Institute of Chicago, A Guide to the Paintings in the Permanent Collection, (Chicago, 1925), p. 65 (ill.).\n\nMonique Angoulvent, Berthe Morisot (Paris, 1931), pp. 55, 121, no. 83.\n\nThe Art Institute of Chicago, Handbook (Chicago, 1932), pp. 62, ill. 164.\n\nD.C. Rich, “Französische Impressionisten im Art Institute zu Chicago,” Pantheon 11 (March 1933), pp. 77 (ill.),78.\n\nLionello Venturi, Les Archives de l’impressionisme vol. 2 (Paris, 1939), p. 257.\n\nHans Huth, “Impressionism Comes to America,” Gazette des Beaux-Arts, sér. 6, vol. 29 (April, 1946), pp. 225-252, fig. 17.\n\nThe Art Institute of Chicago, A Brief Guide to the Collections (Chicago, 1956), p. 34.  \n\nThe Art Institute of Chicago, Paintings in the Art Institute, A Catalogue of the Picture Collection (Chicago, 1961), pp. 340, ill. p. 288.\n\nM.-L. Bataille and Georges Wildenstein, Berthe Morisot: Catalogue des peintures, pastels, aquarelles (Paris, 1961), no. 84, pl. 37.\n\nJean Dominique Rey, Berthe Morisot (New York, 1982), pp. 29, 35 (ill.), 37, 51.\n\nRichard R. Brettell, French Impressionists (Chicago, 1987), pp. 24 (det. ill.), 25, 27 (ill.), 118.\n\nAnne Higonnet, Berthe Moristot’s Images of Women (Cambridge, 1992), pp. 106, 155, pl. 7.\n\nAlain Clairet et al., Berthe Morisot 1841-1895: Catalogue raisonné de l’oeuvre peint (Montolivet, 1997), no. 85 (ill.).\n\nWendy Slatkin, Women Artists in History: From Antiquity to the Present (Upper Saddle River, 1997), pp. 137-139 (ill.).\n\nRichard R. Brettell et al., Impression: Painting Quickly in France, 1860-1890, exh. cat.  (London, The National Gallery and Williamston, Mass., Sterling and Francine Clark Art Institute, 2001), p. 91 (ill.).\n\nRichard R. Brettell and Anne-Brigitte Fonsmark, Gauguin and Impressionism, exh. cat. (Copenhagen, Ordrugpgaard, 2005/Forth Worth, Kimbell Art Museum, 2005-6), p. 85, fig. 62.\n\nThe Age of Impressionism at the Art Institute of Chicago (New Haven and London, 2008), cat. 19, pp. 58–59 (ill.).\n\nSylvie Patry, ed., Inventing Impressionism: Paul Durand-Ruel and the Modern Market (London: National Gallery Company, 2015), 134-35 (detail ill.), 145 fig. 95, 260 cat. 60.\n\nKang, Cindy, et. al., Berthe Morisot: Woman Impressionist, exh. cat. (Rizzoli Electa, 2018), 76, 78, 91, 93, 110, cat. 30.\n\nJason Farago, \"Images for a Hazy New Age: Mapping a Transformation in the Depiction of Women,\" New York Times, Nov. 23, 2018, c20 ill.\n\nSylvie Patry in Berthe Morisot, exh. cat. (Paris: Flammarion, 2019), 81, 86-87 cat. 37.\n\nNicole R. Myers, \"Morisot et la ffemme moderne,\" in Berth Morisot, exh. cat. (Paris: Flammarion, 2019), 180.\n\nMarianne Mathieu, ed., Berthe Morisot: Shaping Impressionism, exh. cat. (London: Dulwich Picture Gallery, 2023), 1 (detail), 20, 33, 56, 65, 102-03 cat. 7.\n\nJames Rondeau, ed., Paintings at the Art Institute of Chicago: Highlights of the collection (New Haven and London: Yale University Press, 2025), 75 (ill.).\n\nEmily A. Beeny, ed., Manet & Morisot, exh. cat. (New Haven and London: Yale University Press, 2025), 45–46, 52 (detail ill.), 127, 227–28, 257, 297, pl. 45.",
+  "exhibition_history": "Possibly Paris, 2éme Exposition de Peinture (1), Apr. 1876. [see D. Rouart, Correspondence de Berthe Morisot (Paris, 1950), pp. 98, 257]\n\nParis, 5me Expostition de Peinture, 1880, cat. 115.\n\nParis, Durand-Ruel, Berthe Morisot, Exposition de son oeuvre, Mar. 1896, cat. 68.\n\nLondon, Durand-Ruel at the Grafton Galleries, A Selection From the Pictures by Boudin, Cézanne, Degas, Manet, Monet, Morisot, Pissarro, Renoir, Sisley, cat. 162 (ill.).\n\nPittsburgh, Penn., Carnegie Institute, Exhibition of Paintings Édouard Manet, Pierre Renoir, Berthe Morisot, Oct.-Dec. 1924, cat. 29 (ill.).\n\nThe Arts Club of Chicago, Exhibitions of Paintings of Three Woman Painters, Nov. 1931, not listed in cat.\n\nThe Art Institute of Chicago, A Century of Progress: Exhibition of Paintings and Sculpture, June 1-Nov. 1, 1933, cat. 334 (ill.).\n\nThe Art Institute of Chicago, A Century of Progress: Exhibition of Paintings and Sculpture, June 1-Nov. 1, 1934, cat. 257.\n\nThe Toledo Museum of Art, French Impressionists and Post-Impressionists, Nov. 1934, cat. 11.\n\nNew York, The Metropolitan Museum of Art, French Painting from David to Toulouse-Lautrec, Feb.-Mar. 1941, cat. 95 (ill.).\n\nThe Arts Club of Chicago, Berthe Morisot, Mar.-Apr. 1943, cat. 1.\n\nNew York, Wildenstien and Co., Berthe Morisot, Nov.-Dec. 10, 1960, cat. 12 (ill.).\n\nNew York, Wildenstein and Co., Paris–New York: A Continuing Romance, Nov. 3-Dec. 19, 1977, cat. 76 (ill.).\n\nSouthampton, New York, The Parrish Art Museum, William Merritt Chase in the Company of Friends, May 12- July 29, 1979, cat. 79 (ill.). \n\nSt. Petersburg, Florida, Museum of Fine Arts, Paris in the Belle Epoque: People and Places, Mar. 1-Apr. 6, 1980, cat. 56 (ill.).\n\nAlbi, Musée Toulouse- Lautrec, Trésors impressionnistes du Musée de Chicago, June 27-Aug. 31, 1980, cat. 23 (ill.).\n\nTokyo, The Seibu Museum of Art, The Impressionist Tradition: Masterpieces from the Art Institute of Chicago, Oct. 18-Dec. 17, 1985, cat. 21 (ill.); Fukuoka Art Museum, Jan. 5-Feb. 2, 1986 and Kyoto Municipal Museum of Art, Mar. 4-Apr. 13, 1986.\n\nWashington, D.C., National Gallery of Art, The New Painting: Impressionism 1874-1886, Jan. 17- Apr. 6, 1986, cat. 96 (ill.); Fine Art Museum of San Francisco, M.H. de Young Memorial Museum, Apr. 19- July 6, 1986.\n\nWashington, D.C., National Gallery of Art, Berthe Morisot: Impressionist, Sep. 6-Nov. 29, 1987, cat. 35; Fort Worth, Kimbell Art Museum, Dec. 12, 1987-Feb. 21, 1988; Mount Holyoke College Art Museum, Mar. 14-May 9, 1988, shown in Washington and Forth Worth only.\n\nLeningrad [St. Petersburg], Hermitage Museum, Ot Delakrua do Matissa: shedevry frantsuzskoĭ zhivopici XIX-nachala XX veka, iz Muieia Metropoliten v Niu-Ĭorke i Khudozhestvennogo Instituta v Chikago [From Delacroix to Matisse: Great Paintings From the XIX century to the Beginning of the XXth century From Metropolitan Museum of Art in New York and the Art Institute of Chicago], Mar. 15-May 19, 1988, cat. 18; Moscow, Pushkin Museum, June 10-July 30, 1988.\n\nLille, Palais de Beaux-Arts de Lille, Berthe Morisot 1841-1895, Mar. 10-June 9, 2002, cat .49 (ill.); Martigny, Fondation Pierre Gianadda, June 20-Nov. 19, 2002.\n\nCopenhagen, Ny Carlsberg Glyptotek, Woman in Impressionism: From Mythical Feminine to Modern Woman, Oct. 6, 2006-Jan. 21, 2007, cat. 71 (ill.).\n\nFort Worth, Tex., Kimbell Museum of Art, The Impressionists: Master Paintings from the Art Institute of Chicago, June 29–Nov. 2, 2008, cat. 19 (ill.).\n\nParis, Musée Luxembourg, Inventing Impressionism: Paul Durand-Ruel and the Modern Market, Oct. 9, 2014-Feb. 8, 2015, cat. 60; London, National Gallery, Mar. 4-May 31, 2015; Philadelphia Museum of Art, Inventing Impressionism, June 18-Sep. 13, 2015.\n\nWilliamstown, MA, Clark Art Institute, Women Artists in Paris, June 8 - Sep. 3, 2018\n\nPhiladelphia, Barnes Foundation, Berthe Morisot, Woman Impressionist, Oct. 20, 2018 - Jan. 14, 2019, cat. 30; Dallas Museum of Art, Feb. 24 - May 26, 2019; Paris, Musée d'Orsay, June 17 -  Sep. 22, 2019, cat. 30.\n\nParis, Musée d'Orsay, Berthe Morisot, June 18-Sep. 22, 2019, cat. 37.\n\nLondon, Dulwich Picture Gallery, Berthe Morisot: Shaping Impressionism, Apr. 5 - Sep. 10, 2023, cat. 7; Paris, Musée Marmottan Monet, Oct. 18, 2023 - Mar. 10, 2024.\n\nFine Arts Museums of San Francisco, Legion of Honor, Manet & Morisot, Oct. 11, 2025-Feb. 15, 2026, no cat. no., pl. 45; Cleveland Museum of Art, Mar. 29–July 5, 2026 (San Francisco only)",
+  "provenance_text": "William Merritt Chase, New York; his sale, New York, American Art Galleries, 1896, lot 1093 [according to Clairet 1997].  Mary Cassatt, 1896 [see Paris 1896].  Durand-Ruel, Paris, 1905 [see London 1905].  Wildenstein & Co., New York [according to Chicago 1933]. Paul Rosenberg, New York by 1924; sold to the Art Institute, 1924.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1924,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": true,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 16.6011,
+  "color": {
+   "h": 207,
+   "l": 57,
+   "s": 51,
+   "percentage": 0.0011279616041869934,
+   "population": 6
+  },
+  "latitude": 41.8795584763067,
+  "longitude": -87.6232921901436,
+  "latlon": "41.879558476307,-87.623292190144",
+  "is_on_view": true,
+  "on_loan_display": null,
+  "gallery_title": "Gallery 201",
+  "gallery_id": 2147483643,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 35834,
+  "artist_title": "Berthe Morisot",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   35834
+  ],
+  "artist_titles": [
+   "Berthe Morisot"
+  ],
+  "category_ids": [
+   "PC-10",
+   "PC-831",
+   "PC-825"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe",
+   "Essentials",
+   "Women artists"
+  ],
+  "term_titles": [
+   "painting",
+   "oil painting",
+   "women",
+   "oil paint (paint)",
+   "Impressionism",
+   "nineteenth century",
+   "19th century",
+   "painting techniques",
+   "painting",
+   "painting",
+   "paint",
+   "paint",
+   "oil paintings (visual works)",
+   "oil on canvas",
+   "french",
+   "interior",
+   "fashion",
+   "dresses",
+   "gray (color)",
+   "necklace",
+   "jewelry",
+   "painting (image making)",
+   "canvas",
+   "european painting",
+   "leisure",
+   "toilettes",
+   "mirrors",
+   "Century of Progress",
+   "world's fairs",
+   "Chicago World's Fairs"
+  ],
+  "style_id": "TM-7543",
+  "style_title": "Impressionism",
+  "alt_style_ids": [
+   "TM-15636",
+   "TM-13203"
+  ],
+  "style_ids": [
+   "TM-7543",
+   "TM-15636",
+   "TM-13203"
+  ],
+  "style_titles": [
+   "Impressionism",
+   "nineteenth century",
+   "19th century"
+  ],
+  "classification_id": "TM-9",
+  "classification_title": "painting",
+  "alt_classification_ids": [
+   "TM-10387",
+   "TM-78",
+   "TM-66",
+   "TM-14976",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-9",
+   "TM-10387",
+   "TM-78",
+   "TM-66",
+   "TM-14976",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "painting",
+   "paint",
+   "oil paintings (visual works)",
+   "oil on canvas",
+   "french",
+   "european painting"
+  ],
+  "subject_id": "TM-8735",
+  "alt_subject_ids": [
+   "TM-14037",
+   "TM-8663",
+   "TM-12529",
+   "TM-11840",
+   "TM-14080",
+   "TM-12623",
+   "TM-10094",
+   "TM-12297",
+   "TM-12258",
+   "TM-12169",
+   "TM-11299",
+   "TM-12176"
+  ],
+  "subject_ids": [
+   "TM-8735",
+   "TM-14037",
+   "TM-8663",
+   "TM-12529",
+   "TM-11840",
+   "TM-14080",
+   "TM-12623",
+   "TM-10094",
+   "TM-12297",
+   "TM-12258",
+   "TM-12169",
+   "TM-11299",
+   "TM-12176"
+  ],
+  "subject_titles": [
+   "women",
+   "interior",
+   "fashion",
+   "dresses",
+   "gray (color)",
+   "necklace",
+   "jewelry",
+   "leisure",
+   "toilettes",
+   "mirrors",
+   "Century of Progress",
+   "world's fairs",
+   "Chicago World's Fairs"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-13502",
+   "TM-2577",
+   "TM-3124"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-13502",
+   "TM-2577",
+   "TM-3124"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "painting",
+   "paint",
+   "canvas"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-3971",
+   "TM-14210",
+   "TM-3891"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-3971",
+   "TM-14210",
+   "TM-3891"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting techniques",
+   "painting",
+   "painting (image making)"
+  ],
+  "theme_titles": [
+   "Essentials",
+   "Women artists"
+  ],
+  "image_id": "78c80988-6524-cec7-c661-a4c0a706d06f",
+  "alt_image_ids": [],
+  "document_ids": [
+   "2086435f-6c83-5e54-2fea-3b9f011f9c3f"
+  ],
+  "sound_ids": [
+   "2086435f-6c83-5e54-2fea-3b9f011f9c3f"
+  ],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_boosted": "Woman at Her Toilette",
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1924.127"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Woman at Her Toilette"
+    ],
+    "weight": 66851,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-12-03T17:21:21-06:00",
+  "updated_at": "2026-12-07T23:28:43-06:00",
+  "timestamp": "2026-12-08T06:28:58-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

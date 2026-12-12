@@ -1,0 +1,130 @@
+{
+ "id": "1170088265_object",
+ "created": "2020-03-22T01:13:58Z",
+ "modified": "2025-07-11T18:07:55Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1763-01-01T00:00:00Z",
+ "acquisition_date_precision": "1763-12-31",
+ "dimensions": [
+  {
+   "notes": "120 x 155 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "12"
+  },
+  {
+   "notes": "120 x 155 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "15.5"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Flemish paintings: 1600 - 1800",
+   "author": "Olaf Koester",
+   "notes": "p. 151, 152, afb. p. 337 fig. 80",
+   "shelfmark": "2000-589",
+   "year_of_publication": "2000"
+  }
+ ],
+ "materials": [
+  "copper"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Keirincx, Alexander",
+   "creator_forename": "Alexander",
+   "creator_surname": "Keirincx",
+   "creator_date_of_birth": "1600-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1652-01-01T00:00:00.000Z",
+   "creator_nationality": "Flemish",
+   "creator_gender": "MALE",
+   "creator_role": "attributed to",
+   "creator_lref": "796_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1615-01-01T00:00:00.000Z",
+   "end": "1620-12-31T00:00:00.000Z",
+   "period": "1615-1620"
+  }
+ ],
+ "techniques": [
+  "Oil on copper"
+ ],
+ "titles": [
+  {
+   "title": "Wooded Landscape",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSsp163",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSsp163",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSsp163",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSsp163",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSsp163",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSsp163",
+ "production_dates_notes": [
+  "Værkdatering: 1615-1620",
+  "afsluttet: fagligt skøn"
+ ],
+ "work_status": [
+  "pendant"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/9019s357c_kmssp163.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/9019s357c_kmssp163.tif.jp2/info.json",
+   "width": 3724,
+   "height": 3239,
+   "size": 12487426.206896553,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/9019s357c_kmssp163.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/9019s357c_kmssp163.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/765375081_KMSsp163_crop.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/765375081_KMSsp163_crop.tif.jp2/info.json",
+ "image_width": 2918,
+ "image_height": 2264,
+ "image_size": 6842788,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/765375081_KMSsp163_crop.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi83NjUzNzUwODFfS01Tc3AxNjNfY3JvcC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01Tc3AxNjMiLCJudW0iOiIifV0=/KMSsp163.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#222222",
+  "#888888"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 9.57032,
+ "contrast": 1.5816327,
+ "saturation": 1.451727,
+ "colortemp": 3.555283,
+ "brightness": 3.774575,
+ "artist": [
+  "Alexander Keirincx"
+ ]
+}

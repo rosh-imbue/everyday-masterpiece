@@ -1,0 +1,183 @@
+{
+ "data": {
+  "id": 79469,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/79469",
+  "is_boosted": false,
+  "title": "River Landscape with Large Tree in Foreground",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAJaNe6ObiqSaiaqikquikq2jkq+mlLColrCol7Cpl7aunLeunrqyosO7qsS8q8O7rMa+rca+r8jAsMnAscnBscnBssrDs83Ft87Gt87GuNnSwtvUxdzVxt3WyeHbzePczeji1u3n2gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhwEvCAtpwOhmGJ6ShLB6Ij0URKEQEDoiBMBkADg1JBRMEADs=",
+   "width": 3000,
+   "height": 2016,
+   "alt_text": "A work made of etching on paper."
+  },
+  "main_reference_number": "1953.265",
+  "has_not_been_viewed_much": true,
+  "boost_rank": null,
+  "date_start": 1546,
+  "date_end": 1546,
+  "date_display": "1546",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Augustin Hirschvogel\nGerman, 1503-1553",
+  "place_of_origin": "Germany",
+  "description": null,
+  "short_description": null,
+  "dimensions": "14.2 × 21.1 cm (5 5/8 × 8 5/16 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 21,
+    "height": 14,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Etching on paper",
+  "inscriptions": null,
+  "credit_line": "Clarence Buckingham Collection",
+  "catalogue_display": "<p>Schwarz 73</p><p>Bartsch 73</p>",
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 3,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 14.1971,
+  "color": {
+   "h": 40,
+   "l": 44,
+   "s": 21,
+   "percentage": 0.0270362033625492,
+   "population": 129
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Print",
+  "artwork_type_id": 18,
+  "department_title": "Prints and Drawings",
+  "department_id": "PC-13",
+  "artist_id": 11694,
+  "artist_title": "Augustin Hirschvogel",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   11694
+  ],
+  "artist_titles": [
+   "Augustin Hirschvogel"
+  ],
+  "category_ids": [
+   "PC-13"
+  ],
+  "category_titles": [
+   "Prints and Drawings"
+  ],
+  "term_titles": [
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "style_id": null,
+  "style_title": null,
+  "alt_style_ids": [],
+  "style_ids": [],
+  "style_titles": [],
+  "classification_id": "TM-18",
+  "classification_title": "etching",
+  "alt_classification_ids": [
+   "TM-17",
+   "TM-4"
+  ],
+  "classification_ids": [
+   "TM-18",
+   "TM-17",
+   "TM-4"
+  ],
+  "classification_titles": [
+   "etching",
+   "print",
+   "prints and drawing"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": "TM-2982",
+  "alt_material_ids": [],
+  "material_ids": [
+   "TM-2982"
+  ],
+  "material_titles": [
+   "paper (fiber product)"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "3ece32b8-476a-fde2-41ac-c5644c54d850",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1953.265"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "River Landscape with Large Tree in Foreground"
+    ],
+    "weight": 116,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-06-22T15:08:45-05:00",
+  "updated_at": "2026-10-22T17:39:07-05:00",
+  "timestamp": "2026-12-08T06:27:51-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

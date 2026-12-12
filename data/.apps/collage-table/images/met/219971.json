@@ -1,0 +1,81 @@
+{
+ "objectID": 219971,
+ "isHighlight": false,
+ "accessionNumber": "18.24.2b",
+ "accessionYear": "1918",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/114982.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/114982.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/es/original/38007.jpg"
+ ],
+ "constituents": null,
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Panel",
+ "title": "Panel of velvet",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "mid-15th century",
+ "objectBeginDate": 1430,
+ "objectEndDate": 1465,
+ "medium": "Silk and metal-wrapped thread; pile-on-pile cut, voided, brocaded velvet with metal-wrapped thread loops",
+ "dimensions": "L. 65 1/2 x  W. 22 1/2 inches (166.4 x 57.2 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 166.4,
+    "Width": 57.2
+   }
+  }
+ ],
+ "creditLine": "Rogers Fund, 1918",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Velvets",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2020-09-16T18:35:19.457Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/219971",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  },
+  {
+   "term": "Leaves",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300011892",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q33971"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

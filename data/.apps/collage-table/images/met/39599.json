@@ -1,0 +1,88 @@
+{
+ "objectID": 39599,
+ "isHighlight": false,
+ "accessionNumber": "1996.453",
+ "accessionYear": "1996",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP-47691-001.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP-47691-001.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP-47691-002.jpg"
+ ],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Tile",
+ "title": "Shaped Tile with Floral Decoration",
+ "culture": "Vietnam",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "15th century",
+ "objectBeginDate": 1400,
+ "objectEndDate": 1499,
+ "medium": "Porcelain with underglaze blue decoration",
+ "dimensions": "H. 13 in. (33 cm); W. 10 in. (25.4 cm); D. 1 3/8 in. (3.5 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "CSR Survey",
+   "elementMeasurements": {
+    "Depth": 3.8100076,
+    "Height": 33,
+    "Weight": 2.1772656,
+    "Width": 25.4
+   }
+  },
+  {
+   "elementName": "Storage",
+   "elementDescription": "CSR Survey",
+   "elementMeasurements": {
+    "Depth": 33.020065,
+    "Height": 9.525019,
+    "Weight": 1.4515104,
+    "Width": 40.64008
+   }
+  }
+ ],
+ "creditLine": "Gift of Mr. and Mrs. Frederick P. Rose, 1996",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-11-24T04:52:43.277Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/39599",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

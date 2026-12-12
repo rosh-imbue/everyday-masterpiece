@@ -1,0 +1,102 @@
+{
+ "objectID": 49049,
+ "isHighlight": false,
+ "accessionNumber": "1975.268.77",
+ "accessionYear": "1975",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP276293.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP276293.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP276507.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 12078,
+   "role": "Artist",
+   "name": "Matsumura Goshun",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500121199",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q960116",
+   "gender": ""
+  }
+ ],
+ "department": "Asian Art",
+ "objectName": "Hanging scroll",
+ "title": "Cherry Blossoms",
+ "culture": "Japan",
+ "period": "Edo period (1615–1868)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Matsumura Goshun",
+ "artistDisplayBio": "Japanese, 1752–1811",
+ "artistSuffix": "",
+ "artistAlphaSort": "Matsumura Goshun",
+ "artistNationality": "Japanese",
+ "artistBeginDate": "1752",
+ "artistEndDate": "1811",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q960116",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500121199",
+ "objectDate": "late 18th century",
+ "objectBeginDate": 1767,
+ "objectEndDate": 1799,
+ "medium": "Hanging scroll; ink and color on paper",
+ "dimensions": "69 x 36 7/8 in. (175.2 x 93.6 cm)",
+ "measurements": [
+  {
+   "elementName": "Storage",
+   "elementDescription": "Storage box needed",
+   "elementMeasurements": {
+    "Depth": 11.43,
+    "Height": 125.7303,
+    "Width": 11.43
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 229.9,
+    "Width": 120.7
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 175.2,
+    "Width": 93.6
+   }
+  }
+ ],
+ "creditLine": "The Harry G. C. Packard Collection of Asian Art, Gift of Harry G. C. Packard, and Purchase, Fletcher, Rogers, Harris Brisbane Dick, and Louis V. Bell Funds, Joseph Pulitzer Bequest, and The Annenberg Fund Inc. Gift, 1975",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Paintings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-12-04T04:53:57.593Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/49049",
+ "tags": [
+  {
+   "term": "Trees",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132410",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q10884"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q78829912",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

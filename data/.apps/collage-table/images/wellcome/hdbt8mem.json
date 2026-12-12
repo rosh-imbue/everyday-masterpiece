@@ -1,0 +1,189 @@
+{
+ "production": [
+  {
+   "label": "[Paris] : [between 1700 and 1799]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[between 1700 and 1799]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Paris]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : etching with engraving ; platemark 36 x 23 cm",
+ "subjects": [
+  {
+   "label": "Architecture",
+   "concepts": [
+    {
+     "id": "vvettj6k",
+     "label": "Architecture",
+     "type": "Concept"
+    }
+   ],
+   "id": "vvettj6k",
+   "type": "Subject"
+  },
+  {
+   "label": "Stone",
+   "concepts": [
+    {
+     "id": "r23sba3u",
+     "label": "Stone",
+     "type": "Concept"
+    }
+   ],
+   "id": "r23sba3u",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "z55pqpzg",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0024274EL/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0024274EL/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "hdbt8mem",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Tuilerie. ; Benard fecit\n\nBears number: Pl. I",
+ "title": "Architecture: a tile works (above), details of equipment (below). Engraving by Bénard [after Lucotte?].",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "yrj7ug2c",
+    "label": "Lucotte, Jacques-Raymond, approximately 1733-1804.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "j8zcxhah",
+    "label": "Jacques Renaud Benard",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "44297i"
+}

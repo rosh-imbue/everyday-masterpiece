@@ -1,0 +1,73 @@
+{
+ "id": "1170067706_object",
+ "created": "2020-03-21T21:28:14Z",
+ "modified": "2025-07-11T17:57:48Z",
+ "acquisition_date": "1910-01-01T00:00:00Z",
+ "acquisition_date_precision": "1910-12-31",
+ "materials": [
+  "plaster"
+ ],
+ "object_names": [
+  {
+   "name": "Pedestal"
+  }
+ ],
+ "techniques": [
+  "Plaster cast"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KAS1682",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KAS1682",
+ "frontend_url": "https://open.smk.dk/artwork/image/KAS1682",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KAS1682",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KAS1682",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KAS1682",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1094,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/ffae5f36-ecb0-4722-a985-b7fdf0dbd77b.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/ffae5f36-ecb0-4722-a985-b7fdf0dbd77b.jpg",
+ "colors": [
+  "#bbbbbb",
+  "#000000",
+  "#aaaaaa",
+  "#888888"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 8.9987955,
+ "contrast": 5.1059604,
+ "colortemp": 3.1102805,
+ "brightness": 5.4519606,
+ "titles": [
+  {
+   "title": "Sokkel",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Unknown"
+ ],
+ "original": [
+  {
+   "object_number": "ORIG2919",
+   "titles": [
+    ""
+   ],
+   "technique": [
+    "Marble"
+   ],
+   "object_history_note": [
+    "Italien, Siena, Domkirken"
+   ],
+   "production_date_notes": [
+    "Romansk"
+   ]
+  }
+ ]
+}

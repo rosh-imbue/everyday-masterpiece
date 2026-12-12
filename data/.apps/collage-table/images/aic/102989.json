@@ -1,0 +1,262 @@
+{
+ "data": {
+  "id": 102989,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/102989",
+  "is_boosted": false,
+  "title": "African Hunter",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAHlkYXpqZ3hsa4FubIBwbIJ1cqObmaWdnaafnrSursC8u8G8u8O9vMXDw83NzdXU09PU1NrZ2drc3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAURIBQ9jpQcEgMMS1MIiEIERggAOw==",
+   "width": 1782,
+   "height": 2250,
+   "alt_text": "A work made of wax."
+  },
+  "main_reference_number": "1984.997",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1877,
+  "date_end": 1877,
+  "date_display": "1877",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Pierre-Jules Mêne (French, 1810–1879)",
+  "place_of_origin": "France",
+  "description": null,
+  "short_description": null,
+  "dimensions": "51.8 × 36.2 × 19 cm (20 3/8 × 14 1/4 × 7 1/2 in.)",
+  "dimensions_detail": [
+   {
+    "depth": 19,
+    "width": 36,
+    "height": 51,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Wax",
+  "inscriptions": "Signed and dated: P.J. MENE 1877 (left front)",
+  "credit_line": "Arma Wyler Fund",
+  "catalogue_display": null,
+  "publication_history": "Stanislas Lami, Dictionaire des sculpteurs de l’école française au dix-neuvième siècle 3, reprint (Nendeln, Liechtenstein: Kraus, 1970), p. 430.\n\nIan Wardropper, “Collecting European sculpture at the Art Institute of Chicago,” Apollo 154, 475 (September 2001), pp. 10, 12 (ill.).\n\nMichel Poletti and Alain Richarme, Pierre-Jules Mêne: Catalogue raisonné (Paris: Univers dr Bronze Editions, 2007), pp. 36-37, no F 9 (Chasseur africain no. 2) (ill.).",
+  "exhibition_history": "Paris, Annual Salon, 1878, no. 4452.",
+  "provenance_text": "Shepherd Gallery, New York, by 1984; sold to the Art Institute, 1984.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 14.9608,
+  "color": {
+   "h": 7,
+   "l": 49,
+   "s": 12,
+   "percentage": 0.020290940875319973,
+   "population": 182
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Sculpture",
+  "artwork_type_id": 3,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 32014,
+  "artist_title": "Pierre-Jules Mêne",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   32014
+  ],
+  "artist_titles": [
+   "Pierre-Jules Mêne"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "statuette",
+   "wax",
+   "sculpting",
+   "nineteenth century",
+   "hunter",
+   "organic material",
+   "sculpture",
+   "figure",
+   "french",
+   "forming",
+   "modeling (forming)",
+   "sculpture techniques",
+   "19th century",
+   "animals",
+   "deer",
+   "figure",
+   "guns",
+   "horse",
+   "human",
+   "knife",
+   "man",
+   "weapons"
+  ],
+  "style_id": "TM-15636",
+  "style_title": "nineteenth century",
+  "alt_style_ids": [
+   "TM-13203"
+  ],
+  "style_ids": [
+   "TM-15636",
+   "TM-13203"
+  ],
+  "style_titles": [
+   "nineteenth century",
+   "19th century"
+  ],
+  "classification_id": "TM-114",
+  "classification_title": "statuette",
+  "alt_classification_ids": [
+   "TM-13",
+   "TM-12940",
+   "TM-14976"
+  ],
+  "classification_ids": [
+   "TM-114",
+   "TM-13",
+   "TM-12940",
+   "TM-14976"
+  ],
+  "classification_titles": [
+   "statuette",
+   "sculpture",
+   "figure",
+   "french"
+  ],
+  "subject_id": "TM-13576",
+  "alt_subject_ids": [
+   "TM-12218",
+   "TM-14514",
+   "TM-14859",
+   "TM-12303",
+   "TM-14272",
+   "TM-13637",
+   "TM-15434",
+   "TM-14974",
+   "TM-12304"
+  ],
+  "subject_ids": [
+   "TM-13576",
+   "TM-12218",
+   "TM-14514",
+   "TM-14859",
+   "TM-12303",
+   "TM-14272",
+   "TM-13637",
+   "TM-15434",
+   "TM-14974",
+   "TM-12304"
+  ],
+  "subject_titles": [
+   "hunter",
+   "animals",
+   "deer",
+   "figure",
+   "guns",
+   "horse",
+   "human",
+   "knife",
+   "man",
+   "weapons"
+  ],
+  "material_id": "TM-2438",
+  "alt_material_ids": [
+   "TM-2601"
+  ],
+  "material_ids": [
+   "TM-2438",
+   "TM-2601"
+  ],
+  "material_titles": [
+   "wax",
+   "organic material"
+  ],
+  "technique_id": "TM-12999",
+  "alt_technique_ids": [
+   "TM-4027",
+   "TM-3912",
+   "TM-4053"
+  ],
+  "technique_ids": [
+   "TM-12999",
+   "TM-4027",
+   "TM-3912",
+   "TM-4053"
+  ],
+  "technique_titles": [
+   "sculpting",
+   "forming",
+   "modeling (forming)",
+   "sculpture techniques"
+  ],
+  "theme_titles": [],
+  "image_id": "b4a8a190-54c3-b9f1-5768-4cfea95c0a73",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1984.997"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "African Hunter"
+    ],
+    "weight": 1065,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-07-08T16:36:42-05:00",
+  "updated_at": "2026-10-22T17:18:01-05:00",
+  "timestamp": "2026-12-08T06:29:44-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

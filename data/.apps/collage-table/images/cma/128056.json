@@ -1,0 +1,182 @@
+{
+ "id": 128056,
+ "accession_number": "1950.8",
+ "share_license_status": "CC0",
+ "tombstone": "Louis XV Savonnerie Carpet with Royal Arms, c. 1740–50. Royal Savonnerie Manufactory, Chaillot Workshops (French, est. 1627), Pierre Josse Perrot (French). Savonnerie knotted pile (symmetrical ruf knot), wool, hemp; overall: 546 x 615.6 cm (214 15/16 x 242 3/8 in.). The Cleveland Museum of Art, John L. Severance Fund, 1950.8",
+ "current_location": "216B French and German",
+ "title": "Louis XV Savonnerie Carpet with Royal Arms",
+ "creation_date": "c. 1740–50",
+ "creation_date_earliest": 1735,
+ "creation_date_latest": 1755,
+ "artists_tags": [
+  "male",
+  "gender unknown"
+ ],
+ "culture": [
+  "France"
+ ],
+ "technique": "Savonnerie knotted pile (symmetrical ruf knot), wool, hemp",
+ "support_materials": [],
+ "department": "Textiles",
+ "collection": "Textiles",
+ "type": "Carpet",
+ "measurements": "Overall: 546 x 615.6 cm (214 15/16 x 242 3/8 in.)",
+ "dimensions": {
+  "overall": {
+   "height": 5.46,
+   "height_inch": 214,
+   "height_inch_fraction": 0.9375,
+   "width": 6.156,
+   "width_inch": 242,
+   "width_inch_fraction": 0.375
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [],
+ "exhibitions": {
+  "current": [],
+  "legacy": [
+   {
+    "description": "Gallery 216 textile rotation. The Cleveland Museum of Art, Cleveland, OH (May 28, 2008-present).",
+    "opening_date": "2008-05-28T00:00:00"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "made for Louis XV to present to Stanislaus of Poland (1677-1766), the son of Raphael Leczinsky, Grand Treasurer of Poland.  When Charles XII of Sweden dethroned August II, King of Poland and Elector of Saxony, Stanislaus was elected King of Poland in 1705; the result of the Battle of Pultowa obliged him to abdicate, and he lived afterwards in the Castle of Nancy, France, where is seems likely this carpet was placed.  (A. & R. Ball, New York).",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": null
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": null,
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "This spectacular carpet, one of three with this royal pattern, was originally designed for Louis XV’s dining room at chateau La Muette by the prominent Savonnerie artist Pierre-Josse Perrot in 1735. The royal arms of France on the orb are topped by a crown with eagle’s wings. Cornucopia issue from corner pieces that alternate with military trophies. The lively artistic style was simplified for faster weaving and a brown ground was used to heighten the brilliant colors.The Savonnerie factory was founded in the early 1600s to create French versions of Oriental carpets, whose import had created a drain on the economy. The technique, copying Turkish carpets, has wool pile formed with symmetrical rug-knots, wool warps, and hemp wefts.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q60761525"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1950.8-louis-xv-savonnerie"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+   "page_number": "Mentioned and Reproduced: cat. no. 290",
+   "url": "https://archive.org/details/CMAHandbook1958/page/n58"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+   "page_number": "Reproduced: p. 136",
+   "url": "https://archive.org/details/CMAHandbook1966/page/n160"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+   "page_number": "Reproduced: p. 136",
+   "url": "https://archive.org/details/CMAHandbook1969/page/n160"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+   "page_number": "Reproduced: p. 179",
+   "url": "https://archive.org/details/CMAHandbook1978/page/n199"
+  },
+  {
+   "citation": "Langeois, David, Daniel Alcouffe, and Sandrine Riahi. <em>Quelques chefs-d'oeuvre de la collection Djahanguir Riahi: ameublement français du XVIIIe siècle</em>. [Milano]: Franco Maria Ricci, 1999.",
+   "page_number": "p. 170-171",
+   "url": ""
+  },
+  {
+   "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+   "page_number": "Mentioned and reproduced: P. 368-369",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1950.8",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1950.8/1950.8_web.jpg",
+   "width": "1212",
+   "height": "893",
+   "filesize": "996877",
+   "filename": "1950.8_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1950.8/1950.8_print.jpg",
+   "width": "3400",
+   "height": "2506",
+   "filesize": "6618909",
+   "filename": "1950.8_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1950.8/1950.8_full.tif",
+   "width": "4151",
+   "height": "3059",
+   "filesize": "38142208",
+   "filename": "1950.8_full.tif"
+  }
+ },
+ "alternate_images": [],
+ "creditline": "John L. Severance Fund",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 128056,
+ "creators": [
+  {
+   "id": 11823,
+   "description": "Royal Savonnerie Manufactory, Chaillot Workshops (French, est. 1627)",
+   "extent": null,
+   "qualifier": null,
+   "role": "manufacturer",
+   "biography": null,
+   "name_in_original_language": null,
+   "death_year": "1825",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  },
+  {
+   "id": 33373,
+   "description": "Pierre Josse Perrot (French)",
+   "extent": null,
+   "qualifier": null,
+   "role": "designed by",
+   "biography": "worked at Savonnerie from 1725 to 1750.",
+   "name_in_original_language": null,
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 2
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1950-01-23T00:00:00",
+ "sortable_date": 1735,
+ "date_added_to_oa": null,
+ "date_text": "c. 1740–50",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [
+  "Carpet"
+ ],
+ "is_highlight": false,
+ "updated_at": "2026-08-22 11:53:13.690000"
+}

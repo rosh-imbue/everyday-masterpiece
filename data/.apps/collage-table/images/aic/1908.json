@@ -1,0 +1,210 @@
+{
+ "data": {
+  "id": 1908,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/1908",
+  "is_boosted": false,
+  "title": "Fragment",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhAwAFAPMAAFxZLV5aLFZWNFpYMVlbMFlaNmVbM2VlMmlgMG5qN2BgOGdoPHBqNXVxNnV1PgAAACH5BAAAAAAALAAAAAADAAUAAAQL0KBQGFmuqXTEABEAOw==",
+   "width": 967,
+   "height": 1524,
+   "alt_text": "A work made of silk, plain weave with plain interlacings of secondary binding warps and supplementary patterning wefts."
+  },
+  "main_reference_number": "1895.677",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1575,
+  "date_end": 1600,
+  "date_display": "1575/1600",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "Italy",
+  "place_of_origin": "Italy",
+  "description": null,
+  "short_description": null,
+  "dimensions": "55.5 × 37.4 cm (21 7/8 × 14 3/4 in.); Repeat: 34.5 × 17.5 cm (13 5/8 × 6 7/8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 37,
+    "height": 55,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": null,
+    "width": 17,
+    "height": 34,
+    "diameter": null,
+    "clarification": "Repeat"
+   }
+  ],
+  "medium_display": "Silk, plain weave with plain interlacings of secondary binding warps and supplementary patterning wefts",
+  "inscriptions": null,
+  "credit_line": "Gift of Martin A. Ryerson through the Antiquarian Society",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 4,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 58.6698,
+  "color": {
+   "h": 54,
+   "l": 59,
+   "s": 84,
+   "percentage": 0.002052935385197622,
+   "population": 23
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Textile",
+  "artwork_type_id": 5,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": null,
+  "artist_title": null,
+  "alt_artist_ids": [],
+  "artist_ids": [],
+  "artist_titles": [],
+  "category_ids": [
+   "PC-14"
+  ],
+  "category_titles": [
+   "Textiles"
+  ],
+  "term_titles": [
+   "silk (textile)",
+   "plain weaving",
+   "flowers",
+   "textile",
+   "animals",
+   "weaving",
+   "weft patterning",
+   "birds",
+   "fountains"
+  ],
+  "style_id": null,
+  "style_title": null,
+  "alt_style_ids": [],
+  "style_ids": [],
+  "style_titles": [],
+  "classification_id": "TM-69",
+  "classification_title": "textile",
+  "alt_classification_ids": [
+   "TM-159"
+  ],
+  "classification_ids": [
+   "TM-69",
+   "TM-159"
+  ],
+  "classification_titles": [
+   "textile",
+   "weaving"
+  ],
+  "subject_id": "TM-10482",
+  "alt_subject_ids": [
+   "TM-12218",
+   "TM-11211",
+   "TM-10495"
+  ],
+  "subject_ids": [
+   "TM-10482",
+   "TM-12218",
+   "TM-11211",
+   "TM-10495"
+  ],
+  "subject_titles": [
+   "flowers",
+   "animals",
+   "birds",
+   "fountains"
+  ],
+  "material_id": "TM-2579",
+  "alt_material_ids": [],
+  "material_ids": [
+   "TM-2579"
+  ],
+  "material_titles": [
+   "silk (textile)"
+  ],
+  "technique_id": "TM-10513",
+  "alt_technique_ids": [
+   "TM-4227"
+  ],
+  "technique_ids": [
+   "TM-10513",
+   "TM-4227"
+  ],
+  "technique_titles": [
+   "plain weaving",
+   "weft patterning"
+  ],
+  "theme_titles": [],
+  "image_id": "b7d5c25c-b6bb-b9f1-539c-54cffaba61af",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1895.677"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Fragment"
+    ],
+    "weight": 7810,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-10-13T13:45:28-05:00",
+  "updated_at": "2026-10-22T14:43:20-05:00",
+  "timestamp": "2026-12-08T06:37:45-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

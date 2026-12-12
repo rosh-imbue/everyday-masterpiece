@@ -1,0 +1,78 @@
+{
+ "objectID": 463232,
+ "isHighlight": false,
+ "accessionNumber": "09.50.1024",
+ "accessionYear": "1909",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/md/original/sf09-50-1024s1.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/md/web-large/sf09-50-1024s1.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/md/original/sf09-50-1024.jpg"
+ ],
+ "constituents": null,
+ "department": "Medieval Art",
+ "objectName": "Textile",
+ "title": "Textile with Brocade",
+ "culture": "Italian",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "14th century",
+ "objectBeginDate": 1300,
+ "objectEndDate": 1399,
+ "medium": "Silk, gold thread",
+ "dimensions": "Overall: 6 5/16 × 4 1/8 in. (16.1 × 10.5 cm)\r\nStorage (Mat): 13 × 8 1/2 in. (33 × 21.6 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Length": 16.1,
+    "Width": 10.5
+   }
+  },
+  {
+   "elementName": "Storage",
+   "elementDescription": "Mat",
+   "elementMeasurements": {
+    "Height": 33.020065,
+    "Width": 21.590044
+   }
+  }
+ ],
+ "creditLine": "Rogers Fund, 1909",
+ "geographyType": "Made in",
+ "city": "Venice?",
+ "state": "",
+ "county": "",
+ "country": "Italy",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Woven-Brocade",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-31T04:54:36.6Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/463232",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

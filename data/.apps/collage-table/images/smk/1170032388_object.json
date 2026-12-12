@@ -1,0 +1,150 @@
+{
+ "id": "1170032388_object",
+ "created": "2020-03-21T14:42:55Z",
+ "modified": "2026-01-20T08:12:35Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1835-01-01T00:00:00Z",
+ "acquisition_date_precision": "1835-12-31",
+ "dimensions": [
+  {
+   "notes": "505 x 385 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "505"
+  },
+  {
+   "notes": "505 x 385 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "385"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Bemærkninger over en Samling af Blomstertegninger i den kongelige Kobberstiksamling",
+   "author": "J.F. Schow",
+   "shelfmark": "6566",
+   "year_of_publication": "1849"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Flowers and World Views",
+   "date_start": "2014-05-23T00:00:00.000Z",
+   "date_end": "2014-10-24T00:00:00.000Z",
+   "venue": "Schloss Gottorf"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Påskrift med blyant ø.t.h.: \"43\"; hver afbildning er betegnet med bogstaver med blyant t.h.: \"a\"-\"c\"",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "parchment"
+ ],
+ "object_names": [
+  {
+   "name": "Gouache"
+  },
+  {
+   "name": "Drawing"
+  }
+ ],
+ "part_of": [
+  "KKSgb2949"
+ ],
+ "production": [
+  {
+   "creator": "Holtzbecker, Hans Simon",
+   "creator_forename": "Hans Simon",
+   "creator_surname": "Holtzbecker",
+   "creator_date_of_birth": "1610-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1671-01-01T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "MALE",
+   "creator_history": "Dokumenteret virksom i Gottorp mellem 1650-59. Dødsdato sandsynligvis 21. marts 1671 (Cuveland 1989, 5)",
+   "creator_lref": "35199_person"
+  },
+  {
+   "creator": "Merian, Maria Sibylla",
+   "creator_forename": "Maria Sibylla",
+   "creator_surname": "Merian",
+   "creator_date_of_birth": "1647-04-02T00:00:00.000Z",
+   "creator_date_of_death": "1717-01-13T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "FEMALE",
+   "creator_history": "Maria Sibylla Merian, der som skildrer i tegning og gouache af blomster og insekter er højt anset i europæisk kunst- og videnskabshistorie, og hvis kobberstukne værker spredtes over hele Europa på hendes egen tid, blev optaget i Weilbachs Kunstnerleksikon, 3. udg., da hun mentes at have arbejdet i Danmark (i Gottorp). Antagelsen støttedes på Robert Schmidts omtale af en række folianter i Kobberstiksamlingen, tilskrevet M., med blomstertegninger fra de store væksthuse på Gottorp Slot. I 1989 påviste Helga de Cuveland imidlertid, at folianternes tegninger er udført af Hans Simon Holtzbecher i 1649-59. En serie på 50 blomster- og insekttegninger (Rosenborg), der er sikre arbejder af M. og allerede nævnt i inventariet 1696, synes ikke at have relation til Gottorp.",
+   "creator_qualifier": "earlier ascribed to",
+   "creator_role": "earlier ascribed to",
+   "creator_lref": "9490_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1649-01-01T00:00:00.000Z",
+   "end": "1659-12-31T00:00:00.000Z",
+   "period": "1649-1659"
+  }
+ ],
+ "techniques": [
+  "Gouache on parchment"
+ ],
+ "number_of_parts": 90,
+ "object_number": "KKSgb2949/43",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb2949/43",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb2949/43",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb2949/43",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb2949/43",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb2949/43",
+ "production_dates_notes": [
+  "Værkdatering: 1649-1659",
+  "Helga de Cuveland, 1989"
+ ],
+ "work_status": [
+  "part of an artwork"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/xs55mj293_KKSgb2949-43.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/xs55mj293_KKSgb2949-43.tif.jp2/info.json",
+ "image_width": 6101,
+ "image_height": 8150,
+ "image_size": 51448508,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/xs55mj293_KKSgb2949-43.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi94czU1bWoyOTNfS0tTZ2IyOTQ5LTQzLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjI5NDkvNDMiLCJudW0iOiIifV0=/KKSgb2949/43.jpg",
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#f0f3c7",
+  "#d7eac3",
+  "#593d1c"
+ ],
+ "suggested_bg_color": [
+  "#593d1c"
+ ],
+ "entropy": 9.439349,
+ "contrast": 2.8747299,
+ "saturation": 1.5635624,
+ "colortemp": 3.4622886,
+ "brightness": 8.038174,
+ "titles": [
+  {
+   "title": "Anemone sylvestris (sommer-anemone); Ranunculus monspeliacus (silke-ranunkel); Ranunculus asiaticus (have-ranunkel)",
+   "type": "beskrivelse",
+   "language": "latin"
+  }
+ ],
+ "artist": [
+  "Hans Simon Holtzbecker"
+ ]
+}

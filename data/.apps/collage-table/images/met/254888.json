@@ -1,0 +1,83 @@
+{
+ "objectID": 254888,
+ "isHighlight": false,
+ "accessionNumber": "56.171.30",
+ "accessionYear": "1956",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DP115820.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DP115820.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "Greek and Roman Art",
+ "objectName": "Hydria, kalpis",
+ "title": "Terracotta hydria: kalpis (water jar)",
+ "culture": "Greek, Attic",
+ "period": "Archaic",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 510 BCE",
+ "objectBeginDate": -510,
+ "objectEndDate": -510,
+ "medium": "Terracotta",
+ "dimensions": "H. 13 in. (33 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 32.99
+   }
+  }
+ ],
+ "creditLine": "Fletcher Fund, 1956",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Vases",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-10-24T04:51:05.727Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/254888",
+ "tags": [
+  {
+   "term": "Soldiers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300185678",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q4991371"
+  },
+  {
+   "term": "Shields",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300036869",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q131559"
+  },
+  {
+   "term": "Spears",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300037038",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q44475"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116290231",
+ "isTimelineWork": false,
+ "GalleryNumber": "171"
+}

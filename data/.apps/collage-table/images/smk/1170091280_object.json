@@ -1,0 +1,201 @@
+{
+ "id": "1170091280_object",
+ "created": "2020-03-22T01:58:25Z",
+ "modified": "2026-11-27T07:14:13Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1759-01-01T00:00:00Z",
+ "acquisition_date_precision": "1759-12-31",
+ "dimensions": [
+  {
+   "notes": "1200 x 1785 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "120"
+  },
+  {
+   "notes": "1200 x 1785 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "178.5"
+  },
+  {
+   "type": "height",
+   "unit": "cm",
+   "value": "145"
+  },
+  {
+   "type": "width",
+   "unit": "cm",
+   "value": "203"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Museets forøgelser med flamske malerier fra det 17de aarhundrede",
+   "author": "Karl Madsen",
+   "notes": "p. 70",
+   "shelfmark": "15133",
+   "year_of_publication": "1925"
+  },
+  {
+   "title": "Den kongelige Malerisamlings Tilblivelse",
+   "author": "Peter Hertz",
+   "notes": "p. 378",
+   "shelfmark": "15619",
+   "year_of_publication": "1924"
+  },
+  {
+   "title": "Niederländisches Künstler-Lexikon: Auf Grund archivalischer Forschungen bearbeitet. I-III",
+   "author": "Alfred von Wurzbach",
+   "notes": "vol. II: p. 634",
+   "shelfmark": "1832",
+   "year_of_publication": "1906-1911"
+  },
+  {
+   "title": "Flemish paintings: 1600 - 1800",
+   "author": "Olaf Koester",
+   "notes": "p. 234-36, afb. p. 374 fig. 149 (replik udført af Snyders)",
+   "shelfmark": "2000-589",
+   "year_of_publication": "2000"
+  },
+  {
+   "title": "Les peintres flamands de nature morte au XVIIe siècle",
+   "author": "Edith Greindl",
+   "notes": "p. 184 afb. planche 42",
+   "shelfmark": "24220",
+   "year_of_publication": "1956"
+  },
+  {
+   "title": "Geschichte der Kunst in Flandern",
+   "author": "Max Rooses",
+   "notes": "p. 297, afb. fig. 537",
+   "shelfmark": "2748",
+   "year_of_publication": "1914"
+  },
+  {
+   "title": "Restaureringsbilleder: tryk og tegninger",
+   "author": "Ubekendt",
+   "notes": "p. 69-72, nr. 20, afb. pp. 69-72, farveplanche (detaille) ovf. p. 80",
+   "shelfmark": "51267",
+   "year_of_publication": "1984"
+  },
+  {
+   "title": "Les peintres flamands de nature morte au XVIIe siècle",
+   "author": "Edith Greindl",
+   "notes": "p. 76, 377 kat. 154, afb. p. 290 fig. 193",
+   "shelfmark": "65610",
+   "year_of_publication": "1983"
+  },
+  {
+   "title": "Frans Snyders: Stilleben- und Tiermaler 1579-1657",
+   "author": "Hella Robels",
+   "notes": "p. 192 nr. 26c (værkstedsarbejde)",
+   "shelfmark": "97-070",
+   "year_of_publication": "1989"
+  },
+  {
+   "title": "Frans Snyders' Entwicklung als Stillebenmaler",
+   "author": "Hella Robels",
+   "notes": "p. 90 note 40",
+   "year_of_publication": "1969"
+  },
+  {
+   "title": "Pots and Pans",
+   "author": "Arthur Edwin Bye",
+   "notes": "p. 60",
+   "year_of_publication": "1921"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Clinch!",
+   "date_start": "2004-04-01T00:00:00.000Z",
+   "date_end": "2004-11-28T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Restaureringsbilleder : en udstilling om bevaring og undersøgelse af ældre kunst : maleri",
+   "date_start": "1984-09-01T00:00:00.000Z",
+   "date_end": "1984-11-18T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Snijders, Frans",
+   "creator_forename": "Frans",
+   "creator_surname": "Snijders",
+   "creator_date_of_birth": "1579-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1657-01-01T00:00:00.000Z",
+   "creator_nationality": "Flemish",
+   "creator_gender": "MALE",
+   "creator_lref": "30384_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1620-01-01T00:00:00.000Z",
+   "end": "1623-12-31T00:00:00.000Z",
+   "period": "1620-1623"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Still Life with Fruit on a Table",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSsp209",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSsp209",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSsp209",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSsp209",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSsp209",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSsp209",
+ "production_dates_notes": [
+  "Værkdatering: Begyndelsen af 1620'erne",
+  "Dateringen er baseret på et fagligt skøn, se: Koester, 2000, p. 235"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1070,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/49cf1c39-3281-42c0-8c11-28775aa21a6a.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/49cf1c39-3281-42c0-8c11-28775aa21a6a.jpg",
+ "colors": [
+  "#000000",
+  "#593d1c",
+  "#956830",
+  "#5a5527",
+  "#382510"
+ ],
+ "suggested_bg_color": [
+  "#956830"
+ ],
+ "entropy": 9.660911,
+ "contrast": 2.969286,
+ "saturation": 6.648411,
+ "colortemp": 5.2183323,
+ "brightness": 3.0342693,
+ "artist": [
+  "Frans Snijders"
+ ]
+}

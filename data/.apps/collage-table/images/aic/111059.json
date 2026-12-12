@@ -1,0 +1,274 @@
+{
+ "data": {
+  "id": 111059,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/111059",
+  "is_boosted": false,
+  "title": "Flowers and Fruit in a Porcelain Bowl",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAABsWEhwXFB4YFBwYFiAaFCEcFiIeFyIeGSQfGCUfGSMgGyUgGSciHCYiHSciHicjHisjGi8nHzEoHTUqHjMsHT4uHisnIC0nIC8pIjUtITQtIzQuJjUuJkA0JkM6LEhANExHO21dR2xdSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYgwAKiMGgEAAtKZeKREBQIUagDKWY+IEvjgMlEGpjNJggAOw==",
+   "width": 12404,
+   "height": 9371,
+   "alt_text": "A work made of oil on canvas."
+  },
+  "main_reference_number": "1947.511",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1640,
+  "date_end": 1650,
+  "date_display": "c. 1645",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Juan de Zurbarán (Spanish, 1620–1649)",
+  "place_of_origin": "Spain",
+  "description": "<p>Long assumed to be the work of <a href=\"https://www.artic.edu/artists/42406/francisco-de-zurbaran\">Francisco de Zurbarán</a>, the leading painter in Seville, Spain, this canvas is now considered to be by his son, Juan de Zurbarán, who specialized in exquisitely painted still lifes during his short career. The precise, sensuous application of paint and dramatic lighting are typical of Juan, whose style can be identified through only a few signed paintings. The expensive imported Chinese porcelain bowl would have appealed to the wealthy clientele who purchased his refined yet exuberant compositions.</p>\n",
+  "short_description": "Long assumed to be by Francisco de Zurbarán, the leading painter in Seville, Spain, this work is now considered to be by his son, Juan de Zurbarán, who specialized in exquisitely painted still lifes during his short career. The precise, sensuous application of paint and dramatic lighting are typical of Juan, whose style can be identified through only a few signed paintings.",
+  "dimensions": "82.6 × 108.6 cm (32 1/2 × 42 3/4 in.); Framed: 102.9 × 128.3 × 12.7 cm (40 1/2 × 50 1/2 × 5 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 108,
+    "height": 82,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 12,
+    "width": 128,
+    "height": 102,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": null,
+  "credit_line": "Wirt D. Walker Fund",
+  "catalogue_display": null,
+  "publication_history": "Catálogo de la galería de cuadros del Exmo. Sr. D. José de Madrazo (Madrid, 1856), p. 108, no. 449.\n\nJosé Cascales y Muñoz, Francisco de Zurburán, Su época, su vida y sus obras, Madrid, 1911, p. 93.\n\nHugo Kehrer, Francisco de Zurburán, Munich, 1918, p. 147.\n\nMartin S. Soria, “Zurbaran, Right and Wrong,” Art in America 32, no. 3 (1944), pp. 129, fig. 2.\n\nM. S. Soria, “Francisco de Zurbarán, a Study of his Style,” pt. II, Gazette des Beaux-Arts, ser. 6, 25 (1944), p. 164.\n\nHelmut P. G. Seckel, “Francisco de Zurbarán as a Painter of Still Life,” Gazette des Beaux-Arts, ser. 6, 30 (1946), pp. 288-289, fig. 8 and ser. 6, 31 (1947), p. 62, no. VII.\n\nPatrick T. Malone, “A Spanish Still Life,” pt. 2, Bulletin of the Art Institute of Chicago 42 (1948), p. 17, ill. cover.\n\nMartin S. Soria, The Paintings of Zurbarán. complete edition (London, 1955), p. 177, no. 178, ill.\n\nCésar Pemán, “Juan de Zurbarán,” Archivo Español de Arte 31, 1958, pp. 201–210, pl. 4.\n\nPaul Guinard, Zurbarán et les peintres espagnols de la vie monastique (Paris, 1960), p. 281, no. 603.\n\nCésar Pemán, “Sobre bodegones zurbaranescos,” Archive Español de Arte 34 (1961), pp. 275–6.\n\nThe Art Institute of Chicago, Paintings in The Art Institute of Chicago: A Catalogue of the Picture Collection (Chicago, 1961) p. 490, ill. p. 97.\n\nRámon Torres Martín, Zurbarán; El Pintor Gótico del Siglo XVII (Seville, 1963), pp. LXXXVI, 206, no. 114, ill, p. 144. \n\nJohn Maxon, The Art Institute of Chicago, (London, 1970), pp. 258 (ill), 288.\n\nRamón Torres Martín, La Naturaleza Muerta en la Pintura Española (Barcelona. 1971), pp. 57-58, 69, 72, pl. 16.\n\nMina Gregori and Tiziana Frati,  L’Opera completa di Zurbarán (Milan, 1973), p. 117, no. 567.\n\nNina Ayala Mallory, “Museum News: Spanish Still Life in the Golden Age: 1600-1650,” (ex. Review), Art Journal 45, no. 4 (1985), p. 355.\n\nEnriqueta Harris, “Exhibition reviews. Fort Worth and Toledo: Spanish Still Life,” Burlington Magazine 127, (1985), p. 643-44, fig. 98.\n\nWilliam B. Jordan in An Eye on Nature: Spanish Still-Life Paintings from Sánchez Cotán to Goya, exh. cat. Matthiesen Fine Art Ltd., London, 1997, pp. 107–109.\n\nEduardo Alaminos López and Eduardo Salas Vázquez, “José de Madrazo, coleccionista” in Jose de Madrazo (1781–1859), exh. cat., Fundación Marcelino Botín, Santander and Museo Municipal, Madrid, 1998, p. 174.\n\nPeter Cherry, Arte y Naturaleza, El Bodegón Español en el Siglo de Oro (Aranjuez, 1999), 248 (detail), 250, 264, pl. 83.\n\nJavier Portus, \"La collección de natures mortes espanyoles del museo de Prado: Notes per a una història sense final\" in Natures mortes de Sánchez Cotán a Goya.  A l'entorn de la Colleccio Naseiro adquirida per al Prado, exhib. cat., Museu Nacional d'Art de Catalunya, Barcelona, 2007, pp.  37, 228, 231.\n\nEnrique Valdivieso, Bodegones, floreros y trampantojos en la pintura barroca sevillana (Valencina de la Concepción Sevilla : Renacimiento, 2021), 76 fig. 102, 78.\n\nFrancesca Whitlum-Cooper, Daniel Sobrino Ralston, Imogen Tedbury and Rebecca Long, eds., Zurbarán, exh. cat. (London: National Gallery, 2026), 135, 136–37 (ill.), 187n18, 187n25, 191, fig. 71.\n\nCharlotte Chastel-Rousseau, Zurbarán (1598–1664), exh. cat. (Paris: Louvre, 2026), 154–55, 160–61, 290, 310, cat. 45, (ill.).",
+  "exhibition_history": "Madrid, Museo Nacional del Prado, Exposicion de Zurbarán, 1905, cat. 48.\n\nNew York, M. Knoedler and Company, Exhibition Celebrating Knoedler: One Hundred Years, 1846–1946, April 1–27, 1946, cat. 101, as Francisco de Zurbarán.\n\nNew York, E. and A. Silberman Galleries, An Exhibition of Paintings for the benefit of the Research Fund of Art and Archeology, The Spanish Institute, Inc., October 12–November 1, 1955, cat. 21.\n\nNewark, New Jersey, The Newark Museum, The Golden Age of Spanish Still-life Painting late 16th through early 19th centuries, December 10, 1964–January 26, 1965, no. 39, as Francisco de Zurbarán.\n\nFort Worth, Kimbell Art Museum, Spanish Still Life in the Golden Age 1600-1650, 11 May – 4 August 1985; Toledo, Toledo Museum of Art, September 8–November 3, 1985, cat. 46.\n\nChicago, Art Institute, The Art of the Edge: European frames 1300–1900, October 17–December 14, 1986, cat. 31.\n\nMadrid, Museo Nacional del Prado, Flores españolas del Siglo de Oro. La pintura de Flores en la España del siglio XVII, November 15, 2002–February 2, 2003, cat. 9. \n\nMadrid, Museo Nacional Thyssen-Bornemisza, Zurbarán: una nueva mirada, 9 June - 13 September 2015; Düsseldorf, Museum Kunstpalast, 10 October 2015 - 31 January 2016, cat. no. 55.\n\nLondon, National Gallery, Zurbarán, Oct. 1, 2026–Jan. 31, 2027, no cat. no., fig. 71; Paris, Musée du Louvre, Zurbarán (1598–1664), Feb. 25–June 17, 2027, cat. 45; Art Institute of Chicago, Zurbarán: Divine Light, Feb. 28–June 17, 2027.",
+  "provenance_text": "Don José de Madrazo y Agudo (died 1859), Madrid by 1856 [Madrazo cat. 449]; sold by his heirs to Don José de Salamanca, Marqués de Salamanca, Madrid in 1861 [see Alaminos López and Salas Vázquez 1998, p. 169]. Condesa de Montarco, Madrid by 1905 [lent by her to Madrid 1905; see also handwritten annotation in stretcher]. Art market, probably by June 1933 [photographs both inscribed with the number N3939, bear expertises by Tancred Borenius of June 1933 and August L. Mayer of October 22, 1934; photos in curatorial file].  Knoedler and Co., New York, 1935 [according to New York 1955, cat. 21]. Arnold Seligmann, Rey and Company, New York, by 1936 [this and the following according to Brummer Gallery Records, object inventory card N3939; digitized by the Cloisters Library and Archives, Metropolitan Museum of Art, copy in curatorial file]; sold to Brummer Gallery, New York, May 26, 1936, for $7,000; sold to E. and A. Silberman Galleries, New York, June 25, 1947, as part of a lot for $20,000; purchased by the Art Institute, 1947.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1948,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 0,
+  "color": {
+   "h": 41,
+   "l": 48,
+   "s": 26,
+   "percentage": 6.194193968637626e-05,
+   "population": 72
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": "<p>On loan to Musée du Louvre in Paris for <i>Zurbarán: Divine Light</i></p>",
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 43722,
+  "artist_title": "Juan de Zurbarán",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   43722
+  ],
+  "artist_titles": [
+   "Juan de Zurbarán"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "oil on canvas",
+   "oil paint (paint)",
+   "oil painting",
+   "17th Century",
+   "still life",
+   "porcelain",
+   "oil paintings (visual works)",
+   "paint",
+   "spanish",
+   "canvas",
+   "paint",
+   "painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "bowl",
+   "Chinese",
+   "flowers",
+   "foliage",
+   "fruit",
+   "pears",
+   "painting",
+   "european painting"
+  ],
+  "style_id": "TM-13770",
+  "style_title": "17th Century",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-13770"
+  ],
+  "style_titles": [
+   "17th Century"
+  ],
+  "classification_id": "TM-66",
+  "classification_title": "oil on canvas",
+  "alt_classification_ids": [
+   "TM-78",
+   "TM-10387",
+   "TM-15664",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-66",
+   "TM-78",
+   "TM-10387",
+   "TM-15664",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "oil on canvas",
+   "oil paintings (visual works)",
+   "paint",
+   "spanish",
+   "painting",
+   "european painting"
+  ],
+  "subject_id": "TM-8937",
+  "alt_subject_ids": [
+   "TM-12277",
+   "TM-13690",
+   "TM-12549",
+   "TM-10482",
+   "TM-11206",
+   "TM-11204",
+   "TM-14350"
+  ],
+  "subject_ids": [
+   "TM-8937",
+   "TM-12277",
+   "TM-13690",
+   "TM-12549",
+   "TM-10482",
+   "TM-11206",
+   "TM-11204",
+   "TM-14350"
+  ],
+  "subject_titles": [
+   "still life",
+   "porcelain",
+   "bowl",
+   "Chinese",
+   "flowers",
+   "foliage",
+   "fruit",
+   "pears"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "canvas",
+   "paint",
+   "painting"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques"
+  ],
+  "theme_titles": [],
+  "image_id": "9e4bfbcc-176f-3dac-4529-f67c9a98065c",
+  "alt_image_ids": [
+   "a7d66524-773e-2e3d-7824-880886f8ec24"
+  ],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1947.511"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Flowers and Fruit in a Porcelain Bowl"
+    ],
+    "weight": 4217,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-12-08T00:30:01-06:00",
+  "updated_at": "2026-12-08T03:30:47-06:00",
+  "timestamp": "2026-12-08T06:30:35-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

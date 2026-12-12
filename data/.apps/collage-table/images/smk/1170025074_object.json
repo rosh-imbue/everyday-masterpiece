@@ -1,0 +1,176 @@
+{
+ "id": "1170025074_object",
+ "created": "2020-03-21T13:14:24Z",
+ "modified": "2025-07-11T17:37:14Z",
+ "current_location_name": "Sal 220",
+ "current_location_date": "2018-08-10T00:00:00Z",
+ "acquisition_date": "1918-01-01T00:00:00Z",
+ "acquisition_date_precision": "1918-12-31",
+ "dimensions": [
+  {
+   "notes": "265 x 315 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "26.5"
+  },
+  {
+   "notes": "265 x 315 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "31.5"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "39.5"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "44.7"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "8"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "David Jacobsen i Paris",
+   "author": "Jette Kjærboe",
+   "notes": "p. 96-98, fig. 14, 104 note 107."
+  },
+  {
+   "title": "David Jacobsen",
+   "author": "Ubekendt",
+   "notes": "kat. 36 (\"Katten\").",
+   "year_of_publication": "1918"
+  },
+  {
+   "title": "Danske Jødiske Kunstnere",
+   "author": "Ubekendt",
+   "notes": "kat. 914 (\"Katten\").",
+   "year_of_publication": "1908"
+  },
+  {
+   "title": "Museets sidste Forøgelser af ældre dansk Malerkunst",
+   "author": "Karl Madsen",
+   "notes": "p. 166.",
+   "year_of_publication": "1918"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Pissarro. Et møde på Skt. Thomas",
+   "date_start": "2017-03-10T00:00:00.000Z",
+   "date_end": "2017-07-02T00:00:00.000Z",
+   "venue": "Ordrupgaard"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "David Jacobsen 1860",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Jacobsen, David",
+   "creator_forename": "David",
+   "creator_surname": "Jacobsen",
+   "creator_date_of_birth": "1821-07-02T00:00:00.000Z",
+   "creator_date_of_death": "1871-04-22T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "David Jacobsen opgav i akademiårene skulpturen til fordel for portræt- og primært genremaleri i traditionen fra J. Friedlænder og David Monies. I hovedværket Søndag eftermiddag ved badeanstalten på øen Føhr, 1854, leverede J. dog et originalt bidrag til dansk folkelivsmaleri i skildringen af mødet mellem lokalbefolkningen og de ferierende byboere. Under Paris-opholdet 1855-69 fortsatte J. at male gennemarbejdede og detaljerede genremotiver og udførte desuden enkelte religiøse billeder. Kunsthistorien har valgt at fremhæve J.s mange uprætentiøse parisiske interiør- og gademotiver på grund af værkernes førimpressionistiske kvaliteter i motivvalg og lys- og farvebehandling. Interiørbillederne er også beslægtet med især Corots værker, og det er sandsynligt, at venskabet med franske kunstnere som Pissarro, som han en tid delte atelier med, har sat spor i J.s kunst. Som andre internationalt orienterede danske kunstnere var J. i opposition til det hjemlige nationale maleri, men formåede ikke som andre at skabe sig en karriere i udlandet. I fortvivlelse over sin udsigtsløse fremtid valgte J. at begå selvmord 1871 under et ophold i Firenze.",
+   "creator_lref": "6050_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1860-01-01T00:00:00.000Z",
+   "end": "1860-12-31T00:00:00.000Z",
+   "period": "1860"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "The Cat in the Studio",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS3402",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS3402",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS3402",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS3402",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS3402",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS3402",
+ "production_dates_notes": [
+  "Værkdatering: 1860"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": true,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/2514nm30s_kms3402.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/2514nm30s_kms3402.tif.jp2/info.json",
+   "width": 4744,
+   "height": 3280,
+   "size": 16107833.103448275,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/2514nm30s_kms3402.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/2514nm30s_kms3402.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/cn69m765x_kms3402-cropped.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/cn69m765x_kms3402-cropped.tif.jp2/info.json",
+ "image_width": 3773,
+ "image_height": 3164,
+ "image_size": 12359393,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/cn69m765x_kms3402-cropped.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9jbjY5bTc2NXhfa21zMzQwMi1jcm9wcGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVMzNDAyIiwibnVtIjoiIn1d/KMS3402.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#191909",
+  "#5a5527",
+  "#908d41",
+  "#956830",
+  "#33140c"
+ ],
+ "suggested_bg_color": [
+  "#908d41"
+ ],
+ "entropy": 9.7812195,
+ "contrast": 2.6962907,
+ "saturation": 4.121473,
+ "colortemp": 4.640539,
+ "brightness": 4.5632677,
+ "has_text": true,
+ "artist": [
+  "David Jacobsen"
+ ]
+}

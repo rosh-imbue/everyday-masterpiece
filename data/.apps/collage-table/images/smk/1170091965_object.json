@@ -1,0 +1,107 @@
+{
+ "id": "1170091965_object",
+ "created": "2020-03-22T02:10:59Z",
+ "modified": "2025-07-11T18:10:10Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1749-01-01T00:00:00Z",
+ "acquisition_date_precision": "1848-12-31",
+ "dimensions": [
+  {
+   "notes": "410 x 540 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "41"
+  },
+  {
+   "notes": "410 x 540 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "54"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "J. GRIFFIER",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "copper"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Griffier, Jan I",
+   "creator_forename": "Jan I",
+   "creator_surname": "Griffier",
+   "creator_date_of_birth": "1643-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1718-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_lref": "33833_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1660-01-01T00:00:00.000Z",
+   "end": "1718-12-31T00:00:00.000Z",
+   "period": "1660-1718"
+  }
+ ],
+ "techniques": [
+  "Oil on copper"
+ ],
+ "titles": [
+  {
+   "title": "Mountain Scenery with River",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSst23",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSst23",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSst23",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSst23",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSst23",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSst23",
+ "production_dates_notes": [
+  "Værkdatering"
+ ],
+ "work_status": [
+  "pendant"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1225,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/5c9ccb5e-2026-4140-8119-3fc48e831ee6.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/5c9ccb5e-2026-4140-8119-3fc48e831ee6.jpg",
+ "colors": [
+  "#777777",
+  "#eeeeee",
+  "#cccccc",
+  "#222222",
+  "#666666"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 8.958028,
+ "contrast": 4.9362903,
+ "colortemp": 3.1102805,
+ "brightness": 6.1218567,
+ "artist": [
+  "Jan I Griffier"
+ ]
+}

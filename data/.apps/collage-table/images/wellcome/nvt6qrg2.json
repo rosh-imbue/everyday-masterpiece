@@ -1,0 +1,202 @@
+{
+ "production": [
+  {
+   "label": "1879",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1879",
+     "type": "Period"
+    }
+   ],
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "Singapore",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 painting : watercolour ; image 17.3 x 24.4 cm",
+ "subjects": [
+  {
+   "label": "Junks",
+   "concepts": [
+    {
+     "id": "f3c29gvz",
+     "label": "Junks",
+     "type": "Concept"
+    }
+   ],
+   "id": "f3c29gvz",
+   "type": "Subject"
+  },
+  {
+   "label": "Boats and boating",
+   "concepts": [
+    {
+     "id": "tytxf58u",
+     "label": "Boats and boating",
+     "type": "Concept"
+    }
+   ],
+   "id": "tytxf58u",
+   "type": "Subject"
+  },
+  {
+   "label": "Ships",
+   "concepts": [
+    {
+     "id": "upadu72z",
+     "label": "Ships",
+     "type": "Concept"
+    }
+   ],
+   "id": "upadu72z",
+   "type": "Subject"
+  },
+  {
+   "label": "Singapore",
+   "concepts": [
+    {
+     "id": "gptragu3",
+     "label": "Singapore",
+     "type": "Place"
+    }
+   ],
+   "id": "gptragu3",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "locations": [
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0037486/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0037486/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "nvt6qrg2",
+ "genres": [
+  {
+   "label": "Travel sketches",
+   "concepts": [
+    {
+     "id": "yy9fbbba",
+     "label": "Travel sketches",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Seascapes",
+   "concepts": [
+    {
+     "id": "a6q54mte",
+     "label": "Seascapes",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Watercolors",
+   "concepts": [
+    {
+     "id": "ay8fy8p4",
+     "label": "Watercolor painting",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Mouth of Johore Straits, Singapore",
+ "title": "Singapore: view across the Johore Straits. Watercolour by J. E. Taylor, 1879.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "n2nzvdvj",
+    "label": "Taylor, J. E. (John Edmund), active 1860-1885",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "31763i"
+}

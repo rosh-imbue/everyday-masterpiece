@@ -1,0 +1,161 @@
+{
+ "id": "1170017213_object",
+ "created": "2020-03-21T11:46:31Z",
+ "modified": "2025-07-11T17:33:44Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1787-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887-01-01",
+ "dimensions": [
+  {
+   "notes": "535 x 329 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "535"
+  },
+  {
+   "notes": "535 x 329 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "329"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Catalogue of early German and Flemish woodcuts preserved in the Department of Prints and Drawings in the British Museum",
+   "author": "Campbell Dodgson",
+   "notes": "vol. I, p. 483, nr. 155",
+   "shelfmark": "1809",
+   "year_of_publication": "1903-1911"
+  },
+  {
+   "title": "Le peintre-graveur",
+   "author": "Johann David Passavant",
+   "notes": "vol III, nr. 206",
+   "shelfmark": "2139",
+   "year_of_publication": "1860-1864"
+  },
+  {
+   "title": "Hollstein's German engravings, etchings and woodcuts 1400-1700 (vol. III), Hans Sebald Beham",
+   "author": "F.W.H. Hollstein",
+   "notes": "vol. III, p. 272, nr. P. 1342-1342a",
+   "shelfmark": "22473",
+   "year_of_publication": "1957"
+  },
+  {
+   "title": "Das Leben und die Werke Albrecht Dürer's",
+   "author": "Joseph Heller",
+   "notes": "nr. 2104",
+   "shelfmark": "249",
+   "year_of_publication": "1831"
+  },
+  {
+   "title": "Jahrbuch der Berliner Museen",
+   "author": "Ubekendt",
+   "notes": "nr. 25, 1983, p. 143-159 (Christian van Heusinger, \"Ein neuentdecchtes Exemplar der Dürer-Tapete auf schwarzer Grund\")",
+   "shelfmark": "26892",
+   "year_of_publication": "1959-"
+  },
+  {
+   "title": "Albrecht Dürer: das druckgraphische Werk",
+   "author": "Rainer Schoch",
+   "notes": "vol. II, nr. A19-A20",
+   "shelfmark": "k2004-216",
+   "year_of_publication": "2001-2004"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Woodcut"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "part_of": [
+  "KKSgb9486"
+ ],
+ "production": [
+  {
+   "creator": "Dürer, Albrecht",
+   "creator_forename": "Albrecht",
+   "creator_surname": "Dürer",
+   "creator_date_of_birth": "1471-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1528-01-01T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "MALE",
+   "creator_role": "attributed to",
+   "creator_lref": "1650_person"
+  },
+  {
+   "creator": "Beham, Hans Sebald",
+   "creator_forename": "Hans Sebald",
+   "creator_surname": "Beham",
+   "creator_date_of_birth": "1500-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1550-01-01T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "MALE",
+   "creator_role": "earlier ascribed to",
+   "creator_lref": "12323_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1515-01-01T00:00:00.000Z",
+   "end": "1525-12-31T00:00:00.000Z",
+   "period": "1515-1525"
+  }
+ ],
+ "techniques": [
+  "Woodcut"
+ ],
+ "titles": [
+  {
+   "title": "Two designs for tapestry with satyrfamily",
+   "notes": "Eng. titel som hos Hollstein",
+   "type": "oeuvre catalog",
+   "language": "engelsk"
+  }
+ ],
+ "object_number": "KKSgb9486/1",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb9486/1",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb9486/1",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb9486/1",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb9486/1",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb9486/1",
+ "production_dates_notes": [
+  "Værkdatering: 1515-1525"
+ ],
+ "work_status": [
+  "part of an artwork"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 980,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/a529407c-704e-4bfd-b082-df4f492e3845.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/a529407c-704e-4bfd-b082-df4f492e3845.jpg",
+ "colors": [
+  "#888888",
+  "#fefcdf",
+  "#999999",
+  "#ffffff"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 9.624988,
+ "contrast": 5.0819035,
+ "saturation": 2.0221605,
+ "colortemp": 3.5867128,
+ "brightness": 6.4399843,
+ "artist": [
+  "Albrecht Dürer"
+ ]
+}

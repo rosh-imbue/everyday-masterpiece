@@ -1,0 +1,238 @@
+{
+ "production": [
+  {
+   "label": "[Paris] :",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1729",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Paris]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : etching ; platemark 7.6 x 13.2 cm",
+ "subjects": [
+  {
+   "label": "Botany",
+   "concepts": [
+    {
+     "id": "x9jeq24f",
+     "label": "Botany",
+     "type": "Concept"
+    }
+   ],
+   "id": "x9jeq24f",
+   "type": "Subject"
+  },
+  {
+   "label": "Angels",
+   "concepts": [
+    {
+     "id": "a57aauy6",
+     "label": "Angels",
+     "type": "Concept"
+    }
+   ],
+   "id": "a57aauy6",
+   "type": "Subject"
+  },
+  {
+   "label": "Plants",
+   "concepts": [
+    {
+     "id": "wyjyu7gv",
+     "label": "Plants",
+     "type": "Concept"
+    }
+   ],
+   "id": "wyjyu7gv",
+   "type": "Subject"
+  },
+  {
+   "label": "Learning and scholarship",
+   "concepts": [
+    {
+     "id": "ehady7eh",
+     "label": "Learning and scholarship",
+     "type": "Concept"
+    }
+   ],
+   "id": "ehady7eh",
+   "type": "Subject"
+  },
+  {
+   "label": "Botanical gardens",
+   "concepts": [
+    {
+     "id": "wcpbmehr",
+     "label": "Botanical gardens",
+     "type": "Concept"
+    }
+   ],
+   "id": "wcpbmehr",
+   "type": "Subject"
+  },
+  {
+   "label": "Science",
+   "concepts": [
+    {
+     "id": "mkrbbsrw",
+     "label": "Science",
+     "type": "Concept"
+    }
+   ],
+   "id": "mkrbbsrw",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "ewb7xkxp",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0007500/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0007500/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "sfg86a63",
+ "genres": [
+  {
+   "label": "Allegorical prints",
+   "concepts": [
+    {
+     "id": "rar2zuaz",
+     "label": "Allegorical prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "La botanique. B. Picart del. et sculp. 1729",
+ "title": "Putti study the plants in a botanical garden; representing botany. Etching by B. Picart, 1729, after himself.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "ssce3tw4",
+    "label": "Bernard Picart",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "25662i"
+}

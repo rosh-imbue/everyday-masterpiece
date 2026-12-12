@@ -1,0 +1,193 @@
+{
+ "id": "1170022796_object",
+ "created": "2020-03-21T12:42:20Z",
+ "modified": "2026-11-13T09:38:43Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1810-01-01T00:00:00Z",
+ "acquisition_date_precision": "1810-12-31",
+ "dimensions": [
+  {
+   "notes": "495 x 450 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "49.5"
+  },
+  {
+   "notes": "495 x 450 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "45"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "65.9"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "61.8"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "7.1"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Fortegnelse over den Bodendickske malerisamling: nu Hs. Maj. Kongen tilhørende",
+   "author": "Niels Henrich Weinwich",
+   "notes": "nr. 103 (som Conrad Roepel)",
+   "shelfmark": "10290",
+   "year_of_publication": "1825"
+  },
+  {
+   "title": "Den kongelige Malerisamlings Tilblivelse",
+   "author": "Peter Hertz",
+   "notes": "p. 384",
+   "shelfmark": "15619",
+   "year_of_publication": "1924"
+  },
+  {
+   "title": "Dutch still-life painting from the 16th to the 18th centuries in Danish collections",
+   "author": "Poul Gammelbo",
+   "notes": "nr. 92 (afb.)",
+   "shelfmark": "91-136",
+   "year_of_publication": "1960"
+  },
+  {
+   "title": "Blomster og verdenssyn",
+   "author": "Sven Bjerkhof",
+   "notes": "Omt. p. 48, afb. p. 48",
+   "shelfmark": "C 55132",
+   "year_of_publication": "2013"
+  },
+  {
+   "title": "Christine Swane - En mangfoldig ener",
+   "author": "Anne-Mette Villumsen",
+   "notes": "Afb. p. 147",
+   "year_of_publication": "2026"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Blomster og verdenssyn",
+   "date_start": "2013-03-21T00:00:00.000Z",
+   "date_end": "2013-10-19T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Flowers and World Views",
+   "date_start": "2014-05-23T00:00:00.000Z",
+   "date_end": "2014-10-24T00:00:00.000Z",
+   "venue": "Schloss Gottorf"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "[Yderst på bordet: en signatur i form af en ring; kunstnerens mærke. Utydelig signatur]",
+   "type": "signature"
+  }
+ ],
+ "labels": [
+  {
+   "text": "Precious silver, Chinese porcelain and Venetian glass placed on a cloth of blue-green silk taffeta: this table is splendidly laid for a small meal consisting of seafood, white wine and fresh strawberries. A scent of lemon mingles with the perfume rising from the rose, reminding us of the boundless beauty of nature.With its three stages of flowering – buds, full flowers, and withered husks – the rose branch also reminds us of the passage of time and the cyclical rhythm of this world. The gold ring to the right is a quite specific symbol: it is the artist’s signature, a reference to his name, de Ring. He is famed for his still lifes due to his masterful skill at painting the fleeting, changeable phenomena of the real world, such as light reflecting off various surfaces.",
+   "type": "EXHIBITIONTEXT",
+   "source": "Eva de la Fuente Pedersen",
+   "date": "2015-01-01T00:00:00.000Z"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Ring, Pieter de",
+   "creator_forename": "Pieter de",
+   "creator_surname": "Ring",
+   "creator_date_of_birth": "1613-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1660-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_lref": "1879_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1630-01-01T00:00:00.000Z",
+   "end": "1660-12-31T00:00:00.000Z",
+   "period": "1630-1660"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Pronk Still life",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSsp679",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSsp679",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSsp679",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSsp679",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSsp679",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSsp679",
+ "production_dates_notes": [
+  "Værkdatering"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "size": 17868591.724137932,
+   "orientation": "na"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_width": 880,
+ "image_height": 1000,
+ "image_size": 9674640,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/bfc8a94d-ddbc-4470-87f5-d817ab51c0cd.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/bfc8a94d-ddbc-4470-87f5-d817ab51c0cd.jpg",
+ "image_cropped": true,
+ "image_orientation": "na",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#222222",
+  "#111111",
+  "#555555",
+  "#777777",
+  "#795025"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9.167627,
+ "contrast": 1.8682836,
+ "saturation": 0.79489946,
+ "colortemp": 3.3973358,
+ "brightness": 3.0851471,
+ "artist": [
+  "Pieter de Ring"
+ ]
+}

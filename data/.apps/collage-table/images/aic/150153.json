@@ -1,0 +1,204 @@
+{
+ "data": {
+  "id": 150153,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/150153",
+  "is_boosted": false,
+  "title": "Fragment of Embroidery",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhEAAFAPYAAHtsTH1tT4FsSYRvS4drT4RtToluT4pxTo9yTY5yT5N1TJJ1To1vUIlsVIBnWoxsWo1yUI9zUYp0U490U493Uo5zVIxwV4t4V414V4RxWYV1W4l0WpJxUZB1UpN2UpR2UZFxV5BzV5F3VZV2V5Z5UZV6VJZ7VZp9UJJ6WJ2AUp+QiKCRiqCSiqOUi6GTjaKTjKOVjaKVkKKXlaaZk6ealqiblqmclq+clKaamKicma+fmquenKufn62fna2hna2hn66gnq6jn6qioqygoK6ioK+ioK6joa2koaykpa2lp7CkpLOqpLWtrLixtLeyuLu0uQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAQAAUAAAdRgE03Oj5GRjxGQkdJSj0+PE8+DBwfBQYHCBYhFBsZERGFFg4eEgEAFCEPIxcaIilLNgQNCAsDAgseJSYYKCUnTEkqKzEvLzArMjQ4OTMtNU6BADs=",
+   "width": 11492,
+   "height": 3638,
+   "alt_text": "A work made of silk, satin damask weave; embroidered with silk in knot and open chain stitches over gold-leaf-over-lacquered-paper strips."
+  },
+  "main_reference_number": "1998.318",
+  "has_not_been_viewed_much": true,
+  "boost_rank": null,
+  "date_start": 1301,
+  "date_end": 1400,
+  "date_display": "Yüan dynasty (1279–1368), 14th century",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "China",
+  "place_of_origin": "China",
+  "description": null,
+  "short_description": null,
+  "dimensions": "14.6 × 56.8 cm (5 3/4 × 22 3/8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 56,
+    "height": 14,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Silk, satin damask weave; embroidered with silk in knot and open chain stitches over gold-leaf-over-lacquered-paper strips",
+  "inscriptions": null,
+  "credit_line": "Grace R. Smith Textile Endowment",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": "Art Institute of Chicago, Elizabeth F. Cheney and Agnes Allerton Textile Galleries, “Gift, Bequest, and Purchase: 1998–2003,” Oct. 22, 2004–Apr. 17, 2005.\n\nArt Institute of Chicago, Elizabeth F. Cheney and Agnes Allerton Textile Galleries, On Loss and Absence: Textiles of Mourning and Survival, Sept. 6, 2025–Mar. 15, 2026, cat. (not in cat.)",
+  "provenance_text": "Esther Fitzgerald Rare Textiles, London, by Apr. 15, 1998 [incoming receipt, RX21928, Apr. 15, 1998; invoice 9861, June 15, 1998; copies in curatorial object file]; sold to the Art Institute of Chicago, 1998.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 4,
+  "fiscal_year": 1999,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 0,
+  "color": {
+   "h": 37,
+   "l": 46,
+   "s": 14,
+   "percentage": 0.0006027569528971274,
+   "population": 252
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Textile",
+  "artwork_type_id": 5,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": null,
+  "artist_title": null,
+  "alt_artist_ids": [],
+  "artist_ids": [],
+  "artist_titles": [],
+  "category_ids": [
+   "PC-14"
+  ],
+  "category_titles": [
+   "Textiles"
+  ],
+  "term_titles": [
+   "yüan",
+   "paper (fiber product)",
+   "textile",
+   "weaving",
+   "needlework (visual works)",
+   "Chinese (culture or style)",
+   "East Asian",
+   "asian",
+   "silk (fiber)"
+  ],
+  "style_id": "TM-5084",
+  "style_title": "yüan",
+  "alt_style_ids": [
+   "TM-4303",
+   "TM-4695",
+   "TM-4694"
+  ],
+  "style_ids": [
+   "TM-5084",
+   "TM-4303",
+   "TM-4695",
+   "TM-4694"
+  ],
+  "style_titles": [
+   "yüan",
+   "Chinese (culture or style)",
+   "East Asian",
+   "asian"
+  ],
+  "classification_id": "TM-69",
+  "classification_title": "textile",
+  "alt_classification_ids": [
+   "TM-159",
+   "TM-83"
+  ],
+  "classification_ids": [
+   "TM-69",
+   "TM-159",
+   "TM-83"
+  ],
+  "classification_titles": [
+   "textile",
+   "weaving",
+   "needlework (visual works)"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": "TM-2982",
+  "alt_material_ids": [
+   "TM-3688"
+  ],
+  "material_ids": [
+   "TM-2982",
+   "TM-3688"
+  ],
+  "material_titles": [
+   "paper (fiber product)",
+   "silk (fiber)"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "3a289bf6-fbcd-6903-e85b-f24a30282864",
+  "alt_image_ids": [
+   "f8f791e4-ee83-13b1-4306-d7b20578d8b8"
+  ],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1998.318"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Fragment of Embroidery"
+    ],
+    "weight": 55,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-11-16T10:46:19-06:00",
+  "updated_at": "2026-11-16T14:52:14-06:00",
+  "timestamp": "2026-12-08T06:31:53-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "objectID": 49447,
+ "isHighlight": false,
+ "accessionNumber": "1986.267.18",
+ "accessionYear": "1986",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP161195.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP161195.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP161095.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 12181,
+   "role": "Artist",
+   "name": "Ren Xiong",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500324755",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3080169",
+   "gender": ""
+  }
+ ],
+ "department": "Asian Art",
+ "objectName": "Folding fan mounted as an album leaf",
+ "title": "Peony",
+ "culture": "China",
+ "period": "Qing dynasty (1644–1911)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Ren Xiong",
+ "artistDisplayBio": "Chinese, 1823–1857",
+ "artistSuffix": "",
+ "artistAlphaSort": "Ren Xiong",
+ "artistNationality": "Chinese",
+ "artistBeginDate": "1823",
+ "artistEndDate": "1857",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3080169",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500324755",
+ "objectDate": "19th century",
+ "objectBeginDate": 1823,
+ "objectEndDate": 1857,
+ "medium": "Folding fan mounted as an album leaf; ink and color on gold-flecked paper",
+ "dimensions": "6 15/16 x 21 in. (17.6 x 53.3 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 17.6,
+    "Width": 53.3
+   }
+  }
+ ],
+ "creditLine": "Gift of Robert Hatfield Ellsworth, in memory of La Ferne Hatfield Ellsworth, 1986",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Paintings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-10-13T04:48:56.78Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/49447",
+ "tags": [
+  {
+   "term": "Peonies",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300380052",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q147105"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q78823769",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

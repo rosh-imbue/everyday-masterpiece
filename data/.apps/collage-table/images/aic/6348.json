@@ -1,0 +1,260 @@
+{
+ "data": {
+  "id": 6348,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/6348",
+  "is_boosted": false,
+  "title": "Vessel in the Form of a Courtly Musician",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAC4mIyooJzgxMT81MTk9P1FEOnZwb5BfQI9pT5BjSJFpTalzTbSNcI2PkdO+rdbOyN7Sytna2+7s6vj6/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAURIDAUgZAghHEoTcQszwQ5UggAOw==",
+   "width": 1570,
+   "height": 2250,
+   "alt_text": "A work made of ceramic and pigment."
+  },
+  "main_reference_number": "1957.414",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": -100,
+  "date_end": 500,
+  "date_display": "100 BCE–500 CE",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Moche\nNorth coast, Peru",
+  "place_of_origin": "Peruvian North Coast",
+  "description": null,
+  "short_description": null,
+  "dimensions": "26.7 × 17.8 cm (10 1/2 × 7 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 17,
+    "height": 26,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Ceramic and pigment",
+  "inscriptions": null,
+  "credit_line": "Gift of Nathan Cummings",
+  "catalogue_display": null,
+  "publication_history": "B. J. Wassermann-San Blás, <em>Céramicas del Antiguo Perú de la Colección Wassermann-San Blás</em> (Casa Jacobo Peuser, 1938), 227, cat. 400 (ill.).\n\nAlan R. Sawyer, et al., <em>The Nathan Cummings Collection of Ancient Peruvian Art (Formerly Wassermann-San Blas Collection): Handbook</em>, exh. cat. (Art Institute of Chicago, 1954), 12 (ill.).\n\nChristopher B. Donnan, “Moche Ceramic Portraits,” in Studies in the History of Art, vol. 63, Symposium Papers XL: Moche Art and Archaeology in Ancient Peru, 2001 (National Gallery of Art, 2002), 136, fig. 21 (ill.)\n\nRichard Townsend with Elizabeth Pope, <em>Indian Art of the Americas at the Art Institute of Chicago</em> (Art Institute of Chicago, 2016), 323, cat. 286 (ill.).",
+  "exhibition_history": "Art Institute of Chicago, <a href=\"https://www.artic.edu/exhibitions/3844/peruvian-pottery-and-weaving-of-ancient-date-nathan-cummings-collection-formerly-the-wassermann-san-blas-collection\"><em>Peruvian Pottery and Weaving of an Ancient Date, Nathan Cummings Collection, formerly the Wassermann-San Blas Collection</em></a>, June 28, 1954–Jan. 3, 1955, no cat. no.",
+  "provenance_text": "Bruno John Wassermann-San Blás Collection, Buenos Aires, Argentina, by 1938 [Wassermann-San Blás, 1938]; sold to Nathan Cummings (1896–1985), Chicago, 1954; given to the Art Institute of Chicago, 1957.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 21,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 44.2606,
+  "color": {
+   "h": 193,
+   "l": 29,
+   "s": 0,
+   "percentage": 0.02523705152679252,
+   "population": 257
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Ceramics",
+  "artwork_type_id": 36,
+  "department_title": "Arts of the Americas",
+  "department_id": "PC-3",
+  "artist_id": 30183,
+  "artist_title": "Moche",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   30183
+  ],
+  "artist_titles": [
+   "Moche"
+  ],
+  "category_ids": [
+   "PC-3",
+   "PC-829"
+  ],
+  "category_titles": [
+   "Arts of the Americas",
+   "Latin American"
+  ],
+  "term_titles": [
+   "earthenware",
+   "ceramic",
+   "people",
+   "modeling (forming)",
+   "moche",
+   "inorganic material",
+   "mochica iv",
+   "mochica",
+   "early intermediate period",
+   "Pre-Columbian",
+   "americas",
+   "ceramics",
+   "vessel",
+   "art of the americas",
+   "andes",
+   "painting (image making)",
+   "Arts of the Americas",
+   "andean",
+   "south american",
+   "vessels"
+  ],
+  "style_id": "TM-12868",
+  "style_title": "moche",
+  "alt_style_ids": [
+   "TM-7697",
+   "TM-6776",
+   "TM-6755",
+   "TM-6516",
+   "TM-6515",
+   "TM-12988",
+   "TM-13488",
+   "TM-13504",
+   "TM-13434"
+  ],
+  "style_ids": [
+   "TM-12868",
+   "TM-7697",
+   "TM-6776",
+   "TM-6755",
+   "TM-6516",
+   "TM-6515",
+   "TM-12988",
+   "TM-13488",
+   "TM-13504",
+   "TM-13434"
+  ],
+  "style_titles": [
+   "moche",
+   "mochica iv",
+   "mochica",
+   "early intermediate period",
+   "Pre-Columbian",
+   "americas",
+   "andes",
+   "Arts of the Americas",
+   "andean",
+   "south american"
+  ],
+  "classification_id": "TM-74",
+  "classification_title": "earthenware",
+  "alt_classification_ids": [
+   "TM-46",
+   "TM-27",
+   "TM-13487"
+  ],
+  "classification_ids": [
+   "TM-74",
+   "TM-46",
+   "TM-27",
+   "TM-13487"
+  ],
+  "classification_titles": [
+   "earthenware",
+   "ceramics",
+   "vessel",
+   "art of the americas"
+  ],
+  "subject_id": "TM-8810",
+  "alt_subject_ids": [
+   "TM-12879"
+  ],
+  "subject_ids": [
+   "TM-8810",
+   "TM-12879"
+  ],
+  "subject_titles": [
+   "people",
+   "vessels"
+  ],
+  "material_id": "TM-2432",
+  "alt_material_ids": [
+   "TM-2600"
+  ],
+  "material_ids": [
+   "TM-2432",
+   "TM-2600"
+  ],
+  "material_titles": [
+   "ceramic",
+   "inorganic material"
+  ],
+  "technique_id": "TM-3912",
+  "alt_technique_ids": [
+   "TM-3891"
+  ],
+  "technique_ids": [
+   "TM-3912",
+   "TM-3891"
+  ],
+  "technique_titles": [
+   "modeling (forming)",
+   "painting (image making)"
+  ],
+  "theme_titles": [
+   "Latin American"
+  ],
+  "image_id": "10da3433-a77a-2d43-5af2-7f4c1e17a2e3",
+  "alt_image_ids": [
+   "166393f7-1acc-b1a7-16f3-5c8b8bf80457"
+  ],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1957.414"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Vessel in the Form of a Courtly Musician"
+    ],
+    "weight": 1167,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-04-27T16:53:54-05:00",
+  "updated_at": "2026-12-07T23:26:38-06:00",
+  "timestamp": "2026-12-08T06:28:51-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

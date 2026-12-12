@@ -1,0 +1,175 @@
+{
+ "production": [
+  {
+   "label": "Paris : Librairie Renouard, Henri Loones, Editeur,",
+   "agents": [
+    {
+     "label": "Librairie Renouard, Henri Loones, Editeur",
+     "type": "Agent"
+    }
+   ],
+   "dates": [],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "Paris",
+     "type": "Place"
+    }
+   ]
+  },
+  {
+   "label": "Paris : Imp. Lemercier & C.ie.",
+   "agents": [
+    {
+     "label": "Imp. Lemercier & C.ie.",
+     "type": "Agent"
+    }
+   ],
+   "dates": [],
+   "function": {
+    "label": "Manufacture",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "Paris",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : photolithograph ; image 17.8 x 22.6 cm",
+ "subjects": [],
+ "items": [
+  {
+   "id": "gs3kbh8n",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0019714/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0019714/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "rcvzq6xc",
+ "genres": [
+  {
+   "label": "Photolithographs",
+   "concepts": [
+    {
+     "id": "qsy595dx",
+     "label": "Photolithographs",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Prints",
+   "concepts": [
+    {
+     "id": "pwe6sen4",
+     "label": "Prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Histoire de la ceramique par Auguste Demmin ; Ecole Française\n\nImp. Lemercier & C.ie.",
+ "title": "A barber's bowl. Phototype by C. Rosa & Cie.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "30564i"
+}

@@ -1,0 +1,87 @@
+{
+ "objectID": 450738,
+ "isHighlight": false,
+ "accessionNumber": "46.156.19",
+ "accessionYear": "1946",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/wb-46.156.19.JPG",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/wb-46.156.19.JPG",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/wb-46.156.19b.JPG",
+  "https://images.metmuseum.org/CRDImages/is/original/wb-46.156.19c.JPG",
+  "https://images.metmuseum.org/CRDImages/is/original/137239.jpg"
+ ],
+ "constituents": null,
+ "department": "Islamic Art",
+ "objectName": "Fragment",
+ "title": "Floral Textile Fragment",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "early 17th century",
+ "objectBeginDate": 1600,
+ "objectEndDate": 1625,
+ "medium": "Silk, metal wrapped thread; lampas?",
+ "dimensions": "Textile: \r\n             H. 57 1/2 in. (146.1 cm)\r\n             W. 22 3/4 in. (60.3 cm)\r\nMount: \r\n             H. 61 1/2 in. (156.2 cm)\r\n             W. 30 5/8 in. (77.8 cm)\r\n             D. 2 5/8 in. (6.7 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "Textile",
+   "elementMeasurements": {
+    "Height": 146.0503,
+    "Width": 60.3251
+   }
+  },
+  {
+   "elementName": "Other",
+   "elementDescription": "Mount",
+   "elementMeasurements": {
+    "Depth": 6.6675134,
+    "Height": 156.21031,
+    "Width": 77.78766
+   }
+  }
+ ],
+ "creditLine": "Fletcher Fund, 1946",
+ "geographyType": "Attributed to",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "Iran",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-30T04:54:21.21Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/450738",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

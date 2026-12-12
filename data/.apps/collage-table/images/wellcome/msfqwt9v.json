@@ -1,0 +1,196 @@
+{
+ "production": [],
+ "physicalDescription": "1 print : engraving ; image and border 17 x 10.2 cm",
+ "subjects": [
+  {
+   "label": "Gossypium",
+   "concepts": [
+    {
+     "id": "ynb4unmf",
+     "label": "Gossypium",
+     "type": "Concept"
+    }
+   ],
+   "id": "ynb4unmf",
+   "type": "Subject"
+  },
+  {
+   "label": "Spinning",
+   "concepts": [
+    {
+     "id": "thg62uq9",
+     "label": "Spinning",
+     "type": "Concept"
+    }
+   ],
+   "id": "thg62uq9",
+   "type": "Subject"
+  },
+  {
+   "label": "Inventions",
+   "concepts": [
+    {
+     "id": "ws3bunw9",
+     "label": "Inventions",
+     "type": "Concept"
+    }
+   ],
+   "id": "ws3bunw9",
+   "type": "Subject"
+  },
+  {
+   "label": "Textile fabrics",
+   "concepts": [
+    {
+     "id": "xke7auea",
+     "label": "Textile fabrics",
+     "type": "Concept"
+    }
+   ],
+   "id": "xke7auea",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "zese3d75",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0024072EL/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0024072EL/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "msfqwt9v",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Mr. Antis' improved spinning wheel. ; Eastgate sculp.",
+ "title": "Textiles: a cotton spinning wheel. Engraving by Eastgate.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "se6v3uc2",
+    "label": "Eastgate, active 1798.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "u3jvbznp",
+    "label": "Antis",
+    "type": "Person"
+   },
+   "roles": [
+    {
+     "label": "inventor",
+     "type": "ContributionRole"
+    }
+   ],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "43478i"
+}

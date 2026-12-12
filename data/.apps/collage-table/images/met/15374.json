@@ -1,0 +1,88 @@
+{
+ "objectID": 15374,
+ "isHighlight": false,
+ "accessionNumber": "1992.2.1jj",
+ "accessionYear": "1992",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/257786.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/257786.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 162306,
+   "role": "Artist",
+   "name": "William Trost Richards",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500014455",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1985982",
+   "gender": ""
+  }
+ ],
+ "department": "The American Wing",
+ "objectName": "Drawing",
+ "title": "Seascape with Waves Breaking off Rocks (from Sketchbook VII)",
+ "culture": "American",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "William Trost Richards",
+ "artistDisplayBio": "American, Philadelphia, Pennsylvania 1833–1905 Newport, Rhode Island",
+ "artistSuffix": "",
+ "artistAlphaSort": "Richards, William Trost",
+ "artistNationality": "American",
+ "artistBeginDate": "1833",
+ "artistEndDate": "1905",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1985982",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500014455",
+ "objectDate": "1886",
+ "objectBeginDate": 1886,
+ "objectEndDate": 1886,
+ "medium": "Black ink, on off-white wove paper\r on off-white wove paper",
+ "dimensions": "5 x 7 1/2 in. (12.7 x 19.1 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 12.7,
+    "Width": 19.05
+   }
+  }
+ ],
+ "creditLine": "Purchase, Gifts in memory of Stephen D. Rubin, 1992",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2021-04-06T04:41:04.967Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/15374",
+ "tags": [
+  {
+   "term": "Seascapes",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300117546",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q158607"
+  },
+  {
+   "term": "Waves",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300343616",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q165848"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

@@ -1,0 +1,736 @@
+{
+ "id": 130497,
+ "accession_number": "1953.247",
+ "share_license_status": "CC0",
+ "tombstone": "Fish and Rocks (魚石圖), mid- to late 1600s. Bada Shanren (Chinese, 1626–1705). Handscroll; ink on paper; painting: 29.6 x 158.4 cm (11 5/8 x 62 3/8 in.). The Cleveland Museum of Art, John L. Severance Fund, 1953.247",
+ "current_location": null,
+ "title": "Fish and Rocks",
+ "title_in_original_language": "魚石圖",
+ "creation_date": "mid- to late 1600s",
+ "creation_date_earliest": 1650,
+ "creation_date_latest": 1699,
+ "artists_tags": [
+  "male"
+ ],
+ "culture": [
+  "China, Qing dynasty (1644–1911)"
+ ],
+ "technique": "Handscroll; ink on paper",
+ "support_materials": [],
+ "department": "Chinese Art",
+ "collection": "ASIAN - Handscroll",
+ "type": "Painting",
+ "measurements": "Painting: 29.6 x 158.4 cm (11 5/8 x 62 3/8 in.)",
+ "dimensions": {
+  "painting": {
+   "height": 0.296,
+   "height_inch": 11,
+   "height_inch_fraction": 0.625,
+   "width": 1.584,
+   "width_inch": 62,
+   "width_inch_fraction": 0.375
+  },
+  "mounted": {
+   "height": 0.317,
+   "height_inch": 12,
+   "height_inch_fraction": 0.5,
+   "width": 7.881,
+   "width_inch": 310,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [
+  {
+   "inscription": "去天纔尺五，只見白雲行。\n云何畫黃花，雲中是金城。\n[印] 个山",
+   "inscription_translation": "Artist's inscription and 1 seal:\n\nA foot and half from heaven, \nOne can see the floating white clouds. \nWhy do I paint the yellow flowers? \nFor amid the clouds is the City of Gold.\n[seal] Ge shan.",
+   "inscription_remark": "The scattering of chrysanthemums at the lower edge of the rock provide a visual connection with the poem’s allusion to the City of Gold.",
+   "sortorder": 1
+  },
+  {
+   "inscription": "雙井舊中河，明月時延佇。\n黃家雙鯉魚，為龍在何處。\n[印] 个山",
+   "inscription_translation": "Artist's inscription and 1 seal:\n\nThe Twin Wells was once in midstream. \nA bright moon shines in time and lingers. \nThe twin carp in the Huang family, \nWhere do they go to change into dragons? \n[seal] Ge shan.",
+   "inscription_remark": null,
+   "sortorder": 2
+  },
+  {
+   "inscription": "三萬六千頃，畢竟有魚行。\n到此一黃頰，海潮次上笙。\n[印] 个山",
+   "inscription_translation": "Artist's inscription and 2 seals:\n\nTo this 36,000 qing [of water] \nHere a fish is coming at last. \nIt is but a yellowcheek. \nOver the ocean tides rises the sound of sheng [panpipe].\n[seal] Ge shan. \n[seal, upper right corner] Tsai-fu.",
+   "inscription_remark": "One qing 頃 is the equivalent of one hundred mu 畝, a basic unit of land measurement. Numerically, 36,000 qing stands as a reference to Taihu 太湖.\nThe poem’s reference to a yellowcheek suggests that the painting was originally longer and had included an image of another fish.",
+   "sortorder": 3
+  },
+  {
+   "inscription": "5 additional seals:  2 of Zhang Daqian 張大千 (1899–1983); 1 of Ta-an Chü-shih; 2 unidentified.",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": 4
+  }
+ ],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 702560,
+    "title": "Asia and the West",
+    "description": "<i>Asia and the West</i>. San Francisco Museum of Modern Art, San Francisco, CA (organizer) (October 28-December 1, 1957).",
+    "opening_date": "1957-10-28T05:00:00"
+   },
+   {
+    "id": 702660,
+    "title": "The Dragon and the Star",
+    "description": "<i>The Dragon and the Star</i>. University of Michigan Museum of Art, Ann Arbor, MI (organizer) (September 30-October 6, 1958).",
+    "opening_date": "1958-09-30T04:00:00"
+   },
+   {
+    "id": 377849,
+    "title": "1000 Jahre Chinesische Malerei",
+    "description": "<i>1000 Jahre Chinesische Malerei</i>. Haus der Kunst, Munich, Mùnich, Germany (organizer) (October 16-December 13, 1959).",
+    "opening_date": "1959-10-16T04:00:00"
+   },
+   {
+    "id": 444960,
+    "title": "Chu Ta: Selected Paintings and Calligraphy",
+    "description": "<i>Chu Ta: Selected Paintings and Calligraphy</i>. The Frances Lehman Loeb Art Center (organizer) (December 2, 1972-January 28, 1973); The New York Cultural Center, New York, NY (February 28-April 15, 1973).",
+    "opening_date": "1972-12-02T05:00:00"
+   },
+   {
+    "id": 301895,
+    "title": "The Colors of Ink",
+    "description": "<i>The Colors of Ink</i>. Asia House Galleries (January 10-March 3, 1974); The Cleveland Museum of Art, Cleveland, OH (organizer) (April 9-May 12, 1974).",
+    "opening_date": "1974-01-10T04:00:00"
+   },
+   {
+    "id": 304517,
+    "title": "Eight Dynasties of Chinese Painting",
+    "description": "<i>Eight Dynasties of Chinese Painting</i>. The Nelson-Atkins Museum of Art (November 7, 1980-January 4, 1981); The Cleveland Museum of Art (February 11-March 29, 1981); Tokyo National Museum (October 4-November 17, 1982).",
+    "opening_date": "1981-02-11T05:00:00"
+   },
+   {
+    "id": 304561,
+    "title": "Visions of Landscape: East and West",
+    "description": "<i>Visions of Landscape: East and West</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 17-March 21, 1982).",
+    "opening_date": "1982-02-17T05:00:00"
+   },
+   {
+    "id": 196054,
+    "title": "Streams and Mountains Without End: Asian Art and the Legacy of Sherman E. Lee at the Cleveland Museum of Art",
+    "description": "<i>Streams and Mountains Without End: Asian Art and the Legacy of Sherman E. Lee at the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 27-August 23, 2009).",
+    "opening_date": "2009-06-27T04:00:00"
+   },
+   {
+    "id": 202572,
+    "title": "Silent Poetry: Masterworks of Chinese Painting",
+    "description": "<i>Silent Poetry: Masterworks of Chinese Painting</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 14, 2015-April 24, 2016).",
+    "opening_date": "2015-11-14T00:00:00"
+   },
+   {
+    "id": 376407,
+    "title": "Layers of Meaning: China’s Flora and Fauna in Painting and on Porcelain",
+    "description": "<i>Layers of Meaning: China’s Flora and Fauna in Painting and on Porcelain</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 6, 2020-June 6, 2021).",
+    "opening_date": "2020-11-06T05:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>Masterpieces of Chinese Painting</em>. The Cleveland Museum of Art, Cleveland, OH (1960).",
+    "opening_date": "1960-01-01T05:00:00Z"
+   },
+   {
+    "description": "<em>Chu Ta</em>. Vassar College Art Gallery, Poughkeepsie, NY (February 28-April 14, 1973).",
+    "opening_date": "1973-02-28T05:00:00Z"
+   },
+   {
+    "description": "<em>Main Asian Gallery Rotation (Gallery 122)</em>. The Cleveland Museum of Art, Cleveland, OH (March 10-April 7, 2004).",
+    "opening_date": "2004-03-10T05:00:00Z"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "Zhang Daqian 張大千 [1899–1983]",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": 1
+  },
+  {
+   "description": "Walter Hochstadter [1914–2007], New York, NY, sold to the Cleveland Museum of Art",
+   "citations": [],
+   "footnotes": null,
+   "date": "?–1953",
+   "sortorder": 2
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "1953–",
+   "sortorder": 3
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "After each poem, Bada Shanren used his so-called <em>jixingyin </em>seal 屐形印, which resembles the impression of a shoe on soft mud.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "Bada Shanren, also called Zhu Da, a 17th-century painter who rejected conventions in favor of an individual, personal expression, is known for his unorthodox compositions of fish, flowers, birds, and rocks. Fish in his paintings are often looking upward toward heaven, swimming in a pond of undefined space. <br><br>As a member of the Ming imperial family, Zhu Da lost his princely status and hid in a monastery when the Manchus, foreigners from the north, established the Qing dynasty in 1644. This scroll may have some autobiographical meaning, representing fish as leftover subjects (<em>yimin</em>) who lived in a void, having lost their roles in life after the fall of the dynasty.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q60516370"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1953.247-fish-and-rocks"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "Sirén, Osvald. <em>Chinese Painting: Leading Masters and Principles</em>. New York: Ronald Press, 1956.",
+   "page_number": "Mentioned and Reproduced:  VI, pl. 384-B; VII, Lists, p. 325",
+   "url": null
+  },
+  {
+   "citation": "Lee, Sherman E. “Some Problems in Ming and Ch'ing Landscape Painting.” <em>Ars Orientalis</em>, vol. 2, 1957, pp. 471–485.",
+   "page_number": "Mentioned and Reproduced:  pp. 483, 484, pl. 14, fig. 19",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+   "page_number": "Mentioned and Reproduced: cat. no. 872",
+   "url": "https://archive.org/details/CMAHandbook1958/page/n155"
+  },
+  {
+   "citation": "Lee, Sherman E. “The Two Styles of Chu Ta.” <em>The Bulletin of the Cleveland Museum of Art</em>, vol. 45, no. 9, 1958, pp. 215–219.",
+   "page_number": "Mentioned and Reproduced: p. 216",
+   "url": "www.jstor.org/stable/25142297"
+  },
+  {
+   "citation": "Goepper, Roger. <em>Im Schatten des Wu-Tʻung-Baumes </em>[桐陰畫訣= Tong yin hua jue]. München: Hirmer, 1959.",
+   "page_number": "Reproduced: pl. 31",
+   "url": null
+  },
+  {
+   "citation": "Goepper, Roger. <em>1000 Jahre chinesische Malerei</em>. München: Haus der Kunst, 1959.",
+   "page_number": "Reproduced: cat. no. 118",
+   "url": null
+  },
+  {
+   "citation": "Sullivan, Michael. <em>An Introduction to Chinese Art</em>. London: Faber and Faber, 1961.",
+   "page_number": "Mentioned and Reproduced:  p. 195, pl. 137",
+   "url": null
+  },
+  {
+   "citation": "Goepper, Roger. <em>The Essence of Chinese Painting</em>. London: Lund Humphries, 1963.",
+   "page_number": "Mentioned and Reproduced:  p. 138, pls. 30, 31",
+   "url": null
+  },
+  {
+   "citation": "Lee, Sherman E. <em>A History of Far Eastern Art</em>. New York: H.N. Abrams, 1964.",
+   "page_number": "Mentioned and Reproduced: pp. 451, 452, fig. 593",
+   "url": null
+  },
+  {
+   "citation": "Sullivan, Michael. <em>Chinese and Japanese Art</em>. New York: Grolier, 1965.",
+   "page_number": "Mentioned and Reproduced: p. 262, fig. D",
+   "url": null
+  },
+  {
+   "citation": "Auboyer, Jeannine, and Roger Goepper. <em>The Oriental World: India and South-East Asia</em>. New York: McGraw-Hill, 1967.",
+   "page_number": "Reproduced: pl. 84",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+   "page_number": "Reproduced: p. 268",
+   "url": "https://archive.org/details/CMAHandbook1969/page/n292"
+  },
+  {
+   "citation": "Froncek, Thomas, and Hugh Honour. <em>The Horizon Book of the Arts of China</em>. New York: American Heritage Pub. Co, 1969.",
+   "page_number": "Reproduced: p. 199",
+   "url": null
+  },
+  {
+   "citation": "Zhang, Wanli 張萬里 and Hu Renmu 胡仁牧. <em>Badashanren shu hua ji </em>八大山人書畫集. Xianggang Jiulong: Kai fa gu fen you xian gong si, 1969.",
+   "page_number": "Reproduced: pl. 27",
+   "url": null
+  },
+  {
+   "citation": "<em>Chu Ta: Selected Paintings &amp; Calligraphy</em>. Poughkeepsie, NY: The College, 1973.",
+   "page_number": "cat. no. 8",
+   "url": null
+  },
+  {
+   "citation": "Lee, Sherman Emery, and James Robinson. <em>The Colors of Ink: Chinese Paintings and Related Ceramics from the Cleveland Museum of Art</em>. New York: Asia Society; distributed by New York Graphic Society, 1974.",
+   "page_number": "Reproduced: cat. no. 45",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+   "page_number": "Reproduced: p. 356",
+   "url": "https://archive.org/details/CMAHandbook1978/page/n376"
+  },
+  {
+   "citation": "Ho, Wai-kam, Sherman E. Lee, Laurence Sickman, and Marc F. Wilson. <em>Eight Dynasties of Chinese Painting: The Collections of the Nelson Gallery-Atkins Museum, Kansas City, and the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, in cooperation with Indiana University Press, 1980.",
+   "page_number": "Reproduced: cat. no. 235, pp. 318–319",
+   "url": null
+  },
+  {
+   "citation": "Talbot, William S. “Visions of Landscape: East and West.” <em>The Bulletin of the Cleveland Museum of Art</em> 70, no. 3 (March 1983): 112–135.",
+   "page_number": "Mentioned and Reproduced: pp. 132–133, fig. 35",
+   "url": "http://www.jstor.org/stable/25159808"
+  },
+  {
+   "citation": "Tynon, Nadine. “Painting and Politics: Eccentricity and Political Dissent in Zhu Da’s Fish and Rocks.” <em>The Bulletin of the Cleveland Museum of Art</em> 76, no. 4 (April 1989): 97–127.",
+   "page_number": "Mentioned and Reproduced: pp. 97–101, Cover, figs. 2, 4",
+   "url": "http://www.jstor.org/stable/25160070"
+  },
+  {
+   "citation": "Wang, Fangyu, Richard M. Barnhart, and Judith G. Smith. <em>Master of the Lotus Garden: The Life and Art of Bada Shanren, 1626-1705</em>. New Haven, Conn: Yale University Art Gallery, 1990.",
+   "page_number": "Mentioned and Reproduced: pp. 128–129, cat. no. 22",
+   "url": null
+  },
+  {
+   "citation": "Cunningham, Michael R., Stanislaw J. Czuma, Anne E. Wardwell, and J. Keith Wilson. <em>Masterworks of Asian Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1998.",
+   "page_number": "Mentioned and Reproduced: pp. 96–97",
+   "url": null
+  },
+  {
+   "citation": "Donley, Gregory, \"Three New Curators\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 39 no. 04, April 1999",
+   "page_number": "Mentioned and Reproduced: p. 7",
+   "url": "https://archive.org/details/CMAMM1999-04/page/6"
+  },
+  {
+   "citation": "Thorp, Robert L., and Richard Ellis Vinograd.<em> Chinese Art &amp; Culture</em>. New York: Abrams, 2001.",
+   "page_number": "Mentioned and Reproduced: p. 332, 9-15",
+   "url": null
+  },
+  {
+   "citation": "May, Sally Ruth, Jane Takac, and Barbara J. Bradley. <em>Knockouts: A Pocket Guide</em>. Cleveland, OH: The Cleveland Museum of Art, 2001.",
+   "page_number": "Mentioned: no. 84, pp. 79–80, 119; Reproduced: p. 78",
+   "url": null
+  },
+  {
+   "citation": "Schirokauer, Conrad, and Donald N. Clark.<em> Modern East Asia: A Brief History</em>. South Melbourne, Australia: Thomson/Wadsworth, 2004.",
+   "page_number": "Reproduced: fig. 2.3, p. 27",
+   "url": null
+  },
+  {
+   "citation": "Schirokauer, Conrad. <em>A Brief History of Chinese and Japanese Civilizations</em>. Australia: Thomson/Wadsworth, 2006.",
+   "page_number": "Mentioned and Reproduced: p. 384, fig. 15.3",
+   "url": null
+  },
+  {
+   "citation": "<em>Convergences: Chen Wen Hsi centennial exhibition</em> [汇流 : 陈文希百年诞辰纪念展 = Hui liu: Chen Wenxi bai nian dan chen ji nian zhan]. Singapore: Singapore Art Museum, 2006.",
+   "page_number": "p. 247",
+   "url": null
+  },
+  {
+   "citation": "Schirokauer, Conrad, and Miranda Brown. <em>A Brief History of Chinese Civilization</em>. Australia: Wadsworth, 2005.",
+   "page_number": "Mentioned and Reproduced: p. 240, fig. 10.3",
+   "url": null
+  },
+  {
+   "citation": "Clunas, Craig. <em>Art in China</em>. Oxford: Oxford University Press, 2009.",
+   "page_number": "Mentioned and Reproduced: p. 166, fig. 87",
+   "url": null
+  },
+  {
+   "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+   "page_number": "Mentioned and Reproduced: p. 109",
+   "url": ""
+  },
+  {
+   "citation": "Chou, Ju-hsi and Anita Chung. <em>Silent poetry: Chinese paintings from the collection of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 2015.",
+   "page_number": "Mentioned: p. 398",
+   "url": null
+  },
+  {
+   "citation": "Giuffrida, Noelle. <em>Separating Sheep from Goats: Sherman E. Lee and Chinese Art Collecting in Postwar America</em>. Oakland, California: University of California Press, 2018.",
+   "page_number": "Reproduced: pp. 104–105, fig. 59",
+   "url": null
+  },
+  {
+   "citation": "Chuanxi, Chen. \"Bada Shanren: Freehand Flower, Bird, and Landscape Paintings are Clear, Extraordinary, and Elegant.\" <em>Artist Magazine </em>603 (August 2025): 268–291.",
+   "page_number": "Reproduced: p. 274",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1953.247",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_web.jpg",
+   "width": "900",
+   "height": "118",
+   "filesize": "50871",
+   "filename": "1953.247_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_print.jpg",
+   "width": "3400",
+   "height": "447",
+   "filesize": "361158",
+   "filename": "1953.247_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_full.tif",
+   "width": "36789",
+   "height": "4833",
+   "filesize": "533426800",
+   "filename": "1953.247_full.tif"
+  }
+ },
+ "alternate_images": [
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt0_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "852706"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt0_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "7988324"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt0_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99889340"
+   },
+   "date_created": "2010-05-18T17:50:19",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt1_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "796034"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt1_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "7466458"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt1_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99887216"
+   },
+   "date_created": "2010-05-18T18:01:09",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt2_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "728427"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt2_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "6651678"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt2_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99887672"
+   },
+   "date_created": "2010-05-18T18:04:08",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt3_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "716911"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt3_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "6532161"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt3_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99887868"
+   },
+   "date_created": "2010-05-18T18:07:30",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt4_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "725459"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt4_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "6543704"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt4_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99888120"
+   },
+   "date_created": "2010-05-18T18:09:48",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt5_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "736086"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt5_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "6549974"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt5_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99888916"
+   },
+   "date_created": "2010-05-18T18:12:33",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt6_web.jpg",
+    "width": "900",
+    "height": "674",
+    "filesize": "245833"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt6_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "3001495"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt6_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99884440"
+   },
+   "date_created": "2010-05-18T18:15:10",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt7_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "508250"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt7_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "5111834"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt7_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99886400"
+   },
+   "date_created": "2010-05-18T18:18:13",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt8_web.jpg",
+    "width": "1263",
+    "height": "238",
+    "filesize": "192858"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt8_print.jpg",
+    "width": "3400",
+    "height": "640",
+    "filesize": "1319523"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt8_full.tif",
+    "width": "10000",
+    "height": "1883",
+    "filesize": "56508556"
+   },
+   "date_created": "2004-04-08T14:52:25",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt9_web.jpg",
+    "width": "900",
+    "height": "149",
+    "filesize": "61944"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt9_print.jpg",
+    "width": "3400",
+    "height": "564",
+    "filesize": "473820"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt9_full.tif",
+    "width": "10000",
+    "height": "1660",
+    "filesize": "49822896"
+   },
+   "date_created": "2004-04-08T14:52:25",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt10_web.jpg",
+    "width": "1263",
+    "height": "382",
+    "filesize": "294603"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt10_print.jpg",
+    "width": "3400",
+    "height": "1028",
+    "filesize": "2084119"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt10_full.tif",
+    "width": "9900",
+    "height": "2992",
+    "filesize": "88880964"
+   },
+   "date_created": "2004-04-08T14:58:09",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt11_web.jpg",
+    "width": "1263",
+    "height": "384",
+    "filesize": "300803"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt11_print.jpg",
+    "width": "3400",
+    "height": "1033",
+    "filesize": "2042240"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt11_full.tif",
+    "width": "9900",
+    "height": "3008",
+    "filesize": "89356684"
+   },
+   "date_created": "2004-04-08T14:56:25",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt12_web.jpg",
+    "width": "1263",
+    "height": "526",
+    "filesize": "365298"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt12_print.jpg",
+    "width": "3400",
+    "height": "1417",
+    "filesize": "2597127"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt12_full.tif",
+    "width": "9597",
+    "height": "4000",
+    "filesize": "115183684"
+   },
+   "date_created": "2004-04-08T17:58:03",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt13_web.jpg",
+    "width": "900",
+    "height": "285",
+    "filesize": "84870"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt13_print.jpg",
+    "width": "3400",
+    "height": "1077",
+    "filesize": "775285"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_alt13_full.tif",
+    "width": "9597",
+    "height": "3040",
+    "filesize": "87548100"
+   },
+   "date_created": "2004-04-08T17:58:03",
+   "annotation": ""
+  }
+ ],
+ "creditline": "John L. Severance Fund",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 130497,
+ "creators": [
+  {
+   "id": 6306,
+   "description": "Bada Shanren (Chinese, 1626–1705)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": "八大山人",
+   "birth_year": "1626",
+   "death_year": "1705",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1953-05-06T00:00:00",
+ "sortable_date": 1650,
+ "date_added_to_oa": null,
+ "date_text": "mid- to late 1600s",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [
+  "Fish and Rocks 魚石圖"
+ ],
+ "is_highlight": false,
+ "updated_at": "2026-12-01 13:15:23.130000"
+}

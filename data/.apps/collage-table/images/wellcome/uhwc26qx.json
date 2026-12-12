@@ -1,0 +1,207 @@
+{
+ "production": [
+  {
+   "label": "[Rome] : [between 1768 and 1778]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[between 1768 and 1778]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Rome]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : etching ; platemark 53 x 39 cm",
+ "subjects": [
+  {
+   "label": "Vases",
+   "concepts": [
+    {
+     "id": "cmkee5t3",
+     "label": "Vases",
+     "type": "Concept"
+    }
+   ],
+   "id": "cmkee5t3",
+   "type": "Subject"
+  },
+  {
+   "label": "Masks",
+   "concepts": [
+    {
+     "id": "mn6axkbq",
+     "label": "Masks",
+     "type": "Concept"
+    }
+   ],
+   "id": "mn6axkbq",
+   "type": "Subject"
+  },
+  {
+   "label": "Casino Borghese (Rome, Italy)",
+   "concepts": [
+    {
+     "id": "s2ezufat",
+     "label": "Casino Borghese (Rome, Italy)",
+     "type": "Organisation"
+    }
+   ],
+   "id": "s2ezufat",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>A vase with carved masks representing according to Piranesi either the four seasons or the four ages of man</p>",
+ "items": [
+  {
+   "id": "vpj9g2a3",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/L0074697/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/L0074697/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "uhwc26qx",
+ "genres": [
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Vaso antico di marmo ch'è ornato di quattro maschere sceniche rappresentanti le quattro stagioni o sieno le quattro età dell'uomo. Si vede all'ingresso del palazzo della villa Borghese. Al sig.r Guglielmo Beckford cavaliere inglese amatore e seguace delle belle arti in atto d'ossequio il cavaliere Gio Batt.a Piranesi D.D.D. Cavaliere Piranesi del. ed inc.",
+ "title": "A marble vase. Etching by G.B. Piranesi, ca. 1770.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "u5q85whk",
+    "label": "Giovanni Battista Piranesi",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "msy329dg",
+    "label": "William Beckford",
+    "type": "Person"
+   },
+   "roles": [
+    {
+     "label": "dedicatee",
+     "type": "ContributionRole"
+    }
+   ],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "756990i"
+}

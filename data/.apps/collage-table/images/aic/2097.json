@@ -1,0 +1,196 @@
+{
+ "data": {
+  "id": 2097,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/2097",
+  "is_boosted": false,
+  "title": "Tapestry Medallion",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAADkdCD4bEjkiEjM2MUYvG002I1A1LFdENWtRPlpHQFNNQGNRR29UQ2hURHZcTXZrZpR9ZYR0cYaBd4uDeo6FfqSOfZyLgaGQiKGTi6OWjKadl7Sikr2so8a8s8C7uMK6ucC7vcO/vcbAvAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhwM7BcKk4Nh7FgIIIQEQTSQhj4WQAhE9CENEwGqBF4REEADs=",
+   "width": 2374,
+   "height": 1736,
+   "alt_text": "A work."
+  },
+  "main_reference_number": "1956.99a",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 600,
+  "date_end": 700,
+  "date_display": "650 CE-700 CE",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "Nasca\nSouth coast, Peru, probably Nazca Valley",
+  "place_of_origin": "Peru",
+  "description": null,
+  "short_description": null,
+  "dimensions": "14 × 12.7 cm (5 1/2 × 5 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 12,
+    "height": 14,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": null,
+  "inscriptions": null,
+  "credit_line": "Purchased with funds provided by Mrs. Edwin A. Seipp",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": "Pablo Soldi, Ica, Peru, by May 21, 1956 [incoming receipt RX1913, May 21, 1956, sent care of Rudolfo Byrne, Brooklyn, NY; copy in curatorial object file]; sold to the Art Institute of Chicago, 1956.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 4,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 33.5957,
+  "color": {
+   "h": 42,
+   "l": 45,
+   "s": 36,
+   "percentage": 0.003851427338971823,
+   "population": 20
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Textile",
+  "artwork_type_id": 5,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": 29844,
+  "artist_title": "Nasca",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   29844
+  ],
+  "artist_titles": [
+   "Nasca"
+  ],
+  "category_ids": [
+   "PC-829",
+   "PC-14"
+  ],
+  "category_titles": [
+   "Latin American",
+   "Textiles"
+  ],
+  "term_titles": [
+   "textile",
+   "nazca",
+   "weaving",
+   "andean",
+   "andes",
+   "Pre-Columbian"
+  ],
+  "style_id": "TM-6777",
+  "style_title": "nazca",
+  "alt_style_ids": [
+   "TM-13504",
+   "TM-12988",
+   "TM-6516"
+  ],
+  "style_ids": [
+   "TM-6777",
+   "TM-13504",
+   "TM-12988",
+   "TM-6516"
+  ],
+  "style_titles": [
+   "nazca",
+   "andean",
+   "andes",
+   "Pre-Columbian"
+  ],
+  "classification_id": "TM-69",
+  "classification_title": "textile",
+  "alt_classification_ids": [
+   "TM-159"
+  ],
+  "classification_ids": [
+   "TM-69",
+   "TM-159"
+  ],
+  "classification_titles": [
+   "textile",
+   "weaving"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": null,
+  "alt_material_ids": [],
+  "material_ids": [],
+  "material_titles": [],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [
+   "Latin American"
+  ],
+  "image_id": "24897d56-c606-e778-629c-23831abd32fa",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1956.99a"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Tapestry Medallion"
+    ],
+    "weight": 5424,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-03-31T15:52:40-05:00",
+  "updated_at": "2026-12-07T23:27:46-06:00",
+  "timestamp": "2026-12-08T06:31:48-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

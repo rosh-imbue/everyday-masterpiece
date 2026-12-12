@@ -1,0 +1,82 @@
+{
+ "objectID": 253346,
+ "isHighlight": false,
+ "accessionNumber": "31.11.8",
+ "accessionYear": "1931",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DP339428.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DP339428.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/gr/original/DP343381.jpg",
+  "https://images.metmuseum.org/CRDImages/gr/original/DP343379.jpg",
+  "https://images.metmuseum.org/CRDImages/gr/original/DP343380.jpg"
+ ],
+ "constituents": null,
+ "department": "Greek and Roman Art",
+ "objectName": "Statuette of a figure in a chair",
+ "title": "Terracotta figure in an armchair",
+ "culture": "Greek, Attic",
+ "period": "Geometric",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "8th century BCE",
+ "objectBeginDate": -799,
+ "objectEndDate": -700,
+ "medium": "Terracotta",
+ "dimensions": "H. 4 7/8 in. (12.5 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 12.45
+   }
+  }
+ ],
+ "creditLine": "Fletcher Fund, 1931",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Terracottas",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/253346",
+ "tags": [
+  {
+   "term": "Human Figures",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300404114",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q5937779"
+  },
+  {
+   "term": "Chairs",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300037772",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q15026"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116241695",
+ "isTimelineWork": false,
+ "GalleryNumber": "151"
+}

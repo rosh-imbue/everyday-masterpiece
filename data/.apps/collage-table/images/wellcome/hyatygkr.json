@@ -1,0 +1,197 @@
+{
+ "production": [
+  {
+   "label": "1937",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1937",
+     "type": "Period"
+    }
+   ],
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "England",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 painting : gouache, on watercolour board ; image 29.6 x 35.1 cm",
+ "subjects": [
+  {
+   "label": "Athletes",
+   "concepts": [
+    {
+     "id": "rdesvb4e",
+     "label": "Athletes",
+     "type": "Concept"
+    }
+   ],
+   "id": "rdesvb4e",
+   "type": "Subject"
+  },
+  {
+   "label": "Strigils",
+   "concepts": [
+    {
+     "id": "qrtydrve",
+     "label": "Strigils",
+     "type": "Concept"
+    }
+   ],
+   "id": "qrtydrve",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "p9u2auep",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0020001/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0020001/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [
+  "Previous title, replaced June 2023 : Bowl decorated with young men using strigils. Gouache painting."
+ ],
+ "id": "hyatygkr",
+ "genres": [
+  {
+   "label": "Gouaches",
+   "concepts": [
+    {
+     "id": "rs4dpxyv",
+     "label": "Gouaches",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "Bowl decorated with young men using strigils. Gouache painting by S.W. Kelly, 1937.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "kst34fr4",
+    "label": "Euaion painter, active approximately 475 B.C.-450 B.C.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "dvva4wuj",
+    "label": "Kelly, Sheelagh Winifred, 1914-",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "34558i"
+}

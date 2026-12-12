@@ -1,0 +1,197 @@
+{
+ "production": [
+  {
+   "label": "Amsterdam : Ex formis N. Visscher cum privil,",
+   "agents": [
+    {
+     "label": "Ex formis N. Visscher cum privil",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "1600-1699",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "Amsterdam",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : etching, with engraving ; image 14.5 x 23 cm",
+ "subjects": [
+  {
+   "label": "Horses",
+   "concepts": [
+    {
+     "id": "xkwmh26d",
+     "label": "Horses",
+     "type": "Concept"
+    }
+   ],
+   "id": "xkwmh26d",
+   "type": "Subject"
+  },
+  {
+   "label": "Nature sounds",
+   "concepts": [
+    {
+     "id": "zambc97w",
+     "label": "Nature sounds",
+     "type": "Concept"
+    }
+   ],
+   "id": "zambc97w",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "qj96cnqc",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0021753/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0021753/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [
+  "Previous title, replaced February 2024 : Two horses standing at the shore of a river. Etching."
+ ],
+ "id": "en5avcy9",
+ "genres": [
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Bears number: 2",
+ "title": "A neighing horse and another horse standing at the shore of a river. Etching after P. Potter.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "kp73z2x4",
+    "label": "Paul R. Porter",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "41328i"
+}

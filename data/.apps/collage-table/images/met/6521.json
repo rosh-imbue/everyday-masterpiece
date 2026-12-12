@@ -1,0 +1,83 @@
+{
+ "objectID": 6521,
+ "isHighlight": false,
+ "accessionNumber": "14.102.216",
+ "accessionYear": "1914",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/24529.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/24529.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 1977,
+   "role": "Maker",
+   "name": "Thomas Green",
+   "constituentULAN_URL": "",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "The American Wing",
+ "objectName": "Platter",
+ "title": "W PENNS TREATY/ TG",
+ "culture": "British (American market)",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Maker",
+ "artistPrefix": "",
+ "artistDisplayName": "Thomas Green",
+ "artistDisplayBio": "active ca. 1847–59",
+ "artistSuffix": "",
+ "artistAlphaSort": "Green, Thomas",
+ "artistNationality": "",
+ "artistBeginDate": "1844",
+ "artistEndDate": "1859",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 1847–ca. 1859",
+ "objectBeginDate": 1844,
+ "objectEndDate": 1862,
+ "medium": "Earthenware, transfer-printed",
+ "dimensions": "13 1/2 x 10 3/4 in. (34.3 x 27.3 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 34.3,
+    "Width": 27.3
+   }
+  }
+ ],
+ "creditLine": "Bequest of Mary Mandeville Johnston, from the collection of Mr. and Mrs. Edward W. S. Johnston, 1914",
+ "geographyType": "Made in",
+ "city": "",
+ "state": "",
+ "county": "Staffordshire",
+ "country": "England",
+ "region": "West Midlands",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-04-28T04:55:55.99Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/6521",
+ "tags": [
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116362230",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

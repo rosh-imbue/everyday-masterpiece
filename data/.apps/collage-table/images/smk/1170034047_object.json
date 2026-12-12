@@ -1,0 +1,115 @@
+{
+ "id": "1170034047_object",
+ "created": "2020-03-21T15:06:52Z",
+ "modified": "2025-07-11T17:41:11Z",
+ "acquisition_date": "1809-01-01T00:00:00Z",
+ "acquisition_date_precision": "1809-12-31",
+ "dimensions": [
+  {
+   "notes": "310 x 350 x 100 mm",
+   "part": "netto",
+   "type": "height",
+   "unit": "mm",
+   "value": "310"
+  },
+  {
+   "notes": "310 x 350 x 100 mm",
+   "part": "netto",
+   "type": "width",
+   "unit": "mm",
+   "value": "350"
+  },
+  {
+   "notes": "310 x 350 x 100 mm",
+   "part": "netto",
+   "type": "depth",
+   "unit": "mm",
+   "value": "100"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Ældre udenlandsk skulptur",
+   "author": "Harald Olsen",
+   "notes": "Omt. p. 121, Afb. kat.nr. 109.",
+   "shelfmark": "D 16447:1-2 mus",
+   "year_of_publication": "1980"
+  }
+ ],
+ "materials": [
+  "bronze"
+ ],
+ "object_names": [
+  {
+   "name": "Statuette"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Ubekendt",
+   "creator_surname": "Ubekendt",
+   "creator_nationality": "Netherlandish",
+   "creator_gender": "MALE",
+   "creator_history": "DEP26 Formentlig tilblevet i de sydlige nederlande",
+   "creator_role": "attributed to",
+   "creator_lref": "35436_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1598-01-01T00:00:00.000Z",
+   "end": "1602-12-31T00:00:00.000Z",
+   "period": "1598-1602"
+  }
+ ],
+ "techniques": [
+  "Bronze"
+ ],
+ "titles": [
+  {
+   "title": "Racing Horse",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "DEP26",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=DEP26",
+ "frontend_url": "https://open.smk.dk/artwork/image/DEP26",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=DEP26",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/DEP26",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=DEP26",
+ "production_dates_notes": [
+  "Værkdatering: Ca. 1600",
+  "afsluttet: fagligt skøn"
+ ],
+ "work_status": [
+  "version"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1327,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/77027a24-5fe7-42f9-8b39-d0dfd75c5f01.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/77027a24-5fe7-42f9-8b39-d0dfd75c5f01.jpg",
+ "colors": [
+  "#ffffff",
+  "#000000",
+  "#444444",
+  "#666666",
+  "#333333",
+  "#aaaaaa"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 7.4701843,
+ "contrast": 5.855345,
+ "colortemp": 3.1102805,
+ "brightness": 7.040486,
+ "artist": [
+  "Unknown"
+ ]
+}

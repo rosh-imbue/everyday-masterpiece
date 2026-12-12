@@ -1,0 +1,240 @@
+{
+ "production": [
+  {
+   "label": "[London] (Black Horse in Cornhill) : printed for John Bowles & Son,",
+   "agents": [
+    {
+     "label": "printed for John Bowles & Son",
+     "type": "Agent"
+    }
+   ],
+   "dates": [],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London] (Black Horse in Cornhill)",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving, with etching ; platemark 26.4 x 36.6 cm",
+ "subjects": [
+  {
+   "label": "Tea",
+   "concepts": [
+    {
+     "id": "fs6k2gkk",
+     "label": "Tea",
+     "type": "Concept"
+    }
+   ],
+   "id": "fs6k2gkk",
+   "type": "Subject"
+  },
+  {
+   "label": "Teapots",
+   "concepts": [
+    {
+     "id": "u3w6us8s",
+     "label": "Teapots",
+     "type": "Concept"
+    }
+   ],
+   "id": "u3w6us8s",
+   "type": "Subject"
+  },
+  {
+   "label": "Drinking cups",
+   "concepts": [
+    {
+     "id": "kgzy9f4m",
+     "label": "Drinking cups",
+     "type": "Concept"
+    }
+   ],
+   "id": "kgzy9f4m",
+   "type": "Subject"
+  },
+  {
+   "label": "Table",
+   "concepts": [
+    {
+     "id": "geyetmdk",
+     "label": "Table",
+     "type": "Concept"
+    }
+   ],
+   "id": "geyetmdk",
+   "type": "Subject"
+  },
+  {
+   "label": "Morning",
+   "concepts": [
+    {
+     "id": "yfbsysn5",
+     "label": "Morning",
+     "type": "Concept"
+    }
+   ],
+   "id": "yfbsysn5",
+   "type": "Subject"
+  },
+  {
+   "label": "Household employees",
+   "concepts": [
+    {
+     "id": "znk7sjbr",
+     "label": "Household employees",
+     "type": "Concept"
+    }
+   ],
+   "id": "znk7sjbr",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>\"In this, the first of Lancret's Four times of day, a priest attends a young lady as she takes her breakfast and gets dressed. The clock records the time as 9.08 am. The young woman, her breast exposed, has turned away from her dressing table to pour hot water into the priest's teacup. As the pair look directly at each other, the priest risks his hand being scalded - perhaps a visual metaphor for the risk to his soul.\"--National Gallery website, 2023</p>",
+ "items": [
+  {
+   "id": "cug68q6b",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0019212/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0019212/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [
+  "Previous title, replaced April 2023 : A fashionable gentleman taking morning tea with a lady in her boudoir: a maidservant stands in the background. Etching, late 18th century."
+ ],
+ "id": "f3qgpbvt",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Morning",
+ "title": "A priest taking morning tea with a lady in her boudoir: a maidservant stands in the background. Engraving by Remi Parr after N. Lancret.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "n9r7xu9z",
+    "label": "Nicolas Lancret",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "bp9rz9bm",
+    "label": "Parr, Remi, 1723-",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "25252i"
+}

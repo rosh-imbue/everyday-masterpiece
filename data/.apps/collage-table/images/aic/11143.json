@@ -1,0 +1,247 @@
+{
+ "data": {
+  "id": 11143,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/11143",
+  "is_boosted": false,
+  "title": "The Fear of Love",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhAwAFAPMAAH1jTYhtWZN8bKOcmKijoaikpLKrprqzrru2sb27usa4rcC5ssvGw9bPyeXi4gAAACH5BAAAAAAALAAAAAADAAUAAAQLsAyShDkBMbCcahEAOw==",
+   "width": 3183,
+   "height": 5193,
+   "alt_text": "Terracotta sculpture of a standing woman. Her right arm clutches fabric as a Cupid on her right pulls the fabric at her waist."
+  },
+  "main_reference_number": "1959.551",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1742,
+  "date_end": 1742,
+  "date_display": "1742",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Jean Louis Lemoyne (French, 1665–1755)",
+  "place_of_origin": "France",
+  "description": null,
+  "short_description": null,
+  "dimensions": "36.5 × 19.1 cm (14 3/8 × 7 1/2 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 19,
+    "height": 36,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Terracotta",
+  "inscriptions": null,
+  "credit_line": "Richard T. Crane, Jr. Endowment",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 14,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 24.6842,
+  "color": null,
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Sculpture",
+  "artwork_type_id": 3,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 15112,
+  "artist_title": "Jean-Louis Lemoyne",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   15112
+  ],
+  "artist_titles": [
+   "Jean-Louis Lemoyne"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "statuette",
+   "terracotta",
+   "forming",
+   "18th Century",
+   "love",
+   "inorganic material",
+   "sculpture",
+   "cupids",
+   "french",
+   "terracotta (sculpture)",
+   "clay",
+   "firing (heating)",
+   "modeling (forming)",
+   "sculpting",
+   "sculpture techniques",
+   "cherubs",
+   "children",
+   "figure",
+   "nudes",
+   "woman"
+  ],
+  "style_id": "TM-13379",
+  "style_title": "18th Century",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-13379"
+  ],
+  "style_titles": [
+   "18th Century"
+  ],
+  "classification_id": "TM-114",
+  "classification_title": "statuette",
+  "alt_classification_ids": [
+   "TM-13",
+   "TM-14976",
+   "TM-53"
+  ],
+  "classification_ids": [
+   "TM-114",
+   "TM-13",
+   "TM-14976",
+   "TM-53"
+  ],
+  "classification_titles": [
+   "statuette",
+   "sculpture",
+   "french",
+   "terracotta (sculpture)"
+  ],
+  "subject_id": "TM-12167",
+  "alt_subject_ids": [
+   "TM-11224",
+   "TM-11998",
+   "TM-10118",
+   "TM-14859",
+   "TM-8649",
+   "TM-15749"
+  ],
+  "subject_ids": [
+   "TM-12167",
+   "TM-11224",
+   "TM-11998",
+   "TM-10118",
+   "TM-14859",
+   "TM-8649",
+   "TM-15749"
+  ],
+  "subject_titles": [
+   "love",
+   "cupids",
+   "cherubs",
+   "children",
+   "figure",
+   "nudes",
+   "woman"
+  ],
+  "material_id": "TM-2433",
+  "alt_material_ids": [
+   "TM-2600",
+   "TM-2606"
+  ],
+  "material_ids": [
+   "TM-2433",
+   "TM-2600",
+   "TM-2606"
+  ],
+  "material_titles": [
+   "terracotta",
+   "inorganic material",
+   "clay"
+  ],
+  "technique_id": "TM-4027",
+  "alt_technique_ids": [
+   "TM-4123",
+   "TM-3912",
+   "TM-12999",
+   "TM-4053"
+  ],
+  "technique_ids": [
+   "TM-4027",
+   "TM-4123",
+   "TM-3912",
+   "TM-12999",
+   "TM-4053"
+  ],
+  "technique_titles": [
+   "forming",
+   "firing (heating)",
+   "modeling (forming)",
+   "sculpting",
+   "sculpture techniques"
+  ],
+  "theme_titles": [],
+  "image_id": "70f69d6a-2cac-0e55-9913-7027ca19f5cb",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1959.551"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "The Fear of Love"
+    ],
+    "weight": 79047,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-11-05T10:42:42-06:00",
+  "updated_at": "2026-11-05T13:46:11-06:00",
+  "timestamp": "2026-12-08T06:28:49-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

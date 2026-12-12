@@ -1,0 +1,83 @@
+{
+ "objectID": 363506,
+ "isHighlight": false,
+ "accessionNumber": "67.736.26",
+ "accessionYear": "1967",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP820886.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP820886.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 166248,
+   "role": "Artist",
+   "name": "John Gregory Crace",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500019457",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q2655922",
+   "gender": ""
+  }
+ ],
+ "department": "Drawings and Prints",
+ "objectName": "Drawing; Ornament and architecture",
+ "title": "Carved Wood Door for Dining Room, Leighton Hall",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "John Gregory Crace",
+ "artistDisplayBio": "British, London 1809–1889 Dulwich",
+ "artistSuffix": ", and Son",
+ "artistAlphaSort": "Crace, John Gregory",
+ "artistNationality": "British",
+ "artistBeginDate": "1809",
+ "artistEndDate": "1889",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q2655922",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500019457",
+ "objectDate": "ca. 1854",
+ "objectBeginDate": 1849,
+ "objectEndDate": 1859,
+ "medium": "Graphite",
+ "dimensions": "sheet: 20 1/4 x 12 in. (51.4 x 30.5 cm)",
+ "measurements": [
+  {
+   "elementName": "Sheet",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 51.4351,
+    "Width": 30.4801
+   }
+  }
+ ],
+ "creditLine": "Dodge and Fletcher Funds, 1967",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Drawings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/363506",
+ "tags": [
+  {
+   "term": "Architecture",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300263552",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q12271"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

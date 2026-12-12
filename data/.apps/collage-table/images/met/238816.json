@@ -1,0 +1,100 @@
+{
+ "objectID": 238816,
+ "isHighlight": false,
+ "accessionNumber": "1985.384.1",
+ "accessionYear": "1985",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP144795.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP144795.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/es/original/ES3268.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/ES3270.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/ES3271.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 35058,
+   "role": "Manufactory",
+   "name": "Doccia Porcelain Manufactory",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500055347",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1061931",
+   "gender": ""
+  }
+ ],
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Wine bottle cooler",
+ "title": "Wine bottle cooler (one of a pair)",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Manufactory",
+ "artistPrefix": "",
+ "artistDisplayName": "Doccia Porcelain Manufactory",
+ "artistDisplayBio": "Italian, 1737–1896",
+ "artistSuffix": "",
+ "artistAlphaSort": "Doccia Porcelain Manufactory",
+ "artistNationality": "Italian",
+ "artistBeginDate": "1737",
+ "artistEndDate": "1896",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1061931",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500055347",
+ "objectDate": "ca. 1760–70",
+ "objectBeginDate": 1755,
+ "objectEndDate": 1775,
+ "medium": "Tin-glazed hard-paste porcelain",
+ "dimensions": "H. 7 9/16 in. (19.2 cm.); Diam. foot 4 7/8 in. (12.4 cm.)",
+ "measurements": [
+  {
+   "elementName": "Other",
+   "elementDescription": "1985.384.1 (foot)",
+   "elementMeasurements": {
+    "Diameter": 12.4
+   }
+  },
+  {
+   "elementName": "Other",
+   "elementDescription": "1985.384.1",
+   "elementMeasurements": {
+    "Height": 19.2
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 0.1
+   }
+  }
+ ],
+ "creditLine": "Gift of Mrs. Nereo Fioratti, in memory of her mother, Ruth Costantino, 1985",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics-Porcelain",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-31T04:54:36.6Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/238816",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": true,
+ "GalleryNumber": ""
+}

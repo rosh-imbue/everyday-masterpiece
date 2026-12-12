@@ -1,0 +1,214 @@
+{
+ "data": {
+  "id": 36076,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/36076",
+  "is_boosted": false,
+  "title": "Mourning Sampler",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAJR/XpeDY5GBa5mIaJyMcaCObqaTeqaXfKuYfKmcg6mchqqehrShgrakhrimh7yqib2rj7+uj7Kok7Ook7SrlLmqkbusk7yvl7evnbium8Kvkse1ksOwlcW0lsWzmcm4mczAqtPBptjKsgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhwNBn03lEPCKIQ9NgcECYjGEysSQoF8FicagUBoQAABEEADs=",
+   "width": 8703,
+   "height": 6273,
+   "alt_text": "A work made of silk, warp-float faced 4:1 satin weave; embroidered with silk and silk chenille in split, surface satin, and stem stitches; couching; with human hair."
+  },
+  "main_reference_number": "1971.146",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1800,
+  "date_end": 1820,
+  "date_display": "About 1810",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "Made at Mary Balch's School\nProvidence, Rhode Island, United States",
+  "place_of_origin": "Rhode Island",
+  "description": "<p>The inscription on this mourning sampler commemorates the deaths of Nicholas (1767–1797) and Mary Bullock (died 1802). It is likely that was was stitched by either Mary or Louise (Louisa) Winsor, daughters of Mary Bullock Winsor (1767-1816) and Nicholas Winsor (1767-1797). The family connection and style of this piece, and other related works, link it to Mary Balch’s school in Providence. The inclusion of the trumpeting angels indicates that this piece is among the earliest mourning embroideries made at the school. Silk on silk embroidery demonstrated advances needlework skills for a young women. This memorial sampler, along with other types of mourning art, is not a morbid tribute, but rather a beautiful and sophisticated expression of sentiment for the dearly departed.</p>\n",
+  "short_description": null,
+  "dimensions": "42.2 × 58.8 cm (16 1/2 × 23 1/8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 58,
+    "height": 42,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Silk, warp-float faced 4:1 satin weave; embroidered with silk and silk chenille in split, surface satin, and stem stitches; couching; with human hair",
+  "inscriptions": "Embroidered on monument, beneath left memorial urn: In memory of / Mr. Nicholas Winsor / who died August / 20 1797 Aged 30. /  \nEmbroidered on monument, beneath right memorial urn: In memory of / Mrs. Mary Bullock / who died [...] 5 / 1802 aged 61. /\n\nEmbroided on base of monument, quotation reconstructed:\n[Their minds were tranquil and serene, / No terror in\ntheir looks were seen, / A Saviour’s smile dispell’d the gloom, / And smooth’d their passage to the tomb.]",
+  "credit_line": "The Art Institute of Chicago, Department of Textiles Collection",
+  "catalogue_display": null,
+  "publication_history": "Judith A. Barter and Monica Obniski, For Kith and Kin: The Folk Art Collection at the Art Institute of Chicago (New Haven and London: Yale University Press, 2012), 50-51, cat. 14 (ill.).\n\nLuci Pelton, Megan Creamer, Elizabeth Pope, and Isaac Facio, \"Documentation, Analysis, and Treatment of Two Early 19th Century American Mournig Samplers,\" Mending Threads, Filling Gaps: Conservation Narratives of Loss and Renewal, papers and posters from\nthe 15th North American Textile Conservation\nConference (2025): 375-290 (ill.). \n\nIsaac Facio, Nneka Kai, L Vinebaum, and Anne Wilson, eds. On Loss and Absence: Textiles of Mourning and Survival, exh. cat. (Chicago: Art Institute of Chicago, 2025), 47, fig. 4 (ill.).",
+  "exhibition_history": "Art Institute of Chicago, American Textiles, May 12–Oct. 31, 1971.\n\nArt Institute of Chicago, Elizabeth F. Cheney and Agnes Allerton Textile Galleries, America the Beautiful: Textiles from the Permanent Collection, Mar. 6–Jul. 21, 1996.\n\nArt Institute of Chicago, Department of European Decorative Arts, Gallery 67, Sept. 9, 1999-Jan. 5, 2000.\n\nArt Institute of Chicago, Elizabeth F. Cheney and Agnes Allerton Textile Galleries, Fabric of a New Nation: American Needlework and Textiles, 1776-1840, Dec. 16, 2011–June 3, 2012; extended: July 12-Nov. 11, 2012.\n\nArt Institute of Chicago, Elizabeth F. Cheney and Agnes Allerton Textile Galleries, On Loss and Absence: Textiles of Mourning and Survival, Sept. 6, 2025–Mar. 15, 2026, cat.",
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 4,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 0,
+  "color": {
+   "h": 39,
+   "l": 66,
+   "s": 49,
+   "percentage": 0.00040480698958431614,
+   "population": 221
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Textile",
+  "artwork_type_id": 5,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": 78609,
+  "artist_title": "Mary Balch's School",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   78609
+  ],
+  "artist_titles": [
+   "Mary Balch's School"
+  ],
+  "category_ids": [
+   "PC-14"
+  ],
+  "category_titles": [
+   "Textiles"
+  ],
+  "term_titles": [
+   "Mourning",
+   "needleworking",
+   "americas",
+   "textile",
+   "needlework (visual works)",
+   "Burial",
+   "death",
+   "embroidery",
+   "embroidering",
+   "silk (fiber)"
+  ],
+  "style_id": "TM-6515",
+  "style_title": "americas",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-6515"
+  ],
+  "style_titles": [
+   "americas"
+  ],
+  "classification_id": "TM-69",
+  "classification_title": "textile",
+  "alt_classification_ids": [
+   "TM-83",
+   "TM-158"
+  ],
+  "classification_ids": [
+   "TM-69",
+   "TM-83",
+   "TM-158"
+  ],
+  "classification_titles": [
+   "textile",
+   "needlework (visual works)",
+   "embroidery"
+  ],
+  "subject_id": "TM-15520",
+  "alt_subject_ids": [
+   "TM-15521",
+   "TM-12097"
+  ],
+  "subject_ids": [
+   "TM-15520",
+   "TM-15521",
+   "TM-12097"
+  ],
+  "subject_titles": [
+   "Mourning",
+   "Burial",
+   "death"
+  ],
+  "material_id": null,
+  "alt_material_ids": [
+   "TM-3688"
+  ],
+  "material_ids": [
+   "TM-3688"
+  ],
+  "material_titles": [
+   "silk (fiber)"
+  ],
+  "technique_id": "TM-4235",
+  "alt_technique_ids": [
+   "TM-3914"
+  ],
+  "technique_ids": [
+   "TM-4235",
+   "TM-3914"
+  ],
+  "technique_titles": [
+   "needleworking",
+   "embroidering"
+  ],
+  "theme_titles": [],
+  "image_id": "f373c915-0bc9-2034-f094-efdd29520911",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1971.146"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Mourning Sampler"
+    ],
+    "weight": 503,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-10-12T10:49:55-05:00",
+  "updated_at": "2026-10-22T14:50:59-05:00",
+  "timestamp": "2026-12-08T06:31:41-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

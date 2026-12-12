@@ -1,0 +1,124 @@
+{
+ "id": "1170058333_object",
+ "created": "2020-03-21T19:53:15Z",
+ "modified": "2025-07-11T17:52:46Z",
+ "collection": [
+  ""
+ ],
+ "distinguishing_features": [
+  "Opklæbet fra en London avis, der stammer fra tiden mellem 1850-1855"
+ ],
+ "acquisition_date": "1861-01-01T00:00:00Z",
+ "acquisition_date_precision": "1861",
+ "dimensions": [
+  {
+   "notes": "213 x 334 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "213"
+  },
+  {
+   "notes": "213 x 334 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "334"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "British drawings by artists born before 1900. British Drawings in the Department of Prints and Drawings, Statens Museum for Kunst",
+   "author": "David Bindman",
+   "notes": "kat.nr. 87",
+   "shelfmark": "C 42649",
+   "year_of_publication": "2008"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Bet. f.n.t.h. med blyant: \"Hastings beach\" og t.h. herfor med en anden hånd: \"F. Dussels\"",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Watercolour"
+  },
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Bentley, Charles",
+   "creator_forename": "Charles",
+   "creator_surname": "Bentley",
+   "creator_date_of_birth": "1805-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1854-01-01T00:00:00.000Z",
+   "creator_nationality": "English",
+   "creator_gender": "MALE",
+   "creator_qualifier": "follower of",
+   "creator_role": "follower of",
+   "creator_lref": "23077_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1850-01-01T00:00:00.000Z",
+   "end": "1855-12-31T00:00:00.000Z",
+   "period": "1850-1855"
+  }
+ ],
+ "techniques": [
+  "Pencil and water colour"
+ ],
+ "titles": [
+  {
+   "title": "Seascape with warship, rowing boat and buoy",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb7697",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb7697",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb7697",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb7697",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb7697",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb7697",
+ "production_dates_notes": [
+  "Værkdatering: 1850-1855",
+  "Datering baseret på avisannoncerne på værkets bagside"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/js956m439_KKSgb7697.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/js956m439_KKSgb7697.tif.jp2/info.json",
+   "width": 3801,
+   "height": 2643,
+   "size": 10403630.344827587,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/js956m439_KKSgb7697.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/js956m439_KKSgb7697.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/1n79h943j_KKSgb7697_reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/1n79h943j_KKSgb7697_reconstructed.tif.jp2/info.json",
+ "image_width": 3716,
+ "image_height": 2439,
+ "image_size": 6510820,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/1n79h943j_KKSgb7697_reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xbjc5aDk0M2pfS0tTZ2I3Njk3X3JlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktLU2diNzY5NyIsIm51bSI6IiJ9XQ==/KKSgb7697.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "artist": [
+  "Unknown"
+ ]
+}

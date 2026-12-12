@@ -1,0 +1,78 @@
+{
+ "objectID": 467420,
+ "isHighlight": false,
+ "accessionNumber": "31.134.7b",
+ "accessionYear": "1931",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/md/original/sf31-134-7bs1.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/md/web-large/sf31-134-7bs1.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/md/original/sf31-134-7bs2.jpg"
+ ],
+ "constituents": null,
+ "department": "Medieval Art",
+ "objectName": "Gradual; Manuscript leaf",
+ "title": "Manuscript Leaf, from a Gradual",
+ "culture": "Italian",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "first half 14th century",
+ "objectBeginDate": 1300,
+ "objectEndDate": 1350,
+ "medium": "Tempera, ink, and gold on parchment",
+ "dimensions": "Overall: 18 11/16 x 13 3/4 in. (47.4 x 34.9 cm)\r\nStudy mat size: 21 7/8 x 16 in. (55.6 x 40.6 cm)",
+ "measurements": [
+  {
+   "elementName": "Other",
+   "elementDescription": "Study mat size",
+   "elementMeasurements": {
+    "Height": 55.6,
+    "Width": 40.6
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 47.4,
+    "Width": 34.9
+   }
+  }
+ ],
+ "creditLine": "Bequest of Gwynne M. Andrews, 1930",
+ "geographyType": "Made in",
+ "city": "Rimini",
+ "state": "",
+ "county": "",
+ "country": "Italy",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Manuscripts and Illuminations",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-09-27T04:50:39.59Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/467420",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

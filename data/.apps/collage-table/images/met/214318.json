@@ -1,0 +1,79 @@
+{
+ "objectID": 214318,
+ "isHighlight": false,
+ "accessionNumber": "08.109.16",
+ "accessionYear": "1908",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP352158.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP352158.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Woven silk length",
+ "title": "Silk textile with Seraphim and Crosses",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "17th century",
+ "objectBeginDate": 1600,
+ "objectEndDate": 1699,
+ "medium": "Silk, lampas weave (ground in satin, pattern in twill)",
+ "dimensions": "43 × 22 1/2 in. (109.2 × 57.2 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 109.220215,
+    "Width": 57.150116
+   }
+  }
+ ],
+ "creditLine": "Rogers Fund, 1908",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Woven",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-31T04:54:36.6Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/214318",
+ "tags": [
+  {
+   "term": "Angels",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300379004",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q235113"
+  },
+  {
+   "term": "Cross",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300235443",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q40843"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

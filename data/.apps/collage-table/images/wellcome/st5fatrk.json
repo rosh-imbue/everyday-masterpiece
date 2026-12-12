@@ -1,0 +1,203 @@
+{
+ "production": [
+  {
+   "label": "London : R. Ackermann,",
+   "agents": [
+    {
+     "label": "R. Ackermann",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "1827",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "London",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving, with watercolour ; image 8.5 x 7.5 cm",
+ "subjects": [
+  {
+   "label": "Peddlers",
+   "concepts": [
+    {
+     "id": "u99fw4fx",
+     "label": "Peddlers",
+     "type": "Concept"
+    }
+   ],
+   "id": "u99fw4fx",
+   "type": "Subject"
+  },
+  {
+   "label": "Jews",
+   "concepts": [
+    {
+     "id": "a3j5p6cy",
+     "label": "Jews",
+     "type": "Concept"
+    }
+   ],
+   "id": "a3j5p6cy",
+   "type": "Subject"
+  },
+  {
+   "label": "Selling - Watches",
+   "concepts": [
+    {
+     "id": "dzpet3rt",
+     "label": "Selling",
+     "type": "Concept"
+    },
+    {
+     "id": "esafrtzm",
+     "label": "Watches",
+     "type": "Concept"
+    }
+   ],
+   "id": "b5383tq6",
+   "type": "Subject"
+  },
+  {
+   "label": "England",
+   "concepts": [
+    {
+     "id": "x2hq58py",
+     "label": "England",
+     "type": "Place"
+    }
+   ],
+   "id": "x2hq58py",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>\"The figure selected by the artist for this subject, is from that more common class in our time, the Jew-Pedlar, whose history might be found at Gosport, Deal, and Wapping, or most sea-port towns, with many a comical tale of his adventures with sailors and their lasses, but not to be recorded by those whose motto is, 'Let us be merry and wise.'\"--Shoberl, op. cit. p. 234</p>",
+ "items": [
+  {
+   "id": "wq9x4tgs",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0039556/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0039556/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "st5fatrk",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Pedlar",
+ "title": "A Jewish pedlar with a box of watches and jewelry offers them for sale to a young woman. Coloured engraving, 1827.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "29917i"
+}

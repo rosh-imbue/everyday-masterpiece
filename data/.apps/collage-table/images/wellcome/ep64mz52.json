@@ -1,0 +1,193 @@
+{
+ "production": [],
+ "physicalDescription": "1 print : chromolithograph, with colour ; image 10.8 x 21.5 cm",
+ "subjects": [
+  {
+   "label": "History, 19th Century",
+   "concepts": [
+    {
+     "id": "dtr393ay",
+     "label": "History, 19th Century",
+     "type": "Period"
+    }
+   ],
+   "id": "dtr393ay",
+   "type": "Subject"
+  },
+  {
+   "label": "Health resorts",
+   "concepts": [
+    {
+     "id": "p2ycefze",
+     "label": "Health resorts",
+     "type": "Concept"
+    }
+   ],
+   "id": "p2ycefze",
+   "type": "Subject"
+  },
+  {
+   "label": "Bagnères-de-Bigorre",
+   "concepts": [
+    {
+     "id": "csfcrpkr",
+     "label": "Bagnères-de-Bigorre",
+     "type": "Place"
+    }
+   ],
+   "id": "csfcrpkr",
+   "type": "Subject"
+  },
+  {
+   "label": "Mountains",
+   "concepts": [
+    {
+     "id": "yauaqdpg",
+     "label": "Mountains",
+     "type": "Concept"
+    }
+   ],
+   "id": "yauaqdpg",
+   "type": "Subject"
+  },
+  {
+   "label": "Pyrenees",
+   "concepts": [
+    {
+     "id": "btduxsz9",
+     "label": "Pyrenees",
+     "type": "Place"
+    }
+   ],
+   "id": "btduxsz9",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "j8t8rk9e",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0012195/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0012195/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "ep64mz52",
+ "genres": [
+  {
+   "label": "Landscape prints",
+   "concepts": [
+    {
+     "id": "k6rfqwv8",
+     "label": "Landscape prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Chromolithographs",
+   "concepts": [
+    {
+     "id": "nc9vxjsv",
+     "label": "Chromolithography",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Bagnéres de Bigorre.",
+ "title": "Landscape view of Bagnères de Bigorre with the Pyrénees in the background. Coloured chromolithograph.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "15511i"
+}

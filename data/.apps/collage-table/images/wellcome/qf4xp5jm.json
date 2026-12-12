@@ -1,0 +1,246 @@
+{
+ "production": [
+  {
+   "label": "London ; Paris : Fisher, Son & Co.,",
+   "agents": [
+    {
+     "label": "Fisher, Son & Co.",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "1843",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "London ;",
+     "type": "Place"
+    },
+    {
+     "label": "Paris",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving ; image 12.5 x 18.9 cm",
+ "subjects": [
+  {
+   "label": "Agriculture",
+   "concepts": [
+    {
+     "id": "r7ssvqse",
+     "label": "Agriculture",
+     "type": "Concept"
+    }
+   ],
+   "id": "r7ssvqse",
+   "type": "Subject"
+  },
+  {
+   "label": "Silk",
+   "concepts": [
+    {
+     "id": "vmebtcn7",
+     "label": "Silk",
+     "type": "Concept"
+    }
+   ],
+   "id": "vmebtcn7",
+   "type": "Subject"
+  },
+  {
+   "label": "Water",
+   "concepts": [
+    {
+     "id": "pvayfq93",
+     "label": "Water",
+     "type": "Concept"
+    }
+   ],
+   "id": "pvayfq93",
+   "type": "Subject"
+  },
+  {
+   "label": "Textile fabrics",
+   "concepts": [
+    {
+     "id": "xke7auea",
+     "label": "Textile fabrics",
+     "type": "Concept"
+    }
+   ],
+   "id": "xke7auea",
+   "type": "Subject"
+  },
+  {
+   "label": "Chinese",
+   "concepts": [
+    {
+     "id": "u3g793af",
+     "label": "Chinese",
+     "type": "Concept"
+    }
+   ],
+   "id": "u3g793af",
+   "type": "Subject"
+  },
+  {
+   "label": "China",
+   "concepts": [
+    {
+     "id": "caew98cx",
+     "label": "China",
+     "type": "Place"
+    }
+   ],
+   "id": "caew98cx",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "h3m25m7e",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0025724/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0025724/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "qf4xp5jm",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Dyeing and winding silk. Drawn by T. Allom Engraved by G. Paterson.",
+ "title": "A Chinese silk manufactory: workers dyeing and winding the silk. Engraving by G. Paterson, 1843, after T. Allom.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "sm8329pc",
+    "label": "Thomas Allom",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "y53yyaxe",
+    "label": "Paterson, George, active 1830-1849",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "496611i"
+}

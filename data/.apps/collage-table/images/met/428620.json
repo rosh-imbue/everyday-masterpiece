@@ -1,0 +1,98 @@
+{
+ "objectID": 428620,
+ "isHighlight": false,
+ "accessionNumber": "2014.107",
+ "accessionYear": "2014",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP852149.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP852149.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 74751,
+   "role": "Artist",
+   "name": "Johannes Christiaan Schotel",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500005355",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q709892",
+   "gender": ""
+  }
+ ],
+ "department": "Drawings and Prints",
+ "objectName": "Drawing",
+ "title": "A Man O'War Lying at Anchor",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Johannes Christiaan Schotel",
+ "artistDisplayBio": "Dutch, Dordrecht 1787–1838 Dordrecht",
+ "artistSuffix": "",
+ "artistAlphaSort": "Schotel, Johannes Christiaan",
+ "artistNationality": "Dutch",
+ "artistBeginDate": "1787",
+ "artistEndDate": "1838",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q709892",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500005355",
+ "objectDate": "early 19th century",
+ "objectBeginDate": 1807,
+ "objectEndDate": 1838,
+ "medium": "Pen and brown ink, watercolor; framing line in graphite",
+ "dimensions": "Sheet: 17 11/16 × 24 13/16 in. (45 × 63 cm)",
+ "measurements": [
+  {
+   "elementName": "Sheet",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 45,
+    "Width": 63
+   }
+  }
+ ],
+ "creditLine": "Purchase, Daniel Ergmann Gift, 2014",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Drawings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/428620",
+ "tags": [
+  {
+   "term": "Soldiers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300185678",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q4991371"
+  },
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  },
+  {
+   "term": "Boats",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300178749",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q35872"
+  },
+  {
+   "term": "Ships",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300082981",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q11446"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

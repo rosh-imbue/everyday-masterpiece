@@ -1,0 +1,186 @@
+{
+ "production": [
+  {
+   "label": "1904",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1904",
+     "type": "Period"
+    }
+   ],
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "Ethiopia",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 photograph : photoprint, albumen ; sheet 12.6 x 9.9 cm",
+ "subjects": [
+  {
+   "label": "Elephantiasis, Filarial",
+   "concepts": [
+    {
+     "id": "uh8aa36p",
+     "label": "Elephantiasis, Filarial",
+     "type": "Concept"
+    }
+   ],
+   "id": "uh8aa36p",
+   "type": "Subject"
+  },
+  {
+   "label": "Goiter",
+   "concepts": [
+    {
+     "id": "h4gp5kqz",
+     "label": "Goiter",
+     "type": "Concept"
+    }
+   ],
+   "id": "h4gp5kqz",
+   "type": "Subject"
+  },
+  {
+   "label": "Ethiopia",
+   "concepts": [
+    {
+     "id": "d5ghwutb",
+     "label": "Ethiopia",
+     "type": "Place"
+    }
+   ],
+   "id": "d5ghwutb",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "cyh44zkp",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0029692/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0029692/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "yshsqzv3",
+ "genres": [
+  {
+   "label": "Albumen prints",
+   "concepts": [
+    {
+     "id": "heppxqaz",
+     "label": "Albumen prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Photographs",
+   "concepts": [
+    {
+     "id": "gcrtbhvk",
+     "label": "Photographs",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "Woman, front view, probably with elephantiasis of the neck (or goitre?), Abyssinia. Photograph, 1904.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "35004i"
+}

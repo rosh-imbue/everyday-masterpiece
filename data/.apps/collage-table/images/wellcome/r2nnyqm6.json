@@ -1,0 +1,195 @@
+{
+ "production": [
+  {
+   "label": "[London] : [Longman, Brown, Green, Longmans & Roberts], [1860]",
+   "agents": [
+    {
+     "label": "[Longman, Brown, Green, Longmans & Roberts]",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "[1860]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving",
+ "subjects": [
+  {
+   "label": "Textile fabrics",
+   "concepts": [
+    {
+     "id": "xke7auea",
+     "label": "Textile fabrics",
+     "type": "Concept"
+    }
+   ],
+   "id": "xke7auea",
+   "type": "Subject"
+  },
+  {
+   "label": "Washing machines",
+   "concepts": [
+    {
+     "id": "jxa54wq9",
+     "label": "Washing machines",
+     "type": "Concept"
+    }
+   ],
+   "id": "jxa54wq9",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Rolls of fabric are passed though several wheels into and then out of a bath of cleaning fluid</p>",
+ "items": [
+  {
+   "id": "ry24vq3b",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0024637/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0024637/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "r2nnyqm6",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Washing machine for textile fabrics ; W. Johnson, Offices for patents, 47 Lincoln's Inn Fields & Glasgow. Engraved by J. Petitcolin 2 Place Dauphine Paris\n\nBears number: Practical draughtsman Example plate G",
+ "title": "Textiles: a industrial washing machine for fabrics. Engraving by J. Petitcolin after J.E. Armengaud.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "z4354uws",
+    "label": "Jacques-Eugène Armengaud",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "vvjrzju8",
+    "label": "Petitcolin, J.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "46076i"
+}

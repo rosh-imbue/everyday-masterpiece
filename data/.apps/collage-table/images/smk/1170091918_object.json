@@ -1,0 +1,130 @@
+{
+ "id": "1170091918_object",
+ "created": "2020-03-22T02:09:44Z",
+ "modified": "2026-11-13T08:19:45Z",
+ "acquisition_date": "1758-05-01T00:00:00Z",
+ "acquisition_date_precision": "1758-05-31",
+ "dimensions": [
+  {
+   "notes": "555 x 840 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "55.5"
+  },
+  {
+   "notes": "555 x 840 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "84"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Christian IV og Europa: den 19. Europarådsudstilling, Danmark 1988",
+   "author": "Steffen Heiberg",
+   "notes": "Olaf Koester, Christian IV og billedkunstens Europa, p. 320, kat.nr. 1035",
+   "shelfmark": "88-222",
+   "year_of_publication": "1988"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Christian IV og Europa : den 19. Europarådsudstilling",
+   "date_start": "1988-03-30T00:00:00.000Z",
+   "date_end": "1988-09-25T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "D HALS 16..",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "wood"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Hals, Dirck",
+   "creator_forename": "Dirck",
+   "creator_surname": "Hals",
+   "creator_date_of_birth": "1591-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1656-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_lref": "2603_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1643-01-01T00:00:00.000Z",
+   "end": "1643-12-31T00:00:00.000Z",
+   "period": "1643"
+  }
+ ],
+ "techniques": [
+  "Oil on panel"
+ ],
+ "titles": [
+  {
+   "title": "A Ball",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS639",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS639",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS639",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS639",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS639",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS639",
+ "production_dates_notes": [
+  "Værkdatering: 1643"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "size": 10989364.137931034,
+   "orientation": "na"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_width": 999,
+ "image_height": 658,
+ "image_size": 6912011,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/629d047d-f5c5-414c-9d2f-87d4944cf335.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/629d047d-f5c5-414c-9d2f-87d4944cf335.jpg",
+ "image_cropped": true,
+ "image_orientation": "na",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#3a351f",
+  "#222222",
+  "#111111",
+  "#666666"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 9.678805,
+ "contrast": 2.02405,
+ "saturation": 2.4197938,
+ "colortemp": 3.9304225,
+ "brightness": 3.4603593,
+ "artist": [
+  "Dirck Hals"
+ ]
+}

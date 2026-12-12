@@ -1,0 +1,84 @@
+{
+ "id": "1170066971_object",
+ "created": "2020-03-21T21:22:33Z",
+ "modified": "2025-07-11T17:57:31Z",
+ "acquisition_date": "1995-01-01T00:00:00Z",
+ "acquisition_date_precision": "1995-12-31",
+ "dimensions": [
+  {
+   "notes": "104 x mm",
+   "type": "height",
+   "unit": "cm",
+   "value": "10.4"
+  }
+ ],
+ "materials": [
+  "plaster"
+ ],
+ "object_names": [
+  {
+   "name": "Relief"
+  }
+ ],
+ "techniques": [
+  "Plaster cast"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KAS2305",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KAS2305",
+ "frontend_url": "https://open.smk.dk/artwork/image/KAS2305",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KAS2305",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KAS2305",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KAS2305",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1574,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/67f11572-d9fa-449a-b74b-173f093e1197.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/67f11572-d9fa-449a-b74b-173f093e1197.jpg",
+ "colors": [
+  "#000000",
+  "#cccccc",
+  "#dddddd",
+  "#bbbbbb",
+  "#666666"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 8.99997,
+ "contrast": 6.170253,
+ "colortemp": 3.1102805,
+ "brightness": 4.8085017,
+ "has_text": true,
+ "titles": [
+  {
+   "title": "Sølvbæger. Sølvbæger med skeletter af bl.a. Moschion, Zenon, Epikur og Sofokles samt Klotho",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Unknown"
+ ],
+ "original": [
+  {
+   "object_number": "ORIG2927",
+   "titles": [
+    "Original til KAS : Sølvbæger. Sølvbæger med skeletter af bl.a. Moschion, Zenon, Epikur og Sofokles samt Klotho"
+   ],
+   "notes": [
+    "Brendel, RM 49, 1934, 162. - Schefold 1943, 166-67. - Richter 1965 figs. 1701-04. - Baratte 1986, 65. -Dunbabin 1986, 39-42. - Ideal og Virkelighed 1995, 108, 173 nr. 200."
+   ],
+   "object_history_note": [
+    "Italien, Boscoreale"
+   ],
+   "production_date_notes": [
+    "Værkdatering: Ca. 30",
+    "Romersk"
+   ]
+  }
+ ]
+}

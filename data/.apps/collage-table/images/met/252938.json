@@ -1,0 +1,92 @@
+{
+ "objectID": 252938,
+ "isHighlight": false,
+ "accessionNumber": "27.122.23a–e",
+ "accessionYear": "1927",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/CT_29991.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/CT_29991.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "Greek and Roman Art",
+ "objectName": "Relief of woman, Herakles, Artemis, and gorgon",
+ "title": "Gilded silver relief",
+ "culture": "Greek",
+ "period": "Archaic",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "7th–6th century BCE",
+ "objectBeginDate": -699,
+ "objectEndDate": -500,
+ "medium": "Silver, gold",
+ "dimensions": "Fragment with Heracles and centaur: 1 5/8 x 2 11/16 in. (4.1 x 6.8 cm)\r\nFragment with Gorgon: 1 1/16 x 1 5/16 in. (2.7 x 3.3 cm)\r\nFragment with Artemis: 2 1/8 x 1 3/8 in. (5.4 x 3.5 cm)\r\nFragment with female figure: 1 1/4 x 7/8 in. (3.2 x 2.2 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "Fragment with  female figure",
+   "elementMeasurements": {
+    "Height": 3.2,
+    "Width": 2.2
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "Fragment with  Artemis",
+   "elementMeasurements": {
+    "Height": 5.4,
+    "Width": 3.5
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "Fragment with Gorgon",
+   "elementMeasurements": {
+    "Height": 2.7,
+    "Width": 3.3
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "Fragment with Heracles and centaur",
+   "elementMeasurements": {
+    "Height": 4.1,
+    "Width": 6.8
+   }
+  }
+ ],
+ "creditLine": "Fletcher Fund, 1927",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Gold and Silver",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-01-03T04:55:03.877Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/252938",
+ "tags": null,
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116404323",
+ "isTimelineWork": false,
+ "GalleryNumber": "152"
+}

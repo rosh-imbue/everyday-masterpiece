@@ -1,0 +1,168 @@
+{
+ "production": [
+  {
+   "label": "[between 1800 and 1899]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[between 1800 and 1899]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": []
+  }
+ ],
+ "physicalDescription": "1 photograph : photoprint ; image 15.8 x 21.7 cm",
+ "subjects": [
+  {
+   "label": "Chemical laboratories",
+   "concepts": [
+    {
+     "id": "p6fpgsub",
+     "label": "Chemical laboratories",
+     "type": "Concept"
+    }
+   ],
+   "id": "p6fpgsub",
+   "type": "Subject"
+  },
+  {
+   "label": "Chemistry - Experiments",
+   "concepts": [
+    {
+     "id": "kskm8up7",
+     "label": "Chemistry",
+     "type": "Concept"
+    },
+    {
+     "id": "nnpgtpuk",
+     "label": "Experiments",
+     "type": "Concept"
+    }
+   ],
+   "id": "kjyqhufw",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Notes kindly provided by Dr T. Tansey, 1999: Datable from the gas lighting bracket, no electricity (note window ledge lab bench for better natural light). Seems to be a research lab (as opposed to teaching) and comparatively well equipped. Chemical work of some kind going on - most probably analytical and/or extraction chemistry. Might well be extraction of \"active principle\" sort of work - pestle and mortar, \"fractionation\" columns, etc. point in that direction. There appears to be a Bunsen burner and a form of Liebig's condenser amongst the apparatus, which might be a further clue to the date. Is this actually an experiment in progress or a photo-oportunity with most pieces of apparatus brought out specially? Would all this glassware be in use at the same time, or would most of it be carefully stored in the cabinet at the back? The swan-necked flask and condenser would be very expensive, also the desiccators. Why are the benches at different levels? Is the table in the forefront actually a desk (I think there is a chair behind the man) brought into the picture to support the display of apparatus? There appear to be some bottles of reagents on the bench to the left of the man - coloured indicators? And is that a cupboard of chemicals in the far corner to the right of him, or a balance cupboard? Curious that he's holding two tubes: what's he looking for - a colour reaction? a precipitate? Odd to that he's holding it at the bottom, not at the top</p>\n<p>Flower-pattern wallpaper on wall behind</p>",
+ "items": [
+  {
+   "id": "e4kqp8p5",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/L0029503/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/L0029503/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "xurg3x34",
+ "genres": [
+  {
+   "label": "Photographs",
+   "concepts": [
+    {
+     "id": "gcrtbhvk",
+     "label": "Photographs",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "A young man conducting an experiment in a chemical laboratory. Photograph.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "46866i"
+}

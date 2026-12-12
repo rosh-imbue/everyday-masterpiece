@@ -1,0 +1,145 @@
+{
+ "production": [],
+ "physicalDescription": "1 print : lithograph, with watercolour ; sheet 14.2 x 23.6 cm",
+ "subjects": [
+  {
+   "label": "Birds",
+   "concepts": [
+    {
+     "id": "th87nk3m",
+     "label": "Birds",
+     "type": "Concept"
+    }
+   ],
+   "id": "th87nk3m",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "tvqdrds5",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0022276/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0022276/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "fx9wywnb",
+ "genres": [
+  {
+   "label": "Lithographs",
+   "concepts": [
+    {
+     "id": "fmydsuw2",
+     "label": "Lithography",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Op het land ; geelgors fitis staartmees zwartkopmees roodborstje draaihals ekster steenuil nachtegaal tuinfluiter boeren - en huiszwaluw kwidstaart ringmusch ; N.H.v.N.\n\nBears further lettering: Vogels, T. 3",
+ "title": "Birds of the country shown in their natural surroundings. Coloured lithograph by P. Trap.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "kj3zqjxt",
+    "label": "Pieter Willem Marinus Trap",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "43134i"
+}

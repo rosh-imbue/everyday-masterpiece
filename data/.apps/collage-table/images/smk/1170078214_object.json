@@ -1,0 +1,128 @@
+{
+ "id": "1170078214_object",
+ "created": "2020-03-21T23:18:13Z",
+ "modified": "2025-07-11T18:02:48Z",
+ "collection": [
+  ""
+ ],
+ "distinguishing_features": [
+  "Et højrektangulært felt udskåret f.o. midtfor. Opklæbet"
+ ],
+ "acquisition_date": "1787-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887",
+ "dimensions": [
+  {
+   "notes": "119 x 243 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "119"
+  },
+  {
+   "notes": "119 x 243 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "243"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Central Italian drawings: schools of Florence, Siena, the Marches and Umbria. Italian Drawings in the Department of Prints and Drawings, Statens Museum for Kunst",
+   "author": "Chris Fischer",
+   "notes": "nr. 154, p.223-224, afb. p.223",
+   "shelfmark": "k2002-001",
+   "year_of_publication": "2001"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Centralitalienske tegninger",
+   "date_start": "2003-05-17T00:00:00.000Z",
+   "date_end": "2003-08-31T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "F.n.t.h. med blyant i Emil Blochs hånd: \"D.Pandolfo\"",
+   "type": "Inscription"
+  },
+  {
+   "content": "ikke synlig p.g.a. opklæbningen; på opklæbningen med blyant f.n. midtfor: \"D.Pandolfo\"",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Reschi, Pandolfo",
+   "creator_forename": "Pandolfo",
+   "creator_surname": "Reschi",
+   "creator_date_of_birth": "1640-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1696-01-01T00:00:00.000Z",
+   "creator_nationality": "Italian",
+   "creator_gender": "MALE",
+   "creator_lref": "22820_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1640-01-01T00:00:00.000Z",
+   "end": "1696-12-31T00:00:00.000Z",
+   "period": "1640-1696"
+  }
+ ],
+ "titles": [
+  {
+   "title": "Two flying birds",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb4741",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb4741",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb4741",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb4741",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb4741",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb4741",
+ "production_dates_notes": [
+  "Værkdatering: 1640-1696",
+  "Dateringen følger kunstnerens leveår, da værket er udateret"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/m613n1842_kksgb4741.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/m613n1842_kksgb4741.tif.jp2/info.json",
+ "image_width": 3307,
+ "image_height": 1662,
+ "image_size": 5692597,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/m613n1842_kksgb4741.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9tNjEzbjE4NDJfa2tzZ2I0NzQxLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjQ3NDEiLCJudW0iOiIifV0=/KKSgb4741.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#bbbbbb",
+  "#555555"
+ ],
+ "suggested_bg_color": [
+  "#555555"
+ ],
+ "entropy": 9.533311,
+ "contrast": 2.0919592,
+ "saturation": 1.5487618,
+ "colortemp": 3.5450513,
+ "brightness": 8.323028,
+ "artist": [
+  "Pandolfo Reschi"
+ ]
+}

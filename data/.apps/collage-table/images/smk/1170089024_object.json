@@ -1,0 +1,97 @@
+{
+ "id": "1170089024_object",
+ "created": "2020-03-22T01:24:21Z",
+ "modified": "2025-07-11T18:08:20Z",
+ "acquisition_date": "1981-11-06T00:00:00Z",
+ "acquisition_date_precision": "1981-11-06",
+ "dimensions": [
+  {
+   "notes": "775 x 930 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "77.5"
+  },
+  {
+   "notes": "775 x 930 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "93"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Johnsen, Eckhardt",
+   "creator_forename": "Eckhardt",
+   "creator_surname": "Johnsen",
+   "creator_date_of_birth": "1911-07-26T00:00:00.000Z",
+   "creator_date_of_death": "1955-12-13T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Eckhardt Johnsen hører til blandt den gruppe malere, der i begyndelsen af 1930rne arbejdede i en mørkstemt farveskala med landskabet som hovedmotiv. Mange af hans billeder er malet på Røsnæs, men en del er også fra Vestjylland. Hans billeder giver ofte udtryk for den dramatiske naturoplevelse, man kan få, når lys og mørke brydes med hinanden. En impulsiv, voldsom og glødende kolorit, der afspejler et uregerligt temperament, er karakteristisk i hans værker, hvor farven også er lagt tykt på med fingrene. Hans mange kirkegårdsbilleder knytter sig til det dystre, det forgængelige. Farveskalaen er domineret af sort og brune jordfarver foruden grønt i mange nuancer.",
+   "creator_lref": "1209_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1948-01-01T00:00:00.000Z",
+   "end": "1952-12-31T00:00:00.000Z",
+   "period": "1948-1952"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "From a Churchyard",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS7146",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS7146",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS7146",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS7146",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS7146",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS7146",
+ "production_dates_notes": [
+  "Værkdatering: Ca. 1950",
+  "afsluttet: fagligt skøn"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1324,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/2c336a6f-e6b2-43c1-9111-2d6b60deee90.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/2c336a6f-e6b2-43c1-9111-2d6b60deee90.jpg",
+ "colors": [
+  "#233a21",
+  "#1a3921",
+  "#2c3b20",
+  "#444444"
+ ],
+ "suggested_bg_color": [
+  "#444444"
+ ],
+ "entropy": 9.667778,
+ "contrast": 0.9881014,
+ "saturation": 2.9274523,
+ "colortemp": 3.064061,
+ "brightness": 5.595671,
+ "artist": [
+  "Eckhardt Johnsen"
+ ]
+}

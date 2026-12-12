@@ -1,0 +1,166 @@
+{
+ "production": [
+  {
+   "label": "[Venice] : Marco Sadeler excudit, [between 1600 and 1699]",
+   "agents": [
+    {
+     "label": "Marco Sadeler excudit",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "[between 1600 and 1699]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Venice]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving ; platemark 23.5 x 17.8 cm",
+ "subjects": [
+  {
+   "label": "Goatherds",
+   "concepts": [
+    {
+     "id": "pqn4ykjn",
+     "label": "Goatherds",
+     "type": "Concept"
+    }
+   ],
+   "id": "pqn4ykjn",
+   "type": "Subject"
+  },
+  {
+   "label": "Goats",
+   "concepts": [
+    {
+     "id": "qyzqdfdg",
+     "label": "Goats",
+     "type": "Concept"
+    }
+   ],
+   "id": "qyzqdfdg",
+   "type": "Subject"
+  },
+  {
+   "label": "Valleys",
+   "concepts": [
+    {
+     "id": "j3vnsa6p",
+     "label": "Valleys",
+     "type": "Concept"
+    }
+   ],
+   "id": "j3vnsa6p",
+   "type": "Subject"
+  },
+  {
+   "label": "Rivers",
+   "concepts": [
+    {
+     "id": "yptbddy4",
+     "label": "Rivers",
+     "type": "Concept"
+    }
+   ],
+   "id": "yptbddy4",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "locations": [
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0049603/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0049603/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "bqhe9z5k",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "Goatherds driving their flock in a river landscape. Engraving, 16--.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "2027434i"
+}

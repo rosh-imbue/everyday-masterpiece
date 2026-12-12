@@ -1,0 +1,225 @@
+{
+ "id": "1170036551_object",
+ "created": "2020-03-21T15:41:10Z",
+ "modified": "2026-11-13T06:59:18Z",
+ "acquisition_date": "1924-01-01T00:00:00Z",
+ "acquisition_date_precision": "1924-12-31",
+ "dimensions": [
+  {
+   "notes": "1050 x 760 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "105"
+  },
+  {
+   "notes": "1050 x 760 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "76"
+  },
+  {
+   "notes": "1375 x 1070 x 105 mm",
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "137.5"
+  },
+  {
+   "notes": "1375 x 1070 x 105 mm",
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "107"
+  },
+  {
+   "notes": "1375 x 1070 x 105 mm",
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "10.5"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Fortegnelse over Gaunø's Malerier af ældre Malere samt over deres Portrætsamling",
+   "author": "Ubekendt",
+   "notes": "8f nr. 7 (J. A. Backer)",
+   "shelfmark": "10358",
+   "year_of_publication": "1914"
+  },
+  {
+   "title": "Malerisamlingen paa Gaunø",
+   "author": "Karl Madsen",
+   "notes": "49ff",
+   "shelfmark": "14822"
+  },
+  {
+   "title": "Jakob Adriaensz Backer, ein Rembrandt schüler aus Friesland",
+   "author": "Kurt Bauch",
+   "notes": "41, 96 (afb., dateret til ca. 1640)",
+   "shelfmark": "15115",
+   "year_of_publication": "1926"
+  },
+  {
+   "title": "Museets Tilvækst af ældre Malerkunst",
+   "author": "Karl Madsen",
+   "notes": "p. 138f (afb.)",
+   "shelfmark": "15621",
+   "year_of_publication": "1926"
+  },
+  {
+   "title": "Baroniet Gaunø's Malerisamling: malerier af bekendte Mestre og Kunstskoler",
+   "author": "Julius Lange",
+   "notes": "nr. 97 (flamsk, 17. årh)",
+   "shelfmark": "5651",
+   "year_of_publication": "1876"
+  },
+  {
+   "title": "Gemälde der Rembrandt-Schüler",
+   "author": "Werner Sumowski",
+   "notes": "s. 137, 201 (kat. 64), farvegeng. s. 267",
+   "shelfmark": "86-785",
+   "year_of_publication": "1983"
+  },
+  {
+   "title": "Billedkunst",
+   "author": "Julius Lange",
+   "notes": "p. 307 (J. Jordaens)",
+   "shelfmark": "958",
+   "year_of_publication": "1884"
+  },
+  {
+   "title": "Statens Museum for Kunst: 1827-1952",
+   "author": "Villads Villadsen",
+   "notes": "omtalt p.230",
+   "shelfmark": "98-419",
+   "year_of_publication": "1998"
+  },
+  {
+   "title": "Jacob van Loo, 1614-1670",
+   "author": "David Mandrella",
+   "notes": "Omt. p. 82, ill. p. 82, fig. 14",
+   "shelfmark": "B 7118",
+   "year_of_publication": "2011"
+  },
+  {
+   "title": "Jacob Backer (1608/9-1651)",
+   "author": "Ubekendt",
+   "notes": "kat. nr. A36, omt. p. 110 og 217-218, ill. p. 218 og 111",
+   "shelfmark": "C 42820",
+   "year_of_publication": "2008"
+  },
+  {
+   "title": "Fortegnelse over Billeder af gammel Kunst",
+   "author": "Karl Madsen",
+   "notes": "nr. 98 (Jordaens)"
+  },
+  {
+   "title": "Grever, baroner og husmænd: Opgøret med de store danske godser 1919",
+   "author": "John Erichsen og Ditlev Tamm",
+   "notes": "afb. p. 223, omt. p. 223ff",
+   "year_of_publication": "2014"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Jacob Adriaensz Backer (1608-1651)",
+   "date_start": "2008-11-29T00:00:00.000Z",
+   "date_end": "2009-02-22T00:00:00.000Z",
+   "venue": "Museum Het Rembrandthuis, Amsterdam"
+  },
+  {
+   "exhibition": "Jacob Adriaensz Backer (1608-1651)",
+   "date_start": "2009-03-10T00:00:00.000Z",
+   "date_end": "2009-06-06T00:00:00.000Z",
+   "venue": "Suermondt Ludwig Museum, Aachen"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Backer, Jacob Adriaensz.",
+   "creator_date_of_birth": "1608-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1651-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_lref": "1450_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1634-01-01T00:00:00.000Z",
+   "end": "1638-12-31T00:00:00.000Z",
+   "period": "1634-1638"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Portrait of a Woman",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS3713",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS3713",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS3713",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS3713",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS3713",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS3713",
+ "production_dates_notes": [
+  "Værkdatering: Ca. 1636",
+  "vedr. datering, se: udstillingskatalog Aken & Amsterdam 2008"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "size": 26042863.448275864,
+   "orientation": "na"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_width": 708,
+ "image_height": 1000,
+ "image_size": 6699809,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/75b806e1-32b5-48cb-9ba0-128dfc27d05b.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/75b806e1-32b5-48cb-9ba0-128dfc27d05b.jpg",
+ "image_cropped": true,
+ "image_orientation": "na",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#000000",
+  "#170e06",
+  "#111111",
+  "#fefcdf",
+  "#fcaa6b",
+  "#5a5527"
+ ],
+ "suggested_bg_color": [
+  "#5a5527"
+ ],
+ "entropy": 9.700894,
+ "contrast": 3.309073,
+ "saturation": 2.6562536,
+ "colortemp": 4.166533,
+ "brightness": 1.7055057,
+ "artist": [
+  "Backer, Jacob Adriaensz."
+ ]
+}

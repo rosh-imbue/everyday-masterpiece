@@ -1,0 +1,91 @@
+{
+ "id": "1170030746_object",
+ "created": "2020-03-21T14:24:14Z",
+ "modified": "2025-07-11T17:39:36Z",
+ "acquisition_date": "1957-01-01T00:00:00Z",
+ "acquisition_date_precision": "1957-12-31",
+ "dimensions": [
+  {
+   "notes": "675 x 735 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "67.5"
+  },
+  {
+   "notes": "675 x 735 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "73.5"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Edvard Weie",
+   "date_start": "1996-11-23T00:00:00.000Z",
+   "date_end": "1997-03-16T00:00:00.000Z",
+   "venue": "Museet for religiøs kunst, Lemvig"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Weie, Edvard",
+   "creator_forename": "Edvard",
+   "creator_surname": "Weie",
+   "creator_date_of_birth": "1879-11-18T00:00:00.000Z",
+   "creator_date_of_death": "1943-04-09T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Tegninger: Td 793 a, b, c, Sk 19",
+   "creator_lref": "33325_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1894-01-01T00:00:00.000Z",
+   "end": "1943-12-31T00:00:00.000Z",
+   "period": "1894-1943"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Landscape",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "kms4937",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=kms4937",
+ "frontend_url": "https://open.smk.dk/artwork/image/kms4937",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=kms4937",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/kms4937",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=kms4937",
+ "production_dates_notes": [
+  "Værkdatering: 1894-1943",
+  "Påbegyndt: baseret på kunstnerens årstal afsluttet: baseret på kunstnerens årstal"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1000,
+ "image_height": 931,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/kms4937.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/kms4937.jpg",
+ "artist": [
+  "Edvard Weie"
+ ]
+}

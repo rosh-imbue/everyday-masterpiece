@@ -1,0 +1,90 @@
+{
+ "id": "1170067943_object",
+ "created": "2020-03-21T21:30:01Z",
+ "modified": "2025-07-11T17:57:53Z",
+ "acquisition_date": "1906-01-01T00:00:00Z",
+ "acquisition_date_precision": "1906-12-31",
+ "dimensions": [
+  {
+   "notes": "85 x mm",
+   "type": "height",
+   "unit": "cm",
+   "value": "8.5"
+  },
+  {
+   "type": "diameter",
+   "unit": "cm",
+   "value": "7"
+  }
+ ],
+ "materials": [
+  "plaster"
+ ],
+ "object_names": [
+  {
+   "name": "Relief"
+  }
+ ],
+ "techniques": [
+  "Plaster cast, painted"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KAS1397",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KAS1397",
+ "frontend_url": "https://open.smk.dk/artwork/image/KAS1397",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KAS1397",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KAS1397",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KAS1397",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1483,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/f8ce32d5-994e-4d2a-8361-99e70769a638.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/f8ce32d5-994e-4d2a-8361-99e70769a638.jpg",
+ "colors": [
+  "#000000",
+  "#541f0e",
+  "#ffcfa5",
+  "#382510",
+  "#b97438",
+  "#febd84"
+ ],
+ "suggested_bg_color": [
+  "#b97438"
+ ],
+ "entropy": 9.644307,
+ "contrast": 3.3475285,
+ "saturation": 4.6434174,
+ "colortemp": 6.534745,
+ "brightness": 2.0721762,
+ "titles": [
+  {
+   "title": "Bæger. Tragtformet. Lysegrønt med sorte kanter",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Unknown"
+ ],
+ "original": [
+  {
+   "object_number": "ORIG240",
+   "titles": [
+    "Original til KAS : Bæger. Tragtformet. Lysegrønt med sorte kanter"
+   ],
+   "notes": [
+    "Evans 1902-1903, 74. - Evans 1921,499. - Strøm II, 1982, 110 fig.152. - Cf. Barbanera 1995, 8-9."
+   ],
+   "object_history_note": [
+    "Grækenland, Kreta, Knossos ('Tempeldepotet')"
+   ],
+   "production_date_notes": [
+    "16 århundrede f.Kr.",
+    "Minoisk, MM III"
+   ]
+  }
+ ]
+}

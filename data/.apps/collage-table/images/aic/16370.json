@@ -1,0 +1,264 @@
+{
+ "data": {
+  "id": 16370,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/16370",
+  "is_boosted": false,
+  "title": "Fishing Boats off an Estuary",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhCAAFAPUAADY5MkFEP0dOS1pjYVtjYV5qamFqa2VwcWpzc2p1dHR4cHqEgYeWlo2VkYmXlpCdm5WfmJKcnIyeoJOgopKjo5ilopSkqJWlqJasr5yzt6K0raCxsqm5s6y+sqm8uavBxKTBza7JzbHHw7TJx7LLyq3M1rPO0wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAIAAUAAAYlQFApI8GQHAVQSLNgmCiIj6gDmWweFs7IU4k0FJcAIXEwDACCIAA7",
+   "width": 3000,
+   "height": 1827,
+   "alt_text": "A work made of oil on panel."
+  },
+  "main_reference_number": "1933.1078",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1633,
+  "date_end": 1633,
+  "date_display": "1633",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Jan van Goyen (Dutch, 1596–1656)",
+  "place_of_origin": "Netherlands",
+  "description": "<p>With its low horizon line, monochrome palette, and efficient paint handling, this panel is characteristic of early river landscapes by Jan van Goyen. In a society that provided a broad market for art, Van Goyen executed both small- and large-scale paintings of waterways, with varying levels of detail, to appeal to buyers at the lower and higher ends of the market. Such views of Dutch canals, moody skies, and seafaring activities appealed to collectors in the young republic, which prided itself on its maritime prowess.</p>\n",
+  "short_description": null,
+  "dimensions": "36 × 57.8 cm (14 1/8 × 22 3/4 in.); Framed: 57.2 × 78.1 × 5.1 cm (22 1/2 × 30 3/4 × 2 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 57,
+    "height": 36,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 5,
+    "width": 78,
+    "height": 57,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on panel",
+  "inscriptions": "Inscribed lower left on boat: VG 1653",
+  "credit_line": "Mr. and Mrs. Martin A. Ryerson Collection",
+  "catalogue_display": null,
+  "publication_history": "Paul Mantz, “La Galerie de M. Rothan,” Gazette des Beaux-Arts 2nd ser., 7 (1873), pp. 286, ill.\n\nEmil Jacobsen, “Paris. Salle Georges Petit. Versteigerung der Collection Rothan,” Repertorium für Kunstwissenschaft 14 (1891), p. 250, no. 45.\n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection (Chicago, 1932), p. 180, no. 346.11.\n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection (Chicago, 1925), p. 159, no. 2041.\n\nG. Hofstede de Groot, A Catalogue Raisonné of the Works of the Most Eminent Dutch Painters of the Seventeenth Century, vol. 8 (London, 1927), p. 271, no. 1079.\n\nArt Institute of Chicago, Paintings in the Art Institute of Chicago (Chicago, 1961), p. 202.\n\nHans-Ulrich Beck, Jan van Goyen, 1596–1656, vol. 2 (Amsterdam, 1973), p. 380, no. 489.\n\nJohn D. Morse, Old Master Paintings in North America (New York, 1979), p. 150. \n\nLarry J. Feinberg, “A Brief History of the Old Masters in the Art Institute of Chicago,” Museum Studies 32, 3 (2006), p. 89 n. 3.",
+  "exhibition_history": "Art Institute of Chicago, Rubens, Rembrandt, and Drawing in the Golden Age, September 28, 2019-January 5, 2020.",
+  "provenance_text": "Simon Stinstra (died 1782), Haarlem; his sale Van der Schley, etc., Amsterdam, March 26, 1783, lot 50 for 32 guilders to Bouwer [price and buyer according to an annotated copy of the sale catalogue in the Frick Art Reference Library, New York]. Etienne Arago [according to the catalogue of the Rothan sale, cited below]; his sale, Hôtel Drouot, Paris, February 8, 1872, lot 32 as Marine for 3,250 francs to Gustave Rothan [price according to an annotated copy of the sale catalogue in the Rijksbureau voor Kunsthistorische Documentatie, The Hague; buyer according to Beck 1973]; Gustave Rothan (died 1890), Paris, by 1873 [according to Paul Mantz 1873]; his sale, Galerie Georges Petit, May 29–31, 1890, lot 45 as Le Calme plat for 10,000 francs to Durand-Ruel, Paris [price according  to an annotated copy of the sale catalogue in the Rijksbureau voor Kunsthistorische Documentatie, The Hague; buyer according to a letter from Caroline Durand-Ruel Godfroy to Charles Stuckey dated December 13, 1994, copy in curatorial file]; Durand-Ruel, Paris, 1890 [according to the letter cited above, the painting was Durand-Ruel, Paris stock no. 423]; sold to Martin A. Ryerson (died 1932), Chicago for 10,500 francs, 1890 [according to the letter cited above]; on loan to the Art Institute by 1925; bequeathed to the Art Institute, 1933.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1933,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 16.059,
+  "color": {
+   "h": 180,
+   "l": 57,
+   "s": 5,
+   "percentage": 0.507562566624813,
+   "population": 2195
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": true,
+  "on_loan_display": null,
+  "gallery_title": "Gallery 213",
+  "gallery_id": 2147483623,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 40616,
+  "artist_title": "Jan van Goyen",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   40616
+  ],
+  "artist_titles": [
+   "Jan van Goyen"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "oil on panel",
+   "panel (wood)",
+   "panel painting",
+   "17th Century",
+   "fishing",
+   "paint",
+   "oil paint (paint)",
+   "paint",
+   "painting",
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "boatman",
+   "boats",
+   "clouds",
+   "fish",
+   "horizon",
+   "water",
+   "painting",
+   "european painting"
+  ],
+  "style_id": "TM-13770",
+  "style_title": "17th Century",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-13770"
+  ],
+  "style_titles": [
+   "17th Century"
+  ],
+  "classification_id": "TM-80",
+  "classification_title": "oil on panel",
+  "alt_classification_ids": [
+   "TM-10387",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-80",
+   "TM-10387",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "oil on panel",
+   "paint",
+   "painting",
+   "european painting"
+  ],
+  "subject_id": "TM-12106",
+  "alt_subject_ids": [
+   "TM-14865",
+   "TM-8737",
+   "TM-11222",
+   "TM-9135",
+   "TM-14902",
+   "TM-8681"
+  ],
+  "subject_ids": [
+   "TM-12106",
+   "TM-14865",
+   "TM-8737",
+   "TM-11222",
+   "TM-9135",
+   "TM-14902",
+   "TM-8681"
+  ],
+  "subject_titles": [
+   "fishing",
+   "boatman",
+   "boats",
+   "clouds",
+   "fish",
+   "horizon",
+   "water"
+  ],
+  "material_id": "TM-3644",
+  "alt_material_ids": [
+   "TM-2451",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_ids": [
+   "TM-3644",
+   "TM-2451",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_titles": [
+   "panel (wood)",
+   "oil paint (paint)",
+   "paint",
+   "painting"
+  ],
+  "technique_id": "TM-3975",
+  "alt_technique_ids": [
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_ids": [
+   "TM-3975",
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_titles": [
+   "panel painting",
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques"
+  ],
+  "theme_titles": [],
+  "image_id": "fc76abe6-5252-a690-dd1c-6e2480c0ffbb",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1933.1078"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Fishing Boats off an Estuary"
+    ],
+    "weight": 2555,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-03-06T00:15:01-06:00",
+  "updated_at": "2026-10-01T20:32:12-05:00",
+  "timestamp": "2026-12-08T06:29:37-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

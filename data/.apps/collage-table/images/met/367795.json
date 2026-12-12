@@ -1,0 +1,91 @@
+{
+ "objectID": 367795,
+ "isHighlight": false,
+ "accessionNumber": "59.616.889",
+ "accessionYear": "1959",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/ES7653.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/ES7653.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 94046,
+   "role": "Manufacturer",
+   "name": "Manufactured by Réveillon",
+   "constituentULAN_URL": "",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  },
+  {
+   "constituentID": 94047,
+   "role": "Designer",
+   "name": "Designed by Pierre Cietti",
+   "constituentULAN_URL": "",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "Drawings and Prints",
+ "objectName": "Wallpaper",
+ "title": "Floral Wallpaper with Classical Elements",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Manufacturer",
+ "artistPrefix": "Manufactured by",
+ "artistDisplayName": "Réveillon",
+ "artistDisplayBio": "French, 18th century",
+ "artistSuffix": "",
+ "artistAlphaSort": "Réveillon",
+ "artistNationality": "",
+ "artistBeginDate": "0018",
+ "artistEndDate": "0018",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 1780s",
+ "objectBeginDate": 1775,
+ "objectEndDate": 1795,
+ "medium": "Block-printed wallpaper",
+ "dimensions": "Sheet: 17 1/4 x 21 in. (43.8 x 53.3 cm)",
+ "measurements": [
+  {
+   "elementName": "Sheet",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 43.8151,
+    "Width": 53.3401
+   }
+  }
+ ],
+ "creditLine": "Gift of D. Lorraine Yerkes, 1959",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Wallpaper",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/367795",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

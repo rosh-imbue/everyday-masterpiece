@@ -1,0 +1,89 @@
+{
+ "objectID": 707887,
+ "isHighlight": false,
+ "accessionNumber": "2016.221",
+ "accessionYear": "2016",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP-1687-037.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-1687-037.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 35094,
+   "role": "Maker",
+   "name": "Chelsea Porcelain Manufactory",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500371694",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q2072152",
+   "gender": ""
+  }
+ ],
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Dish",
+ "title": "Botanical dish with white sunflower",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Maker",
+ "artistPrefix": "",
+ "artistDisplayName": "Chelsea Porcelain Manufactory",
+ "artistDisplayBio": "British, 1745–1784, Red Anchor Period, ca. 1753–58",
+ "artistSuffix": "",
+ "artistAlphaSort": "Chelsea Porcelain Manufactory",
+ "artistNationality": "British",
+ "artistBeginDate": "1744",
+ "artistEndDate": "1784",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q2072152",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500371694",
+ "objectDate": "ca. 1755",
+ "objectBeginDate": 1750,
+ "objectEndDate": 1760,
+ "medium": "Soft-paste porcelain",
+ "dimensions": "Overall (confirmed): 1 1/4 × 10 3/4 × 10 3/4 in. (3.2 × 27.3 × 27.3 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "confirmed",
+   "elementMeasurements": {
+    "Depth": 27.305054,
+    "Height": 3.1750064,
+    "Width": 27.305054
+   }
+  }
+ ],
+ "creditLine": "Purchase, Lila Acheson Wallace Gift, 2016",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics-Porcelain",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-31T04:54:36.6Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/707887",
+ "tags": [
+  {
+   "term": "Butterflies",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300417320",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q11946202"
+  },
+  {
+   "term": "Sunflowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300404749",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q171497"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

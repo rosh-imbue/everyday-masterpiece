@@ -1,0 +1,157 @@
+{
+ "id": "1170036210_object",
+ "created": "2020-03-21T15:34:50Z",
+ "modified": "2025-07-11T17:42:21Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1943-01-01T00:00:00Z",
+ "acquisition_date_precision": "1943-12-31",
+ "dimensions": [
+  {
+   "notes": "530 x 385 mm",
+   "part": "plademaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "530"
+  },
+  {
+   "notes": "530 x 385 mm",
+   "part": "plademaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "385"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Giovanni Battista Piranesi",
+   "author": "Henri Focillon",
+   "notes": "nr. 650",
+   "shelfmark": "40762",
+   "year_of_publication": "1967"
+  },
+  {
+   "title": "Giovanni Battista Piranesi: the complete etchings",
+   "author": "John Wilton-Ely",
+   "notes": "nr. 937",
+   "shelfmark": "55434",
+   "year_of_publication": "1994"
+  },
+  {
+   "title": "Giovanni Battista Piranesi: A critical study with a list of his published works and detailed catalogues of the prisons and the views of Rome",
+   "author": "Arthur M. Hind",
+   "notes": "p. 87",
+   "shelfmark": "8013",
+   "year_of_publication": "1922"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Dedikation i margin f.n.; forklarende italienske tekster ved afbildede gentstande. Alt i pladen",
+   "type": "Inscription"
+  },
+  {
+   "content": "Signeret i pladen f.n.t.v.: \"Cavalier Piranesi inc.\"",
+   "type": "signature"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Engraving"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "part_of": [
+  "KKSgb9874"
+ ],
+ "production": [
+  {
+   "creator": "Piranesi, Giovanni Battista",
+   "creator_forename": "Giovanni Battista",
+   "creator_surname": "Piranesi",
+   "creator_date_of_birth": "1720-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1778-01-01T00:00:00.000Z",
+   "creator_nationality": "Italian",
+   "creator_gender": "MALE",
+   "creator_lref": "12477_person"
+  },
+  {
+   "creator": "Piranesi, Giovanni Battista",
+   "creator_forename": "Giovanni Battista",
+   "creator_surname": "Piranesi",
+   "creator_date_of_birth": "1720-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1778-01-01T00:00:00.000Z",
+   "creator_nationality": "Italian",
+   "creator_gender": "MALE",
+   "creator_role": "publisher",
+   "creator_lref": "12477_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1769-01-01T00:00:00.000Z",
+   "end": "1778-12-31T00:00:00.000Z",
+   "period": "1769-1778"
+  }
+ ],
+ "techniques": [
+  "Etching"
+ ],
+ "titles": [
+  {
+   "title": "Three vases",
+   "type": "description",
+   "language": "engelsk"
+  }
+ ],
+ "object_number": "KKSgb9874/50",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb9874/50",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb9874/50",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb9874/50",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb9874/50",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb9874/50",
+ "production_dates_notes": [
+  "Værkdatering: 1769-1778"
+ ],
+ "work_status": [
+  "part of a series"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/2801pm03r_kksgb9874_50.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/2801pm03r_kksgb9874_50.tif.jp2/info.json",
+ "image_width": 4770,
+ "image_height": 6696,
+ "image_size": 33049136,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/2801pm03r_kksgb9874_50.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8yODAxcG0wM3Jfa2tzZ2I5ODc0XzUwLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjk4NzQvNTAiLCJudW0iOiIifV0=/KKSgb9874/50.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#eaf3d9",
+  "#fff1dc",
+  "#666666",
+  "#555555",
+  "#3a351f"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 8.229295,
+ "contrast": 3.3872309,
+ "saturation": 0.80071485,
+ "colortemp": 3.293016,
+ "brightness": 8.289605,
+ "has_text": true,
+ "artist": [
+  "Giovanni Battista Piranesi"
+ ]
+}

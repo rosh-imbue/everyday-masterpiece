@@ -1,0 +1,243 @@
+{
+ "production": [
+  {
+   "label": "[London ?] (128 London Road) : [1840?]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[1840?]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London ?] (128 London Road)",
+     "type": "Place"
+    }
+   ]
+  },
+  {
+   "label": "Alvey",
+   "agents": [
+    {
+     "label": "Alvey",
+     "type": "Agent"
+    }
+   ],
+   "dates": [],
+   "function": {
+    "label": "Manufacture",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": []
+  }
+ ],
+ "physicalDescription": "1 print : lithograph.",
+ "subjects": [
+  {
+   "label": "Family",
+   "concepts": [
+    {
+     "id": "afg5sx9k",
+     "label": "Family",
+     "type": "Concept"
+    }
+   ],
+   "id": "afg5sx9k",
+   "type": "Subject"
+  },
+  {
+   "label": "Tea",
+   "concepts": [
+    {
+     "id": "fs6k2gkk",
+     "label": "Tea",
+     "type": "Concept"
+    }
+   ],
+   "id": "fs6k2gkk",
+   "type": "Subject"
+  },
+  {
+   "label": "Afternoon teas",
+   "concepts": [
+    {
+     "id": "wcztha3w",
+     "label": "Afternoon teas",
+     "type": "Concept"
+    }
+   ],
+   "id": "wcztha3w",
+   "type": "Subject"
+  },
+  {
+   "label": "Teapots",
+   "concepts": [
+    {
+     "id": "u3w6us8s",
+     "label": "Teapots",
+     "type": "Concept"
+    }
+   ],
+   "id": "u3w6us8s",
+   "type": "Subject"
+  },
+  {
+   "label": "Temperance",
+   "concepts": [
+    {
+     "id": "yp6rhhgk",
+     "label": "Temperance",
+     "type": "Concept"
+    }
+   ],
+   "id": "yp6rhhgk",
+   "type": "Subject"
+  },
+  {
+   "label": "Country life",
+   "concepts": [
+    {
+     "id": "dxx9tvy9",
+     "label": "Country life",
+     "type": "Concept"
+    }
+   ],
+   "id": "dxx9tvy9",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "w8awbwvy",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0019389/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0019389/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "kf3zt5um",
+ "genres": [
+  {
+   "label": "Lithographs",
+   "concepts": [
+    {
+     "id": "fmydsuw2",
+     "label": "Lithography",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "The contrast, no. 1. Temperance. Gunthorp del. Alvey lith. London Rd.\n\nAlvey.",
+ "title": "The effects of temperance on a man and his household. Lithograph, c. 1840, after Gunthorp.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "pfjfvx98",
+    "label": "Gunthorp, W.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "25942i"
+}

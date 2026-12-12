@@ -1,0 +1,80 @@
+{
+ "objectID": 243087,
+ "isHighlight": false,
+ "accessionNumber": "74.51.3669",
+ "accessionYear": "1874",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/sf74513669x.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/sf74513669x.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "Greek and Roman Art",
+ "objectName": "Coin",
+ "title": "Gold coin",
+ "culture": "Cypriot",
+ "period": "Classical",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 391–380 BCE",
+ "objectBeginDate": -391,
+ "objectEndDate": -380,
+ "medium": "Gold",
+ "dimensions": "Diameter: 3/16, 0.3g (0.5 × 0.1 cm, 0.3g)",
+ "measurements": [
+  {
+   "elementName": "Diameter",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 0.53,
+    "Thickness": 0.06,
+    "Weight": 0.00034
+   }
+  }
+ ],
+ "creditLine": "The Cesnola Collection, Purchased by subscription, 1874–76",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Coins",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/243087",
+ "tags": [
+  {
+   "term": "Profiles",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300123319",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q4382010"
+  },
+  {
+   "term": "Herakles",
+   "AAT_URL": "http://vocab.getty.edu/page/ia/901000042",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q122248"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

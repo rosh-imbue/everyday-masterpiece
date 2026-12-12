@@ -1,0 +1,203 @@
+{
+ "production": [
+  {
+   "label": "London (St Paul's Church-Yard) : Carington Bowles,",
+   "agents": [
+    {
+     "label": "Carington Bowles",
+     "type": "Agent"
+    }
+   ],
+   "dates": [],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "London (St Paul's Church-Yard)",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving ; image 15.6 x 25.4 cm",
+ "subjects": [
+  {
+   "label": "Textile fabrics",
+   "concepts": [
+    {
+     "id": "xke7auea",
+     "label": "Textile fabrics",
+     "type": "Concept"
+    }
+   ],
+   "id": "xke7auea",
+   "type": "Subject"
+  },
+  {
+   "label": "Silk",
+   "concepts": [
+    {
+     "id": "vmebtcn7",
+     "label": "Silk",
+     "type": "Concept"
+    }
+   ],
+   "id": "vmebtcn7",
+   "type": "Subject"
+  },
+  {
+   "label": "Silkworms",
+   "concepts": [
+    {
+     "id": "afv8cx3a",
+     "label": "Silkworms",
+     "type": "Concept"
+    }
+   ],
+   "id": "afv8cx3a",
+   "type": "Subject"
+  },
+  {
+   "label": "China",
+   "concepts": [
+    {
+     "id": "caew98cx",
+     "label": "China",
+     "type": "Place"
+    }
+   ],
+   "id": "caew98cx",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "buxjmeu4",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0024219/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0024219/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "bjzjnmpk",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "The method of taking the silk worm bags from the whisk.",
+ "title": "Textiles: silk manufacture in China, gathering the empty silk cocoons. Engraving.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "kfggnca8",
+    "label": "Carington Bowles",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "44099i"
+}

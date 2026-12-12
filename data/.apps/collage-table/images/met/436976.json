@@ -1,0 +1,108 @@
+{
+ "objectID": 436976,
+ "isHighlight": false,
+ "accessionNumber": "53.155",
+ "accessionYear": "1953",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP145933.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145933.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 107975,
+   "role": "Artist",
+   "name": "Otto Marseus van Schrieck",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500005835",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q339270",
+   "gender": ""
+  }
+ ],
+ "department": "European Paintings",
+ "objectName": "Painting",
+ "title": "Still Life with Poppy, Insects, and Reptiles",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Otto Marseus van Schrieck",
+ "artistDisplayBio": "Dutch, Nijmegen 1619/20–1678 Amsterdam",
+ "artistSuffix": "",
+ "artistAlphaSort": "Marseus van Schrieck, Otto",
+ "artistNationality": "Dutch",
+ "artistBeginDate": "1619",
+ "artistEndDate": "1678",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q339270",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500005835",
+ "objectDate": "ca. 1670",
+ "objectBeginDate": 1665,
+ "objectEndDate": 1675,
+ "medium": "Oil on canvas",
+ "dimensions": "26 7/8 x 20 3/4 in. (68.3 x 52.7 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 68.3,
+    "Width": 52.7
+   }
+  }
+ ],
+ "creditLine": "Rogers Fund, 1953",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Paintings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-10-06T04:59:37.62Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/436976",
+ "tags": [
+  {
+   "term": "Insects",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300310470",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q1390"
+  },
+  {
+   "term": "Snails",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300249702",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q308841"
+  },
+  {
+   "term": "Lizards",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300250295",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q15629245"
+  },
+  {
+   "term": "Snakes",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300250870",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q2102"
+  },
+  {
+   "term": "Poppies",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300375678",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q967457"
+  },
+  {
+   "term": "Still Life",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300015638",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q170571"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19912425",
+ "isTimelineWork": false,
+ "GalleryNumber": "638"
+}

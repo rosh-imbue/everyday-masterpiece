@@ -1,0 +1,194 @@
+{
+ "data": {
+  "id": 58410,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/58410",
+  "is_boosted": false,
+  "title": "Chasuble",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhAwAFAPMAAEUyK004L2JLRmVNSnVVUpJ7eal7a699cLSIcceZhMWejNGgjdOljtSlkee1nAAAACH5BAAAAAAALAAAAAADAAUAAAQLMCDAXEtqmXIEGREAOw==",
+   "width": 3027,
+   "height": 4500,
+   "alt_text": "A work made of silk, warp-float faced 7:1 satin weave with supplementary brocading wefts self-patterned by ground weft floats; edged with silk and gilt-metal-strip-wrapped silk, plain weave with supplementary patterning wefts; lined with linen, plain weave."
+  },
+  "main_reference_number": "1979.508",
+  "has_not_been_viewed_much": true,
+  "boost_rank": null,
+  "date_start": 1750,
+  "date_end": 1800,
+  "date_display": "1750/1800",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "France",
+  "place_of_origin": "France",
+  "description": null,
+  "short_description": null,
+  "dimensions": "117 × 81.5 cm (46 1/8 × 32 1/8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 81,
+    "height": 117,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Silk, warp-float faced 7:1 satin weave with supplementary brocading wefts self-patterned by ground weft floats; edged with silk and gilt-metal-strip-wrapped silk, plain weave with supplementary patterning wefts; lined with linen, plain weave",
+  "inscriptions": null,
+  "credit_line": "Grace R. Smith Textile Endowment",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": "Art Institute of Chicago, Agnes Allerton Gallery, Vestments and Liturgical Textiles from the Permanent Collection, July 27–Oct. 9, 1983.\n\nArt Institute of Chicago, Department of European Decorative Arts, Gunsaulus Hall, Feb. 9-April 23, 1990.\n\nArt Institute of Chicago, Department of European Decorative Arts, Gunsaulus Hall, July 3-Dec. 19, 1990.\n\nArt Institute of Chicago, Department of European Decorative Arts, Gunsaulus Hall, Aug. 12, 1992-Jan. 27, 1993.\n\nArt Institute of Chicago, Department of European Decorative Arts, Gunsaulus Hall, Jan. 20, 1995.\n\nArt Institute of Chicago, Elizabeth F. Cheney and Agnes Allerton Textile Galleries, Gloria in Excelsis Deo: Heralding a Vestment Collection, Sept. 11, 1996–Jan. 12, 1997.\n\nArt Institute of Chicago, Department of European Decorative Arts, Gunsaulus Hall, May 23-Oct. 27, 2000.\n\nArt Institute of Chicago, Department of European Decorative Arts, Gunsaulus Hall, Apr. 18-Aug. 14, 2003.",
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 4,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 46.6411,
+  "color": {
+   "h": 216,
+   "l": 33,
+   "s": 40,
+   "percentage": 0.011171290918403187,
+   "population": 118
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Textile",
+  "artwork_type_id": 5,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": null,
+  "artist_title": null,
+  "alt_artist_ids": [],
+  "artist_ids": [],
+  "artist_titles": [],
+  "category_ids": [
+   "PC-14"
+  ],
+  "category_titles": [
+   "Textiles"
+  ],
+  "term_titles": [
+   "floral arrangements",
+   "textile",
+   "weaving",
+   "liturgical",
+   "botanical/floral",
+   "silk (fiber)"
+  ],
+  "style_id": null,
+  "style_title": null,
+  "alt_style_ids": [],
+  "style_ids": [],
+  "style_titles": [],
+  "classification_id": "TM-69",
+  "classification_title": "textile",
+  "alt_classification_ids": [
+   "TM-159",
+   "TM-10317"
+  ],
+  "classification_ids": [
+   "TM-69",
+   "TM-159",
+   "TM-10317"
+  ],
+  "classification_titles": [
+   "textile",
+   "weaving",
+   "liturgical"
+  ],
+  "subject_id": "TM-9127",
+  "alt_subject_ids": [
+   "TM-9126"
+  ],
+  "subject_ids": [
+   "TM-9127",
+   "TM-9126"
+  ],
+  "subject_titles": [
+   "floral arrangements",
+   "botanical/floral"
+  ],
+  "material_id": null,
+  "alt_material_ids": [
+   "TM-3688"
+  ],
+  "material_ids": [
+   "TM-3688"
+  ],
+  "material_titles": [
+   "silk (fiber)"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "769ae587-d5c5-2ec5-0a3c-820e0e1b6017",
+  "alt_image_ids": [
+   "5622148c-e16f-5199-ca47-d129c2423871",
+   "868d719f-bc39-ee8c-6db2-c5cfabb1b4db"
+  ],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1979.508"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Chasuble"
+    ],
+    "weight": 103,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2024-02-12T11:52:14-06:00",
+  "updated_at": "2026-10-01T17:54:45-05:00",
+  "timestamp": "2026-12-08T06:30:06-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

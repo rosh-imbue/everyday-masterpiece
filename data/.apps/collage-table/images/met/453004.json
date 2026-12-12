@@ -1,0 +1,86 @@
+{
+ "objectID": 453004,
+ "isHighlight": false,
+ "accessionNumber": "1980.539",
+ "accessionYear": "1980",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP166021.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP166021.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/1980.539b.JPG",
+  "https://images.metmuseum.org/CRDImages/is/original/1980.539a.JPG",
+  "https://images.metmuseum.org/CRDImages/is/original/DP17779.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/sf1980-539-.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/224124a.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/224124.jpg"
+ ],
+ "constituents": null,
+ "department": "Islamic Art",
+ "objectName": "Textile fragment",
+ "title": "Textile Fragment",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "15th century",
+ "objectBeginDate": 1400,
+ "objectEndDate": 1499,
+ "medium": "Silk; lampas",
+ "dimensions": "H. 15 7/8 in. (40.3 cm)\r\nW. 8 1/2 in. (21.6 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "Textile",
+   "elementMeasurements": {
+    "Height": 40.3226,
+    "Width": 21.59
+   }
+  }
+ ],
+ "creditLine": "Gift of Clara Waldeck, in memory of her husband Hans Waldeck, 1980",
+ "geographyType": "Attributed to",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "Spain",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Woven",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-30T04:54:21.21Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/453004",
+ "tags": [
+  {
+   "term": "Birds",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+  },
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

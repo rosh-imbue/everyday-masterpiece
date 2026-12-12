@@ -1,0 +1,95 @@
+{
+ "objectID": 256975,
+ "isHighlight": true,
+ "accessionNumber": "37.11.8–.17",
+ "accessionYear": "1937",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DT283.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DT283.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "Greek and Roman Art",
+ "objectName": "Ganymede Jewelry",
+ "title": "Ganymede jewelry",
+ "culture": "Greek",
+ "period": "Hellenistic",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 330–300 BCE",
+ "objectBeginDate": -330,
+ "objectEndDate": -300,
+ "medium": "Gold, rock crystal, emerald",
+ "dimensions": "length of necklace 13 in. (33 cm); H. of earrings  2 3/8 in. (6 cm); width of bracelets  3 1/8 in. (8 cm); width of fibulae  1 15/16 in. (5 cm); H. of ring  13/16 in. (2.1 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "ring",
+   "elementMeasurements": {
+    "Height": 2.1
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "fibulae",
+   "elementMeasurements": {
+    "Width": 5
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "bracelets",
+   "elementMeasurements": {
+    "Width": 8
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "earrings",
+   "elementMeasurements": {
+    "Height": 6.0325
+   }
+  },
+  {
+   "elementName": "Other",
+   "elementDescription": "necklace",
+   "elementMeasurements": {
+    "Length": 33.0201
+   }
+  }
+ ],
+ "creditLine": "Harris Brisbane Dick Fund, 1937",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Gold and Silver",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-12-20T04:50:39.43Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/256975",
+ "tags": null,
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q29383982",
+ "isTimelineWork": true,
+ "GalleryNumber": "158"
+}

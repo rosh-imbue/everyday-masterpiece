@@ -1,0 +1,220 @@
+{
+ "production": [
+  {
+   "label": "Amsterdam : [1685]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[1685]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "Amsterdam",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : line engraving, with watercolour ; platemark 33.9 x 42.8 cm",
+ "subjects": [
+  {
+   "label": "Botany",
+   "concepts": [
+    {
+     "id": "x9jeq24f",
+     "label": "Botany",
+     "type": "Concept"
+    }
+   ],
+   "id": "x9jeq24f",
+   "type": "Subject"
+  },
+  {
+   "label": "Botany - Pre-Linnean works",
+   "concepts": [
+    {
+     "id": "svq6uerw",
+     "label": "Botany",
+     "type": "Concept"
+    },
+    {
+     "id": "pjzz9bu3",
+     "label": "Pre-Linnean works",
+     "type": "Concept"
+    }
+   ],
+   "id": "tfmrxxs3",
+   "type": "Subject"
+  },
+  {
+   "label": "Rhamnaceae",
+   "concepts": [
+    {
+     "id": "gv5quqp6",
+     "label": "Rhamnaceae",
+     "type": "Concept"
+    }
+   ],
+   "id": "gv5quqp6",
+   "type": "Subject"
+  },
+  {
+   "label": "Tropical plants",
+   "concepts": [
+    {
+     "id": "qxvrc62m",
+     "label": "Tropical plants",
+     "type": "Concept"
+    }
+   ],
+   "id": "qxvrc62m",
+   "type": "Subject"
+  },
+  {
+   "label": "India",
+   "concepts": [
+    {
+     "id": "zt9hvd9x",
+     "label": "India",
+     "type": "Place"
+    }
+   ],
+   "id": "zt9hvd9x",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "ts2h2b25",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0042637/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0042637/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "f8zq2c8q",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Vetadagú ... Polly ... ...\n\nTitle transcribed in Nagari, Malayalam, Arabic and Roman alphabet\n\nLettering is inscribed on print in blue ink by E. Holmes: \"Scutia indica W & A. Rhamnaceae 49\"",
+ "title": "Scutia myrtina Kurz.: branch with flowers and fruit and separate leaf, flowers, fruit, seeds and sectioned fruit. Coloured line engraving.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "j8rarvp6",
+    "label": "Hendrik van Rheede",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "16043i"
+}

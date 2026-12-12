@@ -1,0 +1,112 @@
+{
+ "id": "1170283380_object",
+ "created": "2024-09-12T08:02:19Z",
+ "modified": "2025-07-11T19:01:13Z",
+ "acquisition_date": "2024-01-01T00:00:00Z",
+ "acquisition_date_precision": "September 2024",
+ "dimensions": [
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "34"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "44"
+  },
+  {
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "26.8"
+  },
+  {
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "36.7"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Salon des Refusés",
+   "date_start": "2024-04-11T00:00:00.000Z",
+   "date_end": "2024-09-08T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "labels": [
+  {
+   "text": "Oh, when I think back, I believe\r\nI have had the most wonderful life anyone could wish for. Always able\r\nto travel, always able to get to the\r\nplaces one wanted, and always with plenty to do. You could not ask\r\nmore from life than that.\r\nSo said Marie (née Marry) Henriques about her life in her 76th year, two years before her death. Henriques began her artistic training as a pupil of the Danish painter Frants Henningsen. She then became a pupil of\r\nthe Belgian painter Alfred Stevens in Paris before returning to Copenhagen to study at The Women’s Art School. Henriques was one of the leading forces behind the founding of\r\nThe Danish Women’s Artist Association in 1916 and, subsequently, of the Artists’ State-Subsidised Sketching School, which was established in 1918 as a response to the art academy’s gender-segregated teaching.\r\nHenriques firmly believed that art must not stand still. And she did not stay in one place either. Bequeathed by Henriques to Statens Museum for Kunst, her painting The Painter Tom Petersen, Sitting in a Veranda shows a room from the Hotel Harmonien in Ærøskøbing, while Landscape, depicting a mountain scene from Italy.\r\nHenriques grew up in the heart of Copenhagen in a family that was part of the Jewish bourgeoisie. The home was a cultural gathering point whose regular guests included Danish artist, Carl Bloch. In the literature about Marie Henriques, her Jewish background receives little attention. However, her descendants has pointed out that shortly before her death, her family placed her in exile at the sanatorium Montebello in Elsinore to protect her from\r\nthe Nazis.",
+   "type": "EXHIBITIONTEXT",
+   "source": "Laura Nørholt"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Henriques, Marie",
+   "creator_forename": "Marie",
+   "creator_surname": "Henriques",
+   "creator_date_of_birth": "1866-06-26T00:00:00.000Z",
+   "creator_date_of_death": "1944-01-12T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "FEMALE",
+   "creator_history": "Marie Henriques havde et kunstnerisk talent tilfælles med onklerne Nathan, Sally og Samuel H. Hun malede fra begyndelsen naturalistisk, men blev i Paris stærkt influeret af Impressionisterne. På Skagen fandt hun i Anna Ancher et forbillede og malede som hun især landskaber og interiører, opstillinger og portrætter. H. vandt megen anerkendelse med en række akvareller og farvelitografier, dels efter arkitektur fra Danmark, Sverige, Grækenland og Italien, dels efter polykrome, arkaisk græske og andre skulpturer, efter indgående studier i Grækenland. På opfordring af det græske kulturministerium malede hun 1911 en række akvareller til den arkæologiske udstilling i Rom s.å. Lignende arbejder af hende er erhvervet af museer i udlandet (Kassel, Wien) og hjemme, bl.a. Institut for Arkæologi og Etnologi ved Københavns Universitetet og Afstøbningssamlingen. For sidstnævnte har hun yderligere i 1913 farvelagt flere afstøbninger af arkaisk græske skulpturer efter den originale, bevarede bemaling. På sine ældre dage fik H. s smukke, koloristiske landskaber et anstrøg af et kubistisk formsprog, der vidner om en fortsat udvikling gennem hele det kunstneriske forløb.",
+   "creator_lref": "2835_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1891-01-01T00:00:00.000Z",
+   "end": "1891-01-01T00:00:00.000Z",
+   "period": "1891"
+  }
+ ],
+ "titles": [
+  {
+   "title": "Landscape",
+   "language": "engelsk"
+  }
+ ],
+ "notes": [
+  "Gift from artist Yvette Brackmann, september 2024"
+ ],
+ "object_number": "KMS9113",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS9113",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS9113",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS9113",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS9113",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS9113",
+ "production_dates_notes": [
+  "1891"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/h415pg40w_kms9113.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/h415pg40w_kms9113.tif.jp2/info.json",
+ "image_width": 7302,
+ "image_height": 5259,
+ "image_size": 39737655,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/h415pg40w_kms9113.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9oNDE1cGc0MHdfa21zOTExMy50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TOTExMyIsIm51bSI6IiJ9XQ==/KMS9113.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "artist": [
+  "Marie Henriques"
+ ]
+}

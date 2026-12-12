@@ -1,0 +1,83 @@
+{
+ "objectID": 448954,
+ "isHighlight": false,
+ "accessionNumber": "33.80.20",
+ "accessionYear": "1933",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP272846.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP272846.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/93052.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/wb-33.80.20.JPG",
+  "https://images.metmuseum.org/CRDImages/is/original/wb-33.80.20b.JPG"
+ ],
+ "constituents": null,
+ "department": "Islamic Art",
+ "objectName": "Brocade",
+ "title": "Brocade",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 1600",
+ "objectBeginDate": 1575,
+ "objectEndDate": 1625,
+ "medium": "Silk, metal wrapped thread; lampas",
+ "dimensions": "H. 59 in. (148.9 cm)\r\nW. 28 1/4 in. (71.8 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 149.9,
+    "Width": 71.8
+   }
+  }
+ ],
+ "creditLine": "Gift of George D. Pratt, 1933",
+ "geographyType": "Attributed to",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "Iran",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Brocades",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-30T04:54:21.21Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/448954",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  },
+  {
+   "term": "Leaves",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300011892",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q33971"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

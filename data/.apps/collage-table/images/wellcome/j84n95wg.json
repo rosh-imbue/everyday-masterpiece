@@ -1,0 +1,198 @@
+{
+ "production": [
+  {
+   "label": "[approximately 1900]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[approximately 1900]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": []
+  }
+ ],
+ "physicalDescription": "1 photograph : photoprint ; sheet 13.5 x 9.6 cm",
+ "subjects": [
+  {
+   "label": "Ethnic costume",
+   "concepts": [
+    {
+     "id": "uax2tqgx",
+     "label": "Ethnic costume",
+     "type": "Concept"
+    }
+   ],
+   "id": "uax2tqgx",
+   "type": "Subject"
+  },
+  {
+   "label": "Ethnology",
+   "concepts": [
+    {
+     "id": "rz49gz72",
+     "label": "Ethnology",
+     "type": "Concept"
+    }
+   ],
+   "id": "rz49gz72",
+   "type": "Subject"
+  },
+  {
+   "label": "Uniforms",
+   "concepts": [
+    {
+     "id": "vqf2ewzv",
+     "label": "Uniforms",
+     "type": "Concept"
+    }
+   ],
+   "id": "vqf2ewzv",
+   "type": "Subject"
+  },
+  {
+   "label": "Child",
+   "concepts": [
+    {
+     "id": "j63yjcwj",
+     "label": "Child",
+     "type": "Concept"
+    }
+   ],
+   "id": "j63yjcwj",
+   "type": "Subject"
+  },
+  {
+   "label": "Tokyo",
+   "concepts": [
+    {
+     "id": "q592m4mm",
+     "label": "Tokyo",
+     "type": "Place"
+    }
+   ],
+   "id": "q592m4mm",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>The son is wearing school uniform, the women wear traditional Japanese costume</p>",
+ "items": [
+  {
+   "locations": [
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0048612ER/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0048612ER/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [
+  "Previous title, replaced June 2022: Family group in a photographic studio, the mother and grandmother (?) seated on a chair, the father wearing western clothes, in front of a curtained backdrop. Photograph, ca.1900.  UkLWA"
+ ],
+ "id": "j84n95wg",
+ "genres": [
+  {
+   "label": "Photographic prints",
+   "concepts": [
+    {
+     "id": "fdj6k69u",
+     "label": "Photographic prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Photographs",
+   "concepts": [
+    {
+     "id": "gcrtbhvk",
+     "label": "Photographs",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "A family portrait in a photographic studio.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "ceajz8x7",
+    "label": "Fallaize, Edwin Nichol, 1877-1957",
+    "type": "Person"
+   },
+   "roles": [
+    {
+     "label": "former owner",
+     "type": "ContributionRole"
+    }
+   ],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "541453i"
+}

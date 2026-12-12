@@ -1,0 +1,121 @@
+{
+ "id": "1170027386_object",
+ "created": "2020-03-21T13:43:00Z",
+ "modified": "2025-07-11T17:38:15Z",
+ "acquisition_date": "2004-07-08T00:00:00Z",
+ "acquisition_date_precision": "2004-07-08",
+ "dimensions": [
+  {
+   "notes": "487 x 368 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "487"
+  },
+  {
+   "notes": "487 x 368 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "368"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Signeret og dateret med vandfarve f.n.t.h.: \"Marin 26\". Påskrift med sort kridt påklistret rammens bagside m.f.: \"A New Hampshire Lake + Mountains / Series 1926 / John Marin\"",
+   "language": "English",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Marin, John",
+   "creator_forename": "John",
+   "creator_surname": "Marin",
+   "creator_date_of_birth": "1870-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1953-01-01T00:00:00.000Z",
+   "creator_nationality": "American",
+   "creator_gender": "MALE",
+   "creator_lref": "22540_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1926-01-01T00:00:00.000Z",
+   "end": "1926-12-31T00:00:00.000Z",
+   "period": "1926"
+  }
+ ],
+ "techniques": [
+  "Watercolour"
+ ],
+ "titles": [
+  {
+   "title": "New Hampshire Lake Mountains",
+   "type": "artist's title",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKS2004-112",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKS2004-112",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKS2004-112",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKS2004-112",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKS2004-112",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKS2004-112",
+ "production_dates_notes": [
+  "Værkdatering: 1926"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/vm40xs148_KKS2004-112.TIF.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/vm40xs148_KKS2004-112.TIF.jp2/info.json",
+   "width": 5760,
+   "height": 3840,
+   "size": 22889608.275862068,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/vm40xs148_KKS2004-112.TIF.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/vm40xs148_KKS2004-112.TIF.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/sq87bw96z_KKS2004-112.TIF.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/sq87bw96z_KKS2004-112.TIF.reconstructed.tif.jp2/info.json",
+ "image_width": 4384,
+ "image_height": 3337,
+ "image_size": 7374186,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/sq87bw96z_KKS2004-112.TIF.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9zcTg3Ync5NnpfS0tTMjAwNC0xMTIuVElGLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktLUzIwMDQtMTEyIiwibnVtIjoiIn1d/KKS2004-112.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#fcf6c9",
+  "#fff1dc",
+  "#f8e36c",
+  "#3071a6",
+  "#19668f"
+ ],
+ "suggested_bg_color": [
+  "#3071a6"
+ ],
+ "entropy": 9.4490185,
+ "contrast": 2.1310942,
+ "saturation": 2.4528568,
+ "colortemp": 3.6584451,
+ "brightness": 8.249145,
+ "artist": [
+  "John Marin"
+ ]
+}

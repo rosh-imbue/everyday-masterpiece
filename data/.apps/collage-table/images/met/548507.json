@@ -1,0 +1,80 @@
+{
+ "objectID": 548507,
+ "isHighlight": false,
+ "accessionNumber": "1985.328.12",
+ "accessionYear": "1985",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/eg/original/1985.328.12_01.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/eg/web-large/1985.328.12_01.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "Egyptian Art",
+ "objectName": "Talatat, musicians, women",
+ "title": "Female Musicians",
+ "culture": "",
+ "period": "New Kingdom, Amarna Period",
+ "dynasty": "Dynasty 18",
+ "reign": "reign of Akhenaten",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 1347–1330 BCE",
+ "objectBeginDate": -1353,
+ "objectEndDate": -1353,
+ "medium": "Limestone, paint",
+ "dimensions": "h. 21 cm (8 1/4 in); w. 53 cm (20 7/8 in); d. 3.2 cm (1 1/4 in)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Depth": 3.2,
+    "Height": 21,
+    "Width": 53
+   }
+  }
+ ],
+ "creditLine": "Gift of Norbert Schimmel, 1985",
+ "geographyType": "Probably originally from",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "Amarna (Akhetaten)",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-07-31T04:50:42.63Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/548507",
+ "tags": [
+  {
+   "term": "Women",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+  },
+  {
+   "term": "Musicians",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025666",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q639669"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116275128",
+ "isTimelineWork": false,
+ "GalleryNumber": "121"
+}

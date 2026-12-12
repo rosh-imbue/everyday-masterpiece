@@ -1,0 +1,88 @@
+{
+ "objectID": 734073,
+ "isHighlight": false,
+ "accessionNumber": "2016.652",
+ "accessionYear": "2016",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP-14731-013.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP-14731-013.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/TR.439.2016 in SR1 9-26-16..jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/LC-Mulberry 2016_652.jpg"
+ ],
+ "constituents": null,
+ "department": "Islamic Art",
+ "objectName": "Illustrated single work",
+ "title": "Botanical Study of Indian Mulberry (Morinda citrifolia)",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "late 18th century",
+ "objectBeginDate": 1775,
+ "objectEndDate": 1799,
+ "medium": "Opaque watercolor on paper",
+ "dimensions": "H. 17 3/4 in. (45.1 cm)\r\nW. 14 1/4 in. (36.2 cm)",
+ "measurements": [
+  {
+   "elementName": "Width",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Width": 36.195072
+   }
+  },
+  {
+   "elementName": "Height",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 45.08509
+   }
+  }
+ ],
+ "creditLine": "Purchase, Friends of Islamic Art Gifts, 2016",
+ "geographyType": "Made in",
+ "city": "Calcutta",
+ "state": "",
+ "county": "",
+ "country": "India",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Codices",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-08-29T04:58:56.01Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/734073",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  },
+  {
+   "term": "Leaves",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300011892",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q33971"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

@@ -1,0 +1,232 @@
+{
+ "id": "1170025813_object",
+ "created": "2020-03-21T13:24:14Z",
+ "modified": "2026-11-13T09:38:43Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1701-01-01T00:00:00Z",
+ "acquisition_date_precision": "1800-12-31",
+ "dimensions": [
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "71"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "96"
+  },
+  {
+   "notes": "580 x 840 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "58"
+  },
+  {
+   "notes": "580 x 840 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "84"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Barok. 1600-tallets kunst i SMK's samlinger",
+   "author": "Eva de la Fuente Pedersen",
+   "notes": "afb. p. 132-134, omt. p. 135, katalog p. 214",
+   "year_of_publication": "2023"
+  },
+  {
+   "title": "Studier i holländskt stillebenmåleri under 1600-talet",
+   "author": "Ingvar Bergström",
+   "notes": "p. 144f (afb.)",
+   "shelfmark": "17847",
+   "year_of_publication": "1947"
+  },
+  {
+   "title": "Holländskt stillebenmåleri under 1600-talet",
+   "author": "Ingvar Bergström",
+   "notes": "p. 144f (afb.)",
+   "shelfmark": "17847",
+   "year_of_publication": "1947"
+  },
+  {
+   "title": "Christian IV og Europa: den 19. Europarådsudstilling, Danmark 1988",
+   "author": "Steffen Heiberg",
+   "notes": "Olaf Koester, Christian IV og billedkunstens Europa, p. 311, kat. nr. 1006",
+   "shelfmark": "88-222",
+   "year_of_publication": "1988"
+  },
+  {
+   "title": "Looking at the overlooked: four essays on still life painting",
+   "author": "Norman Bryson",
+   "notes": "121-22, fig. 43 (Vanitas og symbo lpå moralens forfald)",
+   "shelfmark": "90674",
+   "year_of_publication": "1990"
+  },
+  {
+   "title": "Dutch still-life painting from the 16th to the 18th centuries in Danish collections",
+   "author": "Poul Gammelbo",
+   "notes": "no. 53 (afb.)",
+   "shelfmark": "91-136",
+   "year_of_publication": "1960"
+  },
+  {
+   "title": "Gottorf im Glanz des Barock: Kunst und Kultur am Schleswiger Hof 1544-1713",
+   "author": "Heinz Spielmann",
+   "notes": "Vol I: p. 594 (kat. 446), ill (s/h) p. 497",
+   "shelfmark": "97-309",
+   "year_of_publication": "1997"
+  },
+  {
+   "title": "Om nogle stillebenmalere fra Haarlem",
+   "author": "Poul Gammelbo",
+   "notes": "p. 217",
+   "year_of_publication": "1978"
+  },
+  {
+   "title": "Een Amsterdams zilveren zoutvat uit 1618",
+   "author": "R. J. Baarsen",
+   "notes": "p. 61 (saltkarret)"
+  },
+  {
+   "title": "Die Alte Gemäldegaleri in Kopenhagen",
+   "author": "Hans Vollmer",
+   "notes": "p. 558"
+  },
+  {
+   "title": "Dutch still-life painting: in the seventeenth century",
+   "author": "Ingvar Bergström",
+   "notes": "Afb. p. 138 (fig. 121), omt. p. 140",
+   "shelfmark": "65856",
+   "year_of_publication": "1983"
+  },
+  {
+   "title": "Asia i Amsterdam - the culture of luxury in the Golden Age",
+   "author": "Karina Corrigan",
+   "notes": "fig. 1, p. 149",
+   "year_of_publication": "2015"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Christian IV og Europa : den 19. Europarådsudstilling",
+   "date_start": "1988-03-30T00:00:00.000Z",
+   "date_end": "1988-09-25T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Barok - Ud af mørket",
+   "date_start": "2023-05-27T00:00:00.000Z",
+   "date_end": "2023-11-05T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Boelema. 1642",
+   "type": "Inscription"
+  },
+  {
+   "content": "[Gottorps segl]",
+   "type": "Inscription"
+  },
+  {
+   "content": "BOELEMA 1642",
+   "notes": "Signatur findes på knivsbladet",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "wood"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Boelema de Stomme, Maerten",
+   "creator_forename": "Maerten",
+   "creator_surname": "Boelema de Stomme",
+   "creator_date_of_birth": "1611-02-17T00:00:00.000Z",
+   "creator_date_of_death": "1664-01-01T00:00:00.000Z",
+   "creator_nationality": "Netherlandish",
+   "creator_gender": "MALE",
+   "creator_history": "Død: Kunstnerens årstal er baseret på et fagligt skøn. Kunstneren er muligvis født i Leeuwarden.",
+   "creator_lref": "1492_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1642-01-01T00:00:00.000Z",
+   "end": "1642-12-31T00:00:00.000Z",
+   "period": "1642"
+  }
+ ],
+ "techniques": [
+  "Oil on panel"
+ ],
+ "titles": [
+  {
+   "title": "Still Life. Breakfast Piece",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSsp395",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSsp395",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSsp395",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSsp395",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSsp395",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSsp395",
+ "production_dates_notes": [
+  "Værkdatering: 1642"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "size": 160809904.8275862,
+   "orientation": "na"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_width": 1000,
+ "image_height": 695,
+ "image_size": 12075737,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/ff4130b4-f74e-4555-b704-66da0baea239.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/ff4130b4-f74e-4555-b704-66da0baea239.jpg",
+ "image_cropped": true,
+ "image_orientation": "na",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#3a351f",
+  "#593d1c",
+  "#191909",
+  "#777777",
+  "#aaaaaa"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9.255779,
+ "contrast": 3.096489,
+ "saturation": 3.5689921,
+ "colortemp": 4.2252636,
+ "brightness": 3.5869052,
+ "artist": [
+  "Maerten Boelema de Stomme"
+ ]
+}

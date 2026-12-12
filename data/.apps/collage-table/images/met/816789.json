@@ -1,0 +1,88 @@
+{
+ "objectID": 816789,
+ "isHighlight": false,
+ "accessionNumber": "2019.8",
+ "accessionYear": "2019",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP-23090-001.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-23090-001.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 206108,
+   "role": "Artist",
+   "name": "Charles Dewolf Brownell",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500059967",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1064076",
+   "gender": ""
+  }
+ ],
+ "department": "The American Wing",
+ "objectName": "Painting",
+ "title": "Sky – Northern Cuba",
+ "culture": "American",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Charles Dewolf Brownell",
+ "artistDisplayBio": "American, Providence, Rhode Island 1822–1909 Bristol, Rhode Island",
+ "artistSuffix": "",
+ "artistAlphaSort": "Brownell, Charles Dewolf",
+ "artistNationality": "American",
+ "artistBeginDate": "1822",
+ "artistEndDate": "1909",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1064076",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500059967",
+ "objectDate": "ca. 1853–66",
+ "objectBeginDate": 1853,
+ "objectEndDate": 1866,
+ "medium": "Oil on academy board",
+ "dimensions": "10 1/16 × 13 3/4 in. (25.5 × 35 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 25.5,
+    "Width": 35
+   }
+  }
+ ],
+ "creditLine": "Maria DeWitt Jesup Fund, 2019",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-01-08T04:49:05.567Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/816789",
+ "tags": [
+  {
+   "term": "Sky",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300263064",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q527"
+  },
+  {
+   "term": "Clouds",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300343840",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8074"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q126119721",
+ "isTimelineWork": false,
+ "GalleryNumber": "756"
+}

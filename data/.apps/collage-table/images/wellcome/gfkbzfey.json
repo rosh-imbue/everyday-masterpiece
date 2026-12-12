@@ -1,0 +1,234 @@
+{
+ "production": [
+  {
+   "label": "[1 May 1774]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[1 May 1774]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": []
+  }
+ ],
+ "physicalDescription": "1 print : line engraving and etching",
+ "subjects": [
+  {
+   "label": "Boston Port Bill, 1774",
+   "concepts": [
+    {
+     "id": "u2msg5a3",
+     "label": "Boston Port Bill, 1774",
+     "type": "Concept"
+    }
+   ],
+   "id": "u2msg5a3",
+   "type": "Subject"
+  },
+  {
+   "label": "Taxes",
+   "concepts": [
+    {
+     "id": "jrfgm4fq",
+     "label": "Taxes",
+     "type": "Concept"
+    }
+   ],
+   "id": "jrfgm4fq",
+   "type": "Subject"
+  },
+  {
+   "label": "Great Britain",
+   "concepts": [
+    {
+     "id": "yqx3n2rz",
+     "label": "Great Britain",
+     "type": "Place"
+    }
+   ],
+   "id": "yqx3n2rz",
+   "type": "Subject"
+  },
+  {
+   "label": "William Murray, 1st Earl of Mansfield",
+   "concepts": [
+    {
+     "id": "sbqtnhqu",
+     "label": "William Murray, 1st Earl of Mansfield",
+     "type": "Person"
+    }
+   ],
+   "id": "sbqtnhqu",
+   "type": "Subject"
+  },
+  {
+   "label": "Frederick North, 2nd Earl of Guilford",
+   "concepts": [
+    {
+     "id": "tyzcxv3r",
+     "label": "Frederick North, 2nd Earl of Guilford",
+     "type": "Person"
+    }
+   ],
+   "id": "tyzcxv3r",
+   "type": "Subject"
+  },
+  {
+   "label": "John Montagu, 4th Earl of Sandwich",
+   "concepts": [
+    {
+     "id": "urkytx92",
+     "label": "John Montagu, 4th Earl of Sandwich",
+     "type": "Person"
+    }
+   ],
+   "id": "urkytx92",
+   "type": "Subject"
+  },
+  {
+   "label": "John Stuart, 3rd Earl of Bute",
+   "concepts": [
+    {
+     "id": "b83hbvgw",
+     "label": "John Stuart, 3rd Earl of Bute",
+     "type": "Person"
+    }
+   ],
+   "id": "b83hbvgw",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "g8avrj5d",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0011287/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0011287/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "gfkbzfey",
+ "genres": [
+  {
+   "label": "Caricatures",
+   "concepts": [
+    {
+     "id": "e5drba69",
+     "label": "Caricature",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Intaglio prints",
+   "concepts": [
+    {
+     "id": "d4z7y4ct",
+     "label": "Intaglio prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "The able doctor, or America swallowing the bitter draught.",
+ "title": "A half naked woman held by two men, one of whom is peering up her skirt, while another forcibly pours the contents of a teapot down her throat which she spits back into his face: representing America being punished by British politicians with the Boston Port Bill. Engraving, 1774.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "12170i"
+}

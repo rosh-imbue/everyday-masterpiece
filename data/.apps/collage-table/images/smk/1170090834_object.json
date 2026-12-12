@@ -1,0 +1,155 @@
+{
+ "id": "1170090834_object",
+ "created": "2020-03-22T01:50:20Z",
+ "modified": "2026-04-08T06:02:25Z",
+ "acquisition_date": "1875-01-01T00:00:00Z",
+ "acquisition_date_precision": "1875-12-31",
+ "dimensions": [
+  {
+   "notes": "940 x 1130 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "94"
+  },
+  {
+   "notes": "940 x 1130 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "113"
+  },
+  {
+   "notes": "1095 x 1306 x 67 mm",
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "109.5"
+  },
+  {
+   "notes": "1095 x 1306 x 67 mm",
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "130.6"
+  },
+  {
+   "notes": "1095 x 1306 x 67 mm",
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "6.7"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "På jagt. Mennesker, dyr og landskaber i dansk kunst fra 1800 til nu",
+   "date_start": "2023-06-17T00:00:00.000Z",
+   "date_end": "2023-09-10T00:00:00.000Z",
+   "venue": "Ribe Kunstmuseum"
+  },
+  {
+   "exhibition": "På jagt. Mennesker, dyr og landskaber i dansk kunst fra 1800 til nu",
+   "date_start": "2023-10-05T00:00:00.000Z",
+   "date_end": "2024-01-07T00:00:00.000Z",
+   "venue": "Fuglsang Kunstmuseum"
+  },
+  {
+   "exhibition": "På jagt. Mennesker, dyr og landskaber i dansk kunst fra 1800 til nu",
+   "date_start": "2024-01-27T00:00:00.000Z",
+   "date_end": "2024-05-20T00:00:00.000Z",
+   "venue": "Faaborg Museum"
+  },
+  {
+   "exhibition": "På jagt. Mennesker, dyr og landskaber i dansk kunst fra 1800 til nu",
+   "date_start": "2024-06-01T00:00:00.000Z",
+   "date_end": "2024-09-22T00:00:00.000Z",
+   "venue": "Skovgaard Museet i Viborg"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "fntv: A Mackeprang 1874",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Mackeprang, A.",
+   "creator_forename": "A.",
+   "creator_surname": "Mackeprang",
+   "creator_date_of_birth": "1833-02-05T00:00:00.000Z",
+   "creator_date_of_death": "1911-03-16T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "A. Mackeprang valgte tidligt at koncentrere sig om en karriere som dyre- og landskabsmaler. Indflydelsen fra J.Th. Lundbyes værker kan spores i de første arbejder, men også, måske mere direkte, påvirkningen fra den lidt ældre samtidige dyremaler A.P. Madsen. Tilskyndet af den store publikumssucces, M. oplevede med skildringer af hjorte i naturen, specialiserede han sig efterhånden inden for denne genre. I modsætning til sin fejrede foregangsmand E. Landseer, der ofte valgte et dramatisk motiv med et tragisk indhold, forekommer M.s hjortebilleder mere stereotype i deres pointerede idyllisering og detaljerealistiske motivbehandling. At kunstneren også i traditionel, naturalistisk forstand har malet gode billeder, fremgår af en række studier fra udlandsrejserne, præget af en umiddelbar naturiagttagelse. Men M. har primært indskrevet sig i dansk kunst- og kulturhistorie som leverandør af prototyper til en senere billedindustri med den brølende kronhjort som uopslidelig ikon.",
+   "creator_lref": "323_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1874-01-01T00:00:00.000Z",
+   "end": "1874-12-31T00:00:00.000Z",
+   "period": "1874"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS1078",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS1078",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS1078",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS1078",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS1078",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS1078",
+ "production_dates_notes": [
+  "Værkdatering: 1874"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/kp78gn43x_kms1078.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/kp78gn43x_kms1078.tif.jp2/info.json",
+ "image_width": 5034,
+ "image_height": 4126,
+ "image_size": 21499315,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/kp78gn43x_kms1078.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9rcDc4Z240M3hfa21zMTA3OC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTA3OCIsIm51bSI6IiJ9XQ==/KMS1078.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#000000",
+  "#555555",
+  "#111111",
+  "#888888"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 8.99976,
+ "contrast": 3.822574,
+ "colortemp": 3.1102805,
+ "brightness": 2.9944444,
+ "titles": [
+  {
+   "title": "Rådyr",
+   "type": "museumstitel",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "A. Mackeprang"
+ ]
+}

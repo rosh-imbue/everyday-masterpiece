@@ -1,0 +1,141 @@
+{
+ "id": "1170087701_object",
+ "created": "2020-03-22T01:06:59Z",
+ "modified": "2025-07-11T18:07:40Z",
+ "current_location_name": "Sal 226",
+ "current_location_date": "2024-10-07T00:00:00Z",
+ "acquisition_date": "1911-01-01T00:00:00Z",
+ "acquisition_date_precision": "1911-12-31",
+ "dimensions": [
+  {
+   "notes": "330 x 412 x 162 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "33"
+  },
+  {
+   "notes": "330 x 412 x 162 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "41.2"
+  },
+  {
+   "notes": "330 x 412 x 162 mm",
+   "part": "Netto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "16.2"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "A M . C-N f.B",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "bronze"
+ ],
+ "object_names": [
+  {
+   "name": "Statuette"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Carl Nielsen, Anne Marie",
+   "creator_forename": "Anne Marie",
+   "creator_surname": "Carl Nielsen",
+   "creator_date_of_birth": "1863-06-21T00:00:00.000Z",
+   "creator_date_of_death": "1945-02-21T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "FEMALE",
+   "creator_history": "Anne Marie Carl Nielsen voksede op på landet, og den nære kontakt med dyrene fik på lang sigt stor betydning for hendes kunst. Hun begyndte at modellere, da hun var ganske ung, og hendes dyrestatuetter er en klar demonstration af en nøje iagttagelsesevne og indlevelse i dyrenes væsen og bevægelser. En kalv, der klør sig, og En kalv, der slikker sig bag øret, begge 1887, er typiske. De levende, oplevede dyreskulpturer var hele livet igennem et vægtigt tema i hendes kunstneriske arbejde. Neuhausens Præmie muliggjorde hendes første udlandsrejse i 1889, og med rejsestipendium fra Kunstakademiet kom hun til Paris og Italien i 1890-91. I Paris havde hun forbindelse med Willumsen, og i samme by mødte hun komponisten Carl Nielsen. De giftede sig i 1891, et ægteskab mellem to stærke, individuelle kunstnernaturer, som ikke var uden problemer. I 1903 rejste parret til Grækenland, og i 1904-05 var C.N. atter i Athen, hvor hun arbejdede med at kopiere græske antikker. Især blev hendes kopier af Poros-skulpturerne fremhævet af samtiden. Igennem årene fik hun mange, store bestillinger, bronzedørene til Ribe Domkirke, statuen af Dronning Dagmar, og ikke mindst hendes største arbejde, Rytterstatuen af Chr. IX på Christiansborg Slots ridebane. Hun vandt konkurrencen om monumentet i 1908, og efter mange års intenst arbejde med studier og valg af hestetype, samt omarbejdelse af det oprindelige forslags sokkel, blev rytterstatuen endelig færdig og opstillet i 1928. Fremhæves må tillige hendes Carl Nielsen monument på Grønningen fra 1939-40. På det oprindelige udkast fra 1932-33 var hesten en vinget Pegasus, men vingerne blev taget bort på den endelige skulptur, hvor en levende, spændstig dyrekrop næsten løfter sig fra jorden, og derved symbolsk fremhæver inspirationen og understreger, at den unge, lyttende rytter med panfløjten hører musikkens toner komme ned til ham fra oven. Lige siden sine unge år udførte C. N. mange buster og portrætrelieffer, først og fremmest flere buster af sin berømte mand, men også mange andre fremtrædende personligheder blev udsat for hendes indlevede karakterskildring. Hun var mangeårigt medlem og flittig udstiller på Den frie Udstilling, hvor hun som personlighed og kunstner gjorde stærkt og uudsletteligt indtryk på yngre generationer.",
+   "creator_lref": "3820_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1910-01-01T00:00:00.000Z",
+   "end": "1911-12-31T00:00:00.000Z",
+   "period": "1910-1911"
+  }
+ ],
+ "techniques": [
+  "Bronze"
+ ],
+ "titles": [
+  {
+   "title": "Turkey",
+   "notes": "Engelsk titel i henhold til kataloget Nyere Dansk Skulptur, Statens Museum for Kunst 1974",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS5662",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS5662",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS5662",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS5662",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS5662",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS5662",
+ "production_dates_notes": [
+  "Værkdatering: 1910-1911"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": true,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/6h440t41d_kms5662.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/6h440t41d_kms5662.tif.jp2/info.json",
+   "width": 2922,
+   "height": 2912,
+   "size": 8812564.137931034,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/6h440t41d_kms5662.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/6h440t41d_kms5662.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  },
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/v979v4024_KMS5662.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/v979v4024_KMS5662.tif.jp2/info.json",
+   "width": 4096,
+   "height": 2731,
+   "size": 11578886.206896553,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/v979v4024_KMS5662.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/v979v4024_KMS5662.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/dj52w794h_KMS5662-cropped.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/dj52w794h_KMS5662-cropped.tif.jp2/info.json",
+ "image_width": 2890,
+ "image_height": 2529,
+ "image_size": 7569532,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/dj52w794h_KMS5662-cropped.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9kajUydzc5NGhfS01TNTY2Mi1jcm9wcGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVM1NjYyIiwibnVtIjoiIn1d/KMS5662.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#dddddd",
+  "#222222",
+  "#333333"
+ ],
+ "suggested_bg_color": [
+  "#333333"
+ ],
+ "entropy": 6.5082426,
+ "contrast": 4.470214,
+ "saturation": 0.49148393,
+ "colortemp": 3.127441,
+ "brightness": 7.222626,
+ "artist": [
+  "Anne Marie Carl Nielsen"
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "data": {
+  "id": 92287,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/92287",
+  "is_boosted": false,
+  "title": "Eight Point Star Tile with a Phoenix",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBQAFAPQAAGlnYWppaW1tb25tbm5ub3Fvbnt2ZXNza3VyaXR3ant1anV5aW9vcG9vcXFxcXJxcXFxcnFyc3JycoB1Y3uBagAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAFAAUAAAUVoNMUjwQBkxINBpUIzbEg0EMEjBQCADs=",
+   "width": 2334,
+   "height": 2250,
+   "alt_text": "A work made of lusterware, fritware molded and painted in luster, blue, and turquoise over an opaque white glaze."
+  },
+  "main_reference_number": "1926.2175",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1250,
+  "date_end": 1290,
+  "date_display": "Ilkhanid dynasty (1256–1353), late 13th century",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "Iran\nProbably Kashan",
+  "place_of_origin": "Iran",
+  "description": "<p>Phoenixes were common motifs of Ilkhanid ceramics and regularly featured on eight-pointed star tiles. This tile features a phoenix with outstretched wings and a sweeping tail reserved against a luster ground. This tile's decoration is similar to tiles depicting phoenixes made for the Ilkhanid palace known as Takht-i Sulaiman, which was constructed in the 1270s. While the exact provenance of this tile is uncertain, the use of such designs at Takht-i Sulaiman provides an approximate date for this piece. Modern-day excavations of Takht-i Sulaiman have revealed thousands of tile fragments, which were once used as lavish ornamentation for palace walls that must have gleamed when light reflected their brilliant luster.</p>\n",
+  "short_description": null,
+  "dimensions": "21.2 × 21.8 × 1.2 cm (8 5/16 × 8 9/16 × 1/2 in.)",
+  "dimensions_detail": [
+   {
+    "depth": 1,
+    "width": 21,
+    "height": 21,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Lusterware, fritware molded and painted in luster, blue, and turquoise over an opaque white glaze",
+  "inscriptions": null,
+  "credit_line": "Lucy Maud Buckingham Collection",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 8,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 26.4738,
+  "color": {
+   "h": 45,
+   "l": 43,
+   "s": 67,
+   "percentage": 0.00029181786479786503,
+   "population": 2
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Architectural fragment",
+  "artwork_type_id": 19,
+  "department_title": "Arts of Asia",
+  "department_id": "PC-7",
+  "artist_id": 29882,
+  "artist_title": "Islamic",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   29882
+  ],
+  "artist_titles": [
+   "Islamic"
+  ],
+  "category_ids": [
+   "PC-7"
+  ],
+  "category_titles": [
+   "Arts of Asia"
+  ],
+  "term_titles": [
+   "fritware",
+   "earthenware",
+   "veramin",
+   "ceramic",
+   "ceramic tile",
+   "inorganic material",
+   "ceramics",
+   "asian art",
+   "decorative arts",
+   "Islamic (culture or style)"
+  ],
+  "style_id": "TM-4786",
+  "style_title": "veramin",
+  "alt_style_ids": [
+   "TM-13482"
+  ],
+  "style_ids": [
+   "TM-4786",
+   "TM-13482"
+  ],
+  "style_titles": [
+   "veramin",
+   "Islamic (culture or style)"
+  ],
+  "classification_id": "TM-74",
+  "classification_title": "earthenware",
+  "alt_classification_ids": [
+   "TM-46",
+   "TM-26",
+   "TM-1678"
+  ],
+  "classification_ids": [
+   "TM-74",
+   "TM-46",
+   "TM-26",
+   "TM-1678"
+  ],
+  "classification_titles": [
+   "earthenware",
+   "ceramics",
+   "asian art",
+   "decorative arts"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": "TM-11966",
+  "alt_material_ids": [
+   "TM-2432",
+   "TM-2613",
+   "TM-2600"
+  ],
+  "material_ids": [
+   "TM-11966",
+   "TM-2432",
+   "TM-2613",
+   "TM-2600"
+  ],
+  "material_titles": [
+   "fritware",
+   "ceramic",
+   "ceramic tile",
+   "inorganic material"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "0d28a51b-a777-7b82-7364-ccd29e2a8813",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1926.2175"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Eight Point Star Tile with a Phoenix"
+    ],
+    "weight": 1236,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-10-04T10:00:42-05:00",
+  "updated_at": "2026-10-22T15:03:29-05:00",
+  "timestamp": "2026-12-08T06:32:44-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

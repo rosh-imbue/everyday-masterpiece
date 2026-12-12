@@ -1,0 +1,206 @@
+{
+ "production": [
+  {
+   "label": "[Paris] : [Imprimerie de la République], [germinal an. VI [1798]]",
+   "agents": [
+    {
+     "label": "[Imprimerie de la République]",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "[germinal an. VI [1798]]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Paris]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : engraving, with etching ; platemark 28.2 x 43.9 cm",
+ "subjects": [
+  {
+   "label": "Naqoura (Lebanon)",
+   "concepts": [
+    {
+     "id": "vd9hd3rt",
+     "label": "Naqoura (Lebanon)",
+     "type": "Place"
+    }
+   ],
+   "id": "vd9hd3rt",
+   "type": "Subject"
+  },
+  {
+   "label": "Lebanon",
+   "concepts": [
+    {
+     "id": "admthjpv",
+     "label": "Lebanon",
+     "type": "Place"
+    }
+   ],
+   "id": "admthjpv",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>The coastal road leading south from Tyre (Sour)</p>",
+ "items": [
+  {
+   "id": "u2bwzfv7",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/L0021604/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/L0021604/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "wftwbnf2",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Seascapes",
+   "concepts": [
+    {
+     "id": "a6q54mte",
+     "label": "Seascapes",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Tour, dite vulgairement la Nakoura, situé sur le bord de la mer, enter Tyr et Ptolémaïs (aujourdhui St. Jean d'Acre). Paysage sur le penchant de la montagne. Restes d'un chemin, pratiqué, dit-on, par les ordres d'Alexandre le Grand. La vue est prise en arrivant du côté de Tyr. Dessiné par L.F. Cassas. Gravé par Picquenot.\n\nBears numbers: 2.e v.e",
+ "title": "Naqoura, Lebanon: the coast, a rocky path above the sea, and a tower on a promontory. Engraving by M. Picquenot after L.F. Cassas.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "xpvraqpy",
+    "label": "Louis-François Cassas",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "ey43xwzd",
+    "label": "Picquenot, Michel, 1747-after 1808.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "2851430i"
+}

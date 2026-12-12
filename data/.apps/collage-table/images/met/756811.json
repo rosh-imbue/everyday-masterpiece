@@ -1,0 +1,100 @@
+{
+ "objectID": 756811,
+ "isHighlight": false,
+ "accessionNumber": "2017.368",
+ "accessionYear": "2017",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP-15520-002.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP-15520-002.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-003.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-004.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-005.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-006.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-007.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-008.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-009.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-010.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-011.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-012.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-013.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-014.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-015.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-016.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-017.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-15520-001.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 199277,
+   "role": "Calligrapher",
+   "name": "Shah Mahmud Nishapuri",
+   "constituentULAN_URL": "",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "Islamic Art",
+ "objectName": "Non-illustrated manuscript",
+ "title": "Bound Manuscript of Hadith with Persian Translations by Jami",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Calligrapher",
+ "artistPrefix": "",
+ "artistDisplayName": "Shah Mahmud Nishapuri",
+ "artistDisplayBio": "iranian, ca. 1486–1565",
+ "artistSuffix": "",
+ "artistAlphaSort": "Shah Mahmud Nishapuri",
+ "artistNationality": "Iranian",
+ "artistBeginDate": "1486",
+ "artistEndDate": "1565",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "Manuscript dated 935 AH/1528 CE; binding ca. 1575–1600",
+ "objectBeginDate": 1527,
+ "objectEndDate": 1600,
+ "medium": "Manuscript: Ink, opaque watercolor, and gold on paper\r\nBinding: Leather, opaque watercolor, and gold",
+ "dimensions": "H. 11 1/4 in. (28.6 cm) \r\nW. 7 1/2 in. (19.1 cm)",
+ "measurements": [
+  {
+   "elementName": "Width",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Width": 19.050037
+   }
+  },
+  {
+   "elementName": "Height",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 28.575058
+   }
+  }
+ ],
+ "creditLine": "Purchase, Friends of Islamic Art Gifts, 2017",
+ "geographyType": "Made in",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "Iran",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Codices",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-01-21T04:52:24.343Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/756811",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

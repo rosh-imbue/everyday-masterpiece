@@ -1,0 +1,83 @@
+{
+ "id": "1170033770_object",
+ "created": "2020-03-21T15:02:49Z",
+ "modified": "2025-07-11T17:41:04Z",
+ "acquisition_date": "1990-01-01T00:00:00Z",
+ "acquisition_date_precision": "1990-12-31",
+ "dimensions": [
+  {
+   "notes": "850 x 1270 mm",
+   "part": "brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "85"
+  },
+  {
+   "notes": "850 x 1270 mm",
+   "part": "brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "127"
+  }
+ ],
+ "materials": [
+  "plaster"
+ ],
+ "object_names": [
+  {
+   "name": "Relief"
+  }
+ ],
+ "techniques": [
+  "Plaster cast"
+ ],
+ "number_of_parts": 1,
+ "object_number": "DEP458",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=DEP458",
+ "frontend_url": "https://open.smk.dk/artwork/image/DEP458",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=DEP458",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/DEP458",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=DEP458",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1098,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/712bbdf2-4d2b-4f8d-b047-394d1b48ebb3.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/712bbdf2-4d2b-4f8d-b047-394d1b48ebb3.jpg",
+ "colors": [
+  "#666666",
+  "#888888",
+  "#999999",
+  "#444444"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 9,
+ "contrast": 3.2684672,
+ "colortemp": 3.1102805,
+ "brightness": 5.3063974,
+ "titles": [
+  {
+   "title": "Akanthus ornament",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Unknown"
+ ],
+ "original": [
+  {
+   "object_number": "ORIG49",
+   "titles": [
+    "Original til KAS : Akanthus ornament"
+   ],
+   "production_date_notes": [
+    "Romersk ?"
+   ]
+  }
+ ]
+}

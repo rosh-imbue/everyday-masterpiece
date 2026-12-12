@@ -1,0 +1,133 @@
+{
+ "id": "1170057923_object",
+ "created": "2020-03-21T19:48:30Z",
+ "modified": "2025-07-11T17:52:33Z",
+ "collection": [
+  ""
+ ],
+ "distinguishing_features": [
+  "Beskåret oval. Opklæbningsrester verso"
+ ],
+ "acquisition_date": "1861-01-01T00:00:00Z",
+ "acquisition_date_precision": "1861",
+ "dimensions": [
+  {
+   "notes": "177 x 154 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "177"
+  },
+  {
+   "notes": "177 x 154 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "154"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "British drawings by artists born before 1900. British Drawings in the Department of Prints and Drawings, Statens Museum for Kunst",
+   "author": "David Bindman",
+   "notes": "kat. nr. 113",
+   "shelfmark": "C 42649",
+   "year_of_publication": "2008"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Påskrift med pen og gråt blæk midtfor: \"D / Drawn August, 1793\" og f.n. midtfor med blyant: \"Sparrow\" og f.n.: \"Louderdale\"",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Sparrow, John",
+   "creator_forename": "John",
+   "creator_surname": "Sparrow",
+   "creator_nationality": "English",
+   "creator_gender": "MALE",
+   "creator_lref": "23173_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1793-01-01T00:00:00.000Z",
+   "end": "1793-12-31T00:00:00.000Z",
+   "period": "1793"
+  }
+ ],
+ "techniques": [
+  "Pencil, pen, black ink, brush and grey wash"
+ ],
+ "titles": [
+  {
+   "title": "Head and shoulder portrait of a man, after a seventeenth-century portrait (The Earl of Lauderdale)",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb7690",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb7690",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb7690",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb7690",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb7690",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb7690",
+ "production_dates_notes": [
+  "Værkdatering: 1793"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/6108vb46c_kat113.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/6108vb46c_kat113.tif.jp2/info.json",
+   "width": 2118,
+   "height": 2155,
+   "size": 4733190.344827587,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/6108vb46c_kat113.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/6108vb46c_kat113.tif.jp2/full/full/0/native.jpg",
+   "orientation": "portrait"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/zc77st078_kat113.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/zc77st078_kat113.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 1754,
+ "image_height": 2018,
+ "image_size": 2608670,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/zc77st078_kat113.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi96Yzc3c3QwNzhfa2F0MTEzLnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjc2OTAiLCJudW0iOiIifV0=/KKSgb7690.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#fefcdf",
+  "#888888",
+  "#555555",
+  "#fff1dc",
+  "#999999"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 9.779637,
+ "contrast": 3.5009136,
+ "saturation": 2.235622,
+ "colortemp": 3.722228,
+ "brightness": 6.3503137,
+ "has_text": true,
+ "artist": [
+  "John Sparrow"
+ ]
+}

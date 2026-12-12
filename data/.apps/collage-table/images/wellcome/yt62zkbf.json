@@ -1,0 +1,196 @@
+{
+ "production": [
+  {
+   "label": "[Rome] : [between 1768 and 1778]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[between 1768 and 1778]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Rome]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : etching ; platemark 39 x 26 cm",
+ "subjects": [
+  {
+   "label": "Vases",
+   "concepts": [
+    {
+     "id": "cmkee5t3",
+     "label": "Vases",
+     "type": "Concept"
+    }
+   ],
+   "id": "cmkee5t3",
+   "type": "Subject"
+  },
+  {
+   "label": "Rome",
+   "concepts": [
+    {
+     "id": "cydw5qcz",
+     "label": "Rome",
+     "type": "Place"
+    }
+   ],
+   "id": "cydw5qcz",
+   "type": "Subject"
+  },
+  {
+   "label": "Synnot, Jane Seton, -1803 Archaeological collections.",
+   "concepts": [
+    {
+     "id": "gmg9s28d",
+     "label": "Synnot, Jane Seton, -1803",
+     "type": "Person"
+    },
+    {
+     "label": "Archaeological collections.",
+     "type": "Concept"
+    }
+   ],
+   "id": "akvnbg2u",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Around the body of the vase, bucrania linked with festoons</p>",
+ "items": [
+  {
+   "id": "x7bamzpt",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/L0074686/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/L0074686/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "yt62zkbf",
+ "genres": [
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "In Inghilterra presso l'ill.ma sig.ra Jane Sijnnot dama inglese. Cavalier Piranesi del. ed inc.",
+ "title": "A marble vase. Etching by G.B. Piranesi, ca. 1770.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "u5q85whk",
+    "label": "Giovanni Battista Piranesi",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "756912i"
+}

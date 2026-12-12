@@ -1,0 +1,93 @@
+{
+ "objectID": 37176,
+ "isHighlight": false,
+ "accessionNumber": "JP728",
+ "accessionYear": "1911",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP124203.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP124203.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 11381,
+   "role": "Artist",
+   "name": "Torii Kiyonaga",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500058786",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q427642",
+   "gender": ""
+  }
+ ],
+ "department": "Asian Art",
+ "objectName": "Woodblock print",
+ "title": "On a Balcony a Woman is Seated Playing a Tsuzumi, below a Man in Daimyo Costume is Seated upon a Black Lacquer Box",
+ "culture": "Japan",
+ "period": "Edo period (1615–1868)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Torii Kiyonaga",
+ "artistDisplayBio": "Japanese, 1752–1815",
+ "artistSuffix": "",
+ "artistAlphaSort": "Torii Kiyonaga",
+ "artistNationality": "Japanese",
+ "artistBeginDate": "1752",
+ "artistEndDate": "1815",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q427642",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500058786",
+ "objectDate": "ca. 1790",
+ "objectBeginDate": 1780,
+ "objectEndDate": 1800,
+ "medium": "Woodblock print; ink and color on paper",
+ "dimensions": "15 1/8 x 10 1/8 in. (38.4 x 25.7 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 38.4,
+    "Width": 25.7
+   }
+  }
+ ],
+ "creditLine": "The Francis Lathrop Collection, Purchase, Frederick C. Hewitt Fund, 1911",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Prints",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/37176",
+ "tags": [
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  },
+  {
+   "term": "Women",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+  },
+  {
+   "term": "Drums",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300041729",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q11404"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

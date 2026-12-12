@@ -1,0 +1,82 @@
+{
+ "objectID": 445263,
+ "isHighlight": false,
+ "accessionNumber": "08.109.23",
+ "accessionYear": "1908",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP229988.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP229988.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/sf08-109-23.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/RT105.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/267096.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/69041.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/125404.jpg"
+ ],
+ "constituents": null,
+ "department": "Islamic Art",
+ "objectName": "Textile fragment",
+ "title": "Fragmentary Silk Velvet with Repeating Tiger-stripe and 'Chintamani' Design",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "second half 15th century",
+ "objectBeginDate": 1450,
+ "objectEndDate": 1499,
+ "medium": "Silk, metal wrapped thread; cut and voided velvet (çatma), brocaded",
+ "dimensions": "Textile: H.  29 1/2 in. (74.9 cm) \r\n            W. 28 in. (71.1 cm)\r\nMount: H. 31 1/2 in. (80 cm)\r\n             W. 30 11/16 in. (78 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "Textile",
+   "elementMeasurements": {
+    "Height": 74.9301,
+    "Width": 71.1201
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "Mount",
+   "elementMeasurements": {
+    "Height": 80,
+    "Width": 78
+   }
+  }
+ ],
+ "creditLine": "Rogers Fund, 1908",
+ "geographyType": "Attributed to",
+ "city": "Bursa",
+ "state": "",
+ "county": "",
+ "country": "Turkey",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-06-04T04:55:34.617Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/445263",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": true,
+ "GalleryNumber": "459"
+}

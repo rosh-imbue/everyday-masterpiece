@@ -1,0 +1,88 @@
+{
+ "objectID": 460023,
+ "isHighlight": false,
+ "accessionNumber": "1975.1.568",
+ "accessionYear": "1975",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/rl/original/sf-rlc-1975-1-568.JPG",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/rl/web-large/sf-rlc-1975-1-568.JPG",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 161656,
+   "role": "Artist",
+   "name": "Antoine-Louis Barye",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500007044",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q451489",
+   "gender": ""
+  }
+ ],
+ "department": "Robert Lehman Collection",
+ "objectName": "Drawing",
+ "title": "A Jaguar Devouring a Deer",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Antoine-Louis Barye",
+ "artistDisplayBio": "French, Paris 1795–1875 Paris",
+ "artistSuffix": "",
+ "artistAlphaSort": "Barye, Antoine-Louis",
+ "artistNationality": "French",
+ "artistBeginDate": "1795",
+ "artistEndDate": "1875",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q451489",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500007044",
+ "objectDate": "after 1840",
+ "objectBeginDate": 1840,
+ "objectEndDate": 1895,
+ "medium": "transfer watercolor on heavy wove paper",
+ "dimensions": "5 5/8 x 9 5/16 in.  (14.3 x 23.7 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 14.3,
+    "Width": 23.7
+   }
+  }
+ ],
+ "creditLine": "Robert Lehman Collection, 1975",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Drawings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2020-09-16T18:35:19.457Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/460023",
+ "tags": [
+  {
+   "term": "Deer",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300250308",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q685795"
+  },
+  {
+   "term": "Jaguars",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300310389",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q35694"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

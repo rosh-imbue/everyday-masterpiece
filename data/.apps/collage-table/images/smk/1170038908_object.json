@@ -1,0 +1,145 @@
+{
+ "id": "1170038908_object",
+ "created": "2020-03-21T16:20:15Z",
+ "modified": "2025-07-11T17:44:05Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1849-02-22T00:00:00Z",
+ "acquisition_date_precision": "1849-02-22",
+ "dimensions": [
+  {
+   "notes": "179 x 246 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "179"
+  },
+  {
+   "notes": "179 x 246 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "246"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Dansk guldålder: Målningar, teckningar, skulpturer",
+   "author": "Ubekendt",
+   "notes": "udstill.: kat. nr. 281",
+   "shelfmark": "30776",
+   "year_of_publication": "23 januari - 5 april 1964"
+  },
+  {
+   "title": "Fortegnelse over afgangne Professor og Historiemaler, Ridder Martinus Rörbye's efterladte Samling af Kunstsager: bestående af Malerier, Skizzer og Studier, originale Tegninger, Compositioner, Gjennemtegninger, Raderinger, deels af den Afdøde, deels af andre Kunstnere, af Gipsafstöbninger, Maler-Apparater og Farver, Klædningsstykker, henhörende til Nationaldragter, Böger og Kobberværker [...]",
+   "author": "Ubekendt",
+   "notes": "p. 28, nr. 47",
+   "shelfmark": "47758",
+   "year_of_publication": "[1849]"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "f.o.t.h. med blyant: \"47\"; f.n.m.f. med blyant: \"Constantinopel / Rórby / 1er [rigsdaler] - 3..[mark] 8/ [skilling]\"",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Watercolour"
+  },
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Rørbye, Martinus",
+   "creator_forename": "Martinus",
+   "creator_surname": "Rørbye",
+   "creator_date_of_birth": "1803-05-17T00:00:00.000Z",
+   "creator_date_of_death": "1848-08-29T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Martinus Rørbye voksede op i en dansk embedsfamilie, der var bosat i Drammen i Norge til hans 12-årsalder. Han gennemgik alle Akademiets klasser, men opnåede dog ikke den store guldmedalje. Han kan betragtes som en af de centrale skikkelser i guldalderen og hørte til blandt Eckersbergs yndlingselever, men der spores tillige af og til påvirkninger fra hans egentlige akademilærer C.A. Lorentzen, især i det koloristiske. Det indfølte portræt af Lorentzen er i øvrigt et af de få fra R.s hånd, når undtages et par genreagtige portrætter af slægtninge samt de betydeligere gruppeportrætter af familien Fenger og ægteparret von Zeuthen. Efter flere forsøg i den særlige københavnske folkelivsgenre lykkedes det i 1831 at skabe helstøbte værker med en perfekt balance mellem arkitektur- og figurskildring, et på én gang karakterfast og livfuldt borgerligt tidsbillede med små moraliserende pointer efter Eckersbergskolens principper. Han var allerede fra de unge år umådelig rejselysten og nåede gennem årene godt rundt, selv i rigets fjerneste kroge. Norge besøgte han igen 1830, og forsøgte sig med landskabsbilleder, til dels under indtryk af J.C. Dahls kunst. I sådanne, ligesom i nogle natstykker ved fuldmåne eller fakkelskær, spores måske i videre forstand en indflydelse fra det tyske, romantiske maleri, især C.D. Friedrich. R.s første 3-årige ophold i Italien blev afbrudt af en længere rejse sammen med G. Bindesbøll til Grækenland og Tyrkiet, som gav sig udslag i en rig produktion af arkitektur- og landskabsbilleder og ikke mindst scener fra det brogede folkeliv. Af betydning for hans opfattelse af de orientalske motiver blev den franske maler Horace Vernet, som han beundrede. Fra Rom tog han afstikkere til Sorrento-halvøen (1835), Sabinerbjergene (1836) og Sicilien (1840). R. nedfældede flittigt i skitsebogen sine visuelle indtryk i hastige, karakterfulde rids, der ofte med stor præcision og indlevelse ramte topografiske og etnografiske særegenheder, som han siden indføjede i større malede kompositioner. Alt havde hans interesse, lige fra planter og dyr til klædedragter, møbler og husgeråd. Flere af hans laverede pennetegninger har dog karakter af selvstændige, gennemarbejdede prospekter af kendte motiver fra København og provinsen.",
+   "creator_lref": "1166_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1836-01-01T00:00:00.000Z",
+   "end": "1836-12-31T00:00:00.000Z",
+   "period": "1836"
+  }
+ ],
+ "techniques": [
+  "Pencil and water colour"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb6223",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb6223",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb6223",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb6223",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb6223",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb6223",
+ "production_dates_notes": [
+  "Værkdatering: (1836)"
+ ],
+ "work_status": [
+  "study"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/cr56n224h_pc4-07-09-04_051.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/cr56n224h_pc4-07-09-04_051.tif.jp2/info.json",
+   "width": 3649,
+   "height": 3157,
+   "size": 12015859.655172415,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/cr56n224h_pc4-07-09-04_051.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/cr56n224h_pc4-07-09-04_051.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/pk02cd71g_pc4-07-09-04_-_051.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/pk02cd71g_pc4-07-09-04_-_051.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 3102,
+ "image_height": 2302,
+ "image_size": 3182441,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/pk02cd71g_pc4-07-09-04_-_051.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9wazAyY2Q3MWdfcGM0LTA3LTA5LTA0Xy1fMDUxLnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjYyMjMiLCJudW0iOiIifV0=/KKSgb6223.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#ffffff",
+  "#a9c97f",
+  "#952b29",
+  "#956830"
+ ],
+ "suggested_bg_color": [
+  "#956830"
+ ],
+ "entropy": 4.8053436,
+ "contrast": 3.5674064,
+ "saturation": 1.1593735,
+ "colortemp": 3.3386543,
+ "brightness": 8.428061,
+ "titles": [
+  {
+   "title": "Tyrkiske kar og en kande",
+   "type": "museumstitel",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Martinus Rørbye"
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "production": [],
+ "physicalDescription": "1 drawing : gouache, with gold",
+ "subjects": [
+  {
+   "label": "Jewelry",
+   "concepts": [
+    {
+     "id": "vqhmnrsr",
+     "label": "Jewelry",
+     "type": "Concept"
+    }
+   ],
+   "id": "vqhmnrsr",
+   "type": "Subject"
+  },
+  {
+   "label": "Blacksmiths",
+   "concepts": [
+    {
+     "id": "qtgnct4b",
+     "label": "Blacksmiths",
+     "type": "Concept"
+    }
+   ],
+   "id": "qtgnct4b",
+   "type": "Subject"
+  },
+  {
+   "label": "Social Class",
+   "concepts": [
+    {
+     "id": "gqysx9ya",
+     "label": "Social Class",
+     "type": "Concept"
+    }
+   ],
+   "id": "gqysx9ya",
+   "type": "Subject"
+  },
+  {
+   "label": "Caste",
+   "concepts": [
+    {
+     "id": "pdw6wqn4",
+     "label": "Caste",
+     "type": "Concept"
+    }
+   ],
+   "id": "pdw6wqn4",
+   "type": "Subject"
+  },
+  {
+   "label": "Ethnology",
+   "concepts": [
+    {
+     "id": "rz49gz72",
+     "label": "Ethnology",
+     "type": "Concept"
+    }
+   ],
+   "id": "rz49gz72",
+   "type": "Subject"
+  },
+  {
+   "label": "India",
+   "concepts": [
+    {
+     "id": "zt9hvd9x",
+     "label": "India",
+     "type": "Place"
+    }
+   ],
+   "id": "zt9hvd9x",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "eg6upt2x",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0045241/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0045241/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "v69d84xj",
+ "genres": [
+  {
+   "label": "Gouaches",
+   "concepts": [
+    {
+     "id": "rs4dpxyv",
+     "label": "Gouaches",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "Jewelry maker. Gouache drawing.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "28254i"
+}

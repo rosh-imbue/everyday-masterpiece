@@ -1,0 +1,196 @@
+{
+ "production": [
+  {
+   "label": "[Frankfurt am Main] : [S. Feyrabend], [1568]",
+   "agents": [
+    {
+     "label": "[S. Feyrabend]",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "[1568]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Frankfurt am Main]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : woodcut ; sheet 8 x 6 cm",
+ "subjects": [
+  {
+   "label": "Brickmakers",
+   "concepts": [
+    {
+     "id": "kbv7y5y3",
+     "label": "Brickmakers",
+     "type": "Concept"
+    }
+   ],
+   "id": "kbv7y5y3",
+   "type": "Subject"
+  },
+  {
+   "label": "Brickmaking",
+   "concepts": [
+    {
+     "id": "jj4m8cj5",
+     "label": "Brickmaking",
+     "type": "Concept"
+    }
+   ],
+   "id": "jj4m8cj5",
+   "type": "Subject"
+  },
+  {
+   "label": "Tile industry",
+   "concepts": [
+    {
+     "id": "st27c6f2",
+     "label": "Tile industry",
+     "type": "Concept"
+    }
+   ],
+   "id": "st27c6f2",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>In the German publication, described as \"Der Ziegler\"</p>",
+ "items": [
+  {
+   "id": "e5v8nbbj",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0040544EBC/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0040544EBC/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "qbr54wvz",
+ "genres": [
+  {
+   "label": "Woodcuts",
+   "concepts": [
+    {
+     "id": "zusc2bcy",
+     "label": "Woodcuts",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "A brickmaker making bricks and roofing tiles: others carry them away in wheelbarrows to be fired in a kiln. Woodcut by J. Amman.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "rxb9wqth",
+    "label": "Jost Amman",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "34942i"
+}

@@ -1,0 +1,191 @@
+{
+ "id": "1170022787_object",
+ "created": "2020-03-21T12:42:00Z",
+ "modified": "2026-11-10T07:25:52Z",
+ "acquisition_date": "1834-01-01T00:00:00Z",
+ "acquisition_date_precision": "1834-12-31",
+ "dimensions": [
+  {
+   "notes": "1040 x 840 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "104"
+  },
+  {
+   "notes": "1040 x 840 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "84"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "128.2"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "111.6"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "11"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Studier i holländskt stillebenmåleri under 1600-talet",
+   "author": "Ingvar Bergström",
+   "notes": "p. 98 (ab) [tilføjet med blyant: \"!!! ikke rigtigt\"]",
+   "shelfmark": "17847",
+   "year_of_publication": "1947"
+  },
+  {
+   "title": "Holländskt stillebenmåleri under 1600-talet",
+   "author": "Ingvar Bergström",
+   "notes": "p. 98 (ab) [tilføjet med blyant: \"!!! ikke rigtigt\"]",
+   "shelfmark": "17847",
+   "year_of_publication": "1947"
+  },
+  {
+   "title": "Dutch still-life painting from the 16th to the 18th centuries in Danish collections",
+   "author": "Poul Gammelbo",
+   "notes": "nr. 161 (afb.)",
+   "shelfmark": "91-136",
+   "year_of_publication": "1960"
+  },
+  {
+   "title": "Blomster og verdenssyn",
+   "author": "Sven Bjerkhof",
+   "notes": "Omt. 53 + 57, afb. p. 54",
+   "shelfmark": "C 55132",
+   "year_of_publication": "2013"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Blomster og verdenssyn",
+   "date_start": "2013-03-21T00:00:00.000Z",
+   "date_end": "2013-10-19T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Flowers and World Views",
+   "date_start": "2014-05-23T00:00:00.000Z",
+   "date_end": "2014-10-24T00:00:00.000Z",
+   "venue": "Schloss Gottorf"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "[på et klippestykke:] H. Schooc. fe.",
+   "type": "signature"
+  }
+ ],
+ "labels": [
+  {
+   "text": "At first glance, Hendrik Schoock’s forest floor seems quite serene. Red peonies, white hollyhocks and blue irises grown among blackberries and many other plants. Hollyhocks lean up against a gnarled elderflower tree, which also lends support to a pumpkin plant whose tendrils reach up into the crown of the tree. The large leaves of the pumpkin outdo those of its host tree in size and brilliance, while the large, stripy pumpkins themselves are carried aloft by the old tree. Within the moralist symbolic language of the times, the parasitic pumpkin plant was a symbol of fleeting happiness. An even clearer symbolic reference to the brevity of life can be seen in the action that takes place here: a pair of goldfinches have just left their nest, and in their absence a mouse is gorging on their eggs.",
+   "type": "EXHIBITIONTEXT",
+   "source": "Eva de la Fuente Pedersen",
+   "date": "2015-01-01T00:00:00.000Z"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Schoock, Hendrik",
+   "creator_forename": "Hendrik",
+   "creator_surname": "Schoock",
+   "creator_date_of_birth": "1630-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1707-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_lref": "1926_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1645-01-01T00:00:00.000Z",
+   "end": "1707-12-31T00:00:00.000Z",
+   "period": "1645-1707"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Flowers",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS250",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS250",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS250",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS250",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS250",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS250",
+ "production_dates_notes": [
+  "Værkdatering"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/9593tw10r_KMS250.TIF.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/9593tw10r_KMS250.TIF.jp2/info.json",
+   "width": 4096,
+   "height": 5691,
+   "size": 24124077.24137931,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/9593tw10r_KMS250.TIF.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/9593tw10r_KMS250.TIF.jp2/full/full/0/native.jpg",
+   "orientation": "portrait"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/v979v595b_KMS250.TIF.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/v979v595b_KMS250.TIF.reconstructed.tif.jp2/info.json",
+ "image_width": 3370,
+ "image_height": 4220,
+ "image_size": 6683309,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/v979v595b_KMS250.TIF.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi92OTc5djU5NWJfS01TMjUwLlRJRi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVMyNTAiLCJudW0iOiIifV0=/KMS250.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#3a351f",
+  "#141c0a",
+  "#191909",
+  "#795025"
+ ],
+ "suggested_bg_color": [
+  "#795025"
+ ],
+ "entropy": 9.78482,
+ "contrast": 1.3310561,
+ "saturation": 3.7643068,
+ "colortemp": 4.6162333,
+ "brightness": 2.5930445,
+ "artist": [
+  "Hendrik Schoock"
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "1170090055_object",
+ "created": "2020-03-22T01:39:19Z",
+ "modified": "2025-07-11T18:08:58Z",
+ "acquisition_date": "1971-01-01T00:00:00Z",
+ "acquisition_date_precision": "1971-12-31",
+ "dimensions": [
+  {
+   "notes": "410 x 330 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "41"
+  },
+  {
+   "notes": "410 x 330 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "33"
+  },
+  {
+   "notes": "539 x 442 x 47 mm",
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "53.9"
+  },
+  {
+   "notes": "539 x 442 x 47 mm",
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "44.2"
+  },
+  {
+   "notes": "539 x 442 x 47 mm",
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "4.7"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Vilhelm Kyhn &=og det danske landskabsmaleri",
+   "author": "Ubekendt",
+   "notes": "Afb. p. 13 (ill. 3) og p. 219 (ill. 3). Omt p. 12 og p. 218.",
+   "shelfmark": "C 54212",
+   "year_of_publication": "2012"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Vilhelm Kyhn og det danske landskab - det nationale projekt revurderet",
+   "date_start": "2012-08-17T00:00:00.000Z",
+   "date_end": "2013-01-05T00:00:00.000Z",
+   "venue": "Randers Kunstmuseum"
+  },
+  {
+   "exhibition": "Vilhelm Kyhn og det danske landskab - det nationale projekt revurderet",
+   "date_start": "2013-01-30T00:00:00.000Z",
+   "date_end": "2013-04-20T00:00:00.000Z",
+   "venue": "Fuglsang Kunstmuseum"
+  },
+  {
+   "exhibition": "Vilhelm Kyhn og det danske landskab - det nationale projekt revurderet",
+   "date_start": "2013-05-07T00:00:00.000Z",
+   "date_end": "2013-08-31T00:00:00.000Z",
+   "venue": "Ribe Kunstmuseum"
+  },
+  {
+   "exhibition": "Vilhelm Kyhn og det danske landskab - det nationale projekt revurderet",
+   "date_start": "2013-11-29T00:00:00.000Z",
+   "date_end": "2014-03-29T00:00:00.000Z",
+   "venue": "Bornholms Kunstmuseum"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "fnth: Chambery 1850",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "millboard",
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Kyhn, Vilhelm",
+   "creator_forename": "Vilhelm",
+   "creator_surname": "Kyhn",
+   "creator_date_of_birth": "1819-03-31T00:00:00.000Z",
+   "creator_date_of_death": "1903-05-11T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Vilhelm Kyhns lange liv, hans store produktion af overvejende landskaber og dens svingende kvalitet har bevirket, at kunsthistorien har haft problemer med at placere hans værk. Det har ikke gjort det lettere, at K., indtil sin sene debut i 1843, stort set ikke omtales i samtidige kilder, og at han først i løbet af 1870erne blev synlig som lærer og kulturdebattør, på et tidspunkt hvor det nationalromantiske kunstsyn, han repræsenterede, var ved at forsvinde. K.s værker og holdninger er som regel blevet opfattet som typiske udtryk for det kunstneriske og politiske vakuum, som opstod efter Treårskrigen 1849-51 og Danmarks første frie forfatning, en periode som kunstnerisk strakte sig helt indtil midten af 1870erne. K.s relativt få tidlige værker har derfor indtil ca. 1978 stået ukommenterede. Måske var K. den kunstner i generationen omkring J.Th. Lundbye og P.C. Skovgaard, som tydeligst og mest smerteligt fremviste det kunstneriske dilemma, som hele generationen var opvokset med. Det er muligt at læse K.s skiftende forsøg inden 1850 på at forene en præcis naturalisme med en stemningsromantik som bevidste forsøg på at løse et erkendt problem. Dette bestod dels i at overføre studiens som oftest vellykkede naturgengivelse til stort lærred, dels i processen at frigøre det store billedes stemningselement fra studiens naturalisme. I 1840rne var K.s landskabsopfattelse og teknik præget dels af Eckersbergs klassicisme, dels af en ny landskabskomposition. Derefter skabte K., bl.a. under påvirkning af N.L. Høyen, sin egen udgave af nationalromantikken, storslåede danske landskaber med modlys og historiske staffagefigurer, hvis ideologiske baggrund synes at have været skandinavismen. Efter studierejsen 1850-51 blev K. en af hovedkræfterne bag stiftelsen af Den danske Radeerforening i 1853. Som resten af de nationale eller \"blonde\" kunstnere blev han holdt uden for Kunstakademiet og kunne ikke sælge sine billeder til Kunstforeningen. Det virker, som om disse år lagde grunden til den til tider uforsonlige tone, han senere skulle anlægge over for de yngre kunstnerdissidenter. I 1871-79 blev K.s haveatelier på Farimagsvej samlingspunkt for en gruppe yngre kunstnere, kendt under navnet Huleakademiet, en faglig, men uformel forsamling. Huleakademiet opsamlede den ulmende utilfredshed blandt akademieleverne og foregreb dannelsen i 1882 af Kunstnernes Studieskoler. I samme periode uddannede K. en lang række af tidens kvindelige kunstnere, bl.a. Anna Ancher. Under indtryk af en række unge kunstneres studierejser til Paris udsendte K. i 1876 en pjece, som i det store og hele var et forsvar for den nationale kunst og Eckersbergskolen og et angreb på en ny international, særlig fransk påvirkning af dansk kunst. K.s pjece var bl.a. en reaktion på det opbrud i 1875, hvor en række kunstnere rejste til Paris. Parallelt med sine offentlige angreb på fransk kunst, naturalismen og siden symbolismen lod K. sig inspirere af de nye strømninger. Til hans død finder man arbejder, som griber tilbage til stemningsromantikken fra hans tidligste år i 1840rne, rene friluftsarbejder og i løbet af 1890erne stiliserede, symbolistiske stemningslandskaber. Fra 1873 var K. begyndt at arbejde hver sommer ved Himmelbjerget, og det er sandsynligt, at han, under indtryk af opholdene her, eksperimenterede med friluftsmaleriet. I 1880erne, en af K.s bedste perioder, skiftede han frit mellem rene atelierarbejder og store friluftsmalerier. I enkelte værker virker det ligefrem, som om tonemaleriet er udskiftet med en moderat impressionistisk palet. I andre rammer han den fuldtonede romantiske stemning, som han havde søgt hele livet.",
+   "creator_lref": "1115_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1850-01-01T00:00:00.000Z",
+   "end": "1850-12-31T00:00:00.000Z",
+   "period": "1850"
+  }
+ ],
+ "techniques": [
+  "Oil on millboard, mounted on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Savoy Landscape. Women Washing Clothes in the River",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS6688",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS6688",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS6688",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS6688",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS6688",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS6688",
+ "production_dates_notes": [
+  "Værkdatering: 1850"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1268,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/97e6fa5b-b16c-45bb-8985-382b5d30ad17.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/97e6fa5b-b16c-45bb-8985-382b5d30ad17.jpg",
+ "colors": [
+  "#191909",
+  "#3a351f",
+  "#2c3b20",
+  "#dddddd",
+  "#77733d",
+  "#eeeeee",
+  "#475c2b",
+  "#888888"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 9.746479,
+ "contrast": 4.4606752,
+ "saturation": 2.634199,
+ "colortemp": 3.603037,
+ "brightness": 4.609504,
+ "artist": [
+  "Vilhelm Kyhn"
+ ]
+}

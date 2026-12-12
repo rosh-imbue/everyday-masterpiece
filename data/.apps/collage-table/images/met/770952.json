@@ -1,0 +1,83 @@
+{
+ "objectID": 770952,
+ "isHighlight": false,
+ "accessionNumber": "2018.62.156",
+ "accessionYear": "2018",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP-16489-311.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-16489-311.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/es/original/LC-2018_62_156-002.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP-16489-312.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/DP-16489-341.jpg",
+  "https://images.metmuseum.org/CRDImages/es/original/LC-2018_62_156-marks2.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 35140,
+   "role": "Maker",
+   "name": "Doulton Manufactory",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500292634",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Moon flask",
+ "title": "Moon flask with pink flower motif",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Maker",
+ "artistPrefix": "",
+ "artistDisplayName": "Doulton Manufactory",
+ "artistDisplayBio": "British",
+ "artistSuffix": "",
+ "artistAlphaSort": "Doulton Manufactory",
+ "artistNationality": "British",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500292634",
+ "objectDate": "1882–1891",
+ "objectBeginDate": 1882,
+ "objectEndDate": 1891,
+ "medium": "Earthenware with enamel and gilding",
+ "dimensions": "confirmed: 14 × 12 7/16 × 6 9/16 in. (35.6 × 31.6 × 16.7 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "confirmed",
+   "elementMeasurements": {
+    "Depth": 16.668783,
+    "Height": 35.56007,
+    "Width": 31.591312
+   }
+  }
+ ],
+ "creditLine": "Gift of Helene Fortunoff and Robert Grossman, 2017",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics-Porcelain",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-31T04:54:36.6Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/770952",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

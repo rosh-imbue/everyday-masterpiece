@@ -1,0 +1,833 @@
+{
+ "id": 113945,
+ "accession_number": "1933.220",
+ "share_license_status": "CC0",
+ "tombstone": "Cloudy Mountains (雲山圖), 1130. Mi Youren (Chinese, 1072–1151). Handscroll; ink and color on silk; image: 43.7 x 192.6 cm (17 3/16 x 75 13/16 in.); overall: 45.5 x 646.8 cm (17 15/16 x 254 5/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1933.220",
+ "current_location": null,
+ "title": "Cloudy Mountains",
+ "title_in_original_language": "雲山圖",
+ "creation_date": "1130",
+ "creation_date_earliest": 1130,
+ "creation_date_latest": 1130,
+ "artists_tags": [
+  "male"
+ ],
+ "culture": [
+  "China, Southern Song dynasty (1127–1279)"
+ ],
+ "technique": "Handscroll; ink and color on silk",
+ "support_materials": [],
+ "department": "Chinese Art",
+ "collection": "ASIAN - Handscroll",
+ "type": "Painting",
+ "measurements": "Image: 43.7 x 192.6 cm (17 3/16 x 75 13/16 in.); Overall: 45.5 x 646.8 cm (17 15/16 x 254 5/8 in.)",
+ "dimensions": {
+  "image": {
+   "height": 0.437,
+   "height_inch": 17,
+   "height_inch_fraction": 0.1875,
+   "width": 1.926,
+   "width_inch": 75,
+   "width_inch_fraction": 0.8125
+  },
+  "overall": {
+   "height": 0.455,
+   "height_inch": 17,
+   "height_inch_fraction": 0.9375,
+   "width": 6.468,
+   "width_inch": 254,
+   "width_inch_fraction": 0.625
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [
+  {
+   "inscription": "好山無數接天涯，烟靄陰晴日夕佳。  \n要識先生會到此，故留筆戲在君家。  \n\n庚戍歲，辟地新昌作。元暉。  \n\n[seal]  元暉戲作",
+   "inscription_translation": "Artist's inscription:\nFine hills are endless toward the edges of heaven.\nSo are mist and cloud, rain and shine, days and nights.\nHad I known that you’d be visiting here.\nI would have left this playful work in your home.\n\nIn the year of gengxu [1130], [I painted this] while seeking refuge in Xinchang. Yuanhui.\n\n[seal]  “Yuan hui xi zuo” (Yuanhui playfully made this)",
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "[Seal] 安陽孫氏",
+   "inscription_translation": "Anyang Sun shi",
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "[Seal] 畢瀧",
+   "inscription_translation": "Bi Long",
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "[Seal] 成親王",
+   "inscription_translation": "Prince Cheng",
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "[Seal] 永瑆",
+   "inscription_translation": "Yungxing (1752–1823)",
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "[Seal] 錫三 appears twice",
+   "inscription_translation": "Xisan",
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "[Seal] 養性齋珍藏書畫印",
+   "inscription_translation": "Calligraphy and painting in the collection of the Yangxing studio (Yangxing zhai zhen cang shu hua yin)",
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "[Seal] 芷陔審定真跡",
+   "inscription_translation": "authenticated by Zhigai [Li Zaixian 李在銛] (Zhigai shen ding zhen ji)",
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "[Seal]  玉簡齋",
+   "inscription_translation": "Yujian Studio (Yu jian zhai)",
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "2 colophons (1 dated 1650), inscription dated 1647, and 2 seals of Wang To (1592–1652)",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "1 colophon, dated second month of the gengyin year 庚寅 (1650), and 2 seals of Chen Kuang 陳爌 (1646 jinshi degree)",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "7 seals unidentified",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  },
+  {
+   "inscription": "A separate scroll containing six colophons on Cloudy Mountains exists; the inscribers are Luo Zhenyu 羅振玉 (1866–1940), Naito Torajiro 內藤虎次郎 (1866–1934), Nagao Ko 長尾甲 (1864–1942), and Wu Changshuo 吳昌碩 (1844–1927). Naito Torajiro alone wrote three colophons.",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 312517,
+    "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+    "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+    "opening_date": "1936-06-26T04:00:00"
+   },
+   {
+    "id": 312341,
+    "title": "The Silver Jubilee Exhibition",
+    "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+    "opening_date": "1941-06-23T04:00:00"
+   },
+   {
+    "id": 355653,
+    "title": "Exhibition of the Month: The Romantic Spirit",
+    "description": "<i>Exhibition of the Month: The Romantic Spirit</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 29-May 5, 1952).",
+    "opening_date": "1952-03-29T05:00:00"
+   },
+   {
+    "id": 300427,
+    "title": "Chinese Landscape Painting",
+    "description": "<i>Chinese Landscape Painting</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 5-December 26, 1954).",
+    "opening_date": "1954-11-05T04:00:00"
+   },
+   {
+    "id": 304518,
+    "title": "Chinese Paintings: Themes and Techniques",
+    "description": "<i>Chinese Paintings: Themes and Techniques</i>. The Cleveland Museum of Art, Cleveland, OH (February 7-April 5, 1981).",
+    "opening_date": "1981-02-07T05:00:00"
+   },
+   {
+    "id": 304517,
+    "title": "Eight Dynasties of Chinese Painting",
+    "description": "<i>Eight Dynasties of Chinese Painting</i>. The Nelson-Atkins Museum of Art (November 7, 1980-January 4, 1981); The Cleveland Museum of Art (February 11-March 29, 1981); Tokyo National Museum (October 4-November 17, 1982).",
+    "opening_date": "1981-02-11T05:00:00"
+   },
+   {
+    "id": 304561,
+    "title": "Visions of Landscape: East and West",
+    "description": "<i>Visions of Landscape: East and West</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 17-March 21, 1982).",
+    "opening_date": "1982-02-17T05:00:00"
+   },
+   {
+    "id": 311446,
+    "title": "Asian Autumn: Masterpieces from the Collection",
+    "description": "<i>Asian Autumn: Masterpieces from the Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 17, 1991-January 5, 1992).",
+    "opening_date": "1991-09-17T04:00:00"
+   },
+   {
+    "id": 211775,
+    "title": "Highlights of Asian Paintings from The Cleveland Museum of Art",
+    "description": "<i>Highlights of Asian Paintings from The Cleveland Museum of Art</i>. Nara National Museum (organizer) (February 21-March 29, 1998); Suntory Museum of Art (April 28-June 21, 1998).",
+    "opening_date": "1998-02-21T00:00:00"
+   },
+   {
+    "id": 213950,
+    "title": "The Chinese Painter as Poet",
+    "description": "<i>The Chinese Painter as Poet</i>. China Institute in America, New York, NY (organizer) (September 14-December 17, 2000).",
+    "opening_date": "2000-09-14T00:00:00"
+   },
+   {
+    "id": 202129,
+    "title": "Admired from Afar: Masterworks of Japanese Painting from the Cleveland Museum of Art",
+    "description": "<i>Admired from Afar: Masterworks of Japanese Painting from the Cleveland Museum of Art</i>. Tokyo National Museum, Tokyo, Japan (January 15-February 23, 2014); Kyushu National Museum, Fukuoka, Japan (July 8-August 31, 2014).",
+    "opening_date": "2014-01-15T00:00:00"
+   },
+   {
+    "id": 298005,
+    "title": "Inspired by Chinese Landscape and Art – Chinese Gallery Rotation 240a, 241c",
+    "description": "<i>Inspired by Chinese Landscape and Art – Chinese Gallery Rotation 240a, 241c</i>. The Cleveland Museum of Art (organizer) (August 14, 2017-February 5, 2018).",
+    "opening_date": "2017-08-14T04:00:00"
+   },
+   {
+    "id": 395234,
+    "title": "China’s Southern Paradise: Treasures from the Lower Yangzi Delta",
+    "description": "<i>China’s Southern Paradise: Treasures from the Lower Yangzi Delta</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10, 2023-January 7, 2024).",
+    "opening_date": "2023-09-10T04:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>To-So-Gen-Min, II</em>. Tokyo Imperial Museum, Tokyo, Japan (November 24-December 16, 1928).",
+    "opening_date": "1928-11-24T05:00:00Z"
+   },
+   {
+    "description": "<em>The International Exhibition of Chinese Art</em>. Burlington House, Royal Academy of Arts, London, England (November 28, 1935-March 7, 1936).",
+    "opening_date": "1935-11-28T05:00:00Z"
+   },
+   {
+    "description": "<em>Pacific Cultures, China</em>. Golden Gate International Exhibition, San Francisco, CA (1939).",
+    "opening_date": "1939-01-01T05:00:00Z"
+   },
+   {
+    "description": "<em>Main Asian Rotation (Gallery 120)</em>. The Cleveland Museum of Art, Cleveland, OH (March 4-July 22, 2003).",
+    "opening_date": "2003-03-04T05:00:00Z"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "Zigu 子榖 [mid-1600s]",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": 1
+  },
+  {
+   "description": "Xisan 錫三 of Yang xing zhai 養性齋 [likely 1800s]",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": 2
+  },
+  {
+   "description": "Li Zaixian 李在銛 [early 1900s]",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": 3
+  },
+  {
+   "description": "Luo Zhenyu 羅振玉 [1866–1940]",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": 4
+  },
+  {
+   "description": "Yamamoto Teijiro 山本悌二郞 [1870–1937], Tokyo, Japan",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": 5
+  },
+  {
+   "description": "(Yamanaka and Company, New York, NY, sold to the Cleveland Museum of Art)",
+   "citations": [],
+   "footnotes": null,
+   "date": "?–1933",
+   "sortorder": 6
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "1933–",
+   "sortorder": 7
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "This scroll is one of the museum’s earliest dated Chinese paintings.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "<em>Cloudy Mountains</em> captures the view of a lush and misty riverscape, an impression of Mi Youren’s new environment, painted in a moment of peace. <br><br>With the fall of the Northern Song dynasty in 1127 upon the Jurchen’s military invasion, Mi Youren fled south across the Yangzi River. In 1130, he had reached Xinchang in Zhejiang province and thanked his host with this painting for having given him shelter. <br><br>Mi Youren was the oldest son of the art critic Mi Fu (1051– 1107); both developed a distinct style of mountain scenery by accumulating wet ink dots that create a hazy atmosphere.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q60513868"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1933.220-cloudy-mountains"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "<em>Tō Sō Gen Min meigaten-gō</em> [唐宋元明名画展号]. Tōkyō: Tōkyō Asahi Shinbun Hakkōjo, 1928.",
+   "page_number": "p. 56",
+   "url": null
+  },
+  {
+   "citation": "\"Part II. Eighteenth Annual Report of the Cleveland Museum of Art 1933.\" <em>The Bulletin of the Cleveland Museum of Art</em> 21, no. 2 (February 1934): 1–15.",
+   "page_number": "Mentioned: p. 4",
+   "url": "https://www.jstor.org/stable/25137607"
+  },
+  {
+   "citation": "<em>The Chinese Exhibition; A Commemorative Catalogue of the International Exhibition of Chinese Art, Royal Academy of Arts, November 1935-March 1936</em>. London: Faber and Faber, 1936.",
+   "page_number": "Mentioned: cat. no. 1140, p. 48; Reproduced: cat. no. 1140a-c, p. 110",
+   "url": null
+  },
+  {
+   "citation": "<em>Catalogue of the Twentieth Anniversary Exhibition of the Cleveland Museum of Art: The Official Art Exhibit of the Great Lakes Exposition: June Twenty-Sixth to October Fourth 1936</em>. Cleveland, OH: The Cleveland Museum of Art, 1936.",
+   "page_number": "cat. no. 382",
+   "url": null
+  },
+  {
+   "citation": "<em>Pacific Cultures, Department of Fine Arts, Division of Pacific Cultures</em>. San Francisco, CA: Golden Gate International Exposition, 1939.",
+   "page_number": "Reproduced: cat. no. 126",
+   "url": null
+  },
+  {
+   "citation": "Francis, Henry. \"Loans to Important Exhibitions.\" <em>The Bulletin of the Cleveland Museum of Art </em>26, no. 7 (July 1939): 123.",
+   "page_number": "Mentioned: p. 123",
+   "url": "https://www.jstor.org/stable/25138029"
+  },
+  {
+   "citation": "Lee, Sherman. \"Chinese Landscape Painting.\" <em>The Bulletin of the Cleveland Museum of Art </em>41, no. 9 (November 1954): 199–201.",
+   "page_number": "Mentioned: p. 200",
+   "url": "https://www.jstor.org/stable/25141989"
+  },
+  {
+   "citation": "Lee, Sherman E. <em>Chinese Landscape Painting</em>. Cleveland, OH: The Cleveland Museum of Art, 1954.",
+   "page_number": "Mentioned: cat. no. 15; Reproduced: pp. 32, 33",
+   "url": "https://archive.org/details/ChineseLandscape"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+   "page_number": "Mentioned and Reproduced: cat. no. 854",
+   "url": "https://archive.org/details/CMAHandbook1958/page/n151"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966.</em> Cleveland, OH: The Cleveland Museum of Art, 1966.",
+   "page_number": "Reproduced: p. 258",
+   "url": "https://archive.org/details/CMAHandbook1966/page/n282"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+   "page_number": "Reproduced: p. 258",
+   "url": "https://archive.org/details/CMAHandbook1969/page/n282"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+   "page_number": "Reproduced: p. 341",
+   "url": "https://archive.org/details/CMAHandbook1978/page/n361"
+  },
+  {
+   "citation": "Lee, Sherman E. “River Village: Fisherman’s Joy.” <em>The Bulletin of the Cleveland Museum of Art</em> 66, no. 7 (October 1979): 271–288.",
+   "page_number": "Reproduced: pp. 271–288, fig. 11",
+   "url": "https://www.jstor.org/stable/25159640"
+  },
+  {
+   "citation": "Ho, Wai-kam, Sherman E. Lee, Laurence Sickman, and Marc F. Wilson. <em>Eight Dynasties of Chinese Painting: The Collections of the Nelson Gallery-Atkins Museum, Kansas City, and the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, in cooperation with Indiana University Press, 1980.",
+   "page_number": "Reproduced: cat. no. 24, pp. 42–44",
+   "url": null
+  },
+  {
+   "citation": "Harrist, Robert E. \"<em>Watching Clouds Rise</em>: A Tang Dynasty Couplet and Its Illustration in Song Painting.\" <em>The Bulletin of the Cleveland Museum of Art</em> 78, no. 7 (1991): 301–323.",
+   "page_number": "Mentioned: p. 323, p. 313",
+   "url": "https://www.jstor.org/stable/25161335"
+  },
+  {
+   "citation": "Cunningham, Michael. “Notes on the Artist Sōami and a Lost Painting.” <em>Monumenta Serica</em> 43 (1995): 405–438.",
+   "page_number": "Reproduced: pl. 9, p. 432",
+   "url": "https://www.jstor.org/stable/40727073"
+  },
+  {
+   "citation": "<em>Tōyō kaiga no seika: tokubetsuten: Kurīvurando Bijutsukan no korekushon kara</em> [東洋絵画の精華 : 特别展 : クリーヴラント美術館のコレクションから = Highlights of Asian painting from the Cleveland Museum of Art]. Nara, Japan: Nara National Museum, 1998.",
+   "page_number": "Reproduced: pp. 38–39, cat. no. 18",
+   "url": null
+  },
+  {
+   "citation": "<em>Admired from afar: masterworks of Japanese painting from the Cleveland Museum of Art</em> [クリーブランド美術館展 : 名画でたどる日本の美 Kurīburando Bijutsukan ten: meiga de tadoru Nihon no bi ]. Tokyo: Tōkyō Kokuritsu Hakubutsukan, 2014.",
+   "page_number": "Reproduced: fig. 3, pp. 98–100",
+   "url": null
+  },
+  {
+   "citation": "Chou, Ju-hsi and Anita Chung. <em>Silent poetry: Chinese paintings from the collection of the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2015.",
+   "page_number": "Mentioned and Reproduced: pp. 50–55",
+   "url": null
+  },
+  {
+   "citation": "Burnett, Katharine P. \"A New Look at a New Look: Painting and Theory of Seventeenth-Century China.\" Little, Stephen. In <em>17th-century Chinese paintings from the Tsao family collection.</em> Stephen Little, ed., 130–167. Los Angeles, California: Los Angeles County Museum of Art; Munich, Germany; DelMonico Books, 2016.",
+   "page_number": "Reproduced: pp. 158–159",
+   "url": null
+  },
+  {
+   "citation": "Von Spee, Clarissa. \"Lichtenstein's China: Consider the inspiration of a 900-year-old scroll on a Pop Art master.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 57, no. 4 (July/August 2017): 14–15.",
+   "page_number": "Reproduced: pp. 14–15; Mentioned: p. 14",
+   "url": "https://archive.org/details/CMAMM2017-04/page/n7/mode/2up"
+  },
+  {
+   "citation": "Moser, Jeffrey. \"Mist as Method.\" <em>Manual </em>Issue 9 (Fall 2017): 16–29.",
+   "page_number": "Reproduced: p. 26, fig. 6",
+   "url": null
+  },
+  {
+   "citation": "Hai, Willow Weilan. \"Mountains of China: Legends and Civilization.\" <em>Art of the Mountain: Through the Chinese Photographer's Lens</em>. Willow Weilan Hai, ed., 11–41. New York: China Institute, 2018.",
+   "page_number": "Reproduced: p. 31",
+   "url": null
+  },
+  {
+   "citation": "Giuffrida, Noelle. <em>Separating Sheep from Goats: Sherman E. Lee and Chinese Art Collecting in Postwar America</em>. Oakland, California: University of California Press, 2018.",
+   "page_number": "Reproduced: p. 82, fig. 42",
+   "url": null
+  },
+  {
+   "citation": "Chaves, Jonathan. <em>The Chinese painter as poet</em>. New York, NY: China Institute Gallery, China Institute, 2000.",
+   "page_number": "Reproduced: cat. no. 2, pp. 34–35, p. 132",
+   "url": null
+  },
+  {
+   "citation": "Griswold, William, Xiaofei Tian, Richard Von Glahn, Feng Zhao, S. J. Vainker, Masaaki Itakura, Jiang Wu, et al. <em>China’s Southern Paradise: Treasures from the Lower Yangzi Delta</em>. Edited by Clarissa Von Spee. Cleveland, OH: The Cleveland Museum of Art, 2023.",
+   "page_number": "Mentioned and Reproduced: pp. 148–149, no. 45",
+   "url": ""
+  },
+  {
+   "citation": "Park, J. P. \"Pastmodern: The Traditions of the Avant-Garde in Early Asian Art.\" <em>Transactions of the Oriental Ceramic Society</em> 87 (February 14, 2023): 43–57.",
+   "page_number": "Reproduced: p. 46 (fig. 4 and 4a); Mentioned: p. 45",
+   "url": ""
+  },
+  {
+   "citation": "Liu, Yiwen 刘漪文. “人间天堂的别处想象：在克利夫兰艺术博物馆遥望中国江南” [Imagining Paradise Elsewhere: Gazing at China's Jiangnan from the Cleveland Museum of Art]. <em>The Art Newspaper</em> 艺术新闻中文版, November 2, 2023.",
+   "page_number": "Reproduced",
+   "url": "http://www.tanchinese.com/archives/exhibitions/124384"
+  },
+  {
+   "citation": "Von Mirbach, Henning. “Clouds at Huangshan: Maternal Commemoration and the Gendered Dimension of an Early Qing Landscape Painting.” <em>The Art Bulletin</em> 108, n. 2 (June 2026): 81–109.",
+   "page_number": "Mentioned and Reproduced: p. 98",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1933.220",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_web.jpg",
+   "width": "1263",
+   "height": "225",
+   "filesize": "203366",
+   "filename": "1933.220_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_print.jpg",
+   "width": "3400",
+   "height": "605",
+   "filesize": "1446852",
+   "filename": "1933.220_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_full.tif",
+   "width": "17333",
+   "height": "3085",
+   "filesize": "160437352",
+   "filename": "1933.220_full.tif"
+  }
+ },
+ "alternate_images": [
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt0_web.jpg",
+    "width": "1263",
+    "height": "136",
+    "filesize": "120715"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt0_print.jpg",
+    "width": "3400",
+    "height": "366",
+    "filesize": "922659"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt0_full.tif",
+    "width": "45225",
+    "height": "4878",
+    "filesize": "661850732"
+   },
+   "date_created": "2010-07-29T19:02:16",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt1_web.jpg",
+    "width": "853",
+    "height": "893",
+    "filesize": "710904"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt1_print.jpg",
+    "width": "3247",
+    "height": "3400",
+    "filesize": "11186424"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt1_full.tif",
+    "width": "4676",
+    "height": "4896",
+    "filesize": "68713756"
+   },
+   "date_created": "2010-07-29T19:43:07",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt2_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "799493"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt2_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "7915806"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt2_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99887192"
+   },
+   "date_created": "2010-07-29T19:02:16",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt3_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "649472"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt3_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "6231611"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt3_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99885992"
+   },
+   "date_created": "2010-07-29T19:07:22",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt4_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "674642"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt4_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "6656697"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt4_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99886288"
+   },
+   "date_created": "2010-07-29T19:10:28",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt5_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "740874"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt5_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "7704276"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt5_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99887020"
+   },
+   "date_created": "2010-07-29T19:13:26",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt6_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "768849"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt6_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "7804754"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt6_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99887460"
+   },
+   "date_created": "2010-07-29T19:23:24",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt7_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "779781"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt7_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "7694665"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt7_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99887968"
+   },
+   "date_created": "2010-07-29T19:26:42",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt8_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "776727"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt8_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "7728332"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt8_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99887856"
+   },
+   "date_created": "2010-07-29T19:29:57",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt9_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "809366"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt9_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "6985772"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt9_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99889820"
+   },
+   "date_created": "2010-07-29T19:33:08",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt10_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "710769"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt10_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "6241384"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt10_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99886312"
+   },
+   "date_created": "2010-07-29T19:36:06",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt11_web.jpg",
+    "width": "1263",
+    "height": "650",
+    "filesize": "542140"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt11_print.jpg",
+    "width": "3400",
+    "height": "1749",
+    "filesize": "4187438"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt11_full.tif",
+    "width": "5000",
+    "height": "2572",
+    "filesize": "38602116"
+   },
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt12_web.jpg",
+    "width": "1263",
+    "height": "636",
+    "filesize": "557765"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt12_print.jpg",
+    "width": "3400",
+    "height": "1711",
+    "filesize": "4162436"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt12_full.tif",
+    "width": "5000",
+    "height": "2516",
+    "filesize": "37762984"
+   },
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt13_web.jpg",
+    "width": "1263",
+    "height": "632",
+    "filesize": "570225"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt13_print.jpg",
+    "width": "3400",
+    "height": "1701",
+    "filesize": "4194217"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt13_full.tif",
+    "width": "5000",
+    "height": "2501",
+    "filesize": "37538824"
+   },
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt14_web.jpg",
+    "width": "1196",
+    "height": "893",
+    "filesize": "786700"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt14_print.jpg",
+    "width": "3400",
+    "height": "2538",
+    "filesize": "5501112"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_alt14_full.tif",
+    "width": "4120",
+    "height": "3076",
+    "filesize": "38048844"
+   },
+   "annotation": ""
+  }
+ ],
+ "creditline": "Purchase from the J. H. Wade Fund",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 113945,
+ "creators": [
+  {
+   "id": 6215,
+   "description": "Mi Youren (Chinese, 1072–1151)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": "米友仁",
+   "birth_year": "1072",
+   "death_year": "1151",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1933-06-15T00:00:00",
+ "sortable_date": 1130,
+ "date_added_to_oa": null,
+ "date_text": "1130",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [
+  "Cloudy Mountains"
+ ],
+ "is_highlight": false,
+ "updated_at": "2026-12-01 13:15:22.806000"
+}

@@ -1,0 +1,92 @@
+{
+ "objectID": 451093,
+ "isHighlight": false,
+ "accessionNumber": "52.20.13",
+ "accessionYear": "1952",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP230053.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP230053.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/152084.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/wb-52.20.13.JPG",
+  "https://images.metmuseum.org/CRDImages/is/original/wb-52.20.13b.JPG",
+  "https://images.metmuseum.org/CRDImages/is/original/wb-52.20.13c.JPG",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-13027-001.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP-13027-002.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 134908,
+   "role": "Maker",
+   "name": "Ghiyath",
+   "constituentULAN_URL": "",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "Islamic Art",
+ "objectName": "Textile fragment",
+ "title": "Silk Velvet Designed by 'Ghiyath'",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Maker",
+ "artistPrefix": "",
+ "artistDisplayName": "Ghiyath",
+ "artistDisplayBio": "Iranian, Yazd, born ca. 1530",
+ "artistSuffix": "",
+ "artistAlphaSort": "Ghiyath",
+ "artistNationality": "Iranian",
+ "artistBeginDate": "1515",
+ "artistEndDate": "1600",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "second half 16th century",
+ "objectBeginDate": 1550,
+ "objectEndDate": 1599,
+ "medium": "Silk, cut and voided velvet with continuous floats of flat metal thread",
+ "dimensions": "Textile: L. 25 3/4 in. (65.4 cm)\r\n            W. 13 1/4 in. (33.7 cm)\r\nMount: L. 30 in. (76.2 cm)\r\n            W. 18 1/2 in. (47 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "Textile",
+   "elementMeasurements": {
+    "Height": 65.4,
+    "Width": 33.7
+   }
+  },
+  {
+   "elementName": "Other",
+   "elementDescription": "Mount",
+   "elementMeasurements": {
+    "Height": 76.2002,
+    "Width": 46.9901
+   }
+  }
+ ],
+ "creditLine": "Purchase, Joseph Pulitzer Bequest, 1952",
+ "geographyType": "Attributed to",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "Iran",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-01-24T04:53:25.847Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/451093",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": true,
+ "GalleryNumber": "455"
+}

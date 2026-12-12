@@ -1,0 +1,89 @@
+{
+ "objectID": 14029,
+ "isHighlight": false,
+ "accessionNumber": "28.70.20",
+ "accessionYear": "1928",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP14670.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP14670.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/ad/original/61FCAT62R3.jpg",
+  "https://images.metmuseum.org/CRDImages/ad/original/ADA2472.jpg",
+  "https://images.metmuseum.org/CRDImages/ad/original/70954.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 3188,
+   "role": "Designer",
+   "name": "Associated Artists",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500213333",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  },
+  {
+   "constituentID": 161769,
+   "role": "Manufacturer",
+   "name": "Probably manufactured by Cheney Brothers",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500330551",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q64355210",
+   "gender": ""
+  }
+ ],
+ "department": "The American Wing",
+ "objectName": "Sample",
+ "title": "Water-pattern textile",
+ "culture": "American",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Designer",
+ "artistPrefix": "",
+ "artistDisplayName": "Associated Artists",
+ "artistDisplayBio": "1883–1907",
+ "artistSuffix": "",
+ "artistAlphaSort": "Associated, Artists",
+ "artistNationality": "American",
+ "artistBeginDate": "1883",
+ "artistEndDate": "1907",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500213333",
+ "objectDate": "1883–1900",
+ "objectBeginDate": 1883,
+ "objectEndDate": 1900,
+ "medium": "Silk, woven",
+ "dimensions": "31 1/4 x 24 in. (79.4 x 61 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 79.4,
+    "Width": 60.9601
+   }
+  }
+ ],
+ "creditLine": "Gift of Mrs. Boudinot Keith, 1928",
+ "geographyType": "Made in",
+ "city": "",
+ "state": "Connecticut",
+ "county": "",
+ "country": "United States",
+ "region": "New England",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-30T04:54:21.21Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/14029",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

@@ -1,0 +1,311 @@
+{
+ "data": {
+  "id": 14586,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/14586",
+  "is_boosted": false,
+  "title": "The Poet's Garden",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBgAFAPQAADE1IzM5JzY7Jz9BKEhOJkdOKEZMKkJNLUJPLVBJJUxRJ0dTL0pQKk1WK1ZQKFtVLFJeL0FJMkdWMkhQNFdlMGpnNHNuM3h0NHd0QYWCPY6SSZKTRZGRRpiYTAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9MC40NTQ1NDUALAAAAAAGAAUAAAUY4LZdWadhTmJVzwBEUyAYDQUhiEEozCKFADs=",
+   "width": 12641,
+   "height": 9968,
+   "alt_text": "Lush tall grasses with small white flowers foreground a grove of bushy trees of varying types and heights, their leaves ranging from deep green to golden. Beneath a dense and heavy yellow sky, a small blue triangle suggesting a mountain peak crests above the treeline at far left."
+  },
+  "main_reference_number": "1933.433",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1888,
+  "date_end": 1888,
+  "date_display": "1888",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Vincent van Gogh (Dutch, 1853–1890)",
+  "place_of_origin": "Netherlands",
+  "description": null,
+  "short_description": null,
+  "dimensions": "73 × 92.1 cm (28 3/4 × 36 1/4 in.); Framed: 96.6 × 116.9 cm (38 × 46 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 92,
+    "height": 73,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": null,
+    "width": 116,
+    "height": 96,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": null,
+  "credit_line": "Mr. and Mrs. Lewis Larned Coburn Memorial Collection",
+  "catalogue_display": null,
+  "publication_history": "Vincent van Gogh, Brieven Aan Zijn Broeder, ed. Jo van Gogh-Bonger (Amsterdam: Maatschappij voor goede & goedkoope lectuur, 1924), 174. \n\nJ[acob]-B[aart] de la Faille, L’Oeuvre de Vincent van Gogh, Catalogue Raisonné vol. 1 (Paris and Brussels: G. van Oest, 1928), 131 no. 468, pl. 131.\n\nVincent van Gogh, Further Letters to His Brother, 1886–1889 vol. 3 (London: Constable, 1929), no. 537.\n\n“Masterpieces of the French Impressionists,” The Fine Arts 19, no. 1 (June 1932): 22 (ill.).\n\nThe Art Institute of Chicago Bulletin 27 (December 1933), 116 (ill.).\n\nCarl Nordenfalk, “Van Gogh and Sweden,” Kunshistorisk Tidskrift 15 (December 1946): 92–93.\n\nArt Institute of Chicago, Paintings in The Art Institute of Chicago: A Catalogue of the Picture Collection (Chicago: Art Institute of Chicago, 1961), 182.\n\nFrederick A. Sweet, “Great Chicago Collectors,” Apollo 84 (September 1966): 203.\n\nJ[acob]-B[aart] de la Faille, The Works of Vincent van Gogh: His Paintings and Drawings (New York: Reynal & Company, 1970), 212 (ill.), 213 no.F 470.\n\nPaolo Lecaldano, L’opera pittorica completa di Van Gogh e i suoi nessi grafici: Da Arles a Auvers vol. 2 (Milan: Rizzoli, 1977), 212-13 no. 571 (ill.).\n\nJan Hulsker, The New Complete Van Gogh: Paintings, Drawings, Sketches (New York: Harry N. Abrams, 1980), 358 no. 1578, 361 (ill.).\n\nA. M. and Renilde Hammacher, Van Gogh: A Documentary Biography (London: Thames and Hudson, 1982), 166, 179 (ill.), 237, no. 143.\n\nRichard Brettell, Post-Impressionists (Chicago: Art Institute of Chicago, 1987), np. ill. \n\nRoland Dorn, “Vincent van Gogh;s Concept of ‘Décoration’,” in Vincent van Gogh: International Symposium (Tokyo, 1988), 378-79, fig. 3a.\n\nOt Delakrua do Matissa: shedevry frantsuzskoĭ zhivopici XIX-nachala XX veka, iz Muiei︡a Metropoliten v Ni︡u-Ĭorke i Khudozhestvennogo Instituta v Chikago [From Delacroix to Matisse: Great French Paintings From the XIX century to the Beginning of the XXth century from Metropolitan Museum of Art in New York and the Art Institute of Chicago], exh. cat. (Leningrad: Izdat ë Ivstvo Avrora, 1988), no. 42 (ill.).\n\nMonique Nonne, Le jardin de Van Gogh (Paris: Flammarion, 1989), 76 (ill.).\n\nIngo F. Walther and Reiner Metzger, Vincent van Gogh: Sämtliche Gemälde: Arles, Februar 1888–Auvers-sur-Oise, Juli 1890 vol. 2 (Cologne: Benedikt Taschen, 1989), 416 (ill.).\n\nMaria Supinen, “Julien Leclercq: A Champion of the Unknown Vincent van Gogh,” Jong Holland, no. 6 (1990): 7-8.\n\nJan Hulsker, The New Complete Van Gogh: Paintings, Drawings, Sketches, revised and enlarged ed. (Amsterdam: J.M. Muelenhoff; Philadelphia: John Benjamins, 1996), 361-62 no. 1578.\n\nVincent van Gogh and the Painters of the Petit Boulevard, exh. cat. (St. Louis: Saint Louis Art Musuem in association with Rizzoli,, 2001), 175 (ill.).\n\nAgnieszka Juszczak, \"The Iconography of the Valpini Suite,\" in Paul Gauguin: Paris, 1889, exh. cat (Cleveland Museum of Art, 2010), 161.\n\nLouis van Tilborough, Trio Meedendorp and Oda van Maanen, “‘Sunset at Montmajor’: A Newly Discovered Painting by Vincent van Gogh,” Burlington Magazine 155 (October 2013), 699 fig. 61, 700.\n\nGloria Groom, Van Gogh's Bedrooms, exh. cat. (New Haven and London: Art Institute of Chicago, Yale University Press, 2016), 37-38, 41-45, 47, 48n14, 60, pl. 15.",
+  "exhibition_history": "Copenhagen, Den Frie Udstilling, 1893, cat. 183.\n\nChristiania (Oslo), exhibition of modern French art organized by Julien Leclercq, Jan. 1898; Stockholm, Feb. 1898, Gothenburg, Helsinki, and Berlin, 1898, no cat. [Shown in Stockholm and Gothenburg, possibly in Helsinki and Berlin, see Carl Nordenfalk 1946 and Supinen 1990].\n\nPossibly Paris, Galerie Bernheim-Jeune Galerie, Exposition d'Œuvres de Vincent van Gogh, Mar. 15 - 31, 1901, cat. 60.\n\nNew York, Museum of Modern Art, Summer Exhibition: Retrospective, June-Sep. 1930, cat. 105.\n\nArt Institute of Chicago, Exhibition of the Mrs. L. L. Coburn Collection: Paintings and Water Colors, Apr. 6-Oct. 9, 1932, cat. 13.\n\nArt Institute of Chicago, A Century of Progress, June 1-Nov. 1, 1934, cat. 315.\n\nSpringfield, MA, Cézanne to the Present, Dec. 1935-Jan. 1936, cat. 52.\n\nArt Institute of Chicago, Vincent Van Gogh, 1936, not included in cat.\n\nCleveland Museum of Art, Work by Vincent van Gogh, 1948, cat. 12 (ill.).\n\nArt Institute of Chicago, The Artist Looks at the Landscape, June 22-Aug. 25, 1974, no cat.\n\nLos Angeles County Museum of Art, A Day in the Country: Impressionism and the French Landscape, June 28–Sep. 16, 1984, cat. 89; Art Institute of Chicago, Oct. 23, 1984-Jan. 6, 1985; Paris, Galeries Nationales d’Exposition du Grand Palais, Feb. 8-Apr. 22, 1985 (Los Angeles only).\n\nNew York, Metropolitan Museum of Art, Van Gogh in Arles, Oct. 18, 1984-Dec. 30, 1984, cat. 104. \n\nArt Institute of Chicago, The Art of the Edge: European Frames 1300–1900, Oct. 17, 1985-Apr. 22, 1986, not included in cat. \n\nArt Institute, Van Gogh and Gauguin: The Studio of the South, Sep. 22, 2001-Jan. 13, 2002, cat. 63; Amsterdam, Van Gogh Museum, Feb. 9-June 2, 2002.\n\nArt Institute of Chicago, Van Gogh's Bedrooms, Feb. 14 - May 10, 2016, no cat no., plate 15.",
+  "provenance_text": "The artist’s sister-in-law, Johanna van Gogh-Bonger (died 1925) [see Nordenfalk 1946 and Supinen 1990]. Galerie d’Art Odenzeel, Rotterdam [La Faille 1928, 131]. Galerie d’Art d’Audretsch, The Hague, Netherlands [according to information on Registrar archival card, copy in curatorial object file]. M. Gieseler, The Hague, Netherlands, by 1925; Sale, A. Mak, Amsterdam, Oct. 1925, lot 33. Howard Young Galleries, New York [stock no. 2486, according to Registrar archival card]. Mrs. Lewis Larned (Annie Swan) Coburn (died 1932), Chicago, by at least 1928 [see Registrar receipt dated May 28, 1928, copy in curatorial object file]; bequeathed to the Art Institute, 1933.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1940,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": true,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 0,
+  "color": {
+   "h": 60,
+   "l": 40,
+   "s": 36,
+   "percentage": 0.0011245541940205018,
+   "population": 1417
+  },
+  "latitude": 41.8796613791651,
+  "longitude": -87.622941546142,
+  "latlon": "41.879661379165,-87.622941546142",
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 40610,
+  "artist_title": "Vincent van Gogh",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   40610
+  ],
+  "artist_titles": [
+   "Vincent van Gogh"
+  ],
+  "category_ids": [
+   "PC-10",
+   "PC-839"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe",
+   "Save Ferris"
+  ],
+  "term_titles": [
+   "oil on canvas",
+   "oil painting",
+   "Post-Impressionism",
+   "landscapes",
+   "oil paint (paint)",
+   "garden",
+   "poets",
+   "bushes",
+   "flora",
+   "foliage",
+   "flowers",
+   "trees",
+   "green (color)",
+   "dutch",
+   "oil paintings (visual works)",
+   "paint",
+   "canvas",
+   "paint",
+   "painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "19th century",
+   "nineteenth century",
+   "painting",
+   "european painting",
+   "weather/seasons",
+   "Century of Progress",
+   "world's fairs",
+   "Chicago World's Fairs"
+  ],
+  "style_id": "TM-7547",
+  "style_title": "Post-Impressionism",
+  "alt_style_ids": [
+   "TM-13203",
+   "TM-15636"
+  ],
+  "style_ids": [
+   "TM-7547",
+   "TM-13203",
+   "TM-15636"
+  ],
+  "style_titles": [
+   "Post-Impressionism",
+   "19th century",
+   "nineteenth century"
+  ],
+  "classification_id": "TM-66",
+  "classification_title": "oil on canvas",
+  "alt_classification_ids": [
+   "TM-15692",
+   "TM-78",
+   "TM-10387",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-66",
+   "TM-15692",
+   "TM-78",
+   "TM-10387",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "oil on canvas",
+   "dutch",
+   "oil paintings (visual works)",
+   "paint",
+   "painting",
+   "european painting"
+  ],
+  "subject_id": "TM-8657",
+  "alt_subject_ids": [
+   "TM-15203",
+   "TM-15677",
+   "TM-15367",
+   "TM-12108",
+   "TM-11206",
+   "TM-10482",
+   "TM-11205",
+   "TM-11849",
+   "TM-10095",
+   "TM-12169",
+   "TM-11299",
+   "TM-12176"
+  ],
+  "subject_ids": [
+   "TM-8657",
+   "TM-15203",
+   "TM-15677",
+   "TM-15367",
+   "TM-12108",
+   "TM-11206",
+   "TM-10482",
+   "TM-11205",
+   "TM-11849",
+   "TM-10095",
+   "TM-12169",
+   "TM-11299",
+   "TM-12176"
+  ],
+  "subject_titles": [
+   "landscapes",
+   "garden",
+   "poets",
+   "bushes",
+   "flora",
+   "foliage",
+   "flowers",
+   "trees",
+   "green (color)",
+   "weather/seasons",
+   "Century of Progress",
+   "world's fairs",
+   "Chicago World's Fairs"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "canvas",
+   "paint",
+   "painting"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques"
+  ],
+  "theme_titles": [
+   "Save Ferris"
+  ],
+  "image_id": "fa5aaa98-8095-07d6-3b7d-3dfccc518191",
+  "alt_image_ids": [
+   "91cfa20b-2fc4-8999-4a19-0975b78013ec"
+  ],
+  "document_ids": [
+   "0f6cdb54-789e-3855-646a-6c442dc4477b"
+  ],
+  "sound_ids": [
+   "0f6cdb54-789e-3855-646a-6c442dc4477b"
+  ],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1933.433"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "The Poet's Garden"
+    ],
+    "weight": 30182,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-10-20T09:18:45-05:00",
+  "updated_at": "2026-12-07T23:33:06-06:00",
+  "timestamp": "2026-12-08T06:35:37-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

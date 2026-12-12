@@ -1,0 +1,180 @@
+{
+ "production": [
+  {
+   "label": "1777-1883",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1777-1883",
+     "type": "Period"
+    }
+   ],
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "India",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 painting : watercolour ; sheet 35.4 x 53 cm",
+ "subjects": [
+  {
+   "label": "Fishes",
+   "concepts": [
+    {
+     "id": "s3r6k87r",
+     "label": "Fishes",
+     "type": "Concept"
+    }
+   ],
+   "id": "s3r6k87r",
+   "type": "Subject"
+  },
+  {
+   "label": "Al-Din, Zayn.",
+   "concepts": [
+    {
+     "id": "r6g23zcm",
+     "label": "Al-Din, Zayn.",
+     "type": "Person"
+    }
+   ],
+   "id": "r6g23zcm",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "nfjvx8kr",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0023432/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0023432/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "eve48mk4",
+ "genres": [
+  {
+   "label": "Watercolors",
+   "concepts": [
+    {
+     "id": "ay8fy8p4",
+     "label": "Watercolor painting",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Lettering includes name of artist and local name for the fish ('Mankur') in Arabic script",
+ "title": "Fish (catfish?) Watercolour by Zayn Al-Din, 1777/1783.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "r6g23zcm",
+    "label": "Al-Din, Zayn.",
+    "type": "Person"
+   },
+   "roles": [
+    {
+     "label": "artist",
+     "type": "ContributionRole"
+    }
+   ],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "566629i"
+}

@@ -1,0 +1,467 @@
+{
+ "id": 147607,
+ "accession_number": "1974.1",
+ "share_license_status": "CC0",
+ "tombstone": "Still Life with Herrings, c. 1735. Jean-Siméon Chardin (French, 1699–1779). Oil on canvas; framed: 58.5 x 50.5 x 8.5 cm (23 1/16 x 19 7/8 x 3 3/8 in.); unframed: 41 x 33.6 cm (16 1/8 x 13 1/4 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1974.1",
+ "current_location": "216B French and German",
+ "title": "Still Life with Herrings",
+ "creation_date": "c. 1735",
+ "creation_date_earliest": 1730,
+ "creation_date_latest": 1740,
+ "artists_tags": [
+  "male"
+ ],
+ "culture": [
+  "France"
+ ],
+ "technique": "oil on canvas",
+ "support_materials": [],
+ "department": "European Painting and Sculpture",
+ "collection": "P - French 18th Century",
+ "type": "Painting",
+ "measurements": "Framed: 58.5 x 50.5 x 8.5 cm (23 1/16 x 19 7/8 x 3 3/8 in.); Unframed: 41 x 33.6 cm (16 1/8 x 13 1/4 in.)",
+ "dimensions": {
+  "framed": {
+   "height": 0.585,
+   "height_inch": 23,
+   "height_inch_fraction": 0.0625,
+   "width": 0.505,
+   "width_inch": 19,
+   "width_inch_fraction": 0.875,
+   "depth": 0.085,
+   "depth_inch": 3,
+   "depth_inch_fraction": 0.375
+  },
+  "unframed": {
+   "height": 0.41,
+   "height_inch": 16,
+   "height_inch_fraction": 0.125,
+   "width": 0.336,
+   "width_inch": 13,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [
+  {
+   "inscription": "Signed lower right: \"chardin\"",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 302084,
+    "title": "Year in Review: 1974",
+    "description": "<i>Year in Review: 1974</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 11-April 6, 1975).",
+    "opening_date": "1975-03-11T04:00:00"
+   },
+   {
+    "id": 443315,
+    "title": "Chardin, 1699 - 1779",
+    "description": "<i>Chardin, 1699 - 1779</i>. Musée du Louvre, Paris, France (co-organizer) (January 26-April 30, 1979); The Cleveland Museum of Art, Cleveland, OH (co-organizer) (June 6-August 12, 1979); Museum of Fine Arts, Boston, Boston, MA (co-organizer) (September 11-November 19, 1979).",
+    "opening_date": "1979-01-29T05:00:00"
+   },
+   {
+    "id": 310012,
+    "title": "The Magic of Still Life",
+    "description": "<i>The Magic of Still Life</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 4, 1986-February 1, 1987).",
+    "opening_date": "1986-11-04T05:00:00"
+   },
+   {
+    "id": 188842,
+    "title": "Conserving the Past for the Future",
+    "description": "<i>Conserving the Past for the Future</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-May 6, 2001).",
+    "opening_date": "2001-03-04T00:00:00"
+   },
+   {
+    "id": 184132,
+    "title": "Masterworks from The Phillips Collection",
+    "description": "<i>Masterworks from The Phillips Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 20-May 29, 2005).",
+    "opening_date": "2005-02-20T00:00:00"
+   },
+   {
+    "id": 231503,
+    "title": "Jean-Baptiste Siméon Chardin",
+    "description": "<i>Jean-Baptiste Siméon Chardin</i>. Palazzo dei Diamanti, 44110 Ferrara, Italy (October 17, 2010-January 30, 2011); Museo Nacional del Prado, Madrid, Spain (February 28-May 29, 2011).",
+    "opening_date": "2010-10-17T00:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>Exposition Retrospective</em>, Musée des Beaux-Arts, Tours, France, (1873).",
+    "opening_date": "1873-01-01T04:56:02Z"
+   },
+   {
+    "description": "<em>Exposition Chardin et Fragonard</em>, Galerie Georges Petit, Paris, France (June-July, 1907).",
+    "opening_date": "1907-06-01T05:00:00Z"
+   },
+   {
+    "description": "<em>French Still Life from Chardin to Cézanne</em>, Arnold Seligmann-Helft Galleries, New York, NY (October 29-November 22, 1947).",
+    "opening_date": "1947-10-29T05:00:00Z"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "Dr. Benoist",
+   "citations": [],
+   "footnotes": null,
+   "date": "Until 1857",
+   "sortorder": 1
+  },
+  {
+   "description": "(Benoist sale, Hôtel Drouot, Paris, March 30, 1857, no. 12, probably sold to Monsieur R.)",
+   "citations": [],
+   "footnotes": null,
+   "date": "March 30, 1857",
+   "sortorder": 2
+  },
+  {
+   "description": "Monsieur R., Paris",
+   "citations": [],
+   "footnotes": null,
+   "date": "Probably 1857-1860",
+   "sortorder": 3
+  },
+  {
+   "description": "(Monsieur R. collection sale, Rouillard, Paris, April 28, 1860, no. 12, possibly sold to Henri",
+   "citations": [],
+   "footnotes": null,
+   "date": "April 28, 1860",
+   "sortorder": 4
+  },
+  {
+   "description": "Henri Viollet [1849-1926?], Tours, France",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->1&nbsp; Viollet may have purchased the painting at the 1860 Lecocq sale of the collection of Monsieur R.&nbsp; The 1881 sale at Hôtel Drouot of Viollet's collection does not include this painting, and thus, it was most likely no longer in his possession by that point.&nbsp;</div>"
+   ],
+   "date": "Possibly 1860-by 1881",
+   "sortorder": 5
+  },
+  {
+   "description": "Alfred [1811-1893] and Paul [1833-1903] Mame, Tours, France",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->1 Alfred and Paul Mame were father and son.</div>"
+   ],
+   "date": "Until 1904",
+   "sortorder": 6
+  },
+  {
+   "description": "(Mame sale, Galerie Georges Petit, Paris, France, April 26-29, 1904, no. 7, sold to Alexis Vollon)",
+   "citations": [],
+   "footnotes": null,
+   "date": "April 26-29, 1904",
+   "sortorder": 7
+  },
+  {
+   "description": "Alexis Vollon [1865-1945], Paris, France",
+   "citations": [],
+   "footnotes": [],
+   "date": "1904-1909",
+   "sortorder": 8
+  },
+  {
+   "description": "David David-Weill [1871-1952], Paris, France",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->1 David David-Weill was a prominent art collector in Paris.&nbsp; In 1937 he sold many objects to Wildenstein &amp; Co., and then in 1940, he fled Paris.&nbsp; At this time, much of his collection was seized by the Nazis, and many of these items were returned to him after the war.&nbsp; This painting, however, appears to have remained in David-Weill’s collection throughout the war and until 1952; it appears in no databases of looted objects or in NARA’s archival records. &nbsp;</div>"
+   ],
+   "date": "By 1925-1952",
+   "sortorder": 9
+  },
+  {
+   "description": "(Rosenberg and Stiebel, New York, NY, sold to Sidney J. Lamon)",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->1 Rosenberg and Stiebel purchased this painting from Lazard Frères, the financial firm of which David-Weill was chairman.</div>"
+   ],
+   "date": "1952",
+   "sortorder": 10
+  },
+  {
+   "description": "Sidney J. Lamon [d. 1973], New York, NY",
+   "citations": [],
+   "footnotes": [],
+   "date": "1952-1973",
+   "sortorder": 11
+  },
+  {
+   "description": "(Sale, Christie’s, London, June 29, 1973, no. 21, sold to Frederick Mont/Newhouse Galleries) 1",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->1 The buyer listed in the catalogue is \"Newhoune\" [sic].</div>"
+   ],
+   "date": "June 29, 1973",
+   "sortorder": 12
+  },
+  {
+   "description": "(Frederick Mont and Newhouse Galleries, New York, NY, sold to the Cleveland Museum of Art)",
+   "citations": [],
+   "footnotes": [],
+   "date": "1973-1974",
+   "sortorder": 13
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, Ohio",
+   "citations": [],
+   "footnotes": [],
+   "date": "1974-",
+   "sortorder": 14
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": null,
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "Chardin reflected intensely on the act of observation. Still life became a forum for sophisticated performances in paint, and his complex technique—he famously worked in private—uses a staggering combination of delicate glazes and roughly dragged thick paint to capture the varied surfaces, atmospheres, and spaces in this humble pantry shelf. Acutely aware of recent developments in optics and physics, Chardin explored ideas about light, shadow, and color, and fully expected his work to be inspected closely.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q60472554"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1974.1-still-life-with-herr"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "Hôtel Drouot. <em>Tableaux anciens et modernes de l'école franc̦aise</em>. March 30, 1857.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "\"Chronique, Documents, Faits Divers,\" R<em>evue Universelle des Arts</em>, VI (1857).",
+   "page_number": "p. 181",
+   "url": ""
+  },
+  {
+   "citation": "Rouillard. <em>Tableaux anciens</em>. April 28, 1860.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "<em>Album de l'Exposition rétrospective des beaux-arts de Tours</em>. Tours: Georget-Joubert, 1873.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Darcel, Alfred.<em> Exposition rétrospective de Tours, par ... Alfred Darcel.</em> Tours: Georget-Joubert, 1873.",
+   "page_number": "cat.no. 501",
+   "url": ""
+  },
+  {
+   "citation": "Galerie Georges Petit. <em>Tableaux anciens et modernes</em>. April 26-29, 1904.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Comité Chardin et Fragonard (Paris), and Galerie Georges Petit (Paris). E<em>xposition Chardin et Fragonard: Galeries Georges Petit, Paris ; juin-juillet 1907</em>. 1907.",
+   "page_number": "cat. no. 68",
+   "url": ""
+  },
+  {
+   "citation": "Guiffrey, Jean \"Exposition Chardin-Fragonard,\" <em>Revue de l'Art Ancien et Moderne</em>, XXII, (1907).",
+   "page_number": "p. 102",
+   "url": ""
+  },
+  {
+   "citation": "Maurice Tourneux, \"L'Exposition Chardin-Fragonard,\" <em>Gazette des Beaux-Arts</em>, XXXVIII (1907).",
+   "page_number": "p. 98",
+   "url": ""
+  },
+  {
+   "citation": "Henri Frantz, \"The Chardin-Fragonard Exhibition in Paris,\" <em>The Studio</em>, XLII (1908).",
+   "page_number": "p. 29",
+   "url": ""
+  },
+  {
+   "citation": "Otto Grautoff, \"Jean-Baptiste Simeon Chardin,\" <em>Kunst und Künstler</em>, VI (1908).",
+   "page_number": "p. 498",
+   "url": ""
+  },
+  {
+   "citation": "Guiffrey, Jean. <em>Catalogue raisonné de l'œuvre peint et dessiné de J.-B. Siméon Chardin: suivi de la liste des gravures exécutées d'après ses ouvraves.</em> [Place of publication not identified]: [publisher not identified], 1908.",
+   "page_number": "p. 90, no. 220",
+   "url": ""
+  },
+  {
+   "citation": "Dayot, Armand, and Léandre Vaillat. L'œuvre de J.-B.-S. Chardin et de J.-H. Fragonard. Paris: F. Gittler, 1908.",
+   "page_number": "see Introduction, and nn. on p. iv, no. 19",
+   "url": ""
+  },
+  {
+   "citation": "Furst, Herbert. <em>Chardin</em>. London: Methuen &amp; Co, 1911.",
+   "page_number": "2, pl. 111",
+   "url": ""
+  },
+  {
+   "citation": "Henriot, Gabriel. <em>Collection David-Weill. </em>Paris : Braun &amp; Cie, 1926.",
+   "page_number": "pp. 35- 37",
+   "url": null
+  },
+  {
+   "citation": "Wildenstein, Georges. <em>Chardin</em>. Paris: Les Beaux-arts, édition d'études et de documents, 1933.",
+   "page_number": "no. 896, fig. 125, and no. 898",
+   "url": ""
+  },
+  {
+   "citation": "Arnold Seligmann-Helft Galleries.<em> French Still Life from Chardin to Cezanne. Loan Exhibition for the Benefit of the Quaker Emergency Service.</em> 1947.",
+   "page_number": "cat. no. 9",
+   "url": ""
+  },
+  {
+   "citation": "Wildenstein, Georges. <em>Chardin</em>. [Zürich]: Manesse, 1963.",
+   "page_number": "), no. 272., fig. 127, and no. 56, fig. 27",
+   "url": ""
+  },
+  {
+   "citation": "Wildenstein, Georges, and Daniel Wildenstein. Chardin. Greenwich, Conn: New York Graphic Society, 1969.",
+   "page_number": "no. 272, fig. 127, and no. 56, fig. 27",
+   "url": null
+  },
+  {
+   "citation": "Christie, Manson & Woods. Highly Important Pictures by Old Masters. 1973.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Davis, Frank. \"Talking about Salerooms: 'King of Pots and Pans'\" <em>Country Life</em> (August 16, 1973).",
+   "page_number": "p. 434",
+   "url": ""
+  },
+  {
+   "citation": "Clark, Carol C. “Jean-Baptiste Siméon Chardin: Still Life with Herring.” <em>The Bulletin of the Cleveland Museum of Art</em> 61, no. 9 (1974).",
+   "page_number": "p. 285, figs. 3 and 4",
+   "url": "https://www.jstor.org/stable/25152549"
+  },
+  {
+   "citation": "Lee, Sherman E. “The Year in Review for 1974.” <em>The Bulletin of the Cleveland Museum of Art</em> 62, no. 3 (1975).",
+   "page_number": "cat.no. 46",
+   "url": "https://www.jstor.org/stable/25152580"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+   "page_number": "Reproduced: p. 178",
+   "url": "https://archive.org/details/CMAHandbook1978/page/n198"
+  },
+  {
+   "citation": "Rosenberg, Pierre, Jean Baptiste Siméon Chardin, and Sally W. Goodfellow.<em> Chardin, 1699-1779: A Special Exhibition Organized by the Réunion Des Musées Nationaux, Paris, the Cleveland Museum of Art, and Museum of Fine Arts, Boston. </em>Cleveland: Cleveland Museum of Art, 1979.",
+   "page_number": "cat.no. 48",
+   "url": ""
+  },
+  {
+   "citation": "Johnson, Mark M. <em>Chardin, 1699-1799: notes on</em> the exhibition at the Cleveland Museum of Art, 1979. Cleveland: [s.n.], 1979.",
+   "page_number": "p. 16, figs. 10 and 11",
+   "url": ""
+  },
+  {
+   "citation": "The Cleveland Museum of Art.<em> The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries.</em> Cleveland, OH: The Cleveland Museum of Art, 1982.",
+   "page_number": "Mentioned: p. 60-61; Reproduced: p. 60",
+   "url": null
+  },
+  {
+   "citation": "Borowitz, Helen O. “The Watteau and Chardin of Marcel Proust.” <em>The Bulletin of the Cleveland Museum of Art</em> 69, no. 1 (1982).",
+   "page_number": "p. 18",
+   "url": "https://www.jstor.org/stable/25159754"
+  },
+  {
+   "citation": "Chardin, Jean Baptiste Siméon, and Pierre Rosenberg. <em>Chardin: il pittore del silenzio.</em> Ferrara: Ferrara arte, 2010.",
+   "page_number": "ex. cat. no. 21, p. 112-113",
+   "url": ""
+  },
+  {
+   "citation": "Bourg, Alexis Merle Du. \"Il Maestro Delle Nature \"Inanimate.\"\" <em>Chardin suppl</em>. no. 272 (Dec. 2010).",
+   "page_number": "p. 21",
+   "url": ""
+  },
+  {
+   "citation": "Chardin, Jean Baptiste Siméon, and Pierre Rosenberg. <em>Chardin, 1699-1779. </em>Madrid: Museo Nacional del Prado, 2011.",
+   "page_number": "cat. no. 21, pp 112-5",
+   "url": ""
+  },
+  {
+   "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+   "page_number": "Mentioned and reproduced: P. 193",
+   "url": ""
+  },
+  {
+   "citation": "Merle du Bourg, Alexis.<em> Chardin</em>. Paris: Citadelles &amp; Mazenod, 2020.",
+   "page_number": "Mentioned and reproduced: P. 219-221, no. 202 & 203",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1974.1",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1974.1/1974.1_web.jpg",
+   "width": "723",
+   "height": "893",
+   "filesize": "468869",
+   "filename": "1974.1_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1974.1/1974.1_print.jpg",
+   "width": "2754",
+   "height": "3400",
+   "filesize": "6776239",
+   "filename": "1974.1_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1974.1/1974.1_full.tif",
+   "width": "4455",
+   "height": "5500",
+   "filesize": "73539532",
+   "filename": "1974.1_full.tif"
+  }
+ },
+ "alternate_images": [],
+ "creditline": "Leonard C. Hanna Jr. Fund",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 147607,
+ "creators": [
+  {
+   "id": 1896,
+   "description": "Jean-Siméon Chardin (French, 1699–1779)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1699",
+   "death_year": "1779",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1974-01-02T00:00:00",
+ "sortable_date": 1730,
+ "date_added_to_oa": null,
+ "date_text": "c. 1735",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": true,
+ "impression": null,
+ "alternate_titles": [],
+ "is_highlight": false,
+ "updated_at": "2026-08-22 11:53:15.777000"
+}

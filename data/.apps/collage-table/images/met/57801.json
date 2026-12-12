@@ -1,0 +1,96 @@
+{
+ "objectID": 57801,
+ "isHighlight": false,
+ "accessionNumber": "91.1.729",
+ "accessionYear": "1891",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/91_1_729_TQ.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/91_1_729_TQ.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/91_1_729_O.jpg"
+ ],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Cabinet",
+ "title": "Cabinet",
+ "culture": "Japan",
+ "period": "Edo (1615–1868) or Meiji period (1868–1912)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "19th century",
+ "objectBeginDate": 1800,
+ "objectEndDate": 1899,
+ "medium": "Lacquer decorated with gold",
+ "dimensions": "H. 9 in. (22.9 cm); W. 10 1/4 in. (26 cm); D. 7 1/8 in. (18.1 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Depth": 18.1,
+    "Height": 22.9,
+    "Width": 26
+   }
+  },
+  {
+   "elementName": "Storage",
+   "elementDescription": "Storage box needed",
+   "elementMeasurements": {
+    "Height": 23,
+    "Length": 27,
+    "Width": 19.9
+   }
+  }
+ ],
+ "creditLine": "Edward C. Moore Collection, Bequest of Edward C. Moore, 1891",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Lacquer",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/57801",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  },
+  {
+   "term": "Leaves",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300011892",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q33971"
+  },
+  {
+   "term": "Cabinets",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300038888",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q2741056"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

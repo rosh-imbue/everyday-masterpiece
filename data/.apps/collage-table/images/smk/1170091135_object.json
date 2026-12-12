@@ -1,0 +1,165 @@
+{
+ "id": "1170091135_object",
+ "created": "2020-03-22T01:55:38Z",
+ "modified": "2026-11-23T08:18:46Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1759-01-01T00:00:00Z",
+ "acquisition_date_precision": "1759-12-31",
+ "dimensions": [
+  {
+   "notes": "1146 x 1715 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "114.6"
+  },
+  {
+   "notes": "1146 x 1715 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "171.5"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Museets Nyerhvervelser af nederlandsk Kunst",
+   "author": "Karl Madsen",
+   "notes": "p. 104",
+   "shelfmark": "14836",
+   "year_of_publication": "1918"
+  },
+  {
+   "title": "Den kongelige Malerisamlings Tilblivelse",
+   "author": "Peter Hertz",
+   "notes": "p. 378",
+   "shelfmark": "15619",
+   "year_of_publication": "1924"
+  },
+  {
+   "title": "Flemish paintings: 1600 - 1800",
+   "author": "Olaf Koester",
+   "notes": "Omt. p. 265-66, afb. p. 46 (colour plate 34) og p. 386 (fig. 170)",
+   "shelfmark": "2000-589",
+   "year_of_publication": "2000"
+  },
+  {
+   "title": "Les peintres flamands de nature morte au XVIIe siècle",
+   "author": "Edith Greindl",
+   "notes": "p. 190, repr. fig. 47",
+   "shelfmark": "24220",
+   "year_of_publication": "1956"
+  },
+  {
+   "title": "Geschichte der Kunst in Flandern",
+   "author": "Max Rooses",
+   "notes": "repr. p. 295 fig. 542",
+   "shelfmark": "2748",
+   "year_of_publication": "1914"
+  },
+  {
+   "title": "Dutch and Flemish flower and fruit painters of the XVIIth and XVIIIth centuries",
+   "author": "Ralph Warner",
+   "notes": "p. 216, afb. p. 217, planche 103c",
+   "shelfmark": "39985",
+   "year_of_publication": "1975"
+  },
+  {
+   "title": "Les peintres flamands de nature morte au XVIIe siècle",
+   "author": "Edith Greindl",
+   "notes": "pp. 91, 385 nr. 21, geng. p. 316 fig.236",
+   "shelfmark": "65610",
+   "year_of_publication": "1983"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Adriaen van utrecht / fe. ano 1647",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Utrecht, Adriaen van",
+   "creator_forename": "Adriaen van",
+   "creator_surname": "Utrecht",
+   "creator_date_of_birth": "1599-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1652-01-01T00:00:00.000Z",
+   "creator_nationality": "Flemish",
+   "creator_gender": "MALE",
+   "creator_lref": "1997_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1647-01-01T00:00:00.000Z",
+   "end": "1647-12-31T00:00:00.000Z",
+   "period": "1647"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Still Life with Fruit on a Table",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSsp250",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSsp250",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSsp250",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSsp250",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSsp250",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSsp250",
+ "production_dates_notes": [
+  "Værkdatering: 1647"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/1544bv33s_kmssp250.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/1544bv33s_kmssp250.tif.jp2/info.json",
+ "image_width": 10691,
+ "image_height": 7152,
+ "image_size": 79111004,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/1544bv33s_kmssp250.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xNTQ0YnYzM3Nfa21zc3AyNTAudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNU3NwMjUwIiwibnVtIjoiIn1d/KMSsp250.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#111111",
+  "#0e1c0a",
+  "#081a0c",
+  "#03140e",
+  "#382510",
+  "#5a5527",
+  "#593d1c",
+  "#956830"
+ ],
+ "suggested_bg_color": [
+  "#956830"
+ ],
+ "entropy": 9.772373,
+ "contrast": 1.9360622,
+ "saturation": 5.5680065,
+ "colortemp": 4.966156,
+ "brightness": 1.7736363,
+ "artist": [
+  "Adriaen van Utrecht"
+ ]
+}

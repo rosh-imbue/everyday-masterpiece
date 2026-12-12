@@ -1,0 +1,279 @@
+{
+ "production": [
+  {
+   "label": "[London] : [1839]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[1839]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : aquatint, with watercolour",
+ "subjects": [
+  {
+   "label": "History, 19th Century",
+   "concepts": [
+    {
+     "id": "dtr393ay",
+     "label": "History, 19th Century",
+     "type": "Period"
+    }
+   ],
+   "id": "dtr393ay",
+   "type": "Subject"
+  },
+  {
+   "label": "Plants, Cultivated",
+   "concepts": [
+    {
+     "id": "d9xvbuv2",
+     "label": "Plants, Cultivated",
+     "type": "Concept"
+    }
+   ],
+   "id": "d9xvbuv2",
+   "type": "Subject"
+  },
+  {
+   "label": "Flowers",
+   "concepts": [
+    {
+     "id": "nkmh33mk",
+     "label": "Flowers",
+     "type": "Concept"
+    }
+   ],
+   "id": "nkmh33mk",
+   "type": "Subject"
+  },
+  {
+   "label": "Plants, Ornamental",
+   "concepts": [
+    {
+     "id": "bafwdban",
+     "label": "Plants, Ornamental",
+     "type": "Concept"
+    }
+   ],
+   "id": "bafwdban",
+   "type": "Subject"
+  },
+  {
+   "label": "Violaceae",
+   "concepts": [
+    {
+     "id": "apt6uvh8",
+     "label": "Violaceae",
+     "type": "Concept"
+    }
+   ],
+   "id": "apt6uvh8",
+   "type": "Subject"
+  },
+  {
+   "label": "Pansies",
+   "concepts": [
+    {
+     "id": "ykeg9wjy",
+     "label": "Pansies",
+     "type": "Concept"
+    }
+   ],
+   "id": "ykeg9wjy",
+   "type": "Subject"
+  },
+  {
+   "label": "Violets",
+   "concepts": [
+    {
+     "id": "yntg9hw3",
+     "label": "Violets",
+     "type": "Concept"
+    }
+   ],
+   "id": "yntg9hw3",
+   "type": "Subject"
+  },
+  {
+   "label": "Botany - History",
+   "concepts": [
+    {
+     "id": "svq6uerw",
+     "label": "Botany",
+     "type": "Concept"
+    },
+    {
+     "id": "m7x7qxg6",
+     "label": "History",
+     "type": "Concept"
+    }
+   ],
+   "id": "h2qgdy7w",
+   "type": "Subject"
+  },
+  {
+   "label": "England",
+   "concepts": [
+    {
+     "id": "x2hq58py",
+     "label": "England",
+     "type": "Place"
+    }
+   ],
+   "id": "x2hq58py",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "z4n7f9sa",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0044246/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0044246/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "cuy8csyb",
+ "genres": [
+  {
+   "label": "Book illustrations",
+   "concepts": [
+    {
+     "id": "fpwzsqfm",
+     "label": "Book Illustrations",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Aquatints",
+   "concepts": [
+    {
+     "id": "uvwmd743",
+     "label": "Aquatint",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Hearts ease. Duchess, Countess of Bridgewater, Marquis of Blandford",
+ "title": "Garden pansies (Viola cultivars): three flowers. Coloured aquatint, c. 1839.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "jeh9x9y9",
+    "label": "Charles MIntosh",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "25304i"
+}

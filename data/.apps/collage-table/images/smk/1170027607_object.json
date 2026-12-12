@@ -1,0 +1,221 @@
+{
+ "id": "1170027607_object",
+ "created": "2020-03-21T13:46:54Z",
+ "modified": "2025-11-03T11:07:00Z",
+ "acquisition_date": "2008-10-28T00:00:00Z",
+ "acquisition_date_precision": "2008-10-28",
+ "dimensions": [
+  {
+   "notes": "435 x 655 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "43.5"
+  },
+  {
+   "notes": "435 x 655 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "65.5"
+  },
+  {
+   "notes": "562 x 788 x 74 mm",
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "56.2"
+  },
+  {
+   "notes": "562 x 788 x 74 mm",
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "78.8"
+  },
+  {
+   "notes": "562 x 788 x 74 mm",
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "7.4"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Fortegnelse over Generalkonsul Joh. Hansens Samling af dansk Kunst",
+   "author": "Ubekendt",
+   "notes": "kat. 551 (beslægtet motiv).",
+   "shelfmark": "10354",
+   "year_of_publication": "[1918]"
+  },
+  {
+   "title": "Fortegnelse over Generalkonsul Johan Hansens Samling af dansk Kunst, Kastelsvej 16",
+   "author": "Ubekendt",
+   "notes": "kat. 1402 (beslægtet motiv).",
+   "shelfmark": "D 47037",
+   "year_of_publication": "1931"
+  },
+  {
+   "title": "Scandinavian Landscape Painting in the Nineteenth Century",
+   "author": "Torsten Gunnarsson",
+   "notes": "kat. 30 (\"Aften\" tilh. Nationalmuseum, Stockholm).",
+   "year_of_publication": "2002"
+  },
+  {
+   "title": "Julius Paulsen",
+   "author": "Ubekendt",
+   "notes": "jf. p. 12f, kat. 6, 9, 11 & 12 (beslægtede motiver).",
+   "shelfmark": "ka2002-022",
+   "year_of_publication": "2002"
+  },
+  {
+   "title": "Raadhusudstillingen af dansk Kunst 1901: Fortegnelse over de udstillede Arbejder",
+   "author": "Ubekendt",
+   "notes": "kat. 1406 & 1409 (beslægtede motiver).",
+   "shelfmark": "S 7420",
+   "year_of_publication": "[1901]"
+  },
+  {
+   "title": "På tværs: nyerhvervelser 2007-09",
+   "author": "Ubekendt",
+   "notes": "p. 32f.",
+   "shelfmark": "S 23577",
+   "year_of_publication": "2009"
+  },
+  {
+   "title": "Munch e lo spirito del Nord: Scandinavia nel secondo Ottocento",
+   "notes": "afb. p. 128"
+  },
+  {
+   "title": "Mareridt og lyse nætter. Natten i dansk kunst",
+   "author": "Sidsel Maria Søndergaard",
+   "notes": "p. 77",
+   "year_of_publication": "2024"
+  },
+  {
+   "title": "Stemningsmaleri",
+   "author": "Marianne Saabye",
+   "notes": "afb. p. 170, omt. p. 171",
+   "year_of_publication": "2025"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Nordic Highlights",
+   "date_start": "2017-04-08T00:00:00.000Z",
+   "date_end": "2017-08-13T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "\"Electric Nights\"",
+   "date_start": "2020-04-02T00:00:00.000Z",
+   "date_end": "2020-09-19T00:00:00.000Z",
+   "venue": "MuMa - Musée d'art moderne André Malraux"
+  },
+  {
+   "exhibition": "På tværs - nyerhvervelser 2007-2009",
+   "date_start": "2009-05-02T00:00:00.000Z",
+   "date_end": "2009-08-08T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Munch and the Spirit of the North",
+   "date_start": "2010-09-25T00:00:00.000Z",
+   "date_end": "2011-03-06T00:00:00.000Z",
+   "venue": "Azienda Speciale Villa Manin"
+  },
+  {
+   "exhibition": "Mareridt og lyse nætter. Natten i dansk kunst",
+   "date_start": "2024-09-12T00:00:00.000Z",
+   "date_end": "2025-02-16T00:00:00.000Z",
+   "venue": "Øregaard Museum"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Jul. Paulsen 86.",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Paulsen, Julius",
+   "creator_forename": "Julius",
+   "creator_surname": "Paulsen",
+   "creator_date_of_birth": "1860-10-22T00:00:00.000Z",
+   "creator_date_of_death": "1940-02-17T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Julius Paulsen vandt tidligt kritikernes bevågenhed, og den mindskedes ikke med årene. Fra første færd erkendtes hans tekniske dygtighed, der udvikledes til mesterskab inden for portræt, figurmaleri og landskab, tre genrer der ses ligeværdigt i hele hans kunstnerkarriere. I 1886 anmeldte Karl Madsen billedet Nymfe og påpegede, at P.s inspirationskilder må være dels barokken, især Rembrandt, dels fransk salonmaleri, repræsenteret ved J.-J. Henner, en inspirationskilde som også ses hos L. Tuxen. Den officielle franske kunst virkede overvældende på kunstnerne sidst i 1800-tallet, især imponerede den indimellem utrolige tekniske dygtighed. Salonkunstens motivverden ses med det i samtiden meget omtalte Modellerne venter, 1886, med tre halvpåklædte piger, og i Adam og Eva fra 1887. Både Karl Madsen og senere Emil Hannover bemærkede, at motiverne nok henviser til mytologi og religion, men samtidig er påfaldende nærværende i deres nøgenhed, næsten udfordrende. Det kan være afledt af fransk salonkunsts indimellem lummert erotiske billeder, men P.s fortolkninger af kvindekroppen spiller ikke bevidst på disse strenge, de har en elementær sanselighed. Kvindeskildringerne fortsætter hele hans liv og har også andre aspekter end modelstudiet. Hans hustru og børnene blev ofte portrætteret, intime og kærlige scener med stor udstråling. Til figurbillederne hører gruppeportrætter af kunstnere eller scener fra privat eller offentligt samvær. Her må især fremhæves Efter frokosten, 1903, Komitéen for opførelsen af Ny Carlsberg Glyptotek, 1905, Aftenselskab i kunstnerens hjem, 1915, og Et møde i ministeriet Zahle, 1916-17. Disse værker er miljøskildringer, der afspejler, hvorledes den intellektuelle, økonomiske og politiske magt i Danmark kommunikerede og samarbejdede. P. fortsatte i et vist omfang det romantiske figurmaleri, han parafraserede endog Carl Bloch og trak trådene videre ligesom P.S. Krøyer, Kr. Zahrtmann og V. Hammershøi. Selv om den franske påvirkning er tydelig, og der også er mindelser om germansk figurmaleri, er P.s stilistiske tilhørsforhold udpræget nordisk. Det gælder både valg af temaer, rum- og farveholdning og det præg af stemning, der i perioden er så karakteristisk for skandinavisk kunst. Den mere naturalistiske gren af figurmaleriet, som ses hos Skagensmalerne, har også paralleller hos P. Her er ligheden med en række af Viggo Johansens værker påfaldende. Portrætterne er næsten altid meget præcise både i opstilling og karakteristik og har stor udstråling. P. har arbejdet med alle typer, profilportrættet, f.eks. J.D. Herholdt, med antydning af renæssance, det mageløse frontale dobbeltportræt af Ottilia og Carl Jacobsen, eller violinistinden Karen Bramsen, 1900, der ses i trekvart profil. Landskaberne er fra de tidligste til de sene gennemtrængt af stemning. Landskabet fra Ry, 1886, har mindelser om fransk klassisk landskabsmaleri. Omkring 1900 får de med Karl Madsens ord en dybde, som han betegner som stærkt klingende stemninger. Men først og fremmest er det nordiske lys så brillant fanget. Karakteristisk for P. var hans åbenhed over for nyere strømninger. Den ses især i hans teknik og farve. Motiver og rum holdtes stabile inden for de givne genrer, men hans teknik gjorde ind imellem fladerne næsten abstrakte i formen, f.eks. Aftenmåltid, 1919, eller det sene Landskab fra Tisvilde, 1933. Denne fordomsfrihed kom hans akademielever til gode, og P.s tekniske præcision synes at have sat spor i visse dele af H. Giersings produktion og hos Aksel Jørgensen og hans elevkreds. P. er på en gang tradition og fornyelse. Hele udviklingen fra senromantik eller senguldalder frem til modernisme kan spores i hans oeuvre, der bragte ham anerkendelse fra de tidligste til de seneste værker.",
+   "creator_lref": "1077_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1886-01-01T00:00:00.000Z",
+   "end": "1886-12-31T00:00:00.000Z",
+   "period": "1886"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Evening Landscape",
+   "language": "engelsk"
+  },
+  {
+   "title": "Evening Landscape",
+   "type": "museum title",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS8575",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS8575",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS8575",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS8575",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS8575",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS8575",
+ "production_dates_notes": [
+  "Værkdatering: 1886"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1042,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/a1c414f9-7658-4984-8452-22f9a106cb24.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/a1c414f9-7658-4984-8452-22f9a106cb24.jpg",
+ "colors": [
+  "#140604",
+  "#cccccc",
+  "#444444",
+  "#555555",
+  "#777777",
+  "#000000"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9.776519,
+ "contrast": 4.662257,
+ "saturation": 2.0770624,
+ "colortemp": 3.4108567,
+ "brightness": 3.9578393,
+ "artist": [
+  "Julius Paulsen"
+ ]
+}

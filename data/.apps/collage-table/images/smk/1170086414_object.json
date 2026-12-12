@@ -1,0 +1,154 @@
+{
+ "id": "1170086414_object",
+ "created": "2020-03-22T00:51:24Z",
+ "modified": "2025-12-05T07:27:01Z",
+ "current_location_name": "Sal 214",
+ "current_location_date": "2025-12-02T00:00:00Z",
+ "acquisition_date": "1928-01-01T00:00:00Z",
+ "acquisition_date_precision": "1928-12-31",
+ "dimensions": [
+  {
+   "notes": "530 x 200 x 200 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "53"
+  },
+  {
+   "notes": "530 x 200 x 200 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "20"
+  },
+  {
+   "notes": "530 x 200 x 200 mm",
+   "part": "Netto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "20"
+  },
+  {
+   "notes": "530 x 200 x 200 mm",
+   "part": "Netto",
+   "type": "diameter",
+   "unit": "cm",
+   "value": "20"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "André Derain: outsider i fransk kunst",
+   "author": "Ubekendt",
+   "notes": "Omt. pp. 92 (afb.), 95, 208",
+   "shelfmark": "C 33088 B",
+   "year_of_publication": "2007"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Derain - Outsideren i fransk kunst",
+   "date_start": "2007-02-10T00:00:00.000Z",
+   "date_end": "2007-05-13T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Rejsen fra Paris",
+   "date_start": "2025-08-30T00:00:00.000Z",
+   "date_end": "2025-11-02T00:00:00.000Z",
+   "venue": "SMK Thy"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "a derain ED [monogram] M [monogram]",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "Earthenware"
+ ],
+ "object_names": [
+  {
+   "name": "Ceramics"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Derain, André",
+   "creator_forename": "André",
+   "creator_surname": "Derain",
+   "creator_date_of_birth": "1880-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1954-01-01T00:00:00.000Z",
+   "creator_nationality": "French",
+   "creator_gender": "MALE",
+   "creator_lref": "1622_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1907-01-01T00:00:00.000Z",
+   "end": "1908-12-31T00:00:00.000Z",
+   "period": "1907-1908"
+  }
+ ],
+ "techniques": [
+  "Glazed earthenware"
+ ],
+ "titles": [
+  {
+   "title": "Vase",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSr135",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSr135",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSr135",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSr135",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSr135",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSr135",
+ "production_dates_notes": [
+  "Værkdatering: 1907-1908",
+  "Påbegyndt: fagligt skøn afsluttet: fagligt skøn"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": true,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/mc87pr28v_KMSr135.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/mc87pr28v_KMSr135.tif.jp2/info.json",
+ "image_width": 3720,
+ "image_height": 6018,
+ "image_size": 23168267,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/mc87pr28v_KMSr135.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9tYzg3cHIyOHZfS01TcjEzNS50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TcjEzNSIsIm51bSI6IiJ9XQ==/KMSr135.jpg",
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#ffffff",
+  "#e2f1de",
+  "#eeeeee",
+  "#888888",
+  "#795025",
+  "#060814",
+  "#000000",
+  "#aaaaaa",
+  "#908d41",
+  "#111111",
+  "#956830"
+ ],
+ "suggested_bg_color": [
+  "#908d41"
+ ],
+ "entropy": 7.186388,
+ "contrast": 5.401051,
+ "saturation": 1.3211051,
+ "colortemp": 3.2338793,
+ "brightness": 6.910195,
+ "artist": [
+  "André Derain"
+ ]
+}

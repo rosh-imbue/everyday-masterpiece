@@ -1,0 +1,101 @@
+{
+ "objectID": 14087,
+ "isHighlight": false,
+ "accessionNumber": "1984.331.8",
+ "accessionYear": "1984",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DT7834.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DT7834.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/ad/original/236384.jpg",
+  "https://images.metmuseum.org/CRDImages/ad/original/AR372.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 3262,
+   "role": "Maker",
+   "name": "Rebekah White",
+   "constituentULAN_URL": "",
+   "constituentWikidata_URL": "",
+   "gender": "Female"
+  }
+ ],
+ "department": "The American Wing",
+ "objectName": "Sampler",
+ "title": "Sampler",
+ "culture": "American",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Maker",
+ "artistPrefix": "",
+ "artistDisplayName": "Rebekah White",
+ "artistDisplayBio": "1753–1823",
+ "artistSuffix": "",
+ "artistAlphaSort": "White, Rebekah",
+ "artistNationality": "American",
+ "artistBeginDate": "1753",
+ "artistEndDate": "1823",
+ "artistGender": "Female",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "1766",
+ "objectBeginDate": 1766,
+ "objectEndDate": 1766,
+ "medium": "Silk embroidery on linen",
+ "dimensions": "16 1/2 x 17 1/4 in. (41.9 x 43.8 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 41.9,
+    "Width": 43.8151
+   }
+  }
+ ],
+ "creditLine": "Gift of Barbara Schiff Sinauer, 1984",
+ "geographyType": "Made in",
+ "city": "Salem",
+ "state": "Massachusetts",
+ "county": "Essex County",
+ "country": "United States",
+ "region": "New England",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-06-04T04:55:34.617Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/14087",
+ "tags": [
+  {
+   "term": "Animals",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300249525",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q729"
+  },
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  },
+  {
+   "term": "Women",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+  },
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q83559929",
+ "isTimelineWork": true,
+ "GalleryNumber": ""
+}

@@ -1,0 +1,202 @@
+{
+ "production": [],
+ "physicalDescription": "1 drawing : brush and ink, with white heightening",
+ "subjects": [
+  {
+   "label": "Flowers",
+   "concepts": [
+    {
+     "id": "nkmh33mk",
+     "label": "Flowers",
+     "type": "Concept"
+    }
+   ],
+   "id": "nkmh33mk",
+   "type": "Subject"
+  },
+  {
+   "label": "Costume",
+   "concepts": [
+    {
+     "id": "ecudd397",
+     "label": "Costume",
+     "type": "Concept"
+    }
+   ],
+   "id": "ecudd397",
+   "type": "Subject"
+  },
+  {
+   "label": "Jewelry",
+   "concepts": [
+    {
+     "id": "vqhmnrsr",
+     "label": "Jewelry",
+     "type": "Concept"
+    }
+   ],
+   "id": "vqhmnrsr",
+   "type": "Subject"
+  },
+  {
+   "label": "India",
+   "concepts": [
+    {
+     "id": "zt9hvd9x",
+     "label": "India",
+     "type": "Place"
+    }
+   ],
+   "id": "zt9hvd9x",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "g25rx8rj",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0045235/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0045235/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "bswef2g7",
+ "genres": [
+  {
+   "label": "Portrait drawings",
+   "concepts": [
+    {
+     "id": "nzy99zd4",
+     "label": "Portrait drawings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Cartoons (Working drawings)",
+   "concepts": [
+    {
+     "id": "a6c4nmxt",
+     "label": "Cartoons (Working drawings)",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Ink drawings",
+   "concepts": [
+    {
+     "id": "jwdpwa6n",
+     "label": "Ink drawings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Drawings",
+   "concepts": [
+    {
+     "id": "yf2kfvzy",
+     "label": "Drawings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "A woman holding a flower. Ink drawing.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "28115i"
+}

@@ -1,0 +1,200 @@
+{
+ "data": {
+  "id": 462,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/462",
+  "is_boosted": false,
+  "title": "Four Servants, part of Telemachus Leading Theoclymenus to Penelope from The Story of Odysseus",
+  "alt_titles": [
+   "Four Servants, , part of Telemachus Leading Theoclymenus to Penelope"
+  ],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAHdoRHhsR3tvS3lvTHdyT39wSoN4VoZ5V4d+V4x/VYV9WId8WIl/XImBWo6GXJiJV5KEXaWTWYyFYbKiZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAURIDAIhdE4CRM9CDQFxKFISwgAOw==",
+   "width": 2357,
+   "height": 2868,
+   "alt_text": "A work made of wool and silk, slit and double interlocking tapestry weave\nwarp: count: 8 warps per cm; wool: s-ply of three z-spun elements; diameter: 0.8–1.0 mm\nweft: count: varies from 17 to 30 wefts per cm; wool: s-ply of two z-spun elements; diameters: 0.3–1.0 mm; silk: three yarns of s-ply of two z-twisted elements; diameters: 0.6–1.0 mm; wool and silk: paired yarns of s-ply of two z-spun wool elements and s-ply of two z-twisted silk elements; diameters: 0.5–1.2 mm."
+  },
+  "main_reference_number": "1890.8",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1640,
+  "date_end": 1660,
+  "date_display": "c. 1650",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "After a design by Jacob Jordaens (1593–1678)\nWoven at the workshop of Jan van Leefdael (1603–1668)\nBrussels",
+  "place_of_origin": "Brussels",
+  "description": null,
+  "short_description": null,
+  "dimensions": "351.2 × 424.8 cm (138 1/4 × 167 1/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 424,
+    "height": 351,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Wool and silk, slit and double interlocking tapestry weave\nWarp: Count: 8 warps per cm; wool: S-ply of three Z-spun elements; diameter: 0.8–1.0 mm\nWeft: Count: varies from 17 to 30 wefts per cm; wool: S-ply of two Z-spun elements; diameters: 0.3–1.0 mm; silk: three yarns of S-ply of two Z-twisted elements; diameters: 0.6–1.0 mm; wool and silk: paired yarns of S-ply of two Z-spun wool elements and S-ply of two Z-twisted silk elements; diameters: 0.5–1.2 mm",
+  "inscriptions": "Marked and signed: Brussels city mark; I·V·LEEFDAEL",
+  "credit_line": "Gift of Charles J. Singer through the Antiquarian Society",
+  "catalogue_display": null,
+  "publication_history": "George Leland Hunter, \"Tapestries in the Chicago Art Institute,\" The House Beautiful 35, no. 4 (Mar. 1914): 121, fig. 8 (ill.).\n\nKeeffe, et. al., The Antiquarian Society of the Art Institute of Chicago: The First One Hundred Years, exh. cat. (Chicago: Art Institute of Chicago, 1977). 245, 187 (ill.).\n\nKristi Nelson, Jacob Jordaens: Design for Tapestry, Pictura Nova 5 (Brepols, 1998), 81–82, 83, 262, pl. 34 (ill.).\n\nChrista C. Mayer Thurman and Koenraad Brosens, \"Flemish Tapestries in the Collection of The Art Institute of Chicago.\" In Flemish Tapestry in European and American Collections: Studies in Honour of Guy Delmarcel, ed. Koenraad Brosens, 171-184, cat. 18 (ill.).\n\nKoenraad Brosens, ed., Christa C. Mayer Thurman, gen. ed., European Tapestries in the Art Institute of Chicago, exh. cat., [exhibition: \"The Divine Art: Four Centuries of European Tapestries in the Art Institute of Chicago\"] (Chicago: Art Institute of Chicago, 2008) 133-137, cat. 18 (ill.).",
+  "exhibition_history": "Art Institute of Chicago, The Antiquarian Society of the Art Institute of Chicago: The First One Hundred Years, Apr. 23–June 19, 1977, cat.\n\nArt Institute of Chicago, Regenstein Hall, The Divine Art: Four Centuries of European Tapestry, Nov. 1, 2008–Jan. 4, 2009.",
+  "provenance_text": "An unidentified Italian family, Rome, to 1890; sold to the Art Institute, with Rodolfo Amadeo Lanciani acting as agent, 1890.",
+  "edition": null,
+  "publishing_verification_level": "Web Everything",
+  "internal_department_id": 4,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 38.375,
+  "color": {
+   "h": 46,
+   "l": 60,
+   "s": 44,
+   "percentage": 0.042704626334519574,
+   "population": 369
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Coverings and Hangings",
+  "artwork_type_id": 38,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": 47415,
+  "artist_title": "Jan van Leefdael",
+  "alt_artist_ids": [
+   40643
+  ],
+  "artist_ids": [
+   47415,
+   40643
+  ],
+  "artist_titles": [
+   "Jan van Leefdael",
+   "Jacob Jordaens"
+  ],
+  "category_ids": [
+   "PC-14"
+  ],
+  "category_titles": [
+   "Textiles"
+  ],
+  "term_titles": [
+   "weaving - tapestry",
+   "wool (hair)",
+   "slit tapestry weaving",
+   "silk (fiber)",
+   "textile",
+   "tapestry weaving"
+  ],
+  "style_id": null,
+  "style_title": null,
+  "alt_style_ids": [],
+  "style_ids": [],
+  "style_titles": [],
+  "classification_id": "TM-70",
+  "classification_title": "weaving - tapestry",
+  "alt_classification_ids": [
+   "TM-69"
+  ],
+  "classification_ids": [
+   "TM-70",
+   "TM-69"
+  ],
+  "classification_titles": [
+   "weaving - tapestry",
+   "textile"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": "TM-3706",
+  "alt_material_ids": [
+   "TM-3688"
+  ],
+  "material_ids": [
+   "TM-3706",
+   "TM-3688"
+  ],
+  "material_titles": [
+   "wool (hair)",
+   "silk (fiber)"
+  ],
+  "technique_id": "TM-10609",
+  "alt_technique_ids": [
+   "TM-10470"
+  ],
+  "technique_ids": [
+   "TM-10609",
+   "TM-10470"
+  ],
+  "technique_titles": [
+   "slit tapestry weaving",
+   "tapestry weaving"
+  ],
+  "theme_titles": [],
+  "image_id": "177454db-4504-cf82-0683-70990be7bf9c",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1890.8"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Four Servants, part of Telemachus Leading Theoclymenus to Penelope from The Story of Odysseus"
+    ],
+    "weight": 12492,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-08-17T17:00:15-05:00",
+  "updated_at": "2026-12-07T23:21:44-06:00",
+  "timestamp": "2026-12-08T06:37:26-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

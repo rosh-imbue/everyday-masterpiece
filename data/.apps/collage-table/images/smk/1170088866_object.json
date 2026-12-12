@@ -1,0 +1,108 @@
+{
+ "id": "1170088866_object",
+ "created": "2020-03-22T01:22:08Z",
+ "modified": "2025-07-11T18:08:15Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1749-01-01T00:00:00Z",
+ "acquisition_date_precision": "1848-12-31",
+ "dimensions": [
+  {
+   "notes": "720 x 725 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "72"
+  },
+  {
+   "notes": "720 x 725 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "72.5"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "F. Roos pinxit 1722",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Roos, Franz",
+   "creator_forename": "Franz",
+   "creator_surname": "Roos",
+   "creator_date_of_birth": "1672-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1715-01-01T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "MALE",
+   "creator_lref": "1888_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1687-01-01T00:00:00.000Z",
+   "end": "1722-12-31T00:00:00.000Z",
+   "period": "1687-1722"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Two Ducks",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSst352",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSst352",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSst352",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSst352",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSst352",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSst352",
+ "production_dates_notes": [
+  "Værkdatering"
+ ],
+ "work_status": [
+  "pendant"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1595,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/c94da9b4-f459-4ccf-a614-77d79bdee5f2.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/c94da9b4-f459-4ccf-a614-77d79bdee5f2.jpg",
+ "colors": [
+  "#444444",
+  "#555555",
+  "#333333",
+  "#666666",
+  "#cccccc",
+  "#777777"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9,
+ "contrast": 3.9007063,
+ "colortemp": 3.1102805,
+ "brightness": 3.7852273,
+ "artist": [
+  "Franz Roos"
+ ]
+}

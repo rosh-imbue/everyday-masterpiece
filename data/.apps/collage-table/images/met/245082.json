@@ -1,0 +1,82 @@
+{
+ "objectID": 245082,
+ "isHighlight": false,
+ "accessionNumber": "81.6.211",
+ "accessionYear": "1881",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DP261442.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DP261442.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/gr/original/DP261462.jpg"
+ ],
+ "constituents": null,
+ "department": "Greek and Roman Art",
+ "objectName": "Intaglio",
+ "title": "Lapis lazuli ring stone",
+ "culture": "Post-Classical",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "",
+ "objectBeginDate": -7000,
+ "objectEndDate": 330,
+ "medium": "Lapis lazuli",
+ "dimensions": "Other: 13/16 x 5/8 x 1/8 in. (2.1 x 1.6 x 0.3 cm)",
+ "measurements": [
+  {
+   "elementName": "Other",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 2.05,
+    "Thickness": 0.32,
+    "Width": 1.62
+   }
+  }
+ ],
+ "creditLine": "Gift of John Taylor Johnston, 1881",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Gems",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-08-05T04:49:31.513Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/245082",
+ "tags": [
+  {
+   "term": "Armor",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300226591",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q20793164"
+  },
+  {
+   "term": "Athena",
+   "AAT_URL": "http://vocab.getty.edu/page/ia/901000069",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q37122"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

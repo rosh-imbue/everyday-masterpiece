@@ -1,0 +1,229 @@
+{
+ "production": [],
+ "physicalDescription": "1 drawing : gouache, with gold and gum arabic",
+ "subjects": [
+  {
+   "label": "Corals",
+   "concepts": [
+    {
+     "id": "tfpks7dy",
+     "label": "Corals",
+     "type": "Concept"
+    }
+   ],
+   "id": "tfpks7dy",
+   "type": "Subject"
+  },
+  {
+   "label": "Coral jewelry",
+   "concepts": [
+    {
+     "id": "usasyrf8",
+     "label": "Coral jewelry",
+     "type": "Concept"
+    }
+   ],
+   "id": "usasyrf8",
+   "type": "Subject"
+  },
+  {
+   "label": "Jewelry",
+   "concepts": [
+    {
+     "id": "vqhmnrsr",
+     "label": "Jewelry",
+     "type": "Concept"
+    }
+   ],
+   "id": "vqhmnrsr",
+   "type": "Subject"
+  },
+  {
+   "label": "Merchants",
+   "concepts": [
+    {
+     "id": "wjademvz",
+     "label": "Merchants",
+     "type": "Concept"
+    }
+   ],
+   "id": "wjademvz",
+   "type": "Subject"
+  },
+  {
+   "label": "Caste",
+   "concepts": [
+    {
+     "id": "pdw6wqn4",
+     "label": "Caste",
+     "type": "Concept"
+    }
+   ],
+   "id": "pdw6wqn4",
+   "type": "Subject"
+  },
+  {
+   "label": "Costume",
+   "concepts": [
+    {
+     "id": "ecudd397",
+     "label": "Costume",
+     "type": "Concept"
+    }
+   ],
+   "id": "ecudd397",
+   "type": "Subject"
+  },
+  {
+   "label": "Occupations",
+   "concepts": [
+    {
+     "id": "aj998679",
+     "label": "Occupations",
+     "type": "Concept"
+    }
+   ],
+   "id": "aj998679",
+   "type": "Subject"
+  },
+  {
+   "label": "India",
+   "concepts": [
+    {
+     "id": "zt9hvd9x",
+     "label": "India",
+     "type": "Place"
+    }
+   ],
+   "id": "zt9hvd9x",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "nma9y95t",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0045318/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0045318/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "v7pm68x6",
+ "genres": [
+  {
+   "label": "Gouaches",
+   "concepts": [
+    {
+     "id": "rs4dpxyv",
+     "label": "Gouaches",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Lobby coral woman & Pariah woman.",
+ "title": "Indian coral merchant selling jewelry to a woman. Gouache drawing.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "29060i"
+}

@@ -1,0 +1,340 @@
+{
+ "data": {
+  "id": 238272,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/238272",
+  "is_boosted": false,
+  "title": "River Landscape with a View of Naarden",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAEs3IU06I1pILFtNNV5XSmRcTHdlQn5sSGliVW9oWHBrXXtwUXRvYnlzZ3p0Zn96bYR8aIF9cYyEbZSIb4mEeY6Je5aLdZCJeZeQf5CNgo+QipmUhp+ZipSWkaKahqSdjaKekKylkraumgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhQAIictF0Ng1FwpEBYSQLCKXC+RgOE4snJAIEBIMC4xEEADs=",
+   "width": 3000,
+   "height": 2095,
+   "alt_text": "A work made of oil on panel."
+  },
+  "main_reference_number": "2016.434",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1642,
+  "date_end": 1642,
+  "date_display": "1642",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Salomon van Ruysdael (Dutch, about 1602–1670)",
+  "place_of_origin": "Netherlands",
+  "description": "<p>In this river scene, Salomon van Ruysdael applied his reduced color palette with an impressive array of techniques to render the atmosphere of approaching rain. He created rippling waters with thinly applied, striated strokes of steelblue paint that reveal the pink preparatory ground below. He invoked the breeze fluttering through the leaves by varying light green and brown paint in quickly stippled strokes of a small brush. Such “tonal” landscapes became popular in the Netherlands, in part because they could capture the effects of the area’s capricious weather.</p>\n",
+  "short_description": null,
+  "dimensions": "59.7 × 85.1 cm (23 1/2 × 33 1/2 in.); Framed: 83.2 × 107.3 × 7 cm (32 3/4 × 42 1/4 × 2 3/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 85,
+    "height": 59,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 7,
+    "width": 107,
+    "height": 83,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on panel",
+  "inscriptions": "Signed and dated: SvRuysdael 164[2]",
+  "credit_line": "Gift of Nuveen",
+  "catalogue_display": null,
+  "publication_history": "“The Burlington House Fair”, Supplement to Burlington Magazine, 122 (1980), no. 93, p. 223, ill.",
+  "exhibition_history": "London, Royal Academy of Arts, The Burlington House Fair (The Burlington Fine Art and Antique Dealers’ Fair), September 9–17, 1980, no cat.",
+  "provenance_text": "Mary Hooper Warner, Boston, Mass. [born 1879 and died 1972 at the age of 93, according to obituary in the New York Times, October 14, 1972]; by descent to her son Roger Sherman Warner, Jr., Cambridge, Mass., and Washington. D.C, [this information comes from the purchase documents of the Brod Gallery, London, summarized in Nuveen description in curatorial file]. Brod Gallery, London, by 1980 [advertised in the Burlington Magazine, September 1980 as with the Brod Gallery]; sold to Nuveen, Chicago, 1986.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 2017,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 19.7292,
+  "color": {
+   "h": 39,
+   "l": 50,
+   "s": 10,
+   "percentage": 0.403281122650721,
+   "population": 1999
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 22591,
+  "artist_title": "Salomon van Ruysdael",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   22591
+  ],
+  "artist_titles": [
+   "Salomon van Ruysdael"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "17th Century",
+   "oil painting",
+   "oil paint (paint)",
+   "landscapes",
+   "painting",
+   "work",
+   "water",
+   "trees",
+   "sky",
+   "sailing",
+   "rivers",
+   "river",
+   "net",
+   "men",
+   "landscape",
+   "labor",
+   "fisherman",
+   "clouds",
+   "church",
+   "bushes",
+   "building",
+   "boats",
+   "boatman",
+   "birds",
+   "bird",
+   "panel painting",
+   "painting techniques",
+   "painting (image making)",
+   "painting",
+   "wood (plant material)",
+   "plant material",
+   "panel (wood)",
+   "painting",
+   "paint",
+   "organic material",
+   "paint",
+   "oil paintings (visual works)",
+   "oil on panel",
+   "dutch",
+   "european painting"
+  ],
+  "style_id": "TM-13770",
+  "style_title": "17th Century",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-13770"
+  ],
+  "style_titles": [
+   "17th Century"
+  ],
+  "classification_id": "TM-9",
+  "classification_title": "painting",
+  "alt_classification_ids": [
+   "TM-10387",
+   "TM-78",
+   "TM-80",
+   "TM-15692",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-9",
+   "TM-10387",
+   "TM-78",
+   "TM-80",
+   "TM-15692",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "painting",
+   "paint",
+   "oil paintings (visual works)",
+   "oil on panel",
+   "dutch",
+   "european painting"
+  ],
+  "subject_id": "TM-8657",
+  "alt_subject_ids": [
+   "TM-10093",
+   "TM-8681",
+   "TM-11205",
+   "TM-12468",
+   "TM-12236",
+   "TM-12423",
+   "TM-15170",
+   "TM-14961",
+   "TM-10121",
+   "TM-14145",
+   "TM-12464",
+   "TM-14848",
+   "TM-11222",
+   "TM-15048",
+   "TM-15367",
+   "TM-14683",
+   "TM-8737",
+   "TM-14865",
+   "TM-11211",
+   "TM-13572"
+  ],
+  "subject_ids": [
+   "TM-8657",
+   "TM-10093",
+   "TM-8681",
+   "TM-11205",
+   "TM-12468",
+   "TM-12236",
+   "TM-12423",
+   "TM-15170",
+   "TM-14961",
+   "TM-10121",
+   "TM-14145",
+   "TM-12464",
+   "TM-14848",
+   "TM-11222",
+   "TM-15048",
+   "TM-15367",
+   "TM-14683",
+   "TM-8737",
+   "TM-14865",
+   "TM-11211",
+   "TM-13572"
+  ],
+  "subject_titles": [
+   "landscapes",
+   "work",
+   "water",
+   "trees",
+   "sky",
+   "sailing",
+   "rivers",
+   "river",
+   "net",
+   "men",
+   "landscape",
+   "labor",
+   "fisherman",
+   "clouds",
+   "church",
+   "bushes",
+   "building",
+   "boats",
+   "boatman",
+   "birds",
+   "bird"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-2431",
+   "TM-3478",
+   "TM-3644",
+   "TM-13502",
+   "TM-2577",
+   "TM-2601"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-2431",
+   "TM-3478",
+   "TM-3644",
+   "TM-13502",
+   "TM-2577",
+   "TM-2601"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "wood (plant material)",
+   "plant material",
+   "panel (wood)",
+   "painting",
+   "paint",
+   "organic material"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-3975",
+   "TM-3971",
+   "TM-3891",
+   "TM-14210"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-3975",
+   "TM-3971",
+   "TM-3891",
+   "TM-14210"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "panel painting",
+   "painting techniques",
+   "painting (image making)",
+   "painting"
+  ],
+  "theme_titles": [],
+  "image_id": "10429355-e9c3-c48d-1d2a-6fef025d140e",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "2016.434"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "River Landscape with a View of Naarden"
+    ],
+    "weight": 247,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-07-08T16:36:45-05:00",
+  "updated_at": "2026-10-22T17:17:41-05:00",
+  "timestamp": "2026-12-08T06:35:39-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

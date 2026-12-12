@@ -1,0 +1,205 @@
+{
+ "production": [],
+ "physicalDescription": "1 painting : watercolour, with ink",
+ "subjects": [
+  {
+   "label": "Botany",
+   "concepts": [
+    {
+     "id": "x9jeq24f",
+     "label": "Botany",
+     "type": "Concept"
+    }
+   ],
+   "id": "x9jeq24f",
+   "type": "Subject"
+  },
+  {
+   "label": "Plants",
+   "concepts": [
+    {
+     "id": "wyjyu7gv",
+     "label": "Plants",
+     "type": "Concept"
+    }
+   ],
+   "id": "wyjyu7gv",
+   "type": "Subject"
+  },
+  {
+   "label": "Papaveraceae",
+   "concepts": [
+    {
+     "id": "n9vftyt2",
+     "label": "Papaveraceae",
+     "type": "Concept"
+    }
+   ],
+   "id": "n9vftyt2",
+   "type": "Subject"
+  },
+  {
+   "label": "Insecta",
+   "concepts": [
+    {
+     "id": "xk37hv32",
+     "label": "Insecta",
+     "type": "Concept"
+    }
+   ],
+   "id": "xk37hv32",
+   "type": "Subject"
+  },
+  {
+   "label": "Grasshoppers",
+   "concepts": [
+    {
+     "id": "r23j7dpe",
+     "label": "Grasshoppers",
+     "type": "Concept"
+    }
+   ],
+   "id": "r23j7dpe",
+   "type": "Subject"
+  },
+  {
+   "label": "Japan",
+   "concepts": [
+    {
+     "id": "vcqcqced",
+     "label": "Japan",
+     "type": "Place"
+    }
+   ],
+   "id": "vcqcqced",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "kkq7wad3",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0043747EL/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0043747EL/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "yvq2u9xf",
+ "genres": [
+  {
+   "label": "Watercolors",
+   "concepts": [
+    {
+     "id": "ay8fy8p4",
+     "label": "Watercolor painting",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Lettering in Japanese script in black ink",
+ "title": "Fruit and floral segments of a plant of the Papaveraceae family and a grasshopper. Watercolour.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "23269i"
+}

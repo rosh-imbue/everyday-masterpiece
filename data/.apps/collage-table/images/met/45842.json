@@ -1,0 +1,87 @@
+{
+ "objectID": 45842,
+ "isHighlight": false,
+ "accessionNumber": "50.145.237",
+ "accessionYear": "1950",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP-18152-001.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP-18152-001.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP-18152-002.jpg",
+  "https://images.metmuseum.org/CRDImages/as/original/DP-18152-003.jpg",
+  "https://images.metmuseum.org/CRDImages/as/original/DP-18152-004.jpg",
+  "https://images.metmuseum.org/CRDImages/as/original/DP-18152-005.jpg",
+  "https://images.metmuseum.org/CRDImages/as/original/DP-18152-006.jpg"
+ ],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Figure",
+ "title": "White-Robed Guanyin",
+ "culture": "China",
+ "period": "Qing dynasty (1644–1911)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "18th century",
+ "objectBeginDate": 1700,
+ "objectEndDate": 1799,
+ "medium": "Porcelain with white glaze (Dehua ware)",
+ "dimensions": "H. 33 in. (83.8 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "csr survey ",
+   "elementMeasurements": {
+    "Depth": 24.765049,
+    "Height": 83.8,
+    "Weight": 27.669418,
+    "Width": 25.400051
+   }
+  }
+ ],
+ "creditLine": "Bequest of Mary Stillman Harkness, 1950",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/45842",
+ "tags": [
+  {
+   "term": "Buddhism",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300073738",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q748"
+  },
+  {
+   "term": "Bodhisattvas",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300264360",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q178149"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

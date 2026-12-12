@@ -1,0 +1,156 @@
+{
+ "id": "1170004921_object",
+ "created": "2020-03-21T09:21:31Z",
+ "modified": "2025-07-11T17:28:08Z",
+ "acquisition_date": "1787-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887-12-31",
+ "dimensions": [
+  {
+   "part": "plademaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "138"
+  },
+  {
+   "part": "plademaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "174"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "The Illustrated Bartsch 1, Netherlandish Artists, van Laer, Vlieger, Potter, de Bije m.fl.",
+   "author": "Leonard J. Slatkes",
+   "notes": "46",
+   "shelfmark": "C 36164",
+   "year_of_publication": "1978"
+  },
+  {
+   "title": "Hollstein's Dutch and Flemish etchings, engravings and woodcuts 1450-1700 (vol. IV), Brun - Coques",
+   "author": "F.W.H. Hollstein",
+   "notes": "46 II",
+   "shelfmark": "C 38945",
+   "year_of_publication": "1951"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Nummereret f.n.t.h.: \"6\"",
+   "language": "English"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Etching"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Bye, Marcus de",
+   "creator_forename": "Marcus de",
+   "creator_surname": "Bye",
+   "creator_date_of_birth": "1639-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1690-01-01T00:00:00.000Z",
+   "creator_gender": "MALE",
+   "creator_lref": "12338_person"
+  },
+  {
+   "creator": "Potter, Paulus",
+   "creator_forename": "Paulus",
+   "creator_surname": "Potter",
+   "creator_date_of_birth": "1625-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1654-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_role": "after",
+   "creator_lref": "1738_person"
+  },
+  {
+   "creator": "Visscher (II), Nicolaes",
+   "creator_forename": "Nicolaes",
+   "creator_surname": "Visscher (II)",
+   "creator_date_of_birth": "1649-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1702-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_role": "publisher",
+   "creator_lref": "30106_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1638-01-01T00:00:00.000Z",
+   "end": "1690-12-31T00:00:00.000Z",
+   "period": "1638-1690"
+  }
+ ],
+ "related_objects": [
+  {
+   "notes": "Blad 6/8"
+  }
+ ],
+ "techniques": [
+  "Etching"
+ ],
+ "object_number": "KKSgb1284",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb1284",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb1284",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb1284",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb1284",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb1284",
+ "production_dates_notes": [
+  "Værkdatering: 1638-1690",
+  "Dateringen følger kunstnerens leveår, da værket er udateret"
+ ],
+ "work_status": [
+  "part of a series"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/w9505429p_kksgb1284.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/w9505429p_kksgb1284.tif.jp2/info.json",
+ "image_width": 5349,
+ "image_height": 4199,
+ "image_size": 23243937,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/w9505429p_kksgb1284.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi93OTUwNTQyOXBfa2tzZ2IxMjg0LnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjEyODQiLCJudW0iOiIifV0=/KKSgb1284.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#fefcdf",
+  "#fff1dc",
+  "#777777"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9.245879,
+ "contrast": 3.6369815,
+ "saturation": 1.3246374,
+ "colortemp": 3.4255445,
+ "brightness": 7.922131,
+ "titles": [
+  {
+   "title": "Liggende leopard, vendt mod venstre",
+   "type": "beskrivelse",
+   "language": "dansk"
+  },
+  {
+   "title": "Leoparder",
+   "type": "serietitel",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Marcus de Bye"
+ ]
+}

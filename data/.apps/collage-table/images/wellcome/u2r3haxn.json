@@ -1,0 +1,219 @@
+{
+ "production": [
+  {
+   "label": "London (Historic Gallery Pall Mall) : Published as the act directs for Tho[ma]s Daniell by Rob[er]t Bowyer, July 1795.",
+   "agents": [
+    {
+     "label": "Published as the act directs for Tho[ma]s Daniell by Rob[er]t Bowyer",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "July 1795",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "London (Historic Gallery Pall Mall)",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : aquatint, with watercolour ; platemark 48.9 x 65.2 cm.",
+ "subjects": [
+  {
+   "label": "Trees",
+   "concepts": [
+    {
+     "id": "rds69gs5",
+     "label": "Trees",
+     "type": "Concept"
+    }
+   ],
+   "id": "rds69gs5",
+   "type": "Subject"
+  },
+  {
+   "label": "India",
+   "concepts": [
+    {
+     "id": "zt9hvd9x",
+     "label": "India",
+     "type": "Place"
+    }
+   ],
+   "id": "zt9hvd9x",
+   "type": "Subject"
+  },
+  {
+   "label": "Thomas Daniell",
+   "concepts": [
+    {
+     "id": "aswdv6vx",
+     "label": "Thomas Daniell",
+     "type": "Person"
+    }
+   ],
+   "id": "aswdv6vx",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Rohtasgarh was captured from its Hindu ruler by Sher Khan Sur in 1539. It was eventually surrendered to the British in 1764. Archer op. cit.</p>",
+ "items": [
+  {
+   "id": "z7ch8fnf",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0050464/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0050464/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "u2r3haxn",
+ "genres": [
+  {
+   "label": "Landscape prints",
+   "concepts": [
+    {
+     "id": "k6rfqwv8",
+     "label": "Landscape prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Aquatints",
+   "concepts": [
+    {
+     "id": "uvwmd743",
+     "label": "Aquatint",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Raje Gaut, the principal road up to Rotas Ghur, Bahar ; drawn and engraved by Thomas Daniell\n\nBears number bottom right  : V",
+ "title": "Landscape at Rohtasgarh, Bihar. Coloured aquatint by Thomas Daniell, 1795.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "aswdv6vx",
+    "label": "Thomas Daniell",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "27377i"
+}

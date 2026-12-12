@@ -1,0 +1,429 @@
+{
+ "id": "1170017488_object",
+ "created": "2020-03-21T11:50:29Z",
+ "modified": "2025-07-11T17:33:51Z",
+ "backside_protection": true,
+ "current_location_name": "Sal 217C",
+ "current_location_date": "2021-03-22T00:00:00Z",
+ "acquisition_date": "1887-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887-12-31",
+ "content_person_full": [
+  {
+   "full_name": "Mendel Levin Nathanson",
+   "forename": "Mendel Levin",
+   "surname": "Nathanson",
+   "gender": "MALE",
+   "nationality": "Danish"
+  }
+ ],
+ "dimensions": [
+  {
+   "notes": "1260 x 1725 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "126"
+  },
+  {
+   "notes": "1260 x 1725 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "172.5"
+  },
+  {
+   "notes": "1462 x 1931 x 114 mm",
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "146.2"
+  },
+  {
+   "notes": "1462 x 1931 x 114 mm",
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "193.1"
+  },
+  {
+   "notes": "1462 x 1931 x 114 mm",
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "11.4"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Lysets malere: nordisk malerkunst fra klassicisme til modernisme",
+   "author": "Bengt-Arne Person",
+   "notes": "omt. p. 44",
+   "shelfmark": "2000-393",
+   "year_of_publication": "1999"
+  },
+  {
+   "title": "The soul of the North: a social, architectural and cultural history of the Nordic countries, 1700-1940",
+   "author": "Neil Kent",
+   "notes": "afb. p. 100 fig. 68 (s/h), omt. p. 54",
+   "shelfmark": "2001-028",
+   "year_of_publication": "2001"
+  },
+  {
+   "title": "Two golden ages: masterpieces of Dutch and Danish painting",
+   "author": "Lene Bøgh Rønberg",
+   "notes": "afb. p .88 fig. 11 (f), omt. p. 92",
+   "shelfmark": "2001-085",
+   "year_of_publication": "2001"
+  },
+  {
+   "title": "Christoffer Wilhelm Eckersberg, 1783-1853",
+   "author": "Philip Conisbee",
+   "notes": "omtalt p. 108, afb. (farve) p. 109",
+   "shelfmark": "2003-471",
+   "year_of_publication": "2003"
+  },
+  {
+   "title": "Dansk kunst: tusind års kunsthistorie",
+   "author": "Hans Edvard Nørregård-Nielsen",
+   "notes": "afb. p. 203 og omt. p. 203-204",
+   "shelfmark": "2003-520",
+   "year_of_publication": "2003"
+  },
+  {
+   "title": "Guldalder uden forgyldning",
+   "author": "Dorthe Sondrup Andersen",
+   "notes": "omt. og afb. farveindstik V",
+   "shelfmark": "2005-009",
+   "year_of_publication": "2004"
+  },
+  {
+   "title": "C.W. Eckersberg: dansk malerkunsts fader",
+   "author": "Peter Michael Hornung",
+   "notes": "afb. p. 185 (udsnit), p. 194-195 (udsnit), p. 197, omt. p. 196, 199-201,og 204",
+   "shelfmark": "2005-383",
+   "year_of_publication": "2005"
+  },
+  {
+   "title": "Ny dansk Billedkunst",
+   "author": "Niels Th. Mortensen",
+   "notes": "ill. p. 45",
+   "shelfmark": "25107",
+   "year_of_publication": "1957"
+  },
+  {
+   "title": "Kundskabens billeder: motiver i dansk kunst fra Eckersberg til Hammershøi",
+   "author": "Mogens Nykjær",
+   "notes": "heri: \"Eckersberg og den menneskelige orden\", s. 21-23, afb. s. 23, fig. 11.",
+   "shelfmark": "92-133",
+   "year_of_publication": "1991"
+  },
+  {
+   "title": "Dansk jødisk kunst: jøder i dansk kunst",
+   "author": "Ubekendt",
+   "notes": "p.488-90 (Om maleriets betydning for jødiske kunstnere i Danmark), afb. (farve) p.489 fig.388, omt. p.520",
+   "shelfmark": "99-454",
+   "year_of_publication": "1999"
+  },
+  {
+   "title": "Hverdagsbilleder: dansk guldalder - kunstnerne og deres vilkår",
+   "author": "Kasper Monrad",
+   "notes": "p. 116-19, fig. 98",
+   "shelfmark": "C 17885",
+   "year_of_publication": "1989"
+  },
+  {
+   "title": "Fra gullalder til cobra: dansk kunst i 150 år",
+   "author": "Knut Ljøgodt",
+   "notes": "omt. p. 80",
+   "shelfmark": "C 30890",
+   "year_of_publication": "2005"
+  },
+  {
+   "title": "Nyt lys over 1800-tallets danske maleri",
+   "author": "Patricia G. Berman",
+   "notes": "afb. p. 57, (fig. 35), omt. p. 58 og 60: \"Balancerende mellem portrætmaleri og genremaleri viser det en ny stil i bourgeosiets præsentation af sig selv.\" Vist sammen med skitse fra den Hirschsprungske: p. 57.",
+   "shelfmark": "C 39042",
+   "year_of_publication": "2007"
+  },
+  {
+   "title": "In another light: Danish painting in the nineteenth century",
+   "author": "Patricia G. Berman",
+   "notes": "afb. p. 57 og omt. p. 58: \"...a new kind of bourgeois self-presentation\"",
+   "shelfmark": "C 39045",
+   "year_of_publication": "2007"
+  },
+  {
+   "title": "C.W. Eckersbergs dagbøger",
+   "author": "Ubekendt",
+   "notes": "bd. 1, p. 143.",
+   "shelfmark": "C 44048",
+   "year_of_publication": "2009"
+  },
+  {
+   "title": "Det gyldne blik - dansk guldalderportræt i nyt lys",
+   "author": "Karina Lykke Grand",
+   "notes": "fig.11, omt. p. 19 ff., ill. p. 20",
+   "shelfmark": "D 42323",
+   "year_of_publication": "2009"
+  },
+  {
+   "title": "Balti biidermeier. Panoraame ja lähivaatlusi",
+   "author": "Ubekendt",
+   "notes": "afb. p. 119 (fig. 3), omt. p. 109 (tekst af K. Monrad).",
+   "shelfmark": "D 54734",
+   "year_of_publication": "2011"
+  },
+  {
+   "title": "Triumf og tragedie: Om den jødiske emancipation i Danmark",
+   "author": "Tine Bach",
+   "notes": "i: Marianna Barlyng (red.), 18 billedtekster, København 2002, s. 47-52."
+  },
+  {
+   "title": "Guldalder: to familiebilleder af Eckersberg og Marstrand fra 1818 og 1836",
+   "author": "Jørgen Bonde Jensen",
+   "notes": "p. 18-28"
+  },
+  {
+   "title": "Mellemting: æstetiske og politiske forsøg",
+   "author": "Jørgen Bonde Jensen",
+   "notes": "p. 154-88.",
+   "year_of_publication": "1980"
+  },
+  {
+   "title": "Borgerskabets triumf: Eckersbergs portrætter af hr. og fru Schmidt",
+   "author": "Ubekendt",
+   "notes": "Afb. p. 26-27 (fig. 20). Omt. p. 28.",
+   "shelfmark": "S 26568",
+   "year_of_publication": "2012"
+  },
+  {
+   "title": "Jørgen Roed. Ungdomsarbejder",
+   "author": "Jens Peter Munk",
+   "notes": "afb. p. 68 (fig. 50), omt. p. 70",
+   "year_of_publication": "2013"
+  },
+  {
+   "title": "Dänemarks Aufbruch in die Moderne: Die Sammlung Hirschsprung von Eckersberg bis Hammershøi",
+   "author": "Jenns Howoldt, Neela Struck og Stefanie Wiech",
+   "notes": "Afb. p. 76 (Abb. 1), omt. p. 76f",
+   "year_of_publication": "2013"
+  },
+  {
+   "title": "Måder at bo på: Indretning, liv, stemninger pg bevidsthedsformer i danske overklasseboliger i byen 1570-1870",
+   "author": "Thomas Lyngby",
+   "notes": "Afb. p. 229, omt. p. 228-229",
+   "year_of_publication": "2015"
+  },
+  {
+   "title": "C.W. Eckersberg 1783-1853: Artiste Danois à Paris, Rome & Copenhague",
+   "author": "Ger Luijten",
+   "notes": "kat. 39, afb. p. 193 & 103 (detail), omt. p. 192 og 29, 81",
+   "year_of_publication": "2016"
+  },
+  {
+   "title": "Den hollandske linie i dansk guldaldermaleri: en undersøgelse af indflydelsen fra hollandsk malerkunst fra det 17. århundrede på dansk malerkunst ca. 1800-1850",
+   "author": "Lene Bøgh Rønberg",
+   "notes": "fig. 85, omt. p. 183",
+   "shelfmark": "2002-627",
+   "year_of_publication": "2002"
+  },
+  {
+   "title": "Jørgen Roed. Modne år",
+   "author": "Jens Peter Munk",
+   "notes": "fig. 31",
+   "year_of_publication": "2023"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "C.W. Eckersberg (1783-1853). Artiste danois à Paris, Rome et Copenhague",
+   "date_start": "2016-05-30T00:00:00.000Z",
+   "date_end": "2016-08-13T00:00:00.000Z",
+   "venue": "Fundation Custodia"
+  },
+  {
+   "exhibition": "Dansk guldålder / The Danish Golden Age",
+   "date_start": "2019-02-28T00:00:00.000Z",
+   "date_end": "2019-07-21T00:00:00.000Z",
+   "venue": "Nationalmuseum, Stockholm"
+  },
+  {
+   "exhibition": "Christoffer Wilhelm Eckersberg, 1783-1853",
+   "date_start": "2003-11-23T00:00:00.000Z",
+   "date_end": "2004-02-29T00:00:00.000Z",
+   "venue": "National Gallery of Art, Washington"
+  },
+  {
+   "exhibition": "Dansk Guldalder: Verdenskunst mellem to katastrofer",
+   "date_start": "2019-08-24T00:00:00.000Z",
+   "date_end": "2019-12-08T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Hånd i hånd. Dem og os, dig og mig",
+   "date_start": "2002-06-01T00:00:00.000Z",
+   "date_end": "2003-08-03T00:00:00.000Z",
+   "venue": "Børnenes Kunstmuseum"
+  },
+  {
+   "exhibition": "Eckersberg – Faszination Wirklichkeit",
+   "date_start": "2016-02-10T00:00:00.000Z",
+   "date_end": "2016-05-15T00:00:00.000Z",
+   "venue": "Hamburger Kunsthalle"
+  },
+  {
+   "exhibition": "Nordic Highlights",
+   "date_start": "2017-04-08T00:00:00.000Z",
+   "date_end": "2017-08-13T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Abildgaard, Juel, Eckersberg",
+   "date_start": "1996-10-12T00:00:00.000Z",
+   "date_end": "1997-01-12T00:00:00.000Z",
+   "venue": "Horsens Kunstmuseum"
+  },
+  {
+   "exhibition": "En smuk løgn - Eckersberg",
+   "date_start": "2015-10-07T00:00:00.000Z",
+   "date_end": "2016-01-23T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "\"Danish Golden Age\" Petit Palais",
+   "date_start": "2020-04-27T00:00:00.000Z",
+   "date_end": "2020-08-25T00:00:00.000Z",
+   "venue": "Petit Palais"
+  }
+ ],
+ "labels": [
+  {
+   "text": "The merchant Mendel Levin Nathanson and his wife are greeted by their children after having had an audience with the Queen. With this family portrait Nathanson marked how the simpler lifestyles and values of the middle classes now set the tone in Denmark. The children seem to have been interrupted mid-dance, but in truth this scene does not depict a random moment. The family parade themselves and their bourgeois ways almost as if on stage. Nathanson had another, personal objective: He would have wished to show that he, being Jewish, was fully integrated in society. A leading figure within the integration of Jews in Denmark, he was also a great patron of Danish art and culture. During the years 1812-20 he was Eckersberg’s most important patron.",
+   "type": "EXHIBITIONTEXT",
+   "source": "Peter Nørgaard Larsen"
+  },
+  {
+   "text": "The family picture commissioned by the merchant Nathanson became Eckersberg’s most densely peopled and complex portrait. Several factors needed to be accommodated in the painting: the artist’s (and the patron’s) desire to see a varied and vibrant composition, and the patron’s wish to have a portrait that reflected his prominent position in Danish society as a merchant and an integrated Jew. Eckersberg initially envisioned a scene of dancing that would involve the entire family (drawing, The Hirschsprung Collection; cf. Monrad, 2013, 151), but Nathanson wanted a painting of a rather more representative nature: according to family legend, the scene shows the parents returning home from an audience with the Queen. Infrared photography reveals that Eckersberg made many changes to the painting as he worked, e.g. to the figures’ faces, arms, hands and clothes.",
+   "type": "CATALOGUETEXT",
+   "source": "Catalogue, Eckersberg - A Beautiful Lie, By Kasper Monrad",
+   "date": "2016-01-01T00:00:00.000Z"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Eckersberg, C.W.",
+   "creator_forename": "C.W.",
+   "creator_surname": "Eckersberg",
+   "creator_date_of_birth": "1783-01-02T00:00:00.000Z",
+   "creator_date_of_death": "1853-07-22T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "C.W. Eckersberg boede fra han var syv år gammel i Blans ved Als fjord og viste tidligt kunstneriske evner. Da han i 1803 var blevet malersvend, støttede en gruppe borgere fra Flensborg en rejse til København, så han kunne blive elev på Kunstakademiet. Blandt hans lærere var N. Abildgaard, som ikke syntes om, at den unge maler tjente til livets ophold ved moralsk-satiriske tegninger og malerier, der blev spredt gennem grafiske gengivelser. Fra E.s ungdom kendes også aktuelle motiver, en række landskaber, bl.a. fra Møn, og nogle få portrætter. Først efter Abildgaards død modtog E. den store guldmedalje og dermed lovning på et rejsestipendium, som dog først blev ledigt i 1812. Inden da var han i 1810, støttet af private velgørere, taget på sin store udenlandsrejse, på strækningen til Paris i selskab med forfatteren, kammerjunker T.C. Bruun de Neergaard. Rejsen gik over Harzen, ned ad Rhinen til Strasbourg og herfra til Paris, og undervejs udførte E. flere tegninger. Hans første tid i Paris prægedes af mismod, som J.P. Møllers ankomst i november synes at have gjort en ende på. De to venner delte logi og gjorde sammen studier i byen og dens omegn. Begge malede landskaber og bybilleder, hvoraf nogle af E.s er så friske, at de virker som malet på stedet. Den franske landskabsmaler P.-H. Valenciennes' indflydelse gør sig måske gældende, men i så fald mere teoretisk end praktisk, for i malemåden er der stor forskel mellem franskmandens studier og E.s detaljerede naturgengivelse. E. opsøgte, introduceret af Bruun de Neergaard, i september 1811 J.-L. Davids atelier for at få undervisning af denne tidens berømteste franske maler. E. vakte Davids interesse og blev opfordret til at deltage i konkurrencen om Prix de Rome, men han undslog sig, da han brugte megen tid på at kopiere efter de gamle mestre i Louvre, billeder der kunne sælges i Kbh. Det var en sådan kopi samt altertavlen til Horne Kirke, der skaffede ham forlængelse af stipendiet og hermed mulighed for at udvide studierejsen med et ophold i Italien. To dage efter ankomsten til Rom i 1813 flyttede E. ind i Casa Buti, hvor Thorvaldsen og flere andre kunstnere boede, deriblandt arkitekterne Peder Malling og G.F. Hetsch og de tyske brødre Wilhelm og Rudolf Schadow. Romeropholdet medførte E.s kunstneriske gennembrud. Han malede historiske kompositioner, portrætter som Thorvaldsens og rækken af romerske motiver, som skulle få langtrækkende virkninger i dansk malerkunst. Det var i Rom, at E. intensiverede sit studie af naturen, og det vides med sikkerhed, at han her malede over for motivet på stedet. Mødet med Thorvaldsens kunst påvirkede visse af E.s historiemalerier, så de holdt sig inden for den klassiske tradition, mens den samtidige tyske kunst som Nazarenernes religiøse emner snarere vækkede hans kritiske sans over for det følelsesladede udtryk. E. synes både at have nydt og profiteret af opholdet i Rom. I maj 1816 måtte han dog vende hjem, og 2. august var han tilbage i Kbh. Det gjaldt nu om at blive knyttet til Kunstakademiet. I september s.å. blev han agreeret og fik som emne for sit medlemsstykke opgivet Balders død. Til trods for, at et nordisk mytologisk motiv må have ligget ham fjernt efter rejsens inspiration fra den klassiske og nyklassicistiske kunst, færdiggjorde han maleriet og blev medlem i oktober 1817. Året efter, i april, blev han udnævnt til professor på samme tid som J.L. Lund og flyttede ind på Charlottenborg, hvor han boede og virkede i 35 år. De første år efter hjemkomsten prægedes af portrætbestillinger, hvori Davids indflydelse endnu spores; efterhånden kom historiebilleder, landskaber, arkitekturstykker, mariner og genrebilleder til. Netop marinemaleriet er et vigtigt aspekt af E.s kunst, enten i form af nøjagtigt gengivne skibe på havet, eller som fremstillinger af historiske begivenheder som f.eks. Thorvaldsens hjemkomst i 1838. Karakteristisk for E.s kunst er hans store evne til at fange det sete på lærredet eller papiret. Han studerede indgående sit motiv, men virkningen blev alligevel en frisk og umiddelbar naturgengivelse. Det var dette intense naturstudium, han videregav til sine elever, og som var medvirkende til opkomsten af den såkaldte guldalder i dansk maleri, også kaldet Københavnerskolen. E. anvendte hjælpemidler til sine naturstudier, brugte f.eks. sekstant til sine mariner og måske et camera obscura til sine landskaber, og gjorde gennem mange år daglige optegnelser om vejret. Hans næsten videnskabelige holdning til kunsten satte også sit præg på hans bogudgivelser om perspektiv. Selv om E. fik offentlige bestillinger som det officielle portræt af Frederik VI, historiebilleder til Christiansborg og mange altertavler, havde han ikke noget stort publikum og fik lavere summer for sine staffelibilleder end elever som Vilh. Marstrand og Jørgen Sonne. Det var i årene op mod 1900, han blev \"genopdaget\", bl. a. af Emil Hannover, da hans studier syntes at have visse lighedspunkter med friluftsmaleriet. I det følgende århundrede er interessen for ham vokset støt, også i udlandet. Tilnavnet \"den danske malerkunsts fader\" siger noget om hans placering i dansk malerkunst.",
+   "creator_lref": "289_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1818-01-01T00:00:00.000Z",
+   "end": "1818-12-31T00:00:00.000Z",
+   "period": "1818"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "The Nathanson Family",
+   "type": "museum title",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS1241",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS1241",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS1241",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS1241",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS1241",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS1241",
+ "production_dates_notes": [
+  "Værkdatering: (1818)",
+  "Sandsynligvis påbegyndt i februar 1818 og fuldført samme år (se Proveniens)."
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": true,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/w9505127h_KMS1241.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/w9505127h_KMS1241.tif.jp2/info.json",
+   "width": 15583,
+   "height": 11811,
+   "size": 190408793.10344827,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/w9505127h_KMS1241.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/w9505127h_KMS1241.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  },
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/zp38wg98h_KMS1241.tif.reconstructed.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/zp38wg98h_KMS1241.tif.reconstructed.tif.jp2/info.json",
+   "width": 5420,
+   "height": 3932,
+   "size": 12431520.689655174,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/zp38wg98h_KMS1241.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/zp38wg98h_KMS1241.tif.reconstructed.tif.jp2/full/full/0/native.jpg",
+   "cropped": [
+    "true"
+   ],
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/g158bm81t_KMS1241_crop.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/g158bm81t_KMS1241_crop.tif.jp2/info.json",
+ "image_width": 5389,
+ "image_height": 3927,
+ "image_size": 12357620,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/g158bm81t_KMS1241_crop.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9nMTU4Ym04MXRfS01TMTI0MV9jcm9wLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVMxMjQxIiwibnVtIjoiIn1d/KMS1241.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#795025",
+  "#431716",
+  "#080614",
+  "#000000",
+  "#593d1c",
+  "#230b09",
+  "#aaaaaa",
+  "#ffffff",
+  "#999999",
+  "#dddddd",
+  "#fcf6c9",
+  "#666666"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 9.701204,
+ "contrast": 4.4525247,
+ "saturation": 3.7675133,
+ "colortemp": 4.568233,
+ "brightness": 3.3104777,
+ "artist": [
+  "C.W. Eckersberg"
+ ]
+}

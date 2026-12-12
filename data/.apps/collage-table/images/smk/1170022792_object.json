@@ -1,0 +1,203 @@
+{
+ "id": "1170022792_object",
+ "created": "2020-03-21T12:42:12Z",
+ "modified": "2026-10-26T10:57:15Z",
+ "acquisition_date": "1810-01-01T00:00:00Z",
+ "acquisition_date_precision": "1810-12-31",
+ "dimensions": [
+  {
+   "notes": "345 x 260 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "34.5"
+  },
+  {
+   "notes": "345 x 260 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "26"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "47"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "39"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "5.1"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Fortegnelse over den Bodendickske malerisamling: nu Hs. Maj. Kongen tilhørende",
+   "author": "Niels Henrich Weinwich",
+   "notes": "nr. 93",
+   "shelfmark": "10290",
+   "year_of_publication": "1825"
+  },
+  {
+   "title": "Dutch still-life painting from the 16th to the 18th centuries in Danish collections",
+   "author": "Poul Gammelbo",
+   "notes": "nr. 154 (afb.)",
+   "shelfmark": "91-136",
+   "year_of_publication": "1960"
+  },
+  {
+   "title": "Stilleben des 17. Jahrhunderts. Jacob Marrell",
+   "author": "Gerhard Bott",
+   "notes": "kat.nr. 10"
+  },
+  {
+   "title": "Blomster og verdenssyn",
+   "author": "Sven Bjerkhof",
+   "notes": "Omt. p. 40-42, 84. Afb. p. 41, 92",
+   "shelfmark": "C 55132",
+   "year_of_publication": "2013"
+  },
+  {
+   "title": "Linnaeus and Glimpses of Paradise",
+   "author": "Claudia De Brün",
+   "notes": "afb. p. 27, fig. 11 + p. 150",
+   "year_of_publication": "2022"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Blomster og verdenssyn",
+   "date_start": "2013-03-21T00:00:00.000Z",
+   "date_end": "2013-10-19T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Flowers and World Views",
+   "date_start": "2014-05-23T00:00:00.000Z",
+   "date_end": "2014-10-24T00:00:00.000Z",
+   "venue": "Schloss Gottorf"
+  },
+  {
+   "exhibition": "Linnaeus and Glimpses of Paradise",
+   "date_start": "2022-02-17T00:00:00.000Z",
+   "date_end": "2022-08-28T00:00:00.000Z",
+   "venue": "Sinebrychoff Art Museum"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Jacob Marrell f",
+   "type": "signature"
+  }
+ ],
+ "labels": [
+  {
+   "text": "The flowers parade themselves in their splendour, peeping out at us between brightly coloured petals as if to say “look at me, smell me”. Tulips, hyacinths, anemones, spring snowflakes, cowslips and fritillaries; these are all familiar spring flowers to us. Today they are commonplace, but in Jacob Marrel’s day such bulbs were rare and precious. Hyacinth and tulip bulbs were investment objects in The Netherlands, where Marrel spent much of his career. Lucrative tulip mania Like many other artists in The Netherlands he operated a sideline business in addition to painting. Marrel traded in tulip bulbs, recording all purchases and sales. When the tulip mania reached its greatest heights in 1636–37, Marrel could sell his bulbs at great profits.",
+   "type": "EXHIBITIONTEXT",
+   "source": "Eva de la Fuente Pedersen",
+   "date": "2015-01-01T00:00:00.000Z"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Marrel, Jacob",
+   "creator_forename": "Jacob",
+   "creator_surname": "Marrel",
+   "creator_date_of_birth": "1614-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1681-01-01T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "MALE",
+   "creator_lref": "891_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1667-01-01T00:00:00.000Z",
+   "end": "1671-12-31T00:00:00.000Z",
+   "period": "1667-1671"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "A Glass Vase with Flowers",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS767",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS767",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS767",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS767",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS767",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS767",
+ "production_dates_notes": [
+  "Værkdatering: Ca. 1669"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/44558f273_KMSKMS767.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/44558f273_KMSKMS767.tif.jp2/info.json",
+   "width": 8430,
+   "height": 11636,
+   "size": 101487906.89655173,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/44558f273_KMSKMS767.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/44558f273_KMSKMS767.tif.jp2/full/full/0/native.jpg",
+   "orientation": "portrait"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/r207ts30g_KMSKMS767.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/r207ts30g_KMSKMS767.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 5170,
+ "image_height": 6973,
+ "image_size": 25438538,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/r207ts30g_KMSKMS767.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9yMjA3dHMzMGdfS01TS01TNzY3LnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVM3NjciLCJudW0iOiIifV0=/KMS767.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#222222",
+  "#111111",
+  "#191909",
+  "#999999",
+  "#666666",
+  "#795025"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 9.72301,
+ "contrast": 2.2110002,
+ "saturation": 2.0423026,
+ "colortemp": 3.8639667,
+ "brightness": 2.5944474,
+ "artist": [
+  "Jacob Marrel"
+ ]
+}

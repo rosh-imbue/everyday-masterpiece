@@ -1,0 +1,139 @@
+{
+ "id": 100713,
+ "accession_number": "1920.1101",
+ "share_license_status": "CC0",
+ "tombstone": "Fragment of a Band with Abstract Pattern, 1500s. Italy, Venice. Bleached linen: needle lace, burato (twined ground and darned in one direction); overall: 5.1 x 25.5 cm (2 x 10 1/16 in.). The Cleveland Museum of Art, Gift of J. H. Wade, 1920.1101",
+ "current_location": null,
+ "title": "Fragment of a Band with Abstract Pattern",
+ "creation_date": "1500s",
+ "creation_date_earliest": 1500,
+ "creation_date_latest": 1599,
+ "artists_tags": [],
+ "culture": [
+  "Italy, Venice"
+ ],
+ "technique": "Bleached linen: needle lace, burato (twined ground and darned in one direction)",
+ "support_materials": [],
+ "department": "Textiles",
+ "collection": "T - Lace",
+ "type": "Lace",
+ "measurements": "Overall: 5.1 x 25.5 cm (2 x 10 1/16 in.)",
+ "dimensions": {
+  "overall": {
+   "height": 0.051,
+   "height_inch": 2,
+   "height_inch_fraction": 0.0,
+   "width": 0.255,
+   "width_inch": 10,
+   "width_inch_fraction": 0.0625
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 315890,
+    "title": "Renaissance lace rotation",
+    "description": "<i>Renaissance lace rotation</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 1, 2012-December 9, 2013).",
+    "opening_date": "2012-11-01T04:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "provenance": [
+  {
+   "description": "Ida Schiff Collection",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": 1
+  },
+  {
+   "description": "J.H. Wade",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": 2
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, Ohio",
+   "citations": [],
+   "footnotes": null,
+   "date": "1920-",
+   "sortorder": 3
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "The word <em>lace</em> derives from the Latin <em>laqueus</em>, meaning <em>noose</em>.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "In the <em>buratto</em> technique, the background pattern, known as the ground, is created by threads twined together. The tight twining on this ground contributes to the intricacy of the meandering geometric patterns.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q79493026"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1920.1101-fragment-of-a-band-w"
+  ]
+ },
+ "citations": [],
+ "url": "https://clevelandart.org/art/1920.1101",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1920.1101/1920.1101_web.jpg",
+   "width": "1263",
+   "height": "333",
+   "filesize": "395808",
+   "filename": "1920.1101_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1920.1101/1920.1101_print.jpg",
+   "width": "3400",
+   "height": "896",
+   "filesize": "2850891",
+   "filename": "1920.1101_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1920.1101/1920.1101_full.tif",
+   "width": "6435",
+   "height": "1696",
+   "filesize": "32767564",
+   "filename": "1920.1101_full.tif"
+  }
+ },
+ "alternate_images": [],
+ "creditline": "Gift of J. H. Wade",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 100713,
+ "creators": [],
+ "legal_status": "accessioned",
+ "accession_date": "1920-12-30T00:00:00",
+ "sortable_date": 1500,
+ "date_added_to_oa": null,
+ "date_text": "1500s",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [
+  "Needlepoint (Buratto or Darned Netting) Lace Insertion",
+  "Fragment with Abstract Pattern"
+ ],
+ "is_highlight": false,
+ "updated_at": "2026-05-29 05:26:40.358000"
+}

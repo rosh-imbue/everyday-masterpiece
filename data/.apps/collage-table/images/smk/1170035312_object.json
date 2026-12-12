@@ -1,0 +1,140 @@
+{
+ "id": "1170035312_object",
+ "created": "2020-03-21T15:24:08Z",
+ "modified": "2025-07-11T17:41:50Z",
+ "acquisition_date": "1898-01-01T00:00:00Z",
+ "acquisition_date_precision": "1898-12-31",
+ "dimensions": [
+  {
+   "part": "plademaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "118"
+  },
+  {
+   "part": "plademaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "190"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Dødsboauktioner samt eventuelt andre auktioner, danske. Ordnet efter efternavn. Mappe 96. Begyndelsesbogstaver: Kro",
+   "author": "Ubekendt",
+   "notes": "Kr. aukt. nr. 888. \"Dødsboet efter Professor, Medailleur F. C. KROHN . Mandag d. 12. Novbr. 1883 og følgende Dage\"",
+   "shelfmark": "C 40275 auk",
+   "year_of_publication": "[s.a.]"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "\"KONGELIGE PORCELAIN FABRIK I KIØBENHAVN\"",
+   "language": "English"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Engraving"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Hansen, Hans Christian",
+   "creator_forename": "Hans Christian",
+   "creator_surname": "Hansen",
+   "creator_date_of_birth": "1803-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1883-01-01T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_lref": "35281_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1828-01-01T00:00:00.000Z",
+   "end": "1828-12-31T00:00:00.000Z",
+   "period": "1828"
+  }
+ ],
+ "techniques": [
+  "Etching"
+ ],
+ "object_number": "KKS2603",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKS2603",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKS2603",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKS2603",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKS2603",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKS2603",
+ "production_dates_notes": [
+  "Værkdatering: (1828)"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/1n79h515j_kks2603.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/1n79h515j_kks2603.tif.jp2/info.json",
+   "width": 4292,
+   "height": 2871,
+   "size": 12753501.724137932,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/1n79h515j_kks2603.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/1n79h515j_kks2603.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  },
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/c821gn44p_kks2603.tif.reconstructed.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/c821gn44p_kks2603.tif.reconstructed.tif.jp2/info.json",
+   "width": 4292,
+   "height": 2871,
+   "size": 5941155.862068966,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/c821gn44p_kks2603.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/c821gn44p_kks2603.tif.reconstructed.tif.jp2/full/full/0/native.jpg",
+   "cropped": [
+    "true"
+   ],
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/bn999b67t_KKS2603_crop.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/bn999b67t_KKS2603_crop.tif.jp2/info.json",
+ "image_width": 4292,
+ "image_height": 2871,
+ "image_size": 5952769,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/bn999b67t_KKS2603_crop.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9ibjk5OWI2N3RfS0tTMjYwM19jcm9wLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1MyNjAzIiwibnVtIjoiIn1d/KKS2603.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#bbbbbb"
+ ],
+ "suggested_bg_color": [
+  "#111111"
+ ],
+ "entropy": 8.741732,
+ "contrast": 1.3190157,
+ "saturation": 1.108917,
+ "colortemp": 3.3960433,
+ "brightness": 8.522952,
+ "has_text": true,
+ "titles": [
+  {
+   "title": "Vignet til Den Kongelige Porcelænsfabrik København",
+   "type": "museumstitel",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Hans Christian Hansen"
+ ]
+}

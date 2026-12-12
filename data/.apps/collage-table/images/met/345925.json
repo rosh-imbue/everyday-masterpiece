@@ -1,0 +1,93 @@
+{
+ "objectID": 345925,
+ "isHighlight": false,
+ "accessionNumber": "63.547.4",
+ "accessionYear": "1963",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP-40756-001.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-40756-001.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 73905,
+   "role": "Artist",
+   "name": "Anonymous, French, 18th century",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500397994",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q4233718",
+   "gender": ""
+  },
+  {
+   "constituentID": 162827,
+   "role": "Artist",
+   "name": "After François Joseph Belanger",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500019469",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q327715",
+   "gender": ""
+  },
+  {
+   "constituentID": 34511,
+   "role": "Artist",
+   "name": "After Pierre Gouthière",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500001719",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q2093498",
+   "gender": ""
+  }
+ ],
+ "department": "Drawings and Prints",
+ "objectName": "Drawing Ornament & Architecture",
+ "title": "Drawing of a Chinese Celadon Vase with Gilt-Bronze Mounts",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Anonymous, French, 18th century",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "Anonymous, French, 18th century",
+ "artistNationality": "French",
+ "artistBeginDate": "1700",
+ "artistEndDate": "1800",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q4233718",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500397994",
+ "objectDate": "1782 (?)",
+ "objectBeginDate": 1782,
+ "objectEndDate": 1782,
+ "medium": "Pen and gray ink, watercolor, over graphite underdrawing",
+ "dimensions": "21 3/4 x 11 3/4 in.  (55.3 x 29.8 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 55.3,
+    "Width": 29.8
+   }
+  }
+ ],
+ "creditLine": "Gift of Raphael Esmerian, 1963",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Drawings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-06-16T15:24:05.89Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/345925",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

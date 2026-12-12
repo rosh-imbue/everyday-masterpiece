@@ -1,0 +1,262 @@
+{
+ "production": [
+  {
+   "label": "1633",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1633",
+     "type": "Period"
+    }
+   ],
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "England",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print",
+ "subjects": [
+  {
+   "label": "God",
+   "concepts": [
+    {
+     "id": "absgh8cu",
+     "label": "God",
+     "type": "Concept"
+    }
+   ],
+   "id": "absgh8cu",
+   "type": "Subject"
+  },
+  {
+   "label": "John Gerard",
+   "concepts": [
+    {
+     "id": "wckah2ty",
+     "label": "John Gerard",
+     "type": "Person"
+    }
+   ],
+   "id": "wckah2ty",
+   "type": "Subject"
+  },
+  {
+   "label": "Theophrastus",
+   "concepts": [
+    {
+     "id": "z893w3u2",
+     "label": "Theophrastus",
+     "type": "Person"
+    }
+   ],
+   "id": "z893w3u2",
+   "type": "Subject"
+  },
+  {
+   "label": "Pedanius Dioscorides",
+   "concepts": [
+    {
+     "id": "n3kuaez6",
+     "label": "Pedanius Dioscorides",
+     "type": "Person"
+    }
+   ],
+   "id": "n3kuaez6",
+   "type": "Subject"
+  },
+  {
+   "label": "Ceres",
+   "concepts": [
+    {
+     "id": "zvaavyry",
+     "label": "Ceres",
+     "type": "Person"
+    }
+   ],
+   "id": "zvaavyry",
+   "type": "Subject"
+  },
+  {
+   "label": "Pomona",
+   "concepts": [
+    {
+     "id": "duyjpjmu",
+     "label": "Pomona",
+     "type": "Person"
+    }
+   ],
+   "id": "duyjpjmu",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Top, God represented by the Tetragrammaton. Top row, left and right: Ceres and Pomona, with the garden of Eden between them. Middle row, left and right: Theophrastus and Dioscorides. Bottom row, left and right: an urn of flowers in a landscape, with the portrait of John Gerard between them</p>",
+ "items": [
+  {
+   "id": "rxtkvec2",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0002221/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0002221/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "t2wgxnxy",
+ "genres": [
+  {
+   "label": "Portrait prints",
+   "concepts": [
+    {
+     "id": "dhgr6mj5",
+     "label": "Portrait prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Title pages",
+   "concepts": [
+    {
+     "id": "vk973pu8",
+     "label": "Title pages",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Allegorical prints",
+   "concepts": [
+    {
+     "id": "rar2zuaz",
+     "label": "Allegorical prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "The herball or generall historie of plantes. Gathered by John Gerarde of London master in chirurgerie very much enlarged and amended by Thomas Johnson citizen ad apothecarye of London. Io. Payne sculps.\n\nLettering to the garden of Eden: Ecce dedi vobis omnes herbas sementantes semen, quae sunt. Gen. I.29. Excideret ne tibi divini muneris author / Praesentem monstrat quaelibet herba Deum.",
+ "title": "John Gerard: portrait and botanical motifs. Line engraving by J. Payne, 1633.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "kv4yw9k8",
+    "label": "John Payne",
+    "type": "Person"
+   },
+   "roles": [
+    {
+     "label": "engraver",
+     "type": "ContributionRole"
+    }
+   ],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "3488i"
+}

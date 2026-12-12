@@ -1,0 +1,105 @@
+{
+ "id": "1170086818_object",
+ "created": "2020-03-22T00:56:50Z",
+ "modified": "2025-07-11T18:07:14Z",
+ "acquisition_date": "1803-01-01T00:00:00Z",
+ "acquisition_date_precision": "1803-12-31",
+ "dimensions": [
+  {
+   "notes": "410 x 357 x 255 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "41"
+  },
+  {
+   "notes": "410 x 357 x 255 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "35.7"
+  },
+  {
+   "notes": "410 x 357 x 255 mm",
+   "part": "Netto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "25.5"
+  }
+ ],
+ "materials": [
+  "marble"
+ ],
+ "object_names": [
+  {
+   "name": "Sculpture in the round"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Wiedewelt, Johannes",
+   "creator_forename": "Johannes",
+   "creator_surname": "Wiedewelt",
+   "creator_date_of_birth": "1731-07-01T00:00:00.000Z",
+   "creator_date_of_death": "1802-12-17T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Johannes Wiedewelt var den første billedhugger som fik lod og del i det rekonstruerede kunstakademis rejsestipendier. Han konkurrerede sig ikke til legatet, da han var rejst før konkurrencerne var etableret. I Paris fik han tilknytning til Coustou d.y. og lærte også Jean Baptiste Pigalle at kende. Utvivlsomt tilegnede han sig disse kunstneres fremragende teknik, men det er vanskeligt at påvise direkte afhængighed deraf i hans senere værk. Dette blev helt afgørende præget af hans ophold i Rom. Her fik han lov at studere ved Det franske Akademi, da han medbragte en anbefaling fra Joachim Wasserschlebe til direktøren C.J. Natoire. Den store samling af tegninger og skitser, han havde samlet efter romerske monumenter viser, at han har orienteret sig særdeles bredt i den romerske kunst, han veg ikke tilbage for at skitsere adskillige af barokkens hovedværker som f.eks. Algardis og Berninis. De opulente fontæner og skulpturer i de romerske villahaver som Villa d'Estes og Pamphilis mangler heller ikke. Det blev dog museernes antikker, han først og fremmest viede sin interesse. W.s venskabs- og kærlighedsforhold til Johann Joachim Winckelmann kom utvivlsomt til at være af afgørende betydning for hans forståelse af den antikke kunst. Som den tyske kunsthistoriker kendte han kun den græske kunst gennem romerske kopier, men begejstringen for græsk ånd blev ham indpodet af Winckelmann. Sammen foretog de 1758 en rejse til Pompeji og Herculanum. W.s efterladte bogsamling viser, at han også under opholdet i Paris studerede antikken. Med kongegravmælerne i Roskilde tog W. ved hjemkomsten som den første hul på den nyklassicistiske kunst i Danmark. Endnu hans lange serie af gipsrelieffer til riddersalen på Christiansborg bar i formsproget præg af barokken, men man aner i de bevarede tegninger dertil lærdommen fra det antikke Rom. I motivernes symbolik udfolder den belæste kunstner sig allerede. Flere end tre dusin gravmæler udførte W. i løbet af tre tiår. De udgør en solid del af hans produktion samt hans levebrød, men er ikke den kunstnerisk mest spændende del. Han beherskede naturligvis dødens symbolik i alle facetter, og den anvendtes ikke uden en vis overfladiskhed. I de store opgaver, sarkofagen til A.G. Moltkes første hustru og Fr. Vs sarkofag spores en tydelig udvikling fra et buttet rokokoagtigt udtryk mod en mere moden, om end stivbenet, nyklassik. Sine største samlede arbejder fik Wiedewelt i det grønne, og det blev tillige de værker, han arbejdede friest med. Han opfattede haven ved Fredensborg som \"et Theater, hvorpaa jeg agter at opføre adskillige Decorationer\". Han fremstillede en omfangsrig serie store tegninger Til Kongen, som skulle være hans bud på slotshavens dekorering. Figurgrupperne var ikke påfaldende antikiserede trods de klassiske motiver, men i kombinationen med trægrupper af vekslende arter og figurgrupper som Danmark og Norge eller obelisker og søjler viser han en vågnende sans for den romantiske have. \"Den forblommede Antik\" peger langt ud over Jardins klassiske havekunst. Sammen med N.-H. Jardin foretog Wiedewelt en rejse til Frankrig og England. Hans rejsebeskrivelse fortæller i al sin kortfattethed om den interesse, hvormed han besøgte flere af de berømteste landskabelige haver og fik øjnene op for den ligesom tilfældige opstilling af haveskulpturer. Dette udnyttede han til fulde nogle år efter hjemkomsten, da han lagde mejsel til Høegh-Guldbergs nationalhistoriske anlæg, hegnet ved Jægerspris. Her lykkedes det bedre end andetsteds billedhuggeren at frigøre sig fra den romerske arv og lave noget som han kaldte \"vores eget\". Monumenterne over berømte danske, norske og holstenske er i de senere årtier blevet værdsat og berømmet blandt internationale kunsthistorikere. Symbolikken på støtterne går ud over almen symbolik imod det naturalistiske og mekanistiske og opstillingen frigør sig ganske fra det monumentale. W. fik ingen egentlige efterfølgere, hans kringlede lærdom var ikke for hvermand. I akademiforsamlingen har han vel i Abildgaard haft en kollega, der forstod ham, som det kan ses af dennes billede af arveprinsen i Jægerspris Hegn.",
+   "creator_lref": "3768_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1746-01-01T00:00:00.000Z",
+   "end": "1802-12-31T00:00:00.000Z",
+   "period": "1746-1802"
+  }
+ ],
+ "techniques": [
+  "Marble"
+ ],
+ "titles": [
+  {
+   "title": "Lidded Jar with Ram's Head Handles and a Border of Interlacing Pattern",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS5015",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS5015",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS5015",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS5015",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS5015",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS5015",
+ "production_dates_notes": [
+  "Værkdatering: 1746-1802",
+  "Påbegyndt: baseret på kunstnerens årstal afsluttet: baseret på kunstnerens årstal"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1329,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/cb1e5367-d514-42fd-8e5e-30b46ea45648.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/cb1e5367-d514-42fd-8e5e-30b46ea45648.jpg",
+ "colors": [
+  "#666666",
+  "#000000",
+  "#ffffff",
+  "#555555",
+  "#eeeeee",
+  "#dddddd"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 8.216086,
+ "contrast": 5.3764653,
+ "colortemp": 3.1102805,
+ "brightness": 4.6944666,
+ "artist": [
+  "Johannes Wiedewelt"
+ ]
+}

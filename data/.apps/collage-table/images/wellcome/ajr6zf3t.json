@@ -1,0 +1,182 @@
+{
+ "production": [
+  {
+   "label": "London (Change Alley) : S. Knights, 25 March 1841.",
+   "agents": [
+    {
+     "label": "S. Knights",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "25 March 1841",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "London (Change Alley)",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : mezzotint ; image 43 x 34.5 cm",
+ "subjects": [
+  {
+   "label": "Family",
+   "concepts": [
+    {
+     "id": "afg5sx9k",
+     "label": "Family",
+     "type": "Concept"
+    }
+   ],
+   "id": "afg5sx9k",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "gy7rqpaz",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0039187/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0039187/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "ajr6zf3t",
+ "genres": [
+  {
+   "label": "Mezzotints",
+   "concepts": [
+    {
+     "id": "kayu55xf",
+     "label": "Mezzotint engraving",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "The effects of idleness and extravagance. Painted by S.I.E. Jones. Engraved by J. Scott.",
+ "title": "A squalid family scene: domestic items lying around, the mother reading, the father doing nothing, and the child drinking out of the teapot. Mezzotint by J. Scott after S.J.E. Jones.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "gdkxkb2k",
+    "label": "Jones, Sidney James E., active 1840.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "mn4njc9a",
+    "label": "Scott, James, 1809?-1858",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "28661i"
+}

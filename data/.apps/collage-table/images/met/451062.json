@@ -1,0 +1,79 @@
+{
+ "objectID": 451062,
+ "isHighlight": false,
+ "accessionNumber": "51.197",
+ "accessionYear": "1951",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP-14132-001.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP-14132-001.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/151825.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP334251(a)..jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP334251.jpg"
+ ],
+ "constituents": null,
+ "department": "Islamic Art",
+ "objectName": "Carpet",
+ "title": "Carpet",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "late 16th–early 17th century",
+ "objectBeginDate": 1575,
+ "objectEndDate": 1625,
+ "medium": "Silk, metal wrapped thread; tapestry weave",
+ "dimensions": "L. 91 in. (231.1 cm)\r\nW. 55 in. (139.7 cm)\r\nWt. in mount 137 lbs. (62.1 kg)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 231.14,
+    "Width": 139.7
+   }
+  },
+  {
+   "elementName": "Mount",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Weight": 62.14279
+   }
+  }
+ ],
+ "creditLine": "H. O. Havemeyer Collection, Gift of Horace Havemeyer, 1951",
+ "geographyType": "Attributed to",
+ "city": "probably Kashan",
+ "state": "",
+ "county": "",
+ "country": "Iran",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Rugs",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-30T04:54:21.21Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/451062",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": "462"
+}

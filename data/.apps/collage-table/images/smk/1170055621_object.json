@@ -1,0 +1,139 @@
+{
+ "id": "1170055621_object",
+ "created": "2020-03-21T19:08:15Z",
+ "modified": "2025-07-11T17:51:19Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1787-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887-12-31",
+ "dimensions": [
+  {
+   "notes": "282 x 224 mm",
+   "part": "monteringsmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "282"
+  },
+  {
+   "notes": "282 x 224 mm",
+   "part": "monteringsmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "224"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Dürer-Katalog: ein Handbuch über Albrecht Dürers Stiche, Radierungen, Holzschnitte, deren Zustände, Ausgaben und Wasserzeichen",
+   "author": "Joseph Meder",
+   "notes": "nr. 277 I",
+   "shelfmark": "11088",
+   "year_of_publication": "1932"
+  },
+  {
+   "title": "The Illustrated Bartsch 10, Sixteenth Century German Artists, Albrecht Dürer: Albrecht Dürer",
+   "author": "Walter L. Strauss",
+   "notes": "nr. 143",
+   "shelfmark": "C 36179",
+   "year_of_publication": "1980"
+  },
+  {
+   "title": "Albrecht Dürer: das druckgraphische Werk",
+   "author": "Rainer Schoch",
+   "notes": "vol. II, nr. 145",
+   "shelfmark": "k2004-216",
+   "year_of_publication": "2001-2004"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Påskrift med blyant f.n. midtfor: \"B 143 I\"",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Woodcut"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Dürer, Albrecht",
+   "creator_forename": "Albrecht",
+   "creator_surname": "Dürer",
+   "creator_date_of_birth": "1471-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1528-01-01T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "MALE",
+   "creator_lref": "1650_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1507-12-31T00:00:00.000Z",
+   "end": "1528-12-31T00:00:00.000Z",
+   "period": "1507-1528"
+  }
+ ],
+ "techniques": [
+  "Woodcut, laid down on heavier paper, and framed with pen and brown ink"
+ ],
+ "titles": [
+  {
+   "title": "Interlaced Cord Pattern with Seven Wreaths",
+   "notes": "Eng. titel som i The Ill. Barsch",
+   "type": "oeuvre catalog",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb9746",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb9746",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb9746",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb9746",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb9746",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb9746",
+ "print_state": [
+  "Bartsch I; Meder I"
+ ],
+ "production_dates_notes": [
+  "Værkdatering: Efter 1507",
+  "Datering iflg. Schoch: efter 1507"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/9w032634x_kksgb9746.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/9w032634x_kksgb9746.tif.jp2/info.json",
+ "image_width": 4855,
+ "image_height": 6119,
+ "image_size": 30742401,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/9w032634x_kksgb9746.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi85dzAzMjYzNHhfa2tzZ2I5NzQ2LnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjk3NDYiLCJudW0iOiIifV0=/KKSgb9746.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#555555",
+  "#ffffff",
+  "#fff1dc"
+ ],
+ "suggested_bg_color": [
+  "#555555"
+ ],
+ "entropy": 9.672956,
+ "contrast": 5.2128487,
+ "saturation": 1.469391,
+ "colortemp": 3.4768915,
+ "brightness": 5.3369217,
+ "artist": [
+  "Albrecht Dürer"
+ ]
+}

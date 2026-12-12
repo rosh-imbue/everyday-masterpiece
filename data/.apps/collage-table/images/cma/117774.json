@@ -1,0 +1,404 @@
+{
+ "id": 117774,
+ "accession_number": "1938.392",
+ "share_license_status": "CC0",
+ "tombstone": "Dancers in a Pavilion, 1720s. Jean-Baptiste Pater (French, 1695–1736). Oil on canvas; framed: 79.5 x 70 x 10.5 cm (31 5/16 x 27 9/16 x 4 1/8 in.); unframed: 55.3 x 47 cm (21 3/4 x 18 1/2 in.). The Cleveland Museum of Art, Gift of Commodore Louis D. Beaumont, 1938.392",
+ "current_location": "216B French and German",
+ "title": "Dancers in a Pavilion",
+ "creation_date": "1720s",
+ "creation_date_earliest": 1720,
+ "creation_date_latest": 1729,
+ "artists_tags": [
+  "male"
+ ],
+ "culture": [
+  "France"
+ ],
+ "technique": "oil on canvas",
+ "support_materials": [],
+ "department": "European Painting and Sculpture",
+ "collection": "P - French 18th Century",
+ "type": "Painting",
+ "measurements": "Framed: 79.5 x 70 x 10.5 cm (31 5/16 x 27 9/16 x 4 1/8 in.); Unframed: 55.3 x 47 cm (21 3/4 x 18 1/2 in.)",
+ "dimensions": {
+  "framed": {
+   "height": 0.795,
+   "height_inch": 31,
+   "height_inch_fraction": 0.3125,
+   "width": 0.7,
+   "width_inch": 27,
+   "width_inch_fraction": 0.5625,
+   "depth": 0.105,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.125
+  },
+  "unframed": {
+   "height": 0.553,
+   "height_inch": 21,
+   "height_inch_fraction": 0.75,
+   "width": 0.47,
+   "width_inch": 18,
+   "width_inch_fraction": 0.5
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 312341,
+    "title": "The Silver Jubilee Exhibition",
+    "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+    "opening_date": "1941-06-23T04:00:00"
+   },
+   {
+    "id": 355594,
+    "title": "Exhibition of the Month: Masterpieces in Miniature",
+    "description": "<i>Exhibition of the Month: Masterpieces in Miniature</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 3-August 29, 1949).",
+    "opening_date": "1949-06-03T04:00:00"
+   },
+   {
+    "id": 300842,
+    "title": "The Dance in Art",
+    "description": "<i>The Dance in Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 20-August 17, 1955).",
+    "opening_date": "1955-05-20T04:00:00"
+   },
+   {
+    "id": 361348,
+    "title": "Mozart and the Age of Reason",
+    "description": "<i>Mozart and the Age of Reason</i>. The Nelson-Atkins Museum of Art, Kansas City, MO (organizer) (January 15-February 29, 1956).",
+    "opening_date": "1956-01-15T05:00:00"
+   },
+   {
+    "id": 518973,
+    "title": "Masterpieces of Art",
+    "description": "<i>Masterpieces of Art</i>. Century 21 Exposition, Seattle, WA (organizer) (April 21-September 4, 1962).",
+    "opening_date": "1962-04-21T05:00:00"
+   },
+   {
+    "id": 304561,
+    "title": "Visions of Landscape: East and West",
+    "description": "<i>Visions of Landscape: East and West</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 17-March 21, 1982).",
+    "opening_date": "1982-02-17T05:00:00"
+   },
+   {
+    "id": 310235,
+    "title": "Lutes, Lovers, and Lyres: Musical Imagery in the Collection",
+    "description": "<i>Lutes, Lovers, and Lyres: Musical Imagery in the Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 14-June 11, 1989).",
+    "opening_date": "1989-02-14T05:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>Ausstellung von Gemälden älterer Miester im Berliner Privatbesitz</em>, Königl Akademie der Künste, Berlin, Germany (1883).",
+    "opening_date": null
+   },
+   {
+    "description": "<em>French XVIII-Century Art</em>, Fogg Art Museum, Cambridge, Massachusetts, (1931).",
+    "opening_date": "1931-01-01T00:00:00"
+   },
+   {
+    "description": "<em>Three French Reigns, Louis XIV, XV, and XVI</em>, 25 Park Lane, London, England (February 21-April 5, 1933).",
+    "opening_date": "1933-02-21T00:00:00"
+   },
+   {
+    "description": "<em>Masterpieces of Art</em>, New York World's Fair, New York, NY, (May 11-October 28, 1940).",
+    "opening_date": "1940-05-11T00:00:00"
+   },
+   {
+    "description": "<em>French Painting, 1100-1900</em>, Carnegie Institute, Pittsburgh, PA (October 18-December 2, 1951).",
+    "opening_date": "1951-10-18T00:00:00"
+   },
+   {
+    "description": "<em>18th Century French Painting</em>, Minneapolis Institute of Art, (October 5-November 5, 1954).",
+    "opening_date": "1954-10-05T00:00:00"
+   },
+   {
+    "description": "<em>Great French Paintings-An Exhibition in Memory of Chauncey McCormick</em>, Art Institute of Chicago, Chicago, IL (January 20-February 20, 1955).",
+    "opening_date": "1955-01-20T00:00:00"
+   },
+   {
+    "description": "<em>Age of Elegance, The Rococo and Its Effect</em>, Baltimore Museum of Art, (April 25-June 14, 1959).",
+    "opening_date": "1959-04-25T00:00:00"
+   },
+   {
+    "description": "<em>Masterpieces of Art</em>, Fine Arts Pavilion, Seattle World's Fair, (April 21-September 4, 1962).",
+    "opening_date": "1962-04-21T00:00:00"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "Frederick the Great (1712-1786), Palace Sans-Souci, Potsdam, Germany",
+   "citations": [],
+   "footnotes": null,
+   "date": "probably by 1773",
+   "sortorder": null
+  },
+  {
+   "description": "German Imperial Family",
+   "citations": [],
+   "footnotes": null,
+   "date": "Until 1926",
+   "sortorder": null
+  },
+  {
+   "description": "Joseph Duveen (1869-1939), London, England",
+   "citations": [],
+   "footnotes": null,
+   "date": "By 1931",
+   "sortorder": null
+  },
+  {
+   "description": "Commodore and Mrs. Louis Dudley Beaumont, (1857-1942), Cap d'Antibes, France, by gift to the Cleveland Museum of Art",
+   "citations": [],
+   "footnotes": null,
+   "date": "-1938",
+   "sortorder": null
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "1938-",
+   "sortorder": 5
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": null,
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "Jean-Baptiste Pater was the sole student of the early 18th-century artist Antoine Watteau (1684–1721). Upon Watteau's death, Pater finished some of his teacher's compositions and copied them for reproduction. Due to this association, Pater was in the position to capitalize on the popularity of the <em>fête galante</em> genre invented by Watteau. This genre was based on the fêtes held by the aristocracy to escape the tedium of life at the French court, and depict the same amusements: conversation, music, dance, and the pursuit of love. <em>Dancers in a Pavilion</em> is a pastiche of several works by Watteau. The couple in this painting is most likely performing the minuet, which was considered the most flirtatious of dances.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q60514201"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1938.392-dancers-in-a-pavilio"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "Oesterreich, Matthieu.<em> Déscription de tout l'intérieur des deux palais de Sans-Souci, de ceux de Potsdam, et de Charlottenbourg.</em> 1773.",
+   "page_number": "p. 107, no. 543",
+   "url": ""
+  },
+  {
+   "citation": "Ad. Braun &amp; Cie. <em>Ausstellung von Gemälden älterer Meister im Berliner Privat</em>-Besitz ... in der Königl. Akademie der Künste in Berlin ... 1883. [Dornach i. Els.]: [A. Braun &amp; Cie], 1883.",
+   "page_number": "cat. no. 41",
+   "url": ""
+  },
+  {
+   "citation": "Seidel, Paul. <em>Französische kunstwerke des XVIII jahrhunderts im besitze seiner majestät des deutschen kaisers und königs von Preussen.</em> 1900.",
+   "page_number": "p. 144, no. 153",
+   "url": ""
+  },
+  {
+   "citation": "Staley, Edgcumbe. <em>Watteau and His School</em>. London: G. Bell and Sons, 1902.",
+   "page_number": "p. 136",
+   "url": ""
+  },
+  {
+   "citation": "Seidel, Paul, Wilhelm Bode, and Max J. <em>Friedländer. Gemälde alter meister: im besitze Seiner Majestät des deutschen Kaisers und königs von Preussen</em>. Berlin: R. Bong, 1906.",
+   "page_number": "p. 138",
+   "url": ""
+  },
+  {
+   "citation": "Seidel, Paul. <em>Friedrich der Grosse und die französische Malerei seiner Zeit. </em>Berlin &amp; Leipzig, 1912.",
+   "page_number": "p. 41",
+   "url": ""
+  },
+  {
+   "citation": "Foerster, C. F. <em>Das Neue Palais bei Potsdam.</em> Berlin: Deutscher Kunstverlag, 1923.",
+   "page_number": "p. 61",
+   "url": ""
+  },
+  {
+   "citation": "Ingersoll-Smouse, Florence. <em>Pater</em>. Paris: Les Beaux-arts, édition d'études et de documents, 1928.",
+   "page_number": "p. 55, no. 241",
+   "url": ""
+  },
+  {
+   "citation": "Dimier, Louis.<em> Les peintres français du XVIIIe siècle</em>, histoire des vies et catalogue des œuvres. Paris: Les Éditions G. van Oest, 1928.",
+   "page_number": "I, 40, no. 111",
+   "url": ""
+  },
+  {
+   "citation": "Valentiner, Wilhelm Reinhold, Ludwig Burchard, and Alfred Scharf.<em> Unknown Masterpieces in Public and Private Collection</em>s. New York: E. Weyhe, 1930.",
+   "page_number": "I, 77",
+   "url": ""
+  },
+  {
+   "citation": "Gilman, Margaret E.<em> Fogg Art Museum, Notes</em>. Cambridge: Harvard Univ. Press, 1931.",
+   "page_number": "310, fig. 1",
+   "url": ""
+  },
+  {
+   "citation": "Maurois, André. <em>Three French Reigns: Louis XIV, XV and XVI</em>. [London]: [publisher not identified], 1933.",
+   "page_number": "cat. no 101",
+   "url": ""
+  },
+  {
+   "citation": "Francis, Henry S. “‘La Danse Dans Un Pavillon’ by Jean Antoine Watteau: Gift of Commodore Louis D. Beaumont.” <em>The Bulletin of the Cleveland Museum of Art</em> 26, no. 2 (1939).",
+   "page_number": "pp. 16-17, illus. p. 14 and cover",
+   "url": "https://www.jstor.org/stable/25137985"
+  },
+  {
+   "citation": "New York World's Fair, Walter Pach, and Christopher Lazare.<em> Catalogue of European &amp; American Paintings, 1500-1900; </em>Introduction and Descriptions by Walter Pach, Biographies and Notes Compiled by Christopher Lazare, with the Assistance of Anne A. Wallis, Marion Haviland and Simonetta De Vries. Masterpieces of Art, New York World's Fair, May to October, 1940. [New York]: Art Aid Corporation, 1940.",
+   "page_number": "p. 145, cat. no. 211",
+   "url": ""
+  },
+  {
+   "citation": "Duveen Brothers. <em>Duveen Pictures in Public Collections of America: A Catalogue Raisonné with Three Hundred Illustrations of Paintings by the Great Masters, Which Have Passed Through the House of Duveen</em>. New York: William Bradford Press, 1941.",
+   "page_number": "no. 239",
+   "url": ""
+  },
+  {
+   "citation": "Milliken, William. \"Silver Jubilee Exhibition.\" <em>The Bulletin of the Cleveland Museum of Art </em>28, no.6 (June 1941): 88-108",
+   "page_number": "Reproduced\" p. 95; Mentioned: p. 106",
+   "url": "https://www.jstor.org/stable/25140932"
+  },
+  {
+   "citation": "<em>Paintings in the Cleveland Museum of Art.</em> [Cleveland]: The Cleveland Museum of Art, 1945.",
+   "page_number": "Reproduced: p. 29",
+   "url": "https://archive.org/details/CMAPaintings1945/page/n37"
+  },
+  {
+   "citation": "Carnegie Institute. <em>French Painting, 1100-1900.</em> 1951.",
+   "page_number": "cat. no. 77",
+   "url": ""
+  },
+  {
+   "citation": "Art Institute of Chicago. <em>Great French Paintings: An Exhibition in Memory of Chauncey McCormick </em>; January 20th Through February 20th. 1955.",
+   "page_number": "cat. no. 39, pl. 39",
+   "url": ""
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+   "page_number": "Mentioned and Reproduced: cat. no. 484",
+   "url": "https://archive.org/details/CMAHandbook1958/page/n89"
+  },
+  {
+   "citation": "Baltimore Museum of Art. <em>Age of Elegance: The Rococo and Its Effect.</em> Baltimore. Mus. Of Art. Catalogues. 1947-1967. 1959.",
+   "page_number": "p. 44",
+   "url": ""
+  },
+  {
+   "citation": "Century 21 Exposition, and William Mathewson Milliken. <em>Masterpieces of Art: Fine Arts Pavilion,</em> April 21 to September 4, 1962 : Catalogue : Seattle World's Fair, April 21 to October 21, 1962. [Seattle, Wash.]: Century 21 Expositions, 1962.",
+   "page_number": "cat. no. 34, repr. p. 83",
+   "url": ""
+  },
+  {
+   "citation": "Jaffé, Michael, \"The Cleveland Museum of Art: The Figurative Arts of the West ca. 1400-1800,\" <em>Apollo</em> LXVIII (December 1963).",
+   "page_number": "p. 457",
+   "url": ""
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+   "page_number": "Reproduced: p. 132",
+   "url": "https://archive.org/details/CMAHandbook1966/page/n156"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+   "page_number": "Reproduced: p. 133",
+   "url": "https://archive.org/details/CMAHandbook1969/page/n157"
+  },
+  {
+   "citation": "Ferré, Jean, Raoul Brié, Georges Mathieu, Michel Watteau, and Ismael Torrecilla. <em>Watteau</em>. 1972.",
+   "page_number": "II, pl. 512, and III, 1073, no. p62",
+   "url": ""
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+   "page_number": "Reproduced: p. 176",
+   "url": "https://archive.org/details/CMAHandbook1978/page/n196"
+  },
+  {
+   "citation": "The Cleveland Museum of Art.<em> The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries.</em> Cleveland, OH: The Cleveland Museum of Art, 1982.",
+   "page_number": "Reproduced: p. 108; Mentioned: p. 109-110",
+   "url": null
+  },
+  {
+   "citation": "Vogtherr, Christoph Martin, Jens Bartoll, Ursula Baumer, Johann Koller, and Irene Fiedler.<em> Französische Gemälde</em>. Berlin: Akademie Verlag, 2011.",
+   "page_number": "pp. 656-657, Kat# A5",
+   "url": ""
+  },
+  {
+   "citation": "Schwarzer, Marjorie. Riches, Rivals, and Radicals: A History of Museums in the United States. 2020.",
+   "page_number": "Referenced and mentioned; p. 21",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1938.392",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1938.392/1938.392_web.jpg",
+   "width": "743",
+   "height": "893",
+   "filesize": "494617",
+   "filename": "1938.392_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1938.392/1938.392_print.jpg",
+   "width": "2830",
+   "height": "3400",
+   "filesize": "7057323",
+   "filename": "1938.392_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1938.392/1938.392_full.tif",
+   "width": "4511",
+   "height": "5419",
+   "filesize": "73369768",
+   "filename": "1938.392_full.tif"
+  }
+ },
+ "alternate_images": [],
+ "creditline": "Gift of Commodore Louis D. Beaumont",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 117774,
+ "creators": [
+  {
+   "id": 1927,
+   "description": "Jean-Baptiste Pater (French, 1695–1736)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1695",
+   "death_year": "1736",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1938-11-30T00:00:00",
+ "sortable_date": 1720,
+ "date_added_to_oa": null,
+ "date_text": "1720s",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "cover",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [
+  "Minuet in a Pavilion"
+ ],
+ "is_highlight": false,
+ "updated_at": "2026-08-22 11:53:11.884000"
+}

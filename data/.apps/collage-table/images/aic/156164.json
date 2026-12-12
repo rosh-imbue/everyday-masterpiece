@@ -1,0 +1,178 @@
+{
+ "data": {
+  "id": 156164,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/156164",
+  "is_boosted": false,
+  "title": "Trouser Band",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhCgAFAPUAAF5bTl9cTmlpW25sW21sXG1tX29vXmlkYG1oY29rZmtpaW1qaXBrZ3BsaHFtaHBsaXFta3NvbHBwYXp0ZHt2ZouFf5eSfZmUf4OBgoeFh46Ig5qUgJ2XgZyXg6Kchq+ij7CijLWup7Ouq7qyp7uzp7awqr20qLy0qb62q7y1rcq3mMu5nMm5n8+8ns28oM6/pgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAKAAUAAAYuwNIphDKRRqWUqAJiuVqq1eujWUw4lktn46EoIoCBgFAwSAKQDILReDgaiQMmCAA7",
+   "width": 4313,
+   "height": 2212,
+   "alt_text": "A work made of forty-four pairs and eight odd pieces of embroidered sleeve, ankle bands, etc. on gauze.."
+  },
+  "main_reference_number": "1964.1028.26a",
+  "has_not_been_viewed_much": true,
+  "boost_rank": null,
+  "date_start": 1875,
+  "date_end": 1900,
+  "date_display": "Qing dynasty (1644–1911), 1875/1900",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "Han-Chinese\nChina",
+  "place_of_origin": "China",
+  "description": null,
+  "short_description": null,
+  "dimensions": "16 × 33.3 cm (6 3/8 × 13 1/8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 33,
+    "height": 16,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Forty-four pairs and eight odd pieces of embroidered sleeve, ankle bands, etc. on gauze.",
+  "inscriptions": null,
+  "credit_line": "Bequest of Russell Tyson",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 4,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 22.9291,
+  "color": {
+   "h": 38,
+   "l": 50,
+   "s": 19,
+   "percentage": 0.20484600852335136,
+   "population": 746
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Costume and Accessories",
+  "artwork_type_id": 12,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": 87637,
+  "artist_title": "Han-Chinese",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   87637
+  ],
+  "artist_titles": [
+   "Han-Chinese"
+  ],
+  "category_ids": [
+   "PC-14"
+  ],
+  "category_titles": [
+   "Textiles"
+  ],
+  "term_titles": [
+   "costume - embroidery",
+   "embroidery",
+   "costume"
+  ],
+  "style_id": null,
+  "style_title": null,
+  "alt_style_ids": [],
+  "style_ids": [],
+  "style_titles": [],
+  "classification_id": "TM-11669",
+  "classification_title": "costume - embroidery",
+  "alt_classification_ids": [
+   "TM-158",
+   "TM-81"
+  ],
+  "classification_ids": [
+   "TM-11669",
+   "TM-158",
+   "TM-81"
+  ],
+  "classification_titles": [
+   "costume - embroidery",
+   "embroidery",
+   "costume"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": null,
+  "alt_material_ids": [],
+  "material_ids": [],
+  "material_titles": [],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "3d4e1013-fd83-7e3e-5afe-93f3694a1ff5",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1964.1028.26a"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Trouser Band"
+    ],
+    "weight": 6,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-10-13T15:42:07-05:00",
+  "updated_at": "2026-10-22T14:17:26-05:00",
+  "timestamp": "2026-12-08T06:32:09-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

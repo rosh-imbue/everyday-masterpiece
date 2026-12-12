@@ -1,0 +1,224 @@
+{
+ "id": "1170024700_object",
+ "created": "2020-03-21T13:09:25Z",
+ "modified": "2026-11-13T09:38:43Z",
+ "backside_protection": true,
+ "acquisition_date": "1747-01-01T00:00:00Z",
+ "acquisition_date_precision": "1747",
+ "dimensions": [
+  {
+   "notes": "665 x 550 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "66.5"
+  },
+  {
+   "notes": "665 x 550 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "55"
+  },
+  {
+   "notes": "787 x 670 x 66 mm",
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "78.7"
+  },
+  {
+   "notes": "787 x 670 x 66 mm",
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "67"
+  },
+  {
+   "notes": "787 x 670 x 66 mm",
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "6.6"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Det kongelige danske Kunstkammer 1775, vol. I-III",
+   "author": "Bente Gundestrup",
+   "year_of_publication": "2026"
+  },
+  {
+   "title": "Studier i holländskt stillebenmåleri under 1600-talet",
+   "author": "Ingvar Bergström",
+   "notes": "p. 282 pl. IV",
+   "shelfmark": "17847",
+   "year_of_publication": "1947"
+  },
+  {
+   "title": "Holländskt stillebenmåleri under 1600-talet",
+   "author": "Ingvar Bergström",
+   "notes": "p. 282 pl. IV",
+   "shelfmark": "17847",
+   "year_of_publication": "1947"
+  },
+  {
+   "title": "Intentionen der holländischen Stillebenmalerei zwischen 1640 und 1680",
+   "author": "Juliane Pilz-v.Stein",
+   "notes": "p. 77, 135 nr. 79",
+   "shelfmark": "37533",
+   "year_of_publication": "1965"
+  },
+  {
+   "title": "Willem Kalf 1619 - 1693",
+   "author": "Lucius Grisebach",
+   "notes": "p. 140, kat. 116, afb. [? ulæseligt] 125, p. 157 [? igen ulæseligt]",
+   "shelfmark": "38643",
+   "year_of_publication": "1974"
+  },
+  {
+   "title": "Dutch still-life painting from the 16th to the 18th centuries in Danish collections",
+   "author": "Poul Gammelbo",
+   "notes": "no. 109 (afb.)",
+   "shelfmark": "91-136",
+   "year_of_publication": "1960"
+  },
+  {
+   "title": "Willem Kalf 1619-1693",
+   "author": "Lucius Grisebach",
+   "notes": "omt. p. 127-128, afb. p. 129",
+   "shelfmark": "C 35786",
+   "year_of_publication": "2006"
+  },
+  {
+   "title": "Holländsk guldålder: Rembrandt, fran Hals och deras samtida",
+   "author": "Görel Cavalli-Björkman",
+   "notes": "Afb. p. 170, omt. p. 168",
+   "shelfmark": "D 31440",
+   "year_of_publication": "2005"
+  },
+  {
+   "title": "\"Art in 17th century Holland\" at the National Gallery",
+   "author": "Keith Roberts",
+   "notes": "p. 783"
+  },
+  {
+   "title": "Pots and Pans",
+   "author": "Arthur Edwin Bye",
+   "notes": "p. 37",
+   "year_of_publication": "1921"
+  },
+  {
+   "title": "100 mesterværker",
+   "author": "Eva Friis",
+   "notes": "p. 80, afb. p. 81 (F)",
+   "shelfmark": "k1996-233",
+   "year_of_publication": "1996"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Holländsk guldålder",
+   "date_start": "2005-09-22T00:00:00.000Z",
+   "date_end": "2006-01-08T00:00:00.000Z",
+   "venue": "Nationalmuseum, Stockholm"
+  },
+  {
+   "exhibition": "Ufortalte historier",
+   "date_start": "2017-05-06T00:00:00.000Z",
+   "date_end": "2017-12-30T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "100 Mesterværker",
+   "date_start": "1996-06-23T00:00:00.000Z",
+   "date_end": "1996-08-04T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "W KALF 1662",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Kalf, Willem",
+   "creator_forename": "Willem",
+   "creator_surname": "Kalf",
+   "creator_date_of_birth": "1619-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1693-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_lref": "791_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1662-01-01T00:00:00.000Z",
+   "end": "1662-12-31T00:00:00.000Z",
+   "period": "1662"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Still Life with a Chinese Porcelain Bowl",
+   "language": "engelsk"
+  }
+ ],
+ "notes": [
+  "Catalogue numbers:\r\n- Cat. 1864 no. 262\r\n- Cat. 1875 no. 173\r\n- Cat. 1904 no. 170\r\n- Cat. 1922 no. 384\r\n- Cat. 1946 no. 355\r\n"
+ ],
+ "number_of_parts": 1,
+ "object_history_note": [
+  "18 February 1747: the King ordered Wahl to select paintings for the Kunstkammer from the cabinet purchased in 1744, 105 paintings went to the Kunstkammer (cf. a121-122) (see Wahls Manual, p. 40.a; Spec. Fol. 45a,4 & 54b, no. 4; Mahlereÿen, No. 1; Das Concept zum Kunstkammer Inventarium 2ten Tome: Transferred in Wahls Time (cf. a1-a120), p. 52); 1775 Kunstkammer 42/a169 (Gundestrup 2026); 1827 to Fredensborg, nr. 43; Spengler Fredensborg Slot, no. 436; 1840 to the Royal Art Gallery, no. 384."
+ ],
+ "object_number": "KMS384",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS384",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS384",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS384",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS384",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS384",
+ "production_dates_notes": [
+  "1662"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1309,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/d3668588-1832-40f0-b1b8-91d692e43054.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/d3668588-1832-40f0-b1b8-91d692e43054.jpg",
+ "colors": [
+  "#040a14",
+  "#111111",
+  "#03140e",
+  "#382510"
+ ],
+ "suggested_bg_color": [
+  "#382510"
+ ],
+ "entropy": 9.608213,
+ "contrast": 1.754883,
+ "saturation": 3.3893476,
+ "colortemp": 3.0408604,
+ "brightness": 1.0996327,
+ "has_text": true,
+ "artist": [
+  "Willem Kalf"
+ ]
+}

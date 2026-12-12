@@ -1,0 +1,284 @@
+{
+ "data": {
+  "id": 16343,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/16343",
+  "is_boosted": false,
+  "title": "Fishing Boats in a Calm",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBgAFAPQAACglHjMvJkA8MFFPQVJPRFZVSFpYS3ZzaXh2a3h5eIKBeYCAf4OEgYOEgoeJh4qLiI6Pj5OTkZOUk5aXlJqbm5+fmpucnJ2enaWhkqGhnqWln6mooayspgAAAAAAAAAAACH5BAAAAAAALAAAAAAGAAUAAAUYINNo2ZI80TZRDsZJlwUFh1YhCiAQxlCEADs=",
+   "width": 9382,
+   "height": 7465,
+   "alt_text": "A work made of oil on canvas."
+  },
+  "main_reference_number": "1933.1068",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1651,
+  "date_end": 1651,
+  "date_display": "1651",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Jan van de Cappelle (Dutch, 1626–1679)",
+  "place_of_origin": "Netherlands",
+  "description": null,
+  "short_description": null,
+  "dimensions": "57.6 × 71.2 cm (22 11/16 × 28 in.); Framed: 78.7 × 93.4 × 5.7 cm (31 × 36 3/4 × 2 1/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 71,
+    "height": 57,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 5,
+    "width": 93,
+    "height": 78,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": "Inscribed lower right: J. v Cappelle 1651",
+  "credit_line": "Mr. and Mrs. Martin A. Ryerson Collection",
+  "catalogue_display": null,
+  "publication_history": "Art Institute of Chicago, Catalogue of Paintings, Sculpture, and Other Objects in the Museum (Chicago: Art Institute of Chicago, 1894), p. 64, no. 166.\n\nArt Institute of Chicago, General Catalogue of Paintings, Sculpture and Other Objects in the Museum (Chicago: Art Institute of Chicago, 1913), p. 196, no. 2077.\n\nArt Institute of Chicago, General Catalogue of Paintings, Sculpture and Other Objects in the Museum (Chicago: Art Institute of Chicago, 1914), p. 207, no. 2077. \n\nArt Institute of Chicago, Catalogue of Paintings, Drawings, Sculpture and Architecture (Chicago: Art Institute of Chicago, 1917), p. 163. \n\nArt Institute of Chicago, Handbook of Sculpture, Architecture, Paintings and Drawings (Chicago: Art Institute of Chicago, 1920), p. 61. \n\nArt Institute of Chicago, Handbook of Sculpture, Architecture and Paintings (Chicago: Art Institute of Chicago, 1922), p. 70. \n\nArt Institute of Chicago, Handbook of Sculpture, Architecture, and Paintings (Chicago: Art Institute of Chicago, 1923), p. 70. \n\nC. Hofstede de Groot, A Catalogue Raisonné of the Works of the Most Eminent Dutch Painters of the Seventeenth Century Based on the Work of John Smith, vol. 7 (London: MacMillan, 1923), pp. 186–7, no. 110.\n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection (Chicago: Art Institute of Chicago, 1925), p. 159, no. 2012. \n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection (Chicago: Art Institute of Chicago, 1932), p. 179. \n\nW. R. Valentiner, “Jan van de Cappelle,” Art Quarterly 4 (1941), pp. 282, 287, fig. 12.\n\nArt Institute of Chicago, Paintings in the Art Institute of Chicago: A Catalogue of the Picture Collection (Chicago: Art Institute of Chicago, 1961), p. 67. \n\nWolfgang Stechow, Dutch Landscape Painting of the Seventeenth Century (London: Phaidon, 1966), p. 117, fig. 231.\n\nMargarita Russell, Jan van de Cappelle, 1624/6–1679 (Leigh-on-Sea; F. Lewis, 1975), pp. 23–4, fig. 8.\n\nSuzanne Folds McCullagh, “‘A Finesse of the Crayon,’ Eighteenth-Century French Portraits in Pastel,” Art Institute of Chicago Museum Studies: Old Masters at the Art Institute of Chicago 32, 2 (2006), p. 89 n. 3. \n\nFrederik J. Duparc, Golden: Dutch and Flemish Masterworks from the Rose-Marie and Eijk van Otterloo Collection, exh. cat. (Salem, Massachusetts: Peabody Essex Museum, 2011), pp. 113, 116, fig. 2, under cat. 15.",
+  "exhibition_history": "London, Royal Academy, Winter Exhibition, 1878, cat. 107. \n\nArt Institute of Chicago, Paintings, Sculpture, and Other Objects of Art Exhibited at the New Museum, January 1894, cat. 166.\n\nToledo Museum of Art, Catalogue of The Inaugural Exhibition, 1912, cat. 214.\n\nDetroit Institute of Arts, Five Centuries of Marine Painting, March 6–April 5, 1942, cat. 26.",
+  "provenance_text": "Probably François Sallé, by 1817; his sale, Paillet, Paris, November 27, 1817, lot 5 for 101 francs to Benoist Montigneul [Burton Fredericksen kindly suggested the connection to this lot, based on the date of 1651; annotated copy of the sale catalogue in the British Library, copy in curatorial file]. J. Louis Miéville, London, 1878 [according to Hofstede de Groot 1923]. Presumably Prince Paul Demidoff (died 1885); offered, his sale, Florence, Pillet, Le Roy and Mannheim, March 15-April 10, 1880, lot 1071, engraved, bought in; by descent to Princess Demidoff (formerly Princess Lise Troubetzkoi), 1885; sold through Durand-Ruel, Paris, June 1890, as part of a group of Dutch and Flemish paintings, many from the Demidoff collection, with funds advanced by Martin A. Ryerson and other trustees of the Art Institute [annual report 1891]; the picture was in Ryerson’s private collection and intermittently on loan to the Art Institute by 1894; bequeathed to the Art Institute in 1933.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1933,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 10.0668,
+  "color": {
+   "h": 49,
+   "l": 58,
+   "s": 48,
+   "percentage": 0.00017678682867411645,
+   "population": 1
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 51753,
+  "artist_title": "Jan van de Cappelle",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   51753
+  ],
+  "artist_titles": [
+   "Jan van de Cappelle"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "oil on canvas",
+   "fishing",
+   "oil paint (paint)",
+   "17th Century",
+   "oil painting",
+   "figures",
+   "men",
+   "fisherman",
+   "bird",
+   "sky",
+   "fish",
+   "boats",
+   "boatman",
+   "clouds",
+   "water",
+   "dutch",
+   "oil paintings (visual works)",
+   "paint",
+   "canvas",
+   "paint",
+   "painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "painting",
+   "european painting"
+  ],
+  "style_id": "TM-13770",
+  "style_title": "17th Century",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-13770"
+  ],
+  "style_titles": [
+   "17th Century"
+  ],
+  "classification_id": "TM-66",
+  "classification_title": "oil on canvas",
+  "alt_classification_ids": [
+   "TM-15692",
+   "TM-78",
+   "TM-10387",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-66",
+   "TM-15692",
+   "TM-78",
+   "TM-10387",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "oil on canvas",
+   "dutch",
+   "oil paintings (visual works)",
+   "paint",
+   "painting",
+   "european painting"
+  ],
+  "subject_id": "TM-12106",
+  "alt_subject_ids": [
+   "TM-15161",
+   "TM-10121",
+   "TM-14848",
+   "TM-13572",
+   "TM-12468",
+   "TM-9135",
+   "TM-8737",
+   "TM-14865",
+   "TM-11222",
+   "TM-8681"
+  ],
+  "subject_ids": [
+   "TM-12106",
+   "TM-15161",
+   "TM-10121",
+   "TM-14848",
+   "TM-13572",
+   "TM-12468",
+   "TM-9135",
+   "TM-8737",
+   "TM-14865",
+   "TM-11222",
+   "TM-8681"
+  ],
+  "subject_titles": [
+   "fishing",
+   "figures",
+   "men",
+   "fisherman",
+   "bird",
+   "sky",
+   "fish",
+   "boats",
+   "boatman",
+   "clouds",
+   "water"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "canvas",
+   "paint",
+   "painting"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques"
+  ],
+  "theme_titles": [],
+  "image_id": "b246d3eb-8bfe-a031-4848-e00c053546ea",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1933.1068"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Fishing Boats in a Calm"
+    ],
+    "weight": 3111,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-07-08T16:36:21-05:00",
+  "updated_at": "2026-10-22T17:20:21-05:00",
+  "timestamp": "2026-12-08T06:29:49-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

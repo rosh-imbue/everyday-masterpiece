@@ -1,0 +1,139 @@
+{
+ "id": "1170055627_object",
+ "created": "2020-03-21T19:08:23Z",
+ "modified": "2025-07-11T17:51:19Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1787-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887-12-31",
+ "dimensions": [
+  {
+   "notes": "281 x 220 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "281"
+  },
+  {
+   "notes": "281 x 220 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "220"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Dürer-Katalog: ein Handbuch über Albrecht Dürers Stiche, Radierungen, Holzschnitte, deren Zustände, Ausgaben und Wasserzeichen",
+   "author": "Joseph Meder",
+   "notes": "nr. 276 I b",
+   "shelfmark": "11088",
+   "year_of_publication": "1932"
+  },
+  {
+   "title": "The Illustrated Bartsch 10, Sixteenth Century German Artists, Albrecht Dürer: Albrecht Dürer",
+   "author": "Walter L. Strauss",
+   "notes": "142",
+   "shelfmark": "C 36179",
+   "year_of_publication": "1980"
+  },
+  {
+   "title": "Albrecht Dürer: das druckgraphische Werk",
+   "author": "Rainer Schoch",
+   "notes": "vol. II, nr. 144",
+   "shelfmark": "k2004-216",
+   "year_of_publication": "2001-2004"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Påskrift med blyant f.n.t.h.: \"B. 142 / avant la lettr\"",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Woodcut"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Dürer, Albrecht",
+   "creator_forename": "Albrecht",
+   "creator_surname": "Dürer",
+   "creator_date_of_birth": "1471-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1528-01-01T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "MALE",
+   "creator_lref": "1650_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1507-12-31T00:00:00.000Z",
+   "end": "1528-12-31T00:00:00.000Z",
+   "period": "1507-1528"
+  }
+ ],
+ "techniques": [
+  "Woodcut"
+ ],
+ "titles": [
+  {
+   "title": "Interlaced Cord Pattern with white medallion",
+   "notes": "Eng. titel som i The Ill. Barsch",
+   "type": "oeuvre catalog",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb9524",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb9524",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb9524",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb9524",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb9524",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb9524",
+ "print_state": [
+  "Bartsch: avant le nom; Meder: I (b)"
+ ],
+ "production_dates_notes": [
+  "Værkdatering: Efter 1507",
+  "Datering iflg. Schoch: efter 1507"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/k930c163w_kksgb9524.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/k930c163w_kksgb9524.tif.jp2/info.json",
+ "image_width": 5249,
+ "image_height": 6487,
+ "image_size": 35234775,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/k930c163w_kksgb9524.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9rOTMwYzE2M3dfa2tzZ2I5NTI0LnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjk1MjQiLCJudW0iOiIifV0=/KKSgb9524.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#fefcdf",
+  "#666666",
+  "#777777"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9.6527195,
+ "contrast": 5.1757035,
+ "saturation": 1.2231041,
+ "colortemp": 3.4115522,
+ "brightness": 6.4592886,
+ "artist": [
+  "Albrecht Dürer"
+ ]
+}

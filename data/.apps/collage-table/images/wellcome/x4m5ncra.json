@@ -1,0 +1,288 @@
+{
+ "production": [
+  {
+   "label": "[London] : [Dr. Thornton],",
+   "agents": [
+    {
+     "label": "[Dr. Thornton]",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "1807",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : aquatint ; platemark 40.8 x 28 cm",
+ "subjects": [
+  {
+   "label": "History, 19th Century",
+   "concepts": [
+    {
+     "id": "dtr393ay",
+     "label": "History, 19th Century",
+     "type": "Period"
+    }
+   ],
+   "id": "dtr393ay",
+   "type": "Subject"
+  },
+  {
+   "label": "Botany",
+   "concepts": [
+    {
+     "id": "x9jeq24f",
+     "label": "Botany",
+     "type": "Concept"
+    }
+   ],
+   "id": "x9jeq24f",
+   "type": "Subject"
+  },
+  {
+   "label": "Plants, Cultivated",
+   "concepts": [
+    {
+     "id": "d9xvbuv2",
+     "label": "Plants, Cultivated",
+     "type": "Concept"
+    }
+   ],
+   "id": "d9xvbuv2",
+   "type": "Subject"
+  },
+  {
+   "label": "Plants, Ornamental",
+   "concepts": [
+    {
+     "id": "bafwdban",
+     "label": "Plants, Ornamental",
+     "type": "Concept"
+    }
+   ],
+   "id": "bafwdban",
+   "type": "Subject"
+  },
+  {
+   "label": "Alkaloids",
+   "concepts": [
+    {
+     "id": "hsbzqd5f",
+     "label": "Alkaloids",
+     "type": "Concept"
+    }
+   ],
+   "id": "hsbzqd5f",
+   "type": "Subject"
+  },
+  {
+   "label": "Papaveraceae",
+   "concepts": [
+    {
+     "id": "n9vftyt2",
+     "label": "Papaveraceae",
+     "type": "Concept"
+    }
+   ],
+   "id": "n9vftyt2",
+   "type": "Subject"
+  },
+  {
+   "label": "Papaver",
+   "concepts": [
+    {
+     "id": "zuyf2ber",
+     "label": "Papaver",
+     "type": "Concept"
+    }
+   ],
+   "id": "zuyf2ber",
+   "type": "Subject"
+  },
+  {
+   "label": "Double flowers",
+   "concepts": [
+    {
+     "id": "wtqqj2ms",
+     "label": "Double flowers",
+     "type": "Concept"
+    }
+   ],
+   "id": "wtqqj2ms",
+   "type": "Subject"
+  },
+  {
+   "label": "England",
+   "concepts": [
+    {
+     "id": "x2hq58py",
+     "label": "England",
+     "type": "Place"
+    }
+   ],
+   "id": "x2hq58py",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "d7ec6hkp",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0042991/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0042991/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "x4m5ncra",
+ "genres": [
+  {
+   "label": "Aquatints",
+   "concepts": [
+    {
+     "id": "uvwmd743",
+     "label": "Aquatint",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "A vegetable monster. Garden poppy. ... Henderson del. Warner sculp.\n\nLettering continues with a description of the flower parts",
+ "title": "Garden poppy (Papaver sp.): flowering and fruiting stem. Aquatint by Warner, c.1807, after P. Henderson.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "jejsf3f3",
+    "label": "Henderson, Peter, active 1799-1829.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "c2w2e3d6",
+    "label": "Warner, John, approximately 1787-",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "q5xw52v5",
+    "label": "Robert John Thornton",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "18322i"
+}

@@ -1,0 +1,194 @@
+{
+ "data": {
+  "id": 49603,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/49603",
+  "is_boosted": false,
+  "title": "Female Musician",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhAwAFAPMAAKWNeKmPeY6NkpKRlZSTl5qYm56ZmauZip6doqyop6yqrbitp7aztL64uMC3tQAAACH5BAAAAAAALAAAAAADAAUAAAQLkBhRzlAAuZDaYhEAOw==",
+   "width": 1566,
+   "height": 2250,
+   "alt_text": "A work made of earthenware with polychrome pigments."
+  },
+  "main_reference_number": "1975.642",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 618,
+  "date_end": 906,
+  "date_display": "Tang dynasty (A.D. 618–907), late 7th/early 8th century",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "China",
+  "place_of_origin": "China",
+  "description": "<p>Young female musicians who hailed from oasis cities on the Silk Road in Central Asia captivated the Tang court by playing a combination of Chinese and foreign instru-ments. This ensemble features girls playing the cymbals, a vertical flute or oboe, pan-pipes, and an upright angular harp. Two musicians in the back row hold vessel-like instruments that have not been identified.</p>\n",
+  "short_description": null,
+  "dimensions": "20.9 × 13.3 × 13.5 cm (8 1/4 × 5 1/4 × 5 5/16 in.)",
+  "dimensions_detail": [
+   {
+    "depth": 13,
+    "width": 13,
+    "height": 20,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Earthenware with polychrome pigments",
+  "inscriptions": null,
+  "credit_line": "Gift of Arthur M. Wood",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 8,
+  "fiscal_year": 1976,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": true,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 24.643,
+  "color": {
+   "h": 279,
+   "l": 58,
+   "s": 2,
+   "percentage": 0.2951395521284234,
+   "population": 3013
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": true,
+  "on_loan_display": null,
+  "gallery_title": "Gallery 131",
+  "gallery_id": 25480,
+  "nomisma_id": null,
+  "artwork_type_title": "Funerary Object",
+  "artwork_type_id": 27,
+  "department_title": "Arts of Asia",
+  "department_id": "PC-7",
+  "artist_id": null,
+  "artist_title": null,
+  "alt_artist_ids": [],
+  "artist_ids": [],
+  "artist_titles": [],
+  "category_ids": [
+   "PC-7",
+   "PC-345"
+  ],
+  "category_titles": [
+   "Arts of Asia",
+   "Silk Road, Resources for Teachers"
+  ],
+  "term_titles": [
+   "earthenware",
+   "earthenware",
+   "Chinese (culture or style)",
+   "ceramics",
+   "asian art",
+   "sculpture"
+  ],
+  "style_id": "TM-4303",
+  "style_title": "Chinese (culture or style)",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-4303"
+  ],
+  "style_titles": [
+   "Chinese (culture or style)"
+  ],
+  "classification_id": "TM-74",
+  "classification_title": "earthenware",
+  "alt_classification_ids": [
+   "TM-46",
+   "TM-26",
+   "TM-13"
+  ],
+  "classification_ids": [
+   "TM-74",
+   "TM-46",
+   "TM-26",
+   "TM-13"
+  ],
+  "classification_titles": [
+   "earthenware",
+   "ceramics",
+   "asian art",
+   "sculpture"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": "TM-11755",
+  "alt_material_ids": [],
+  "material_ids": [
+   "TM-11755"
+  ],
+  "material_titles": [
+   "earthenware"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "c05e1377-73ae-dbdb-90f1-556ceae664cb",
+  "alt_image_ids": [],
+  "document_ids": [
+   "e65b51b3-730a-71e9-b3ef-a41ab1f2fb2e"
+  ],
+  "sound_ids": [
+   "e65b51b3-730a-71e9-b3ef-a41ab1f2fb2e"
+  ],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1975.642"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Female Musician"
+    ],
+    "weight": 743,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-11-12T16:35:33-06:00",
+  "updated_at": "2026-11-12T19:41:26-06:00",
+  "timestamp": "2026-12-08T06:28:37-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

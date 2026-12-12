@@ -1,0 +1,246 @@
+{
+ "data": {
+  "id": 180921,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/180921",
+  "is_boosted": false,
+  "title": "Ear Ornaments",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhCgAFAPUAAJWAcZmFcJ+Ofp+UhK6fl6+gj6uhk6yhkq6kkaqlnKynn7CikrKnmrSro7evo7SyrrqzqL21q7+2rbOzs7a2tLW2t7m1srq4tbi4ubi5ubm5uby8vL2+vr6+v8HCwcXEwcbGx8vIxczIxcfIyMjIyMvKyM3MyszMy83Nzc7Nzc7Oz87Pz8/Pz9DQ0dHR0dLT09XU1QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAKAAUAAAYuwEnlQclgNBbOpqMYHC4eRiABGhEMgoZogQCUSCaJ48OKFCCtEwr2WqlSoZcrCAA7",
+   "width": 3000,
+   "height": 1557,
+   "alt_text": "A work made of shell, stone, silver, and copper."
+  },
+  "main_reference_number": "1955.2543a-b",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 400,
+  "date_end": 800,
+  "date_display": "400–800 CE",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Tiwanaku-Wari\nCoastal Peru or highland Bolivia",
+  "place_of_origin": "Peru",
+  "description": null,
+  "short_description": null,
+  "dimensions": "Diam.: 6.5 cm (2 9/16 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": null,
+    "height": null,
+    "diameter": 6,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Shell, stone, silver, and copper",
+  "inscriptions": null,
+  "credit_line": "Kate S. Buckingham Endowment",
+  "catalogue_display": null,
+  "publication_history": "Walter Lehmann and Heinrich Ubbelohde-Doering, <em>Kunstgeschichte des Alten Peru</em> (Ernst Wasmuth Verlag, 1924), pl. IX. (color ill.).\n\nWalter Lehmann with Heinrich Ubbelohde-Doering, eds., <em>The Art of Old Peru</em> (Ernest Benn, 1924), pl. IX. (color ill.).\n\nHeinrich Ubbelohde-Doering, <em>Old Peruvian Art</em> (E. Weyhe, 1936), pl. IX. (color ill.).\n\nWendell C. Bennett, <em>Ancient Arts of the Andes</em>, exh. cat. (Museum of Modern Art, 1954), 138, fig. 120.\n\nWalter Lehmann and Heinrich Ubbelohde-Doering, <em>The Art of Old Peru</em> (Hacker Art Books, 1975), pl. IX. (color ill.).\n\nEverett McNear, High Culture in the Americas before 1500, exh. cat. (Arts Club Chicago, 1982), pg. 44 (ill.)\n\nRichard Townsend, ed., <em>The Ancient Americas: Art from Sacred Landscapes</em>, exh. cat. (Art Institute of Chicago, 1992), 338, 377, cat. 77, as <em>Ear Spools</em>.\n\nRichard Townsend with Elizabeth Pope, <em>Indian Art of the Americas at the Art Institute of Chicago</em> (Art Institute of Chicago, 2016), 335, cat. 296 (ill.).",
+  "exhibition_history": "New York, Museum of Modern Art, <em>Ancient Arts of the Andes</em>, Jan. 25–Mar. 21, 1954, cat.; Minneapolis Institute of Arts, 1954; San Francisco, California Palace of the Legion of Honor, July 15–Sept. 15, 1954.\n\nArts Club of Chicago, High Culture in the Americas before 1500, Nov. 15–Dec. 31, 1982, ex. cat. 104.\n\nArt Institute of Chicago, <a href=\"https://www.artic.edu/exhibitions/7966/the-ancient-americas-art-from-sacred-landscapes\"><em>The Ancient Americas: Art from Sacred Landscapes</em></a>, Oct. 10, 1992–Jan. 3, 1993, cat. 77, as <em>Ear Spools</em>; Houston, Museum of Fine Arts, Feb. 4–April 18, 1993; Los Angeles County Museum of Art, June 6–Aug. 15, 1993.",
+  "provenance_text": "Eduard Gaffron (1861–1931), Lima, Peru, from 1892 to 1912, then Berlin, from 1912 [History of the Department report (Joanne Behrens, 1985) and correspondence in curatorial file]; by descent to his children Mercedes Gaffron (1908–1993), Berlin then Durham, NC, and Hans Gaffron (1902–1979), Berlin then Chicago [correspondence and documentation of the Gaffron Collection in curatorial file]; sold to the Art Institute of Chicago, 1955.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 21,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 19.107,
+  "color": {
+   "h": 9,
+   "l": 56,
+   "s": 45,
+   "percentage": 0.029316677117519157,
+   "population": 108
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Metalwork",
+  "artwork_type_id": 35,
+  "department_title": "Arts of the Americas",
+  "department_id": "PC-3",
+  "artist_id": 43218,
+  "artist_title": "Tiwanaku",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   43218
+  ],
+  "artist_titles": [
+   "Tiwanaku"
+  ],
+  "category_ids": [
+   "PC-3",
+   "PC-829"
+  ],
+  "category_titles": [
+   "Arts of the Americas",
+   "Latin American"
+  ],
+  "term_titles": [
+   "shell",
+   "shell (animal material)",
+   "tiahuanaco",
+   "abstract figures",
+   "huari",
+   "jewelry",
+   "stone",
+   "silver",
+   "copper",
+   "americas",
+   "andes",
+   "costume",
+   "art of the americas",
+   "Arts of the Americas",
+   "andean",
+   "geometric",
+   "costume and accessories"
+  ],
+  "style_id": "TM-6782",
+  "style_title": "tiahuanaco",
+  "alt_style_ids": [
+   "TM-6779",
+   "TM-6515",
+   "TM-12988",
+   "TM-13488",
+   "TM-13504"
+  ],
+  "style_ids": [
+   "TM-6782",
+   "TM-6779",
+   "TM-6515",
+   "TM-12988",
+   "TM-13488",
+   "TM-13504"
+  ],
+  "style_titles": [
+   "tiahuanaco",
+   "huari",
+   "americas",
+   "andes",
+   "Arts of the Americas",
+   "andean"
+  ],
+  "classification_id": "TM-239",
+  "classification_title": "shell",
+  "alt_classification_ids": [
+   "TM-115",
+   "TM-81",
+   "TM-13487",
+   "TM-16623"
+  ],
+  "classification_ids": [
+   "TM-239",
+   "TM-115",
+   "TM-81",
+   "TM-13487",
+   "TM-16623"
+  ],
+  "classification_titles": [
+   "shell",
+   "jewelry",
+   "costume",
+   "art of the americas",
+   "costume and accessories"
+  ],
+  "subject_id": "TM-12688",
+  "alt_subject_ids": [
+   "TM-9124"
+  ],
+  "subject_ids": [
+   "TM-12688",
+   "TM-9124"
+  ],
+  "subject_titles": [
+   "abstract figures",
+   "geometric"
+  ],
+  "material_id": "TM-2585",
+  "alt_material_ids": [
+   "TM-2434",
+   "TM-2436",
+   "TM-2458"
+  ],
+  "material_ids": [
+   "TM-2585",
+   "TM-2434",
+   "TM-2436",
+   "TM-2458"
+  ],
+  "material_titles": [
+   "shell (animal material)",
+   "stone",
+   "silver",
+   "copper"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [
+   "Latin American"
+  ],
+  "image_id": "49488876-8381-d1e1-004f-2ed627bf57ea",
+  "alt_image_ids": [
+   "b91994c6-ec58-f2ce-116d-6c5577642559"
+  ],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1955.2543a-b"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Ear Ornaments"
+    ],
+    "weight": 878,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-08-05T22:20:06-05:00",
+  "updated_at": "2026-10-22T16:07:53-05:00",
+  "timestamp": "2026-12-08T06:32:38-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

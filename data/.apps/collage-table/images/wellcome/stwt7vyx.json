@@ -1,0 +1,195 @@
+{
+ "production": [
+  {
+   "label": "[Paris] :",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1824",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Paris]",
+     "type": "Place"
+    }
+   ]
+  },
+  {
+   "label": "I. lith de Delpech",
+   "agents": [
+    {
+     "label": "I. lith de Delpech",
+     "type": "Agent"
+    }
+   ],
+   "dates": [],
+   "function": {
+    "label": "Manufacture",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": []
+  }
+ ],
+ "physicalDescription": "1 print : lithograph, with watercolour ; image 23.5 x 22 cm",
+ "subjects": [
+  {
+   "label": "Ear piercing",
+   "concepts": [
+    {
+     "id": "vderbmqn",
+     "label": "Ear piercing",
+     "type": "Concept"
+    }
+   ],
+   "id": "vderbmqn",
+   "type": "Subject"
+  },
+  {
+   "label": "Jewelry",
+   "concepts": [
+    {
+     "id": "vqhmnrsr",
+     "label": "Jewelry",
+     "type": "Concept"
+    }
+   ],
+   "id": "vqhmnrsr",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "gctw4jap",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0040687EL/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0040687EL/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "stwt7vyx",
+ "genres": [
+  {
+   "label": "Lithographs",
+   "concepts": [
+    {
+     "id": "fmydsuw2",
+     "label": "Lithography",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Les oreilles percées. L. Boilly 1824.\n\nI. lith de Delpech.",
+ "title": "A man is piercing a girl's ear for an earring. Coloured lithograph after L. Boilly, 1824.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "z97tn8jb",
+    "label": "Louis-Léopold Boilly",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "35569i"
+}

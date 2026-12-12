@@ -1,0 +1,143 @@
+{
+ "production": [
+  {
+   "label": "[between 1800 and 1899]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[between 1800 and 1899]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Production",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": []
+  }
+ ],
+ "physicalDescription": "1 painting : gouache ; image and border approximately 35.5 x approximately 75 cm",
+ "subjects": [
+  {
+   "label": "Temples",
+   "concepts": [
+    {
+     "id": "hanq86gr",
+     "label": "Temples",
+     "type": "Concept"
+    }
+   ],
+   "id": "hanq86gr",
+   "type": "Subject"
+  },
+  {
+   "label": "Myanmar",
+   "concepts": [
+    {
+     "id": "rf58adyy",
+     "label": "Myanmar",
+     "type": "Place"
+    }
+   ],
+   "id": "rf58adyy",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "locations": [
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0046596/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0046596/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "jvzkx4nh",
+ "genres": [
+  {
+   "label": "Gouaches",
+   "concepts": [
+    {
+     "id": "rs4dpxyv",
+     "label": "Gouaches",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "Burma: a sanctuary (?) with towers, temples, musicians and dancers. Gouache painting.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "727936i"
+}

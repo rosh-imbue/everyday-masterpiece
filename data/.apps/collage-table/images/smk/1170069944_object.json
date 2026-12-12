@@ -1,0 +1,111 @@
+{
+ "id": "1170069944_object",
+ "created": "2020-03-21T21:48:09Z",
+ "modified": "2025-07-11T17:58:42Z",
+ "acquisition_date": "1974-01-01T00:00:00Z",
+ "acquisition_date_precision": "1974-12-31",
+ "dimensions": [
+  {
+   "notes": "143 x 261 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "143"
+  },
+  {
+   "notes": "143 x 261 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "261"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Nummereret f.o.t.h. med blyant: \"48\"",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Engraving"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "part_of": [
+  "KKS1974-158"
+ ],
+ "production": [
+  {
+   "creator": "Rørbye, Martinus",
+   "creator_forename": "Martinus",
+   "creator_surname": "Rørbye",
+   "creator_date_of_birth": "1803-05-17T00:00:00.000Z",
+   "creator_date_of_death": "1848-08-29T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Martinus Rørbye voksede op i en dansk embedsfamilie, der var bosat i Drammen i Norge til hans 12-årsalder. Han gennemgik alle Akademiets klasser, men opnåede dog ikke den store guldmedalje. Han kan betragtes som en af de centrale skikkelser i guldalderen og hørte til blandt Eckersbergs yndlingselever, men der spores tillige af og til påvirkninger fra hans egentlige akademilærer C.A. Lorentzen, især i det koloristiske. Det indfølte portræt af Lorentzen er i øvrigt et af de få fra R.s hånd, når undtages et par genreagtige portrætter af slægtninge samt de betydeligere gruppeportrætter af familien Fenger og ægteparret von Zeuthen. Efter flere forsøg i den særlige københavnske folkelivsgenre lykkedes det i 1831 at skabe helstøbte værker med en perfekt balance mellem arkitektur- og figurskildring, et på én gang karakterfast og livfuldt borgerligt tidsbillede med små moraliserende pointer efter Eckersbergskolens principper. Han var allerede fra de unge år umådelig rejselysten og nåede gennem årene godt rundt, selv i rigets fjerneste kroge. Norge besøgte han igen 1830, og forsøgte sig med landskabsbilleder, til dels under indtryk af J.C. Dahls kunst. I sådanne, ligesom i nogle natstykker ved fuldmåne eller fakkelskær, spores måske i videre forstand en indflydelse fra det tyske, romantiske maleri, især C.D. Friedrich. R.s første 3-årige ophold i Italien blev afbrudt af en længere rejse sammen med G. Bindesbøll til Grækenland og Tyrkiet, som gav sig udslag i en rig produktion af arkitektur- og landskabsbilleder og ikke mindst scener fra det brogede folkeliv. Af betydning for hans opfattelse af de orientalske motiver blev den franske maler Horace Vernet, som han beundrede. Fra Rom tog han afstikkere til Sorrento-halvøen (1835), Sabinerbjergene (1836) og Sicilien (1840). R. nedfældede flittigt i skitsebogen sine visuelle indtryk i hastige, karakterfulde rids, der ofte med stor præcision og indlevelse ramte topografiske og etnografiske særegenheder, som han siden indføjede i større malede kompositioner. Alt havde hans interesse, lige fra planter og dyr til klædedragter, møbler og husgeråd. Flere af hans laverede pennetegninger har dog karakter af selvstændige, gennemarbejdede prospekter af kendte motiver fra København og provinsen.",
+   "creator_lref": "1166_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1834-01-01T00:00:00.000Z",
+   "end": "1834-12-31T00:00:00.000Z",
+   "period": "1834"
+  }
+ ],
+ "techniques": [
+  "Etching printed in brown on paper with wide margin"
+ ],
+ "number_of_parts": 58,
+ "object_number": "KKS1974-158/50",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKS1974-158/50",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKS1974-158/50",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKS1974-158/50",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKS1974-158/50",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKS1974-158/50",
+ "production_dates_notes": [
+  "Værkdatering: 1834"
+ ],
+ "work_status": [
+  "part of an artwork"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1227,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/cabb8d7f-d780-41b9-91c6-5a32c5934448.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/cabb8d7f-d780-41b9-91c6-5a32c5934448.jpg",
+ "colors": [
+  "#ffffff",
+  "#fefcdf",
+  "#5a5527",
+  "#77733d",
+  "#777777",
+  "#999999"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9.5757,
+ "contrast": 3.9195452,
+ "saturation": 1.4111412,
+ "colortemp": 3.427914,
+ "brightness": 7.3849607,
+ "titles": [
+  {
+   "title": "Illustration til \"Halvhundrede Fabler for Børn\" af Hey",
+   "type": "beskrivelse",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Martinus Rørbye"
+ ]
+}

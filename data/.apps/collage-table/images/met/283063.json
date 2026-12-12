@@ -1,0 +1,88 @@
+{
+ "objectID": 283063,
+ "isHighlight": false,
+ "accessionNumber": "2005.100.840",
+ "accessionYear": "2005",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ph/original/DP339367.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ph/web-large/DP339367.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 54947,
+   "role": "Artist",
+   "name": "William Henry Fox Talbot",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500021449",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q299565",
+   "gender": ""
+  }
+ ],
+ "department": "Photographs",
+ "objectName": "Photograph",
+ "title": "[Botanical Specimen]",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "William Henry Fox Talbot",
+ "artistDisplayBio": "British, Dorset 1800–1877 Lacock",
+ "artistSuffix": "",
+ "artistAlphaSort": "Talbot, William Henry Fox",
+ "artistNationality": "British",
+ "artistBeginDate": "1800",
+ "artistEndDate": "1877",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q299565",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500021449",
+ "objectDate": "ca. 1835",
+ "objectBeginDate": 1833,
+ "objectEndDate": 1837,
+ "medium": "Salted paper print",
+ "dimensions": "Sheet: 7 3/8 × 4 7/16 in. (18.8 × 11.3 cm), irregularly trimmed",
+ "measurements": [
+  {
+   "elementName": "Sheet",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 18.8,
+    "Width": 11.3
+   }
+  }
+ ],
+ "creditLine": "Gilman Collection, Gift of The Howard Gilman Foundation, 2005",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Photographs",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-03-20T04:55:14.207Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/283063",
+ "tags": [
+  {
+   "term": "Plants",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132360",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q756"
+  },
+  {
+   "term": "Botany",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300054467",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q441"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

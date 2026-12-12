@@ -1,0 +1,183 @@
+{
+ "id": "1170024961_object",
+ "created": "2020-03-21T13:12:43Z",
+ "modified": "2026-04-07T06:03:35Z",
+ "backside_protection": true,
+ "acquisition_date": "1900-01-01T00:00:00Z",
+ "acquisition_date_precision": "1900-12-31",
+ "dimensions": [
+  {
+   "notes": "1065 x 1635 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "106.5"
+  },
+  {
+   "notes": "1065 x 1635 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "163.5"
+  },
+  {
+   "notes": "1308 x 1884 x 100 mm",
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "130.8"
+  },
+  {
+   "notes": "1308 x 1884 x 100 mm",
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "188.4"
+  },
+  {
+   "notes": "1308 x 1884 x 100 mm",
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "10"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Danske malere i Rom i det 19. århundrede: Statens Museum for Kunst december 1977 - januar 1978",
+   "author": "Ubekendt",
+   "notes": "kat. 41",
+   "shelfmark": "46369",
+   "year_of_publication": "1977"
+  },
+  {
+   "title": "Janus la Cour. Stilhed",
+   "author": "Pia Littmann",
+   "notes": "afb. 110",
+   "year_of_publication": "2025"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Visions du Nord: la peinture scandinave, 1780-1920",
+   "date_start": "2005-01-28T00:00:00.000Z",
+   "date_end": "2005-05-22T00:00:00.000Z",
+   "venue": "Fondation de l'Hermitage, Lausanne"
+  },
+  {
+   "exhibition": "Moments of Clarity. Janus la Cour and the Image of Nature around 1870",
+   "date_start": "2024-11-17T00:00:00.000Z",
+   "date_end": "2025-06-22T00:00:00.000Z",
+   "venue": "Museum Kunst der Westküste"
+  },
+  {
+   "exhibition": "Moments of Clarity. Janus la Cour and the Image of Nature around 1870",
+   "date_start": "2025-08-23T00:00:00.000Z",
+   "date_end": "2026-01-04T00:00:00.000Z",
+   "venue": "Nivaagaards Malerisamling"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "fntv: Janus la Cour. 1899.",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Cour, Janus la",
+   "creator_forename": "Janus la",
+   "creator_surname": "Cour",
+   "creator_date_of_birth": "1837-09-05T00:00:00.000Z",
+   "creator_date_of_death": "1909-10-13T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Janus la Cour tegnede allerede som 7-8-årig landskaber. I København kom han gennem N.L. Høyen i forbindelse med P.C. Skovgaard, som fik stor betydning for hans landskabsopfattelse og den måde, hvorpå han opbyggede et billede fra studien til det færdige resultat. Han kan da også betragtes som den, der videreførte Skovgaards idylliske natursyn. I sine kompositioner søgte L. harmonien og den vegetative, stille stemning frem for naturkræfternes rasen. Penselbehandlingen er tilsvarende glat, og i hans valørmaleri var der en tendens til, at koloritten kommer til at mangle fylde. L.C. dyrkede den rene naturidyl uden figurstaffage. Fra rejserne hentede han forfinede indtryk. Især bør hans arbejder fra bl.a. Nemisøen og Villa d'Este i Tivoli samt fra Alperne og Bayern fremhæves. Det elegiske element, som er stemningsbærende i de fleste af L.s billeder, er inspireret af de store klassiske landskabsmalere som S. van Ruysdael, H. van Swanevelt og Claude Lorrain. Selv i de solbeskinnede italienske motiver bevarer han en kølighed i skildringen, som når han fremhæver løvmassernes sølvskær og det blikstille vands spejleffekter. Omkring 1878 fik L.s palet en rigere tone under indflydelse af fransk kunst, især C. Corots stemningsmaleri. Han vendte dog efterhånden atter tilbage til den gamle malemåde, der i al sin soberhed var en sidste, afdæmpet reverens til guldaldermaleriet. Det konservative element i hans kunst hænger i nogen grad sammen med, at han med sin enspændernatur undgik enhver kontakt med andre kunstnere, især i de sidste 25 år af sit liv, og dermed også isolerede sig fra de nye kunststrømninger. L. boede 1861-84 hos familien Skovgaard i København, men flyttede derefter tilbage til Jylland og slog sig ned i omegnen af Århus. Når han ikke var på rejse i Schweiz eller Italien, malede han landskaber i egnen omkring Århus. Her skildrede han gang på gang de flade vige og de skovklædte, stejle skrænter. Også den jyske lynghede tiltrak sig hans opmærksomhed som kunstnerisk motiv.",
+   "creator_lref": "8902_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1899-01-01T00:00:00.000Z",
+   "end": "1899-12-31T00:00:00.000Z",
+   "period": "1899"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "The Gardens of the Villa d'Este, Tivoli",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS1657",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS1657",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS1657",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS1657",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS1657",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS1657",
+ "production_dates_notes": [
+  "Værkdatering: 1899"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/nc580n52q_kms1657.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/nc580n52q_kms1657.tif.jp2/info.json",
+   "width": 14873,
+   "height": 11097,
+   "size": 170745560,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/nc580n52q_kms1657.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/nc580n52q_kms1657.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/m900nx70s_kms1657.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/m900nx70s_kms1657.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 4916,
+ "image_height": 3209,
+ "image_size": 12764045,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/m900nx70s_kms1657.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9tOTAwbng3MHNfa21zMTY1Ny50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTY1NyIsIm51bSI6IiJ9XQ==/KMS1657.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#3a351f",
+  "#444444",
+  "#222222",
+  "#ceeae5",
+  "#9abe5e",
+  "#eeeeee",
+  "#77733d",
+  "#908d41"
+ ],
+ "suggested_bg_color": [
+  "#908d41"
+ ],
+ "entropy": 9.696263,
+ "contrast": 3.7716362,
+ "saturation": 2.4779785,
+ "colortemp": 3.6919227,
+ "brightness": 4.436614,
+ "artist": [
+  "Janus la Cour"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "objectID": 72738,
+ "isHighlight": false,
+ "accessionNumber": "2005.406",
+ "accessionYear": "2005",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP133072.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP133072.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP134945.jpg"
+ ],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Jar",
+ "title": "Jar decorated with flowers and insects",
+ "culture": "Korea",
+ "period": "Joseon dynasty (1392–1910)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "mid-18th century",
+ "objectBeginDate": 1736,
+ "objectEndDate": 1770,
+ "medium": "Porcelain with underglaze cobalt-blue design",
+ "dimensions": "H. 13 1/2 in. (34.3 cm); Diam. 11 3/8 in. (28.9 cm); Diam. of base: 5 1/2 in. (14 cm); Diam. of rim: 5 5/8 in. (14.3 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 28.8926,
+    "Height": 34.2901
+   }
+  },
+  {
+   "elementName": "Diam. of rim",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 14.2875
+   }
+  },
+  {
+   "elementName": "Diam. of base",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 13.97
+   }
+  }
+ ],
+ "creditLine": "Purchase, Parnassus Foundation/Jane and Raphael Bernstein Gift, and Diane Carol Brandt Gift, 2005",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-11-21T10:05:27.96Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/72738",
+ "tags": [
+  {
+   "term": "Insects",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300310470",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q1390"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q83562727",
+ "isTimelineWork": true,
+ "GalleryNumber": ""
+}

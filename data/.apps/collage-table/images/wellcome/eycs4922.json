@@ -1,0 +1,169 @@
+{
+ "production": [],
+ "physicalDescription": "1 print : lithograph",
+ "subjects": [
+  {
+   "label": "Political prisoners",
+   "concepts": [
+    {
+     "id": "gepm7fab",
+     "label": "Political prisoners",
+     "type": "Concept"
+    }
+   ],
+   "id": "gepm7fab",
+   "type": "Subject"
+  },
+  {
+   "label": "Eisenmann, Gottfried (Johann Gottfried), 1795-1867.",
+   "concepts": [
+    {
+     "id": "m5798syf",
+     "label": "Eisenmann, Gottfried (Johann Gottfried), 1795-1867.",
+     "type": "Person"
+    }
+   ],
+   "id": "m5798syf",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Eisenmann in prison: for publishing seditious literature he was remanded in prison for thirteen months in Munich in 1824-1825, a further four years in 1832-1836, and a further period between 1836 and 1847 (to be confirmed)</p>",
+ "items": [
+  {
+   "id": "p4rp2ae7",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0001748/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0001748/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "eycs4922",
+ "genres": [
+  {
+   "label": "Portrait prints",
+   "concepts": [
+    {
+     "id": "dhgr6mj5",
+     "label": "Portrait prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Lithographs",
+   "concepts": [
+    {
+     "id": "fmydsuw2",
+     "label": "Lithography",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Lettering on journals: \"Jahresbericht Medicin\" and \"Bayrisches Volksblatt\"",
+ "title": "Gottfried Eisenmann. Lithograph by G. W. Faber.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "jpss8car",
+    "label": "Faber, G. W.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "2712i"
+}

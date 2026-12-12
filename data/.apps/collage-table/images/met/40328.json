@@ -1,0 +1,88 @@
+{
+ "objectID": 40328,
+ "isHighlight": false,
+ "accessionNumber": "2015.500.2.27a–c",
+ "accessionYear": "2015",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP355743.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP355743.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP355753.jpg",
+  "https://images.metmuseum.org/CRDImages/as/original/DP355754.jpg",
+  "https://images.metmuseum.org/CRDImages/as/original/DP355755.jpg"
+ ],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Box",
+ "title": "Red-Cornered Box (Sumiaka)",
+ "culture": "Japan",
+ "period": "Momoyama (1573–1615)–early Edo (1615–1868) period",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "early 17th century",
+ "objectBeginDate": 1600,
+ "objectEndDate": 1633,
+ "medium": "Gold maki-e and silver foil inlay on black lacquer, red lacquer over coarse cloth",
+ "dimensions": "H. 9 1/2 (24.1 cm); W. 11 1/2 in. (29.2 cm); L. 14 1/2 in. (36.8 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 24.13,
+    "Length": 36.8301,
+    "Width": 29.2101
+   }
+  },
+  {
+   "elementName": "Storage",
+   "elementDescription": "Storage box needed with ropes",
+   "elementMeasurements": {
+    "Height": 27.9401,
+    "Length": 36.8301,
+    "Width": 31.7501
+   }
+  }
+ ],
+ "creditLine": "Gift of Florence and Herbert Irving, 2015",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Lacquer",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-09-30T04:51:13.59Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/40328",
+ "tags": [
+  {
+   "term": "Leaves",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300011892",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q33971"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

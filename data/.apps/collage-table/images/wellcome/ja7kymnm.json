@@ -1,0 +1,155 @@
+{
+ "production": [
+  {
+   "label": "[between 1800 and 1899]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[between 1800 and 1899]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": []
+  }
+ ],
+ "physicalDescription": "1 photograph : photoprint, albumen ; 20 x 25 cm",
+ "subjects": [
+  {
+   "label": "Botanical gardens",
+   "concepts": [
+    {
+     "id": "wcpbmehr",
+     "label": "Botanical gardens",
+     "type": "Concept"
+    }
+   ],
+   "id": "wcpbmehr",
+   "type": "Subject"
+  },
+  {
+   "label": "Hong Kong",
+   "concepts": [
+    {
+     "id": "ydunqb46",
+     "label": "Hong Kong",
+     "type": "Place"
+    }
+   ],
+   "id": "ydunqb46",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "locations": [
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0037346/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0037346/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "ja7kymnm",
+ "genres": [
+  {
+   "label": "Albumen prints",
+   "concepts": [
+    {
+     "id": "heppxqaz",
+     "label": "Albumen prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Photographs",
+   "concepts": [
+    {
+     "id": "gcrtbhvk",
+     "label": "Photographs",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Botanical Garden, H.K. (no. 4.)\n\nLettering on mount describes the image",
+ "title": "Hong Kong: Botanical Gardens, looking east from the lowest terrace. Photograph by W.P. Floyd, ca. 1873.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "xk566sdt",
+    "label": "Floyd, William Pryor.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "29638i"
+}

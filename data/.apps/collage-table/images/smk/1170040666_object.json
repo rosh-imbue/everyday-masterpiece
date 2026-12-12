@@ -1,0 +1,152 @@
+{
+ "id": "1170040666_object",
+ "created": "2020-03-21T16:50:23Z",
+ "modified": "2025-07-11T17:44:55Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1801-01-01T00:00:00Z",
+ "acquisition_date_precision": "1801 -1887",
+ "content_person_full": [
+  {
+   "full_name": "Hans Krabbe til Søgård",
+   "forename": "Hans Krabbe til",
+   "surname": "Søgård",
+   "gender": "MALE",
+   "nationality": "Danish"
+  }
+ ],
+ "dimensions": [
+  {
+   "notes": "410 x 293 mm",
+   "part": "plademaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "209"
+  },
+  {
+   "notes": "410 x 293 mm",
+   "part": "plademaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "163"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Samlinger til en beskrivende Catalog over Portraiter af Danske, Norske og Holstenere",
+   "author": "A. Strunk",
+   "notes": "nr. 1510",
+   "shelfmark": "2303",
+   "year_of_publication": "1865-1882"
+  },
+  {
+   "title": "Danske portrætter i kobberstik, litografi og træsnit: en beskrivende fortegnelse",
+   "author": "P.B.C. Westergaard",
+   "notes": "nr. 6551",
+   "shelfmark": "C 3997:1-2 da",
+   "year_of_publication": "1930-1933"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "\"H.A. Greÿs. Sculp.\".",
+   "language": "English",
+   "type": "signature"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Copper engraving"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Greys, Hans Andreas",
+   "creator_forename": "Hans Andreas",
+   "creator_surname": "Greys",
+   "creator_date_of_birth": "1642-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1656-01-01T00:00:00.000Z",
+   "creator_gender": "MALE",
+   "creator_lref": "17370_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1648-01-01T00:00:00.000Z",
+   "end": "1648-12-31T00:00:00.000Z",
+   "period": "1648"
+  }
+ ],
+ "techniques": [
+  "Copper engraving"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb10685",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb10685",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb10685",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb10685",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb10685",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb10685",
+ "production_dates_notes": [
+  "Værkdatering: (1648)"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/ft848s56g_kksgb10685.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/ft848s56g_kksgb10685.tif.jp2/info.json",
+   "width": 2845,
+   "height": 3689,
+   "size": 10867834.137931034,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/ft848s56g_kksgb10685.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/ft848s56g_kksgb10685.tif.jp2/full/full/0/native.jpg",
+   "orientation": "portrait"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/9c67wq82z_kksgb10685.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/9c67wq82z_kksgb10685.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 2845,
+ "image_height": 3689,
+ "image_size": 7499902,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/9c67wq82z_kksgb10685.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi85YzY3d3E4Mnpfa2tzZ2IxMDY4NS50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTZ2IxMDY4NSIsIm51bSI6IiJ9XQ==/KKSgb10685.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#555555",
+  "#777777",
+  "#ffffff",
+  "#444444",
+  "#999999"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9.562235,
+ "contrast": 4.1332192,
+ "saturation": 1.9308727,
+ "colortemp": 3.6332335,
+ "brightness": 5.304762,
+ "has_text": true,
+ "titles": [
+  {
+   "title": "Hans Krabbe til Søgård. Fra en ligprædiken 1648",
+   "type": "museumstitel",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Hans Andreas Greys"
+ ]
+}

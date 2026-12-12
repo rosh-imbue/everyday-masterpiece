@@ -1,0 +1,79 @@
+{
+ "objectID": 39733,
+ "isHighlight": true,
+ "accessionNumber": "1987.275",
+ "accessionYear": "1987",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DT1850.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DT1850.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Panel",
+ "title": "Tapestry with Dragons and Flowers",
+ "culture": "Eastern Central Asia",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "11th–12th century",
+ "objectBeginDate": 1000,
+ "objectEndDate": 1199,
+ "medium": "Silk tapestry (kesi)",
+ "dimensions": "Overall: 21 x 13 in. (53.3 x 33 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 53.3,
+    "Width": 33
+   }
+  }
+ ],
+ "creditLine": "Fletcher Fund, 1987",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Tapestries",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-12-23T04:54:48.75Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/39733",
+ "tags": [
+  {
+   "term": "Dragons",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300375726",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q7559"
+  },
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q29383303",
+ "isTimelineWork": true,
+ "GalleryNumber": ""
+}

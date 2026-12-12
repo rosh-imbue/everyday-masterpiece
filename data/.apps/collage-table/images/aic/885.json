@@ -1,0 +1,290 @@
+{
+ "data": {
+  "id": 885,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/885",
+  "is_boosted": false,
+  "title": "A Mounted Officer",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAC0mGzk1I0I/NktLL0hEMVVUPHl1Vnl3W3x5WH19b4SCYYKBcZCQg5SXjaWrnqasoK60q7G3rLa5qsbLvAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAUR4BNBjsQ0UwIIS0EEg3IYSAgAOw==",
+   "width": 1884,
+   "height": 2250,
+   "alt_text": "A man sits on a brown horse at center wearing a soldier's uniform, red pants, and blue and gray jacket, with other soldiers in the background. The ground appears wet, the sky vast and gray. A weapon hangs from his side."
+  },
+  "main_reference_number": "1894.1050",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1877,
+  "date_end": 1877,
+  "date_display": "1877",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Jean Baptiste Edouard Detaille (French, 1848–1912)",
+  "place_of_origin": "France",
+  "description": null,
+  "short_description": null,
+  "dimensions": "46.5 × 38.2 cm (19 1/4 × 15 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 38,
+    "height": 46,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": "Inscribed lower left: Edouard Detaille / 1870",
+  "credit_line": "Henry Field Memorial Collection",
+  "catalogue_display": null,
+  "publication_history": "“Drift of the Dog Days,” The Collector 4, 16 (1893), p. 247.\n\nArt Institute of Chicago, Catalogue of Paintings, Sculpture, and Other Objects in the Museum (Chicago: Art Institute of Chicago, 1894), p. 56, no. 18.\n\n“The Henry Field Memorial Collection,” Art Amateur 31, 6 (1894), p. 115. \n\n“Art Institute of Chicago: II – Modern Paintings: The Henry Field Collection,” Art Amateur 32, 1 (1894), p. 19. \n\nArt Institute of Chicago, Annual Report of the Trustees for the Year Ending June 4, 1895 (Chicago: Art Institute of Chicago, 1895), p. 37, no. 18.\n\nArt Institute of Chicago, General Catalogue of Objects in the Museum (Chicago: Art Institute of Chicago, 1895), p. 65, no. 18.\n\nArt Institute of Chicago, General Catalogue of Objects in the Museum (Chicago: Art Institute of Chicago, 1896), p. 72, no. 18.\n\nArt Institute of Chicago, Catalogue of Objects in the Museum (Chicago: Art Institute of Chicago, 1898), p. 92, no. 18.\n\nWilliam M. R. French, “The Permanent Collections in the Museum of the Art Institute of Chicago: I. Introduction,” Brush and Pencil 1, 4 (1898), pp. 81, 83 (ill.); reprinted, Charles Francis Browne, Brush and Pencil: A Magazine of Art, September 1897–March 1898, vol. 1 (Chicago: Phillips & Company, 1898), p. vi.\n\n“Chicago, ILL.: The Art Institute of Chicago,” in American Art Annual 1898 (London: Macmillan & Co., 1899), p. 140, no. 18.\n\nArt Institute of Chicago, General Catalogue of Objects in the Museum (Chicago: Art Institute of Chicago, 1901), p. 159, no. 118.\n\nFrederick Clifton Pierce, Field Genealogy (Chicago: Hammond Press, 1901), pp. 712, n.p. ill..\n\nArt Institute of Chicago, General Catalogue of Objects in the Museum (Chicago: Art Institute of Chicago, 1904), p. 165, no. 118.\n\nKarl Baedeker, The United States with an Excursion to Mexico: Handbook for Travellers, 3rd ed. (Leipzig: Karl Baedeker Firm, 1904), p. 351, no. 118; revised 4th edition, (Leipzig: Karl Baedeker Firm, 1909), p. 372, no. 118.\n\nArt Institute of Chicago, General Catalogue of Sculpture, Paintings and Other Objects (Chicago: Art Institute of Chicago, 1907), p. 176, no. 118.\n \nJoris-Karl Huysmans, L’art moderne (Paris: Plon-Nourrit et Cie, 1908), pp. 76–77.\n\nArt Institute of Chicago, General Catalogue of Sculpture, Paintings and Other Objects (Chicago: Art Institute of Chicago, 1910), p. 169, no. 118.\n\nArt Institute of Chicago, General Catalogue of Paintings, Sculpture, and Other Objects in the Museum (Chicago: Art Institute of Chicago, 1913), p. 113, no. 118. \n\nArt Institute of Chicago, General Catalogue of Paintings, Sculpture, and Other Objects in the Museum (Chicago: Art Institute of Chicago, 1914), p. 117, no. 118.\n\nArt Institute of Chicago, Catalogue of Paintings, Drawings, Sculpture, and Architecture (Chicago: Art Institute of Chicago, 1917), p. 117, no. 118.\n\nArt Institute of Chicago, Handbook of Sculpture, Architecture, and Paintings (Chicago: Art Institute of Chicago, 1920), p. 23, no. 118.\n\nArt Institute of Chicago, Handbook of Sculpture, Architecture and Paintings (Chicago: Art Institute of Chicago, 1922), p. 23, no. 118.\n\nArt Institute of Chicago, Handbook of Sculpture, Architecture, and Paintings (Chicago: Art Institute of Chicago, 1923), p. 23, no. 118.\n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection (Chicago: Art Institute of Chicago, 1925), p. 134, no. 118.\n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection (Chicago: Art Institute of Chicago, 1932), p. 150.\n\nArt Institute of Chicago, Paintings in the Art Institute of Chicago: A Catalogue of the Picture Collection (Chicago: Art Institute of Chicago, 1961), p. 126.",
+  "exhibition_history": "South Bend, Indiana, University of Notre Dame, The University Art Gallery, The Great Century: France, 1800–1900, November 8–29, 1959, no cat. no. \n\nArt Institute of Chicago, Chicago’s Dream, A World’s Treasure: The Art Institute of Chicago, 1893–1993, November 1, 1993–January 9, 1994, no cat. no.",
+  "provenance_text": "Henry Field (died 1890), Chicago; his widow Mrs. Florence Lathrop Field; given to the Art Institute, 1894.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1894,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 19.3628,
+  "color": {
+   "h": 53,
+   "l": 46,
+   "s": 14,
+   "percentage": 0.12050875190393227,
+   "population": 1023
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 6606,
+  "artist_title": "Jean Baptiste Édouard Detaille",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   6606
+  ],
+  "artist_titles": [
+   "Jean Baptiste Édouard Detaille"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "painting",
+   "oil paint (paint)",
+   "oil painting",
+   "nineteenth century",
+   "soldiers",
+   "swords",
+   "france",
+   "french",
+   "oil on canvas",
+   "oil paintings (visual works)",
+   "paint",
+   "canvas",
+   "paint",
+   "painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "19th century",
+   "field",
+   "horse",
+   "horses",
+   "man",
+   "men",
+   "war",
+   "water",
+   "weapons",
+   "weather/seasons",
+   "military",
+   "european painting"
+  ],
+  "style_id": "TM-15636",
+  "style_title": "nineteenth century",
+  "alt_style_ids": [
+   "TM-13203"
+  ],
+  "style_ids": [
+   "TM-15636",
+   "TM-13203"
+  ],
+  "style_titles": [
+   "nineteenth century",
+   "19th century"
+  ],
+  "classification_id": "TM-9",
+  "classification_title": "painting",
+  "alt_classification_ids": [
+   "TM-14238",
+   "TM-14976",
+   "TM-66",
+   "TM-78",
+   "TM-10387",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-9",
+   "TM-14238",
+   "TM-14976",
+   "TM-66",
+   "TM-78",
+   "TM-10387",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "painting",
+   "france",
+   "french",
+   "oil on canvas",
+   "oil paintings (visual works)",
+   "paint",
+   "european painting"
+  ],
+  "subject_id": "TM-8811",
+  "alt_subject_ids": [
+   "TM-8884",
+   "TM-15084",
+   "TM-14272",
+   "TM-8804",
+   "TM-14974",
+   "TM-10121",
+   "TM-12728",
+   "TM-8681",
+   "TM-12304",
+   "TM-10095",
+   "TM-12230"
+  ],
+  "subject_ids": [
+   "TM-8811",
+   "TM-8884",
+   "TM-15084",
+   "TM-14272",
+   "TM-8804",
+   "TM-14974",
+   "TM-10121",
+   "TM-12728",
+   "TM-8681",
+   "TM-12304",
+   "TM-10095",
+   "TM-12230"
+  ],
+  "subject_titles": [
+   "soldiers",
+   "swords",
+   "field",
+   "horse",
+   "horses",
+   "man",
+   "men",
+   "war",
+   "water",
+   "weapons",
+   "weather/seasons",
+   "military"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "canvas",
+   "paint",
+   "painting"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques"
+  ],
+  "theme_titles": [],
+  "image_id": "9c1e2826-e79b-4b4d-73f9-2ba8c8b00180",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1894.1050"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "A Mounted Officer"
+    ],
+    "weight": 15042,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-08-25T13:55:08-05:00",
+  "updated_at": "2026-10-22T15:53:26-05:00",
+  "timestamp": "2026-12-08T06:29:28-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

@@ -1,0 +1,770 @@
+{
+ "id": 124089,
+ "accession_number": "1944.90",
+ "share_license_status": "CC0",
+ "tombstone": "Portrait of a Woman, 1635 or earlier. Rembrandt van Rijn (Dutch, 1606–1669), and Studio. Oil on wood; framed: 97.8 x 83.8 x 6.4 cm (38 1/2 x 33 x 2 1/2 in.); unframed: 77.5 x 64.8 cm (30 1/2 x 25 1/2 in.). The Cleveland Museum of Art, The Elisabeth Severance Prentiss Collection, 1944.90",
+ "current_location": "213 Dutch Painting",
+ "title": "Portrait of a Woman",
+ "creation_date": "1635 or earlier",
+ "creation_date_earliest": 1630,
+ "creation_date_latest": 1635,
+ "artists_tags": [
+  "gender unknown",
+  "male"
+ ],
+ "culture": [
+  "Netherlands"
+ ],
+ "technique": "oil on wood",
+ "support_materials": [],
+ "department": "European Painting and Sculpture",
+ "collection": "P - Netherlandish-Dutch",
+ "type": "Painting",
+ "measurements": "Framed: 97.8 x 83.8 x 6.4 cm (38 1/2 x 33 x 2 1/2 in.); Unframed: 77.5 x 64.8 cm (30 1/2 x 25 1/2 in.)",
+ "dimensions": {
+  "framed": {
+   "height": 0.978,
+   "height_inch": 38,
+   "height_inch_fraction": 0.5,
+   "width": 0.838,
+   "width_inch": 33,
+   "width_inch_fraction": 0.0,
+   "depth": 0.064,
+   "depth_inch": 2,
+   "depth_inch_fraction": 0.5
+  },
+  "unframed": {
+   "height": 0.775,
+   "height_inch": 30,
+   "height_inch_fraction": 0.5,
+   "width": 0.648,
+   "width_inch": 25,
+   "width_inch_fraction": 0.5
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [
+  {
+   "inscription": "Signed at right center: \"Rembrandt. f. 1635.\"",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 312517,
+    "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+    "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+    "opening_date": "1936-06-26T04:00:00"
+   },
+   {
+    "id": 300448,
+    "title": "Dutch Painting, The Golden Age",
+    "description": "<i>Dutch Painting, The Golden Age</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 5-February 27, 1955).",
+    "opening_date": "1955-01-05T05:00:00"
+   },
+   {
+    "id": 304248,
+    "title": "Style, Truth and the Portrait",
+    "description": "<i>Style, Truth and the Portrait</i>. The Cleveland Museum of Art, Cleveland, OH (October 1-November 19, 1963).",
+    "opening_date": "1963-10-01T04:00:00"
+   },
+   {
+    "id": 311444,
+    "title": "Object Lessons: Cleveland Creates an Art Museum",
+    "description": "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+    "opening_date": "1991-06-07T04:00:00"
+   },
+   {
+    "id": 441860,
+    "title": "Rembrandt: His Teachers and Pupils",
+    "description": "<i>Rembrandt: His Teachers and Pupils</i>. Kawamura Memorial Museum of Art, Sakura City, Japan (organizer) (June 13-August 2, 1992).",
+    "opening_date": "1992-06-13T04:00:00"
+   },
+   {
+    "id": 226545,
+    "title": "Rembrandt Rembrandt",
+    "description": "<i>Rembrandt Rembrandt</i>. Kyoto National Museum, Kyoto, Japan (organizer) (November 3, 2002-January 13, 2003).",
+    "opening_date": "2002-11-03T00:00:00"
+   },
+   {
+    "id": 179662,
+    "title": "Masterpieces of European Painting from the Cleveland Museum of Art",
+    "description": "<i>Masterpieces of European Painting from the Cleveland Museum of Art</i>. Maltz Museum of Jewish Heritage, Beachwood, OH (March 29-July 8, 2007).",
+    "opening_date": "2007-03-29T00:00:00"
+   },
+   {
+    "id": 214325,
+    "title": "Rembrandt in America",
+    "description": "<i>Rembrandt in America</i>. The Cleveland Museum of Art, Cleveland, OH (February 19-May 28, 2012); Minneapolis Institute of Art, Minneapolis, MN (June 24-September 16, 2012).",
+    "opening_date": "2011-10-30T00:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "Exhibition of Hals and Rembrandt, Los Angeles County Museum, Los Angeles, CA (November 1947- January 1948).",
+    "opening_date": "1947-11-01T00:00:00"
+   },
+   {
+    "description": "Old Masters, Dayton Art Institute, Dayton, OH March-April 1948).",
+    "opening_date": "1948-03-01T00:00:00"
+   },
+   {
+    "description": "Haggin Memorial Galleries, Stockton, California, 1948.",
+    "opening_date": "1948-01-01T00:00:00"
+   },
+   {
+    "description": "Benefit Exhibition of Paintings by Rembrandt, Wildenstein &amp; Co., 1950.",
+    "opening_date": "1950-01-01T00:00:00"
+   },
+   {
+    "description": "Masterpiece Series, Akron Art Institute, April 14- May 17, 1953.",
+    "opening_date": "1953-04-14T00:00:00"
+   },
+   {
+    "description": "Man and His Years, Baltimore Museum of Art, 1954, p. 15, no. 81.",
+    "opening_date": "1954-01-01T00:00:00"
+   },
+   {
+    "description": "Chiba, Japan, Kawamura Memorial Museum of Art, 1992: cat. no. ?.",
+    "opening_date": "1992-01-01T00:00:00"
+   },
+   {
+    "description": "Three Hundred Paintings by Old Masters. Sedelmeyer Gallery, Paris, France (1898).",
+    "opening_date": null
+   },
+   {
+    "description": "Austellung von Weken Alter Kunst aus dem Privatbesitz der Mitglieder des K. Friderich Museums-- Vereins, Kaiser Friedrich Museum, Berlin, Germany (January 27-March 4, 1906).",
+    "opening_date": "1906-01-27T00:00:00"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "Capo de Lista family collection (?) (Padua, Italy)",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  },
+  {
+   "description": "Barbini-Breganze coll., Venice (1847) cat. no. 204;",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  },
+  {
+   "description": "Städelsches Kunstinstitut (Frankfurt am Main, Germany) (inv. no. 927), 1847 to 1882;",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  },
+  {
+   "description": "sold, Paris, May 5, 1882, no. 30;",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  },
+  {
+   "description": "Charles Sedelmeyer (Paris, France);",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  },
+  {
+   "description": "Karl von der Heydt (Berlin, Germany) (1906);",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  },
+  {
+   "description": "A.B. Antik (Stockholm, Sweden)",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  },
+  {
+   "description": "consigned to Knoedler & Co. (New York, and London, England, 1919);",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  },
+  {
+   "description": "sold to Elisabeth Severance Prentiss (Cleveland, Ohio), in exchange for John Hoppner, Portrait of Mrs. Jermingham and Herman Kricheldorf, Still-Life with Lobster, 1919, upon her death, held in trust by the estate",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  },
+  {
+   "description": "Estate of Elisabeth Severance Prentiss, by bequest to the Cleveland Museum of Art, 1944.",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "This painting is probably a pendant to a portrait of a man that is now at the Kawamura Memorial Museum of Art in Japan. Both were cut down from their original rectangular shape.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "At the age of 25, Rembrandt moved from his hometown of Leiden to the bustling city of Amsterdam. Within a few years he had become one of the city’s most successful portrait painters, creating remarkably vivid likenesses that seemed to express the personality and soul of the sitter. Here, Rembrandt used smooth, fluid brushstrokes to recreate the soft texture of the woman’s skin. In contrast, thicker, more textured strokes draw attention to the lavish display of her lace collar and gold jewelry—details sure to please a wealthy client. The extraordinary demand at that time for a portrait by Rembrandt meant that in many cases (including, probably, this painting) he called upon assistants to help complete the work.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q21475059"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1944.90-portrait-of-a-woman"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "Parthey, G. <em>Deutscher Bildersaal: Verzeichniss der in Deutschland vorhandenen Oelbilder verstorbener Maler aller Schulen, in alphabetischer Folge zusammengestellt.</em> Berlin, Germany: Nicolaische, 1863.",
+   "page_number": "Reproduced: p. 339, vol. II",
+   "url": null
+  },
+  {
+   "citation": "De Ris, L. Clément. \"Le Musée de Frankfort-sur-le-Mein.\" <em>Revue Universelle des Arts </em>XIX (1864): 344-353.",
+   "page_number": "Mentioned: p. 347",
+   "url": null
+  },
+  {
+   "citation": "Vosmaer, Carel. <em>Rembrandt, Sa Vie et Ses Oeuvres.</em> La Haye: M. Nijhoff, 1877.",
+   "page_number": "Mentioned: p. 508",
+   "url": null
+  },
+  {
+   "citation": "Bode, Wilhelm von. <em>Studien zur Geschichte der Holländischen Malerei.</em> Braunschweig: F. Vieweg und Sohn, 1883.",
+   "page_number": "Reproduced: p. 405",
+   "url": null
+  },
+  {
+   "citation": "Dutuit, Eugène. <em>L'œuvre Complet de Rembrandt.</em> Paris: A. Lévy, 1883.",
+   "page_number": "Mentioned: p. 29",
+   "url": null
+  },
+  {
+   "citation": "Bode, Wilhelm von. <em>The Complete Work of Rembrandt, History, Description and Heliographic Reproduction of All the Master's Pictures, with a Study of His Life and His Art.</em> Paris: C. Sedelmeyer, 1897.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Bode, Wilhelm von, C. Hofstede de Groot, and Florence Simmonds. <em>The Complete Work of Rembrandt, History, Description and Heliographic Reproduction of All the Master's Pictures, with a Study of His Life and His Art. </em>Paris: C. Sedelmeyer, 1897.",
+   "page_number": "Reproduced: Vol. II, no. 117; mentioned: Vol. II, p. 11",
+   "url": null
+  },
+  {
+   "citation": "Sedelmeyer, Charles. <em>Illustrated Catalogue of 300 Paintings by Old Masters of the Dutch, Flemish, Italian, French, and English Schools</em>, Paris, France: [Printed for Ch. Sedelmeyer by Lahure], 1898.",
+   "page_number": "Reproduced: p. 142, no. 125",
+   "url": null
+  },
+  {
+   "citation": "Wurzbach, Alfred von. <em>Niederländisches Künstler-Lexikon; auf Grund archivalischer Forschungen bearbeitet.</em> Wien, Austria: Halm und Goldmann, 1906.",
+   "page_number": "Reproduced: p. 413, vol. II",
+   "url": null
+  },
+  {
+   "citation": "Hofstede de Groot, C. P. <em>A Catalogue Raisonné of the Works of the Most Eminent Dutch Painters of the Seventeenth Century.</em> London, United Kingdom: Macmillan and Co, 1908.",
+   "page_number": "Reproduced: p. 387, no. 846, vol. VI",
+   "url": null
+  },
+  {
+   "citation": "Rosenberg, Adolf, and Wilhelm Reinhold Valentiner. <em>Rembrandt; des Meisters Gemälde,</em> Stuttgart, Germany: Deutsche Verlags-Anstalt, 1909.",
+   "page_number": "Reproduced: no. 207",
+   "url": null
+  },
+  {
+   "citation": "Voss, Hermann. \"Ausstellung von bildnissen des XV bis XVIII, Jahrhunderts aus dem Privatbesitz der Mitglieder des Kaiser Friedrich-Museum-Vereines zu Berlin.\" <em>Der Cicerone: Halbmonatsschrift für die Interessen des Kunstforschers und Sammlers </em>I (1909): 287-290.",
+   "page_number": "Mentioned: p. 287",
+   "url": null
+  },
+  {
+   "citation": "Rosenberg, Adolf. <em>The Work of Rembrandt Reproduced in Over Five Hundred Illustrations.</em> New York, NY: Brentano's, 1913.",
+   "page_number": "Reproduced: p. 207",
+   "url": null
+  },
+  {
+   "citation": "Bangel, Rud. \"Die Kunst suf dem Internationalen Markt II\" <em>Der Cicerone: Halbmonatsschrift für die Interessen des Kunstforschers und Sammlers </em>VI (1914): 44-51.",
+   "page_number": "Mentioned: p. 46",
+   "url": null
+  },
+  {
+   "citation": "Errera, Isabelle.<em> Répertoire des peintures datées, par Isabella Errera. </em>Bruxelles, Belgium: G. van Oest &amp; cie, 1920.",
+   "page_number": "Reproduced: p. 210, vol. 1",
+   "url": null
+  },
+  {
+   "citation": "Meldrum, David Storrar. <em>Rembrandt's Paintings, With an Essay on His Life and Work</em>. London: Methuen and Co. Ltd, 1923.",
+   "page_number": "Reproduced: p. 190, pl. CLX",
+   "url": null
+  },
+  {
+   "citation": "Valentiner, Wilhelm Reinhold. <em>Rembrandt Paintings in America.</em> New York, NY: S.W. Frankel, 1931.",
+   "page_number": "Reproduced: pl. 56",
+   "url": null
+  },
+  {
+   "citation": "Bredius, Abraham. <em>The Paintings of Rembrandt.</em> Vienna, Austria: Phaidon-Verlag, 1936.",
+   "page_number": "Reproduced: p. 14, no. 350",
+   "url": null
+  },
+  {
+   "citation": "Cleveland Museum of Art. <em>Catalogue of the Twentieth Anniversary Exhibition of the Cleveland Museum of Art: The Official Art Exhibit of the Great Lakes Exposition : June Twenty-Sixth to October Fourth 1936.</em> [Cleveland, Ohio]: [Cleveland Museum of Art], 1936.",
+   "page_number": "Mentioned: p. 91-92, no. 229; Reproduced: pl. XLIX",
+   "url": null
+  },
+  {
+   "citation": "Milliken, William M. \"Twentieth Anniversary Exhibition of the Cleveland Museum of Art.\" <em>ARTnews </em>34 (June 13, 1936): 6-14.",
+   "page_number": "Mentioned: p. 12",
+   "url": null
+  },
+  {
+   "citation": "<em>Catalogue of the Elisabeth Severance Prentiss Collection : Bequest of Elisabeth Severance Prentiss, 1944.</em> [Cleveland]: The Cleveland Museum of Art, 1944.",
+   "page_number": "Reproduced: p. [18], Plate VI, cat. no. 12; Mentioned: p. 27, cat. no. 12",
+   "url": "https://archive.org/details/Prentiss/page/n31"
+  },
+  {
+   "citation": "Francis, Henry S. \"\"Paintings in the Prentiss Bequest.\" <em>The Bulletin of the Cleveland Museum of Art XXXI, </em>no. 6 (June 1944): 87-89.",
+   "page_number": "Mentioned: p. 88; Reproduced: p. 95",
+   "url": null
+  },
+  {
+   "citation": "<em>Paintings in the Cleveland Museum of Art.</em> [Cleveland]: The Cleveland Museum of Art, 1945.",
+   "page_number": "Reproduced: p. 22",
+   "url": "https://archive.org/details/CMAPaintings1945/page/n30"
+  },
+  {
+   "citation": "Francis, Henry Sayles. <em>Paintings in the Cleveland Museum of Art</em>. no. 1, 1945.",
+   "page_number": "Reproduced: p. 22",
+   "url": null
+  },
+  {
+   "citation": "Comstock, H. \"Prentiss Collection.\" <em>The Connoisseur </em>115 (March 1945): 43.",
+   "page_number": "Mentioned and Reproduced: p. 43",
+   "url": null
+  },
+  {
+   "citation": "Francis, Henry. \"Rembrandt's 'Portrait of a Young Student.'\" <em>The Bulletin of the Cleveland Museum of Art </em>37, no. 9 (November 1950): 191-193.",
+   "page_number": "Mentioned: p. 193",
+   "url": "https://www.jstor.org/stable/25141663"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+   "page_number": "Mentioned and Reproduced: cat. no. 448",
+   "url": "https://archive.org/details/CMAHandbook1958/page/n82"
+  },
+  {
+   "citation": "Saisselin, Rémy G. S<em>tyle, Truth, and the Portrait</em>. [Cleveland]: Cleveland Museum of Art, 1963.",
+   "page_number": "Reproduced: no. 16",
+   "url": null
+  },
+  {
+   "citation": "Gimpel, René. Journal d'un collectionneur, marchand de tableaux. [Paris]: Calmann-Lévy, 1963.",
+   "page_number": "Mentioned: p. 236",
+   "url": null
+  },
+  {
+   "citation": "Saisselin, Rémy G. <em>Style, Truth, and the Portrait</em>. [Cleveland]: Cleveland Museum of Art, 1963.",
+   "page_number": "Mentioned: cat. no. 16",
+   "url": null
+  },
+  {
+   "citation": "Bauch, Kurt. <em>Rembrandt Gemälde.</em> Berlin, Germany: W. de Gruyter, 1966.",
+   "page_number": "Reproduced: no, 485, Listed: p. 25",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+   "page_number": "Reproduced: p. 123",
+   "url": "https://archive.org/details/CMAHandbook1966/page/n147"
+  },
+  {
+   "citation": "Gerson, H., and Gary Schwartz. <em>Rembrandt Paintings</em>. Amsterdam, Netherlands: Reynal &amp; Co, 1968.",
+   "page_number": "Mentioned: p. 294-295, and 495",
+   "url": null
+  },
+  {
+   "citation": "Bredius, Abraham and H. Gerson. <em>The Complete Edition of the Paintings [of] Rembrandt.</em> London, United Kingdom: Phaidon, 1969.",
+   "page_number": "Reproduced: p. 274",
+   "url": null
+  },
+  {
+   "citation": "<em>L'opera pittorica completa di Rembrandt.</em> Milano, Italy: Rizzoli, 1969.",
+   "page_number": "Reproduced: p. 169",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+   "page_number": "Reproduced: p. 123",
+   "url": "https://archive.org/details/CMAHandbook1969/page/n147"
+  },
+  {
+   "citation": "<em>Rembrandt After Three Hundred Years: A Symposium, Rembrandt and His Followers.</em> Chicago, IL: Art Institute of Chicago, 1973.",
+   "page_number": "Mentioned: p. 34-35",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+   "page_number": "Reproduced: p. 158",
+   "url": "https://archive.org/details/CMAHandbook1978/page/n178"
+  },
+  {
+   "citation": "Morse, John D. <em>Old Master Paintings in North America: Over 3000 Masterpieces by 50 Great Artists</em>. New York, NY: Abbeville Press, 1979.",
+   "page_number": "Reproduced: p. 232",
+   "url": null
+  },
+  {
+   "citation": "Bruyn, J., Ernst van de Wetering, C. J. van Nes, and Murray Pearson. <em>A Corpus of Rembrandt Paintings.</em> The Hague, Netherlands: M. Nijhoff Publishers, 1982.",
+   "page_number": "Mentioned and Reproduced: p. 661-667",
+   "url": null
+  },
+  {
+   "citation": "D' Argencourt, Louise and Roger Diederen. <em>The Cleveland Museum of Art: Catalogue of Painting, Part Three.</em> Cleveland, OH: The Cleveland Museum of Art, 1982.",
+   "page_number": "Reproduced: p. 112",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+   "page_number": "Mentioned: p. 256-258; Reproduced: p. 257",
+   "url": null
+  },
+  {
+   "citation": "Levey, Santina M. <em>Lace: A History</em>. London, United Kingdom: Victoria and Albert Museum, 1983.",
+   "page_number": "Reproduced: pl. 140",
+   "url": null
+  },
+  {
+   "citation": "Schwartz, Gary.<em> Rembrandt: zijn leven, zijn schilderijen : een nieuwe biografie met alle beschikbare schilderijen in klur afgebeeld</em>. Maarssen, Netherlands: Uitgeverij Gary Schwartz, 1984.",
+   "page_number": "Reproduced: p. 164",
+   "url": null
+  },
+  {
+   "citation": "Schwartz, Gary. <em>Rembrandt: His Life, His Paintings</em>, New York, N.Y: Viking, 1985.",
+   "page_number": "Reproduced: p. 165",
+   "url": null
+  },
+  {
+   "citation": "Sutton, Peter C. A <em>Guide to Dutch Art in America.</em> Washington, D.C.: Netherlands-American Amity Trust, 1986.",
+   "page_number": "Mentioned: p. 66",
+   "url": null
+  },
+  {
+   "citation": "Guillaud, Jacqueline, and Maurice Guillaud. <em>Rembrandt, the Human Form and Spirit.</em>. Paris, France: Guillaud Editions, 1986.",
+   "page_number": "Reproduced: p. 292, fig. 345",
+   "url": null
+  },
+  {
+   "citation": "<em>Rembrandt: Portrait of a Man in a Broad-brimmed Hat, Portrait of a Woman</em> = Renburanto : fūfu no shōzō. Chiba-ken Sakura-shi: Kawamura Kinen Bijutsukan, 1992.",
+   "page_number": "Mentioned and Reproduced: p. 3, 6, 8, 9",
+   "url": null
+  },
+  {
+   "citation": "<em>Renburanto: kare to shi to deshitachi ten</em>. Tokyo, Japan: Tokyo Shinbun, 1992.",
+   "page_number": "Reproduced: p. 31, cat. 8",
+   "url": null
+  },
+  {
+   "citation": "Van Thiel, P. J. J. \"De Rembrandt-tentoonstelling Van 1898.\" <em>Bulletin Van Het Rijksmuseum</em> 40, no. 1 (1992): 11-93.",
+   "page_number": "Reproduced: p. 78",
+   "url": null
+  },
+  {
+   "citation": "Cleveland Museum of Art, and Alan Chong. <em>European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue</em>. Cleveland, OH: Cleveland Museum of Art, 1993.",
+   "page_number": "Reproduced: p. 193",
+   "url": null
+  },
+  {
+   "citation": "Tümpel, Christian, Astrid Tümpel, Ivan Gaskell, and Christian Tümpel. <em>Rembrandt: All Paintings in Colour.</em> Antwerp, Belgium: Fonds Mercator, 1993.",
+   "page_number": "Reproduced: p. 93",
+   "url": null
+  },
+  {
+   "citation": "<em>20 Stories</em>: Kawamura Kinen Bijutsukan gaidobukku. Chiba-ken Sakura-shi: Kawamura Kinen Bijutsukan, 1994.",
+   "page_number": "Reproduced: p. 3",
+   "url": null
+  },
+  {
+   "citation": "Giltaij,Jeroen and Shinji Hata. <em>Rembrandt Rembrandt</em>. Hakkō, Japan: Shiboruto zaidan, 2002.",
+   "page_number": "Mentioned: p. 92-93; Reproduced: p. 93",
+   "url": null
+  },
+  {
+   "citation": "Bleker, E. J.,and A. A. H. Bleker-Poot. <em>Rembrandt en de Blekerfamilie. </em>Lochem, Netherlands: Silverborgh B.V., 2005.",
+   "page_number": "Mentioned: p. 107, vol. 1",
+   "url": null
+  },
+  {
+   "citation": "Bleker, E. J.,and A. A. H. Bleker-Poot. <em>Rembrandt en de Blekerfamilie. </em>Lochem, Netherlands: Silverborgh B.V., 2005.",
+   "page_number": "Mentioned: p. 335, vol 2",
+   "url": null
+  },
+  {
+   "citation": "Kawamura Kinen Bijutsukan. <em>Kawamura Memorial Museum of Art</em>. Tokyo: DIC Corporation, 2008.",
+   "page_number": "Reproduced: vol. 1, p. 18, fig. 1",
+   "url": null
+  },
+  {
+   "citation": "Yoder, Dean. \"Mapping Rembrandt.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 52, no. 2 (March/April 2012): 4-5.",
+   "page_number": "Mentioned and reproduced: p. 4-5",
+   "url": "https://archive.org/details/CMAMM2012-02/page/n3/mode/2up"
+  },
+  {
+   "citation": "Ribbens, Arjen. \"De Kunstdetective Twijfelt Niet: 'Dit is Maria van Aelst,'\" <em>NRC Handelsblad </em>(January 16, 2020).",
+   "page_number": "",
+   "url": "https://www.nrc.nl/nieuws/2020/01/16/de-kunstdetective-twijfelt-niet-dit-is-maria-van-aelst-a3986982"
+  },
+  {
+   "citation": "Giltaij, Jeroen, and Rembrandt Harmenszoon van Rijn. Het grote Rembrandt boek: alle 684 schilderijen. Zwolle : WBOOKS, 2022.",
+   "page_number": "Mentioned and reproduced: p. 246, no. 384",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1944.90",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_web.jpg",
+   "width": "738",
+   "height": "900",
+   "filesize": "146308",
+   "filename": "1944.90_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_print.jpg",
+   "width": "2789",
+   "height": "3400",
+   "filesize": "1504189",
+   "filename": "1944.90_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_full.tif",
+   "width": "5738",
+   "height": "6995",
+   "filesize": "120451340",
+   "filename": "1944.90_full.tif"
+  }
+ },
+ "alternate_images": [
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt0_web.jpg",
+    "width": "900",
+    "height": "675",
+    "filesize": "195713"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt0_print.jpg",
+    "width": "3400",
+    "height": "2550",
+    "filesize": "2237083"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt0_full.tif",
+    "width": "7743",
+    "height": "5807",
+    "filesize": "134927656"
+   },
+   "date_created": "2015-04-06T15:14:58",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt1_web.jpg",
+    "width": "786",
+    "height": "900",
+    "filesize": "213787"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt1_print.jpg",
+    "width": "2969",
+    "height": "3400",
+    "filesize": "2962828"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt1_full.tif",
+    "width": "5385",
+    "height": "6166",
+    "filesize": "99640152"
+   },
+   "date_created": "2014-05-19T14:11:47",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt2_web.jpg",
+    "width": "797",
+    "height": "900",
+    "filesize": "225709"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt2_print.jpg",
+    "width": "3010",
+    "height": "3400",
+    "filesize": "1407904"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt2_full.tif",
+    "width": "6000",
+    "height": "6777",
+    "filesize": "122015696"
+   },
+   "date_created": "2014-05-19T11:26:40",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt3_web.jpg",
+    "width": "760",
+    "height": "900",
+    "filesize": "337232"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt3_print.jpg",
+    "width": "2872",
+    "height": "3400",
+    "filesize": "2950794"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt3_full.tif",
+    "width": "6000",
+    "height": "7104",
+    "filesize": "127904992"
+   },
+   "date_created": "2013-07-16T09:20:17",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt4_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "737931"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt4_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "6548363"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt4_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99891328"
+   },
+   "date_created": "2011-05-06T16:47:10",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt5_web.jpg",
+    "width": "1193",
+    "height": "893",
+    "filesize": "157406"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt5_print.jpg",
+    "width": "3400",
+    "height": "2545",
+    "filesize": "1283271"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt5_full.tif",
+    "width": "6668",
+    "height": "4992",
+    "filesize": "99889132"
+   },
+   "date_created": "2011-05-06T16:47:10",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt6_web.jpg",
+    "width": "737",
+    "height": "893",
+    "filesize": "396200"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt6_print.jpg",
+    "width": "2806",
+    "height": "3400",
+    "filesize": "1986067"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_alt6_full.tif",
+    "width": "3859",
+    "height": "4676",
+    "filesize": "54164980"
+   },
+   "date_created": "2007-01-22T20:06:07",
+   "annotation": ""
+  }
+ ],
+ "creditline": "The Elisabeth Severance Prentiss Collection",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": "The Harold C. Schott Foundation Gallery",
+ "athena_id": 124089,
+ "creators": [
+  {
+   "id": 2520,
+   "description": "Rembrandt van Rijn (Dutch, 1606–1669)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1606",
+   "death_year": "1669",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  },
+  {
+   "id": 61762,
+   "description": "Studio",
+   "extent": null,
+   "qualifier": "and",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 2
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1944-03-17T00:00:00",
+ "sortable_date": 1630,
+ "date_added_to_oa": null,
+ "date_text": "1635 or earlier",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": "The oak panel is in remarkably good condition without any planar distortions. The top, bottom, and side edges on the reverse of the panel have been chamfered, but not along the curved portion, indicating that the panel was originally a rectangular format, a conclusion that has not been questioned to date. <br><br>The panel was prepared by first applying a thin, continuous layer of chalk ground (identified as calcium carbonate) to lightly fill the wood grain of the panel. This initial chalk ground was then covered with a warm yellow-brown color of thin priming or primuesel layer composed of a mixture of lead white, chalk, and earth pigments, bound in oil. Layers of paint were then built up in a manner similar to other paintings on wood panel by Rembrandt from this period. After the priming layer was laid down, translucent dark brown washes were first applied to work out the general forms of the portrait. Next, a neutral, grayish-green monochromatic paint, sometimes referred to as dead coloring, was thinly applied as a base for the successive build up for the more textured and opaque layers of the sitter’s face. Areas of shadow in the face, under the lips, around the nose, under the eyebrows, and along the proper left side of the face were intentionally left in reserve by Rembrandt to preserve a rich translucency that he would exploit in the final stages of painting. The X-radiograph reveals Rembrandt's use of lead white to build up impasto. More thickly applied areas of lead white block more X-rays, appearing lighter.<br><br>Subtle glazes in the sitter’s face were abraded from an early varnish removal before entering the collection. Past restoration attempts to correct these damages in the uppermost paint layers were not successful. Therefore, in 2013, an in-depth conservation treatment was designed to address passages where glazes had been stripped away. Inpainting was carried out in a systematic manner, rebuilding the paint layers and glazes in the order that the artist would have applied them. One of the key strategies behind the recent inpainting was to preserve the artist’s intended use of the warm underlayer that was left in reserve for rich shadows and soft transitions.",
+ "has_conservation_images": true,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [
+  "Portrait of a Lady"
+ ],
+ "is_highlight": false,
+ "updated_at": "2026-05-29 06:23:57.210000"
+}

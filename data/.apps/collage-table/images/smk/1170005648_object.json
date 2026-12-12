@@ -1,0 +1,91 @@
+{
+ "id": "1170005648_object",
+ "created": "2020-03-21T09:28:50Z",
+ "modified": "2025-07-11T17:28:30Z",
+ "acquisition_date": "1787-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887-12-31",
+ "dimensions": [
+  {
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "93"
+  },
+  {
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "70"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Unknown KKS",
+   "creator_surname": "Ubekendt KKS",
+   "creator_nationality": "unknown",
+   "creator_gender": "UNKNOWN",
+   "creator_lref": "16236_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1600-01-01T00:00:00.000Z",
+   "end": "1700-12-31T00:00:00.000Z",
+   "period": "1600-1700"
+  }
+ ],
+ "object_number": "KKSgb17491",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb17491",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb17491",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb17491",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb17491",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb17491",
+ "production_dates_notes": [
+  "Værkdatering: 1600-tallet ?"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/8k71nm939_kksgb17491.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/8k71nm939_kksgb17491.tif.jp2/info.json",
+ "image_width": 4107,
+ "image_height": 5409,
+ "image_size": 22988900,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/8k71nm939_kksgb17491.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi84azcxbm05Mzlfa2tzZ2IxNzQ5MS50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTZ2IxNzQ5MSIsIm51bSI6IiJ9XQ==/KKSgb17491.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#ffffff",
+  "#fdcec7",
+  "#d0da83",
+  "#febd84"
+ ],
+ "suggested_bg_color": [
+  "#111111"
+ ],
+ "entropy": 9.309387,
+ "contrast": 1.8629539,
+ "saturation": 1.8834412,
+ "colortemp": 3.6132169,
+ "brightness": 8.196456,
+ "titles": [
+  {
+   "title": "Ornament",
+   "type": "beskrivelse",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Unknown"
+ ]
+}

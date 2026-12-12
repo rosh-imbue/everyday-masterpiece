@@ -1,0 +1,90 @@
+{
+ "objectID": 243088,
+ "isHighlight": false,
+ "accessionNumber": "74.51.3670",
+ "accessionYear": "1874",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/sf74513670x.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/sf74513670x.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "Greek and Roman Art",
+ "objectName": "Coin",
+ "title": "Gold coin",
+ "culture": "Cypriot",
+ "period": "Hellenistic",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 320–309 BCE",
+ "objectBeginDate": -320,
+ "objectEndDate": -309,
+ "medium": "Gold",
+ "dimensions": "Diameter: 1/4, 0.7g (0.7 × 0.1 cm, 0.7g)",
+ "measurements": [
+  {
+   "elementName": "Diameter",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 0.7,
+    "Rim": 0.05,
+    "Weight": 0.0007
+   }
+  }
+ ],
+ "creditLine": "The Cesnola Collection, Purchased by subscription, 1874–76",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Coins",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/243088",
+ "tags": [
+  {
+   "term": "Heads",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300375054",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q3409626"
+  },
+  {
+   "term": "Aphrodite",
+   "AAT_URL": "http://vocab.getty.edu/page/ia/901000612",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q35500"
+  },
+  {
+   "term": "Athena",
+   "AAT_URL": "http://vocab.getty.edu/page/ia/901000069",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q37122"
+  },
+  {
+   "term": "Coins",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300037222",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q41207"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

@@ -1,0 +1,191 @@
+{
+ "data": {
+  "id": 8499,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/8499",
+  "is_boosted": false,
+  "title": "Scenic Wallpaper Panel: Vues de Lyon",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhAwAFAPMAADE2OkI+PUs/PTVNVE9TWmNjXklYYXRxbH12a2d1eYuAdn+hvK2uq7y5tYGnxgAAACH5BAAAAAAALAAAAAADAAUAAAQL0K3UWFHoEDNEABEAOw==",
+   "width": 3437,
+   "height": 5769,
+   "alt_text": "Wallpaper panel depicting a colorful scene of two fashionably dressed men with paddles on the embankment with a cityscape at the back."
+  },
+  "main_reference_number": "1923.373",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1821,
+  "date_end": 1825,
+  "date_display": "1821-25",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Printed by Sauvinet (French, 1820-1825)\nParis",
+  "place_of_origin": "Paris",
+  "description": null,
+  "short_description": null,
+  "dimensions": "170.2 × 103.5 cm (67 × 40 3/4 in.); 186.7 × 116.9 × 3.9 cm (73 1/2 × 46 × 1 1/2 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 103,
+    "height": 170,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 3,
+    "width": 116,
+    "height": 186,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Color woodblock print on paper with canvas lining",
+  "inscriptions": null,
+  "credit_line": "Gift of David Adler",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 6,
+  "fiscal_year": 1923,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 32.4267,
+  "color": {
+   "h": 141,
+   "l": 55,
+   "s": 41,
+   "percentage": 0.000671614788621838,
+   "population": 8
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Coverings and Hangings",
+  "artwork_type_id": 38,
+  "department_title": "Applied Arts of Europe",
+  "department_id": "PC-9",
+  "artist_id": null,
+  "artist_title": null,
+  "alt_artist_ids": [],
+  "artist_ids": [],
+  "artist_titles": [],
+  "category_ids": [
+   "PC-9"
+  ],
+  "category_titles": [
+   "Applied Arts of Europe"
+  ],
+  "term_titles": [
+   "wallpaper",
+   "block printing",
+   "paper (fiber product)",
+   "paper",
+   "european decorative arts"
+  ],
+  "style_id": null,
+  "style_title": null,
+  "alt_style_ids": [],
+  "style_ids": [],
+  "style_titles": [],
+  "classification_id": "TM-487",
+  "classification_title": "wallpaper",
+  "alt_classification_ids": [
+   "TM-145",
+   "TM-1394"
+  ],
+  "classification_ids": [
+   "TM-487",
+   "TM-145",
+   "TM-1394"
+  ],
+  "classification_titles": [
+   "wallpaper",
+   "paper",
+   "european decorative arts"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": "TM-2982",
+  "alt_material_ids": [],
+  "material_ids": [
+   "TM-2982"
+  ],
+  "material_titles": [
+   "paper (fiber product)"
+  ],
+  "technique_id": "TM-3942",
+  "alt_technique_ids": [],
+  "technique_ids": [
+   "TM-3942"
+  ],
+  "technique_titles": [
+   "block printing"
+  ],
+  "theme_titles": [],
+  "image_id": "045e0dda-40d7-03f9-d3b4-67441d186ede",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1923.373"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Scenic Wallpaper Panel: Vues de Lyon"
+    ],
+    "weight": 424,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-06-18T12:42:50-05:00",
+  "updated_at": "2026-10-22T17:40:16-05:00",
+  "timestamp": "2026-12-08T06:32:24-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

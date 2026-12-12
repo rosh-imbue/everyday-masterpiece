@@ -1,0 +1,80 @@
+{
+ "objectID": 910552,
+ "isHighlight": false,
+ "accessionNumber": "2024.337a, b",
+ "accessionYear": "2024",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP-34167-001.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP-34167-001.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP-34167-002.jpg"
+ ],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Box",
+ "title": "Red lacquer box for an inkstone",
+ "culture": "Korea",
+ "period": "Joseon dynasty (1392–1910)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "19th century",
+ "objectBeginDate": 1800,
+ "objectEndDate": 1899,
+ "medium": "Lacquer and brass",
+ "dimensions": "H. 1 7/8 in. (4.8 cm); W. 8 7/8 in. (22.5 cm); D. 6 in. (15.2 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Depth": 15.24003,
+    "Height": 4.7625093,
+    "Width": 22.542545
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "Wood storage box",
+   "elementMeasurements": {
+    "Depth": 17.780035,
+    "Height": 10.16002,
+    "Width": 25.400051
+   }
+  }
+ ],
+ "creditLine": "Purchase, Friends of Asian Art Gifts, 2024",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Lacquer",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-09-24T04:50:58.447Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/910552",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

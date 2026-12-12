@@ -1,0 +1,73 @@
+{
+ "objectID": 241167,
+ "isHighlight": false,
+ "accessionNumber": "74.51.1611",
+ "accessionYear": "1874",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DP101674.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DP101674.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "Greek and Roman Art",
+ "objectName": "Statuette of a man",
+ "title": "Terracotta figure of a man",
+ "culture": "Cypriot",
+ "period": "Cypro-Archaic I",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 750–600 BCE",
+ "objectBeginDate": -750,
+ "objectEndDate": -600,
+ "medium": "Terracotta",
+ "dimensions": "H. 9 7/16 in. (24 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 24
+   }
+  }
+ ],
+ "creditLine": "The Cesnola Collection, Purchased by subscription, 1874–76",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Terracottas",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-04-08T04:57:41.12Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/241167",
+ "tags": [
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116290507",
+ "isTimelineWork": false,
+ "GalleryNumber": "171"
+}

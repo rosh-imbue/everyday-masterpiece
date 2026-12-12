@@ -1,0 +1,75 @@
+{
+ "objectID": 195178,
+ "isHighlight": false,
+ "accessionNumber": "24.212.2",
+ "accessionYear": "1924",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP-22270-001.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-22270-001.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/es/original/58685.jpg"
+ ],
+ "constituents": null,
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Statuette",
+ "title": "Deer",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "late 15th century",
+ "objectBeginDate": 1485,
+ "objectEndDate": 1499,
+ "medium": "Bronze, on green marble base",
+ "dimensions": "Height: 5 1/2 in. (14 cm)",
+ "measurements": [
+  {
+   "elementName": "Height",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 13.970028
+   }
+  }
+ ],
+ "creditLine": "Gift of Ogden Mills, 1924",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Sculpture-Bronze",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-31T04:54:36.6Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/195178",
+ "tags": [
+  {
+   "term": "Deer",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300250308",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q685795"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

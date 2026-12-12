@@ -1,0 +1,80 @@
+{
+ "objectID": 40182,
+ "isHighlight": false,
+ "accessionNumber": "2015.500.1.2",
+ "accessionYear": "2015",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP222093.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP222093.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP222069.jpg"
+ ],
+ "constituents": null,
+ "department": "Asian Art",
+ "objectName": "Tray",
+ "title": "Tray with pommel scrolls",
+ "culture": "China",
+ "period": "Yuan dynasty (1271–1368)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "14th century",
+ "objectBeginDate": 1300,
+ "objectEndDate": 1399,
+ "medium": "Carved red and black lacquer",
+ "dimensions": "H. 1 3/8 in. (3.5 cm); W. 6 1/2 (16.6 cm); L 9 1/2 in. (24.1 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 3.492507,
+    "Length": 24.13,
+    "Width": 16.5
+   }
+  },
+  {
+   "elementName": "Storage",
+   "elementDescription": "wood",
+   "elementMeasurements": {
+    "Depth": 18.415,
+    "Height": 5.715,
+    "Width": 26.0351
+   }
+  }
+ ],
+ "creditLine": "Gift of Florence and Herbert Irving, 2015",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Lacquer",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-06-03T04:56:30.59Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/40182",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

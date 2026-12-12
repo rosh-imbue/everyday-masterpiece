@@ -1,0 +1,93 @@
+{
+ "objectID": 437848,
+ "isHighlight": false,
+ "accessionNumber": "16.15",
+ "accessionYear": "1916",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP355176.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP355176.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 108392,
+   "role": "Artist",
+   "name": "Wilhelm Trübner",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500018062",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q461271",
+   "gender": ""
+  }
+ ],
+ "department": "European Paintings",
+ "objectName": "Painting",
+ "title": "Rose Hedge",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Wilhelm Trübner",
+ "artistDisplayBio": "German, Heidelberg 1851–1917 Karlsruhe",
+ "artistSuffix": "",
+ "artistAlphaSort": "Trübner, Wilhelm",
+ "artistNationality": "German",
+ "artistBeginDate": "1851",
+ "artistEndDate": "1917",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q461271",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500018062",
+ "objectDate": "1910",
+ "objectBeginDate": 1910,
+ "objectEndDate": 1910,
+ "medium": "Oil on canvas",
+ "dimensions": "29 7/8 x 24 1/4 in. (75.9 x 61.5 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 75.9,
+    "Width": 61.6
+   }
+  }
+ ],
+ "creditLine": "Reisinger Fund, 1916",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Paintings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-30T04:54:21.21Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/437848",
+ "tags": [
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  },
+  {
+   "term": "Forests",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300387598",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q4421"
+  },
+  {
+   "term": "Landscapes",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19912871",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

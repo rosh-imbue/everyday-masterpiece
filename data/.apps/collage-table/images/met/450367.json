@@ -1,0 +1,87 @@
+{
+ "objectID": 450367,
+ "isHighlight": false,
+ "accessionNumber": "40.181.10",
+ "accessionYear": "1940",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP247858.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP247858.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/sf40-181-10.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/40.181.10.jpg"
+ ],
+ "constituents": null,
+ "department": "Islamic Art",
+ "objectName": "Tile",
+ "title": "Square Tile",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "late 13th century",
+ "objectBeginDate": 1275,
+ "objectEndDate": 1299,
+ "medium": "Stonepaste; molded and luster-painted on opaque white glaze under transparent glaze",
+ "dimensions": "H. 11 1/2 in. (29.2 cm)\r\nW. 11 1/4 in. (28.6 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 29.2101,
+    "Width": 28.5751
+   }
+  }
+ ],
+ "creditLine": "H.O. Havemeyer Collection, Gift of Horace Havemeyer, 1940",
+ "geographyType": "Made in",
+ "city": "Kashan",
+ "state": "",
+ "county": "",
+ "country": "Iran",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics-Tiles",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-30T04:54:21.21Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/450367",
+ "tags": [
+  {
+   "term": "Human Figures",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300404114",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q5937779"
+  },
+  {
+   "term": "Birds",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+  },
+  {
+   "term": "Horses",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300250148",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q726"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116252876",
+ "isTimelineWork": false,
+ "GalleryNumber": "455"
+}

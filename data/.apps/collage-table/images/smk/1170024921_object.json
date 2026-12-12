@@ -1,0 +1,160 @@
+{
+ "id": "1170024921_object",
+ "created": "2020-03-21T13:12:10Z",
+ "modified": "2026-03-02T07:35:13Z",
+ "acquisition_date": "1933-01-01T00:00:00Z",
+ "acquisition_date_precision": "1933-12-31",
+ "dimensions": [
+  {
+   "notes": "1705 x 940 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "171.5"
+  },
+  {
+   "notes": "1705 x 940 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "93.3"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "179.5"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "102.2"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "5.5"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Det gode selskab: Kunstforeningens historier 1825-2000",
+   "author": "Flemming Friborg",
+   "notes": "omt. p. 128, ill. p. 129",
+   "shelfmark": "2000-648",
+   "year_of_publication": "2000"
+  },
+  {
+   "title": "Cool Moderne: Art Deco i dansk billedkunst 1910-40",
+   "author": "Gjerdevik, Nils Erik, Gether, Vibeke Petersen, Gadegaard, Maria",
+   "notes": "Afb. p. 54 (fig. 28)",
+   "year_of_publication": "2016"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Ufortalte historier",
+   "date_start": "2017-05-06T00:00:00.000Z",
+   "date_end": "2017-12-30T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Dansk Art Deco 1910-1940",
+   "date_start": "2015-08-19T00:00:00.000Z",
+   "date_end": "2016-01-02T00:00:00.000Z",
+   "venue": "Gl. Holtegaard"
+  },
+  {
+   "exhibition": "Fokus på fremmede",
+   "date_start": "2002-01-19T00:00:00.000Z",
+   "date_end": "2002-06-09T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "E.Stæhr N.",
+   "type": "signature"
+  }
+ ],
+ "labels": [
+  {
+   "text": "Two naked figures – one blowing a flute, the other seated on the ground with a lyre – are depicted in a dark and exotic forest. The painting is a fantasy on a lost primeval state where mankind lived in harmony with nature and where music sprang from an instinctive vitality, unmarred by modern civilization. While travelling in Sierra Leone and Senegal on the West coast of Africa in 1914, Stæhr-Nielsen saw the local landscapes and population at first hand. The images he created on this journey are naturalistic in style, but upon his return to Denmark he would typically emphasise the exotic features and accentuate the African people’s special connection with nature – a widespread notion at the time. In paintings such as this, the artist also demonstrated his familiarity with “the characteristic anomalies of a Negro body” as a contemporary art critic put it.",
+   "type": "EXHIBITIONTEXT",
+   "source": "Dorthe Aagesen"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Stæhr-Nielsen, Erik",
+   "creator_forename": "Erik",
+   "creator_surname": "Stæhr-Nielsen",
+   "creator_date_of_birth": "1890-07-21T00:00:00.000Z",
+   "creator_date_of_death": "1921-08-13T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Erik Stæhr-Nielsen startede med at udstille landskaber og mariner. I årene 1910-14 foretog han flere sørejser til fremmede verdensdele, hvor han hentede inspiration til marinemaleriet, især til billeder af det oprørte hav. Efter hjemkomsten fra den sidste rejse 1914 skete der imidlertid et skift. Han arbejdede videre med motiver, han havde set under landgang i Sierra Leone og Sénégal, men billederne fra virkelighedens Afrika transformeredes gradvis til rene fantasier over urtids- og urskovsmenneskets liv. Dramatiske og stemningsmættede situationer med dans, kamp, flugt og soltilbedelse var tilbagevendende temaer i de følgende år, og i forbindelse med denne motivverden eksperimenterede han med udnyttelse af den primitive kunsts forenklede og dekorative form. Han optrådte samtidig som en af de tidligste danske fortalere for dette formsprogs potentiale som inspirationskraft for modernismen. S.-N. placerede sig med sine arbejder fra 1916- 21 som en del af den modernistiske front, der tegnede sig under 1. verdenskrig, men han stod uden for de udstillings- og tidsskriftfællesskaber, de unge etablerede. Han var tættere på de tyske ekspressionisters heftige og ulmende farver og også på deres romantiske utopi om genfødelsen af et frit, uspoleret menneske, der har naturen som sit hjem. S.-N. slog sig i sine sidste år ned i Gribskov, og her udviklede hans billeder sig til dunkle, sammenfiltrede visioner af den nordiske urskov, hvori han 1921 kæmpede med at få placeret det mytologiske motiv Venus finder Adonis' lig, der var formuleret som Akademiets guldmedaljeopgave. Samme år tog han sit eget liv, øjensynlig, som Jens Adolf Jerichau før ham, knust under det krav til total investering af personligheden, der fulgte med ambitionen om at skabe en ny, stor, både kunstnerisk og menneskeligt forløsende figurkunst.",
+   "creator_lref": "1239_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1921-01-01T00:00:00.000Z",
+   "end": "1921-12-31T00:00:00.000Z",
+   "period": "1921"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Negro Musicians in the Jungle",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS4040",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS4040",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS4040",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS4040",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS4040",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS4040",
+ "production_dates_notes": [
+  "Værkdatering: 1921",
+  "afsluttet: dokumenteret"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 858,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/995279a3-0e52-47cc-b130-e0417cb0108d.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/995279a3-0e52-47cc-b130-e0417cb0108d.jpg",
+ "colors": [
+  "#222222"
+ ],
+ "suggested_bg_color": [
+  "#222222"
+ ],
+ "entropy": 9.590725,
+ "contrast": 1.3613995,
+ "saturation": 0.9566503,
+ "colortemp": 3.221471,
+ "brightness": 4.1098757,
+ "artist": [
+  "Erik Stæhr-Nielsen"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "1170090410_object",
+ "created": "2020-03-22T01:44:29Z",
+ "modified": "2025-07-11T18:09:14Z",
+ "acquisition_date": "1893-01-01T00:00:00Z",
+ "acquisition_date_precision": "1893-12-31",
+ "dimensions": [
+  {
+   "notes": "1245 x 990 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "124.5"
+  },
+  {
+   "notes": "1245 x 990 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "99"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "fntv: ATC (monogram) 1892",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Christensen, Anthonie",
+   "creator_forename": "Anthonie",
+   "creator_surname": "Christensen",
+   "creator_date_of_birth": "1849-07-05T00:00:00.000Z",
+   "creator_date_of_death": "1926-08-27T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "FEMALE",
+   "creator_history": "Anthonore Christensen var en af periodens mest produktive og bedst kendte blomstermalere. Hun foretrak at gengive skovbundens, engens og hegnets vilde blomster i deres naturlige omgivelser frem for opsat i mere kunstfærdigt arrangerede buketter. Hendes første billeder af anemoner og åkander er inspireret af egnen omkring Ørholm, hvor hun boede i sin barndom. Et billede med anemoner blev allerede i 1868 købt af Galleriet, det senere Statens Museum for Kunst. Hun gav i en årrække undervisning i malerkunst, bl.a. til flere medlemmer af det danske og det græske kongehus, som også købte nogle af hendes malerier. Prinsesse Dagmar fik et af hendes billeder med til Rusland som bryllupsgave.",
+   "creator_lref": "359_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1892-01-01T00:00:00.000Z",
+   "end": "1892-12-31T00:00:00.000Z",
+   "period": "1892"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS1467",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS1467",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS1467",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS1467",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS1467",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS1467",
+ "production_dates_notes": [
+  "Værkdatering: 1892"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1265,
+ "image_height": 1599,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/9da85998-df69-4612-a074-9f8987abae27.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/9da85998-df69-4612-a074-9f8987abae27.jpg",
+ "colors": [
+  "#2c3b20",
+  "#382510",
+  "#191909",
+  "#141c0a"
+ ],
+ "suggested_bg_color": [
+  "#2c3b20"
+ ],
+ "entropy": 9.791515,
+ "contrast": 1.5234466,
+ "saturation": 5.4834757,
+ "colortemp": 4.299386,
+ "brightness": 2.7964306,
+ "has_text": true,
+ "titles": [
+  {
+   "title": "Valmuer",
+   "type": "museumstitel",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Anthonie Christensen"
+ ]
+}

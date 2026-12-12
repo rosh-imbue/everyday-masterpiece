@@ -1,0 +1,82 @@
+{
+ "objectID": 9256,
+ "isHighlight": false,
+ "accessionNumber": "47.90.40",
+ "accessionYear": "1947",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP268062.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP268062.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/ad/original/DP268037.jpg",
+  "https://images.metmuseum.org/CRDImages/ad/original/140791.jpg"
+ ],
+ "constituents": null,
+ "department": "The American Wing",
+ "objectName": "Vase",
+ "title": "Vase",
+ "culture": "American",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "1830–70",
+ "objectBeginDate": 1830,
+ "objectEndDate": 1870,
+ "medium": "Parian porcelain",
+ "dimensions": "8 1/4 x 3 3/4 in. (21 x 9.5 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 21,
+    "Width": 9.5
+   }
+  }
+ ],
+ "creditLine": "Gift of Dr. Charles W. Green, 1947",
+ "geographyType": "Probably made in",
+ "city": "Bennington",
+ "state": "Vermont",
+ "county": "",
+ "country": "United States",
+ "region": "New England",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-03-31T09:41:00.23Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/9256",
+ "tags": [
+  {
+   "term": "Girls",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300247581",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q3031"
+  },
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116349587",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

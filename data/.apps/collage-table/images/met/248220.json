@@ -1,0 +1,78 @@
+{
+ "objectID": 248220,
+ "isHighlight": false,
+ "accessionNumber": "10.130.1388",
+ "accessionYear": "1910",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DP280448.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DP280448.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/gr/original/DP280449.jpg",
+  "https://images.metmuseum.org/CRDImages/gr/original/DP277862.jpg"
+ ],
+ "constituents": null,
+ "department": "Greek and Roman Art",
+ "objectName": "Intaglio",
+ "title": "Lapis lazuli intaglio: Serapis enthroned",
+ "culture": "Roman",
+ "period": "Imperial",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "2nd century CE",
+ "objectBeginDate": 100,
+ "objectEndDate": 199,
+ "medium": "Lapis lazuli",
+ "dimensions": "Other: 5/8 x 3/8 x 1/8 in. (1.6 x 1 x 0.3 cm)",
+ "measurements": [
+  {
+   "elementName": "Other",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 1.57,
+    "Thickness": 0.251,
+    "Width": 1.025
+   }
+  }
+ ],
+ "creditLine": "Gift of Miss Helen Miller Gould, 1910",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Gems",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-06-26T12:23:31.063Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/248220",
+ "tags": [
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

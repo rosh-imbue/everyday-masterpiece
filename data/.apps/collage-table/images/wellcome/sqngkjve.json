@@ -1,0 +1,194 @@
+{
+ "production": [],
+ "physicalDescription": "1 drawing : pencil, with watercolour and silver",
+ "subjects": [
+  {
+   "label": "Deer",
+   "concepts": [
+    {
+     "id": "v9skbp85",
+     "label": "Deer",
+     "type": "Concept"
+    }
+   ],
+   "id": "v9skbp85",
+   "type": "Subject"
+  },
+  {
+   "label": "Esthetics",
+   "concepts": [
+    {
+     "id": "j8n5wzy9",
+     "label": "Esthetics",
+     "type": "Concept"
+    }
+   ],
+   "id": "j8n5wzy9",
+   "type": "Subject"
+  },
+  {
+   "label": "Beauty, Personal",
+   "concepts": [
+    {
+     "id": "vejfn6k3",
+     "label": "Beauty, Personal",
+     "type": "Concept"
+    }
+   ],
+   "id": "vejfn6k3",
+   "type": "Subject"
+  },
+  {
+   "label": "Hindu mythology",
+   "concepts": [
+    {
+     "id": "yywamzhm",
+     "label": "Hindu mythology",
+     "type": "Concept"
+    }
+   ],
+   "id": "yywamzhm",
+   "type": "Subject"
+  },
+  {
+   "label": "Painting, Kalighat",
+   "concepts": [
+    {
+     "id": "a76pw2jv",
+     "label": "Painting, Kalighat",
+     "type": "Concept"
+    }
+   ],
+   "id": "a76pw2jv",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Apsaras are the celebrated nymphs of Indra's heaven. The name signifies 'moving in water'. They were courtesans to the gods and seducers of men due to their beauty and voluptuous figures</p>",
+ "items": [
+  {
+   "id": "e9uux7fb",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0045150/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0045150/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "sqngkjve",
+ "genres": [
+  {
+   "label": "Watercolors",
+   "concepts": [
+    {
+     "id": "ay8fy8p4",
+     "label": "Watercolor painting",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Lettering in indistinct pencil: \"Jainy\"",
+ "title": "Apsara with pet deer. Watercolour drawing.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "26746i"
+}

@@ -1,0 +1,161 @@
+{
+ "production": [
+  {
+   "label": "Between 1700 and 1799.",
+   "agents": [],
+   "dates": [
+    {
+     "label": "Between 1700 and 1799",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Production",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": []
+  }
+ ],
+ "physicalDescription": "1 drawing : pencil, pen and brown ink and grey wash ; sheet  43.5 x 31.2 cm",
+ "subjects": [],
+ "description": "<p>Lettering refers to \"asperae quaedam ... excrescentiae, rotundis veluti corniculis instructae, quibus in medicina ad pulmonum morbos utuntur\" (parts of the tree which they use in medicine for diseases of the lungs). These are shown in the drawing. The lettering gives the name of the tree as \"Marmelade dooses boom\", \"Marmelade doos\" and \"Marmelata pigris\". The tree could be Achras mammosa or Lucuma mammosa</p>",
+ "items": [
+  {
+   "id": "suvq45ts",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/L0022827/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/L0022827/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "ke4rauv9",
+ "genres": [
+  {
+   "label": "Ink drawings",
+   "concepts": [
+    {
+     "id": "jwdpwa6n",
+     "label": "Ink drawings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Drawings",
+   "concepts": [
+    {
+     "id": "yf2kfvzy",
+     "label": "Drawings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Extensive lettering in pen and ink\n\nMount bears number: \"85\"",
+ "title": "Fruit of a tree called \"Marmalade dooses boom\". Drawing by Thomas Malie, 17--.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "u93a5ddm",
+    "label": "Malie, Thomas, approximately 1700-approximately 1789.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "11917i"
+}

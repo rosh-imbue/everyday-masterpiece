@@ -1,0 +1,156 @@
+{
+ "id": "1170036092_object",
+ "created": "2020-03-21T15:32:37Z",
+ "modified": "2025-07-11T17:42:17Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1943-01-01T00:00:00Z",
+ "acquisition_date_precision": "1943-12-31",
+ "dimensions": [
+  {
+   "notes": "554 x 798 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "554"
+  },
+  {
+   "notes": "554 x 798 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "798"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Giovanni Battista Piranesi",
+   "author": "Henri Focillon",
+   "notes": "nr. 666-7",
+   "shelfmark": "40762",
+   "year_of_publication": "1967"
+  },
+  {
+   "title": "Giovanni Battista Piranesi: the complete etchings",
+   "author": "John Wilton-Ely",
+   "notes": "nr. 953-4",
+   "shelfmark": "55434",
+   "year_of_publication": "1994"
+  },
+  {
+   "title": "Giovanni Battista Piranesi: A critical study with a list of his published works and detailed catalogues of the prisons and the views of Rome",
+   "author": "Arthur M. Hind",
+   "notes": "p. 87",
+   "shelfmark": "8013",
+   "year_of_publication": "1922"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Dedikation i begge plader, hhv. f.n. og f.o.; udgivers adresse over midten i plade t.h.: \"In atto d'Ossequio il Cavaliere Gio Batta. Piranesi\"; og f.n. i samme plade en forklarende italiensk",
+   "type": "Inscription"
+  },
+  {
+   "content": "Plade t.v. signeret f.n.t.v.: \"Cavalier Piranesi del. ed inc.\"",
+   "type": "signature"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Engraving"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "part_of": [
+  "KKSgb9874"
+ ],
+ "production": [
+  {
+   "creator": "Piranesi, Giovanni Battista",
+   "creator_forename": "Giovanni Battista",
+   "creator_surname": "Piranesi",
+   "creator_date_of_birth": "1720-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1778-01-01T00:00:00.000Z",
+   "creator_nationality": "Italian",
+   "creator_gender": "MALE",
+   "creator_lref": "12477_person"
+  },
+  {
+   "creator": "Piranesi, Giovanni Battista",
+   "creator_forename": "Giovanni Battista",
+   "creator_surname": "Piranesi",
+   "creator_date_of_birth": "1720-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1778-01-01T00:00:00.000Z",
+   "creator_nationality": "Italian",
+   "creator_gender": "MALE",
+   "creator_role": "publisher",
+   "creator_lref": "12477_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1769-01-01T00:00:00.000Z",
+   "end": "1778-12-31T00:00:00.000Z",
+   "period": "1769-1778"
+  }
+ ],
+ "techniques": [
+  "Etching, imprint from two separate plates"
+ ],
+ "titles": [
+  {
+   "title": "Vase with masks and vase with griffon heads",
+   "type": "description",
+   "language": "engelsk"
+  }
+ ],
+ "object_number": "KKSgb9874/65",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb9874/65",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb9874/65",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb9874/65",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb9874/65",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb9874/65",
+ "production_dates_notes": [
+  "Værkdatering: 1769-1778"
+ ],
+ "work_status": [
+  "part of a series"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/j098zf64n_kksgb9874_65.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/j098zf64n_kksgb9874_65.tif.jp2/info.json",
+ "image_width": 6809,
+ "image_height": 4811,
+ "image_size": 33895313,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/j098zf64n_kksgb9874_65.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9qMDk4emY2NG5fa2tzZ2I5ODc0XzY1LnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjk4NzQvNjUiLCJudW0iOiIifV0=/KKSgb9874/65.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#eaf3d9",
+  "#eeeeee",
+  "#888888",
+  "#222222"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 6.4196196,
+ "contrast": 2.9609182,
+ "saturation": 0.74721825,
+ "colortemp": 3.279203,
+ "brightness": 8.304564,
+ "has_text": true,
+ "artist": [
+  "Giovanni Battista Piranesi"
+ ]
+}

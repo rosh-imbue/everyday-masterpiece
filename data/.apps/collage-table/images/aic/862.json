@@ -1,0 +1,284 @@
+{
+ "data": {
+  "id": 862,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/862",
+  "is_boosted": false,
+  "title": "Portrait of an Artist",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAAkLCBAPCRAQCxMRChMRCxQRDBQSDBcTDRoXDxwYDxYWEB8bERwbEyEdEyQgFScjFjcqFjUsGjowHVM7HAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAURILM4jzJBDSJFiQAQhzEERQgAOw==",
+   "width": 1783,
+   "height": 2250,
+   "alt_text": "Painting of a mustached man with a wide-brimmed black hat and white flat collar seen from the waist up, turned to the viewer."
+  },
+  "main_reference_number": "1894.1023",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1644,
+  "date_end": 1644,
+  "date_display": "1644",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Follower of Frans Hals (Dutch, 1582–1666)",
+  "place_of_origin": "Holland",
+  "description": null,
+  "short_description": null,
+  "dimensions": "82.6 × 64.8 cm (32 1/2 × 25 1/2 in.); Framed: 109 × 91.5 × 3.5 cm (42 7/8 × 36 × 1 3/8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 64,
+    "height": 82,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 3,
+    "width": 91,
+    "height": 109,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": null,
+  "credit_line": "Gift of Charles L. Hutchinson",
+  "catalogue_display": null,
+  "publication_history": "“Notes on Current Art,” Chicago Daily Tribune, July 6, 1890, p. 32.\n\n“Chicago an Art Center,” Chicago Daily Tribune, November 9, 1890, p. 1.\n\nE. W. Moes, Iconographia Batava: beredeneerde lijst van geschilderde en gebeeldhouwde portretten van Noord-Nederlanders in vorige eeuwen (Amsterdam, 1897), p. 377, no. 3140.\n\nArt Institute of Chicago, General Catalogue of Objects in the Museum (Chicago, 1901), p. 146, no. 13.\n\nArt Institute of Chicago, General Catalogue of Objects in the Museum (Chicago, 1904), p. 151, no. 13.\n\nArt Institute of Chicago, Important Facts Regarding the Art Institute of Chicago: with Reproductions of the Demidoff Masterpieces (Chicago, 1905), pp. 9, 12, ill.\n\nArt Institute of Chicago, General Catalogue of Sculpture, Paintings and Other Objects (Chicago, 1907), pp. 156, 162.\n\nE. W. Moes, Frans Hals: sa vie et son oeuvre (Brussels, 1909), pp. 82, 102, no. 39.\n\nC. Hofstede de Groot, A Catalogue Raisonné of the Works of the Most Eminent Dutch Painters of the Seventeenth Century Based on the Work of John Smith, vol. 3 (London, 1910), p. 57, no. 185.\n\nWilhelm von Bode, Frans Hals: His Life and Work (Berlin, 1914), p. 48, no. 241, pl. 152b.\n\nRaymond Wyer, “Permanent Collections for Small Museums,” The International Studio 56 (1915), p. xxxix, ill. \n\nArt Institute of Chicago, Handbook of Sculpture, Architecture, Paintings, and Drawings (Chicago, 1920), p. 18, no. 13.\n\nWilhelm R. Valentiner, Frans Hals: des Meisters Gemälde (Klassiker der Kunst) (Stuttgart, 1921), p. 204, ill.\n\nArt Institute of Chicago, Handbook of Sculpture, Architecture and Paintings (Chicago, 1922), p. 18, no. 13.\n\nArt Institute of Chicago, Handbook of Sculpture, Architecture, and Paintings (Chicago, 1923), p. 18, no. 13.\n\nWilhelm R. Valentiner, Frans Hals: Des Meisters Gemälde (Klassiker der Kunst), 2nd, rev. ed. (Berlin, 1923), pp. 216, 319, ill.\n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection (Chicago, 1925), pp. 9, 138, ill. \n\nAlfred M. Frankfurter, “Paintings by Frans Hals in the United States,” Antiquarian 8 (1929), p. 34, ill. \n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection, (Chicago, 1932), pp. 15, 155, ill. \n\nWilhelm R. Valentiner, Frans Hals Paintings in America (Westport, Connecticut, 1936), p. 12, no. 77, ill.\n\nCharles Fabens Kelley, “Chicago: Record Years,” Art News 51 (1952), p. 59.\n\nArt Institute of Chicago, Paintings in the Art Institute of Chicago: A Catalogue of the Picture Collection (Chicago, 1961), pp. 209–10.\n\nH. van Hall, Portretten van Nederlandse beeldende kunstenaars: repertorium (Amsterdam, 1963)\n\nFrederick A. Sweet, “Great Chicago Collectors,” Apollo 84 (1966), pp. 190–91, 193, fig. 10. \n\nC. C. Cunningham, “Note on a Portrait of a Lady by Frans Halls,” Art Institute of Chicago Museum Studies 5 (1970), p. 5.\n\nClaus Grimm and E. C. Montagni, L’opera completa di Frans Hals (Milan, 1974), p. 104, no. 164, ill. \n\nSeymour Slive, Frans Hals (London, 1970–[1974]), vol. 1, p. 160, vol. 2, pl. 251, vol. 3, pp. 83–84, no. 164.\n\nJohn D. Morse, Old Master Paintings in North America: Over 3000 Masterpieces by 50 Great Artists (New York, 1979), p. 164.\n\nEllis Waterhouse, “Earlier Paintings in the Earlier Years of the Art Institute: The Role of the Private Collectors,” Art Institute of Chicago Museum Studies 10 (1983), p. 83. \n\nPeter C. Sutton, A Guide to Dutch Art in America (Washington D.C. and Grand Rapids, 1986), p. 51.\n\n“From the Archives: Photographs of the Art Institute of Chicago, 1893–1933,” Art Institute of Chicago Museum Studies 19 (1993), p. 18, ill.\n\nLarry J. Feinberg, “A Brief History of the Old Masters in the Art Institute of Chicago,” Art Institute of Chicago Museum Studies 32 (2006), p. 8.\n\nCelia Hilliard, “‘The Prime Mover’: Charles L. Hutchinson and the Making of the Art Institute of Chicago,” Art Institute of Chicago Museum Studies (2010), p. 43.\n\nNorbert E. Middelkoop, \"Frans Hals's Portraits of Painters: A Reconnaissance,\" in Frans Hals: Iconography – Technique – Reputation (Amsterdam, 2024), p. 98, fig. 11.",
+  "exhibition_history": "Art Institute of Chicago, A Century of Progress: Exhibition of Painting and Sculpture, June 1–November 1, 1933, no. 63.\n\nArt Institute of Chicago, A Century of Progress: Exhibition of Painting and Sculpture, June 1–November 1, 1934, no. 91.\n\nThe Detroit Institute of Arts, An Exhibition of Fifty Paintings by Frans Hals, January 10–February 28, 1935, no. 40.",
+  "provenance_text": "Presumably Prince Anatole Demidoff, Villa San Donato, near Florence (died 1870); by descent to his nephew Prince Paul Demidoff (died 1885); offered his sale, Pillet, Le Roy and Mannheim, Florence, March 15-April 10, 1880, lot 1105, engraved, bought in; by descent to Princess Demidoff (formerly Princess Lise Troubetzkoi), 1885; sold through Durand-Ruel, Paris, June 1890, as part of a group of Dutch and Flemish paintings, many from the Demidoff collection, with funds advanced by Martin A. Ryerson and other trustees of the Art Institute [annual report 1891]; the cost of 1894.1023 was reimbursed by Charles L. Hutchinson, 1894.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1895,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 20.3661,
+  "color": {
+   "h": 40,
+   "l": 35,
+   "s": 37,
+   "percentage": 0.004240555557415448,
+   "population": 38
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 46225,
+  "artist_title": "Follower of Frans Hals",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   46225
+  ],
+  "artist_titles": [
+   "Follower of Frans Hals"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "oil on canvas",
+   "oil paint (paint)",
+   "oil painting",
+   "17th Century",
+   "portraits: male subject",
+   "oil paintings (visual works)",
+   "paint",
+   "portrait",
+   "canvas",
+   "paint",
+   "painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "artist",
+   "black (color)",
+   "hat",
+   "man",
+   "portrait",
+   "portraits",
+   "white (color)",
+   "painting",
+   "european painting",
+   "Century of Progress",
+   "world's fairs",
+   "Chicago World's Fairs"
+  ],
+  "style_id": "TM-13770",
+  "style_title": "17th Century",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-13770"
+  ],
+  "style_titles": [
+   "17th Century"
+  ],
+  "classification_id": "TM-66",
+  "classification_title": "oil on canvas",
+  "alt_classification_ids": [
+   "TM-78",
+   "TM-10387",
+   "TM-12855",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-66",
+   "TM-78",
+   "TM-10387",
+   "TM-12855",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "oil on canvas",
+   "oil paintings (visual works)",
+   "paint",
+   "portrait",
+   "painting",
+   "european painting"
+  ],
+  "subject_id": "TM-8581",
+  "alt_subject_ids": [
+   "TM-15228",
+   "TM-11845",
+   "TM-15651",
+   "TM-14974",
+   "TM-14105",
+   "TM-8658",
+   "TM-11841",
+   "TM-12169",
+   "TM-11299",
+   "TM-12176"
+  ],
+  "subject_ids": [
+   "TM-8581",
+   "TM-15228",
+   "TM-11845",
+   "TM-15651",
+   "TM-14974",
+   "TM-14105",
+   "TM-8658",
+   "TM-11841",
+   "TM-12169",
+   "TM-11299",
+   "TM-12176"
+  ],
+  "subject_titles": [
+   "portraits: male subject",
+   "artist",
+   "black (color)",
+   "hat",
+   "man",
+   "portrait",
+   "portraits",
+   "white (color)",
+   "Century of Progress",
+   "world's fairs",
+   "Chicago World's Fairs"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "canvas",
+   "paint",
+   "painting"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques"
+  ],
+  "theme_titles": [],
+  "image_id": "c95d58bf-fe9e-e5bb-2c71-ab8bad984759",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1894.1023"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Portrait of an Artist"
+    ],
+    "weight": 72639,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-07-28T12:58:27-05:00",
+  "updated_at": "2026-10-22T16:57:32-05:00",
+  "timestamp": "2026-12-08T06:28:33-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "objectID": 449686,
+ "isHighlight": false,
+ "accessionNumber": "39.189",
+ "accessionYear": "1939",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/wb-39.189.JPG",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/wb-39.189.JPG",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/wb-39.189b.JPG",
+  "https://images.metmuseum.org/CRDImages/is/original/wb-39.189c.JPG"
+ ],
+ "constituents": null,
+ "department": "Islamic Art",
+ "objectName": "Vase",
+ "title": "Large Turquoise Jar",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "12th–13th century",
+ "objectBeginDate": 1100,
+ "objectEndDate": 1299,
+ "medium": "Earthenware; molded and glazed",
+ "dimensions": "H. 31 1/2 in. (80 cm)\r\nDiam. 18 1/2 (47 cm",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 46.9901,
+    "Height": 80.0102
+   }
+  }
+ ],
+ "creditLine": "Fletcher Fund, 1939",
+ "geographyType": "Made in",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "Iran",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Ceramics",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-30T04:54:21.21Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/449686",
+ "tags": [
+  {
+   "term": "Griffins",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300379594",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q130223"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116272890",
+ "isTimelineWork": false,
+ "GalleryNumber": "455"
+}

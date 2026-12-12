@@ -1,0 +1,190 @@
+{
+ "data": {
+  "id": 24253,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/24253",
+  "is_boosted": false,
+  "title": "Seascape with Boats",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAHVvX3hwYX51Ynp0ZIZ+bY2Ec42GdJSLd5eOepmQfJmQfZqRfZ6Vgqedh6yjjrSqlLmwmsO5pca8qMi/q8zDrczDrs3Drs7Er83EsM7EsM7FsM7FsdHIs9LItdPKtdTKtdXMtgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhwElFQ7FcLB0MhMLxbB6RBegjyQgQAAVhwEg0DI5DoBAEADs=",
+   "width": 3000,
+   "height": 2245,
+   "alt_text": "A work made of etching on ivory laid paper."
+  },
+  "main_reference_number": "1965.802",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1898,
+  "date_end": 1898,
+  "date_display": "1898",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Eugène Louis Boudin\nFrench, 1824-1898",
+  "place_of_origin": "France",
+  "description": null,
+  "short_description": null,
+  "dimensions": "Plate: 12 × 16 cm (4 3/4 × 6 5/16 in.); Sheet: 22.2 × 28.5 cm (8 3/4 × 11 1/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 16,
+    "height": 12,
+    "diameter": null,
+    "clarification": "Plate"
+   },
+   {
+    "depth": null,
+    "width": 28,
+    "height": 22,
+    "diameter": null,
+    "clarification": "Sheet"
+   }
+  ],
+  "medium_display": "Etching on ivory laid paper",
+  "inscriptions": null,
+  "credit_line": "Purchased with funds provided by Mr. and Mrs. E. W. Eisendrath",
+  "catalogue_display": "<p>Melot 3</p>",
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 3,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 14.9106,
+  "color": {
+   "h": 42,
+   "l": 45,
+   "s": 19,
+   "percentage": 0.018235379267689728,
+   "population": 97
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Print",
+  "artwork_type_id": 18,
+  "department_title": "Prints and Drawings",
+  "department_id": "PC-13",
+  "artist_id": 40454,
+  "artist_title": "Eugène Louis Boudin",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   40454
+  ],
+  "artist_titles": [
+   "Eugène Louis Boudin"
+  ],
+  "category_ids": [
+   "PC-13"
+  ],
+  "category_titles": [
+   "Prints and Drawings"
+  ],
+  "term_titles": [
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "style_id": null,
+  "style_title": null,
+  "alt_style_ids": [],
+  "style_ids": [],
+  "style_titles": [],
+  "classification_id": "TM-18",
+  "classification_title": "etching",
+  "alt_classification_ids": [
+   "TM-17",
+   "TM-4"
+  ],
+  "classification_ids": [
+   "TM-18",
+   "TM-17",
+   "TM-4"
+  ],
+  "classification_titles": [
+   "etching",
+   "print",
+   "prints and drawing"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": "TM-2982",
+  "alt_material_ids": [],
+  "material_ids": [
+   "TM-2982"
+  ],
+  "material_titles": [
+   "paper (fiber product)"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "7da4f71b-2c4f-1bc3-dd44-10b2ee7ee30f",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1965.802"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Seascape with Boats"
+    ],
+    "weight": 338,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2022-09-21T19:18:49-05:00",
+  "updated_at": "2026-10-01T19:09:15-05:00",
+  "timestamp": "2026-12-08T06:28:06-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

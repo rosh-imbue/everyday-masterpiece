@@ -1,0 +1,301 @@
+{
+ "data": {
+  "id": 4783,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/4783",
+  "is_boosted": false,
+  "title": "Poppy Field (Giverny)",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhCAAFAPUAAFBicXRyamF1fX17fIZ/bI2Gb4OBcIGAdIKDf5OJd5WLdpaNeZaPepeOe5uPfVdshWV7hmqBqnaKr22Htm2GuG+HuW+HvG6Iv3CIsneMsHKItXSKtniNs3SLvniOvn+TvX2Qw4SEgISAioeFioOSuIKWyYWZyYGY0gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAIAAUAAAYlwAjF0qlcPBMOqXTSmCQZAeSD2YAeAMMBERqJBgFCQeFgLBqJIAA7",
+   "width": 6770,
+   "height": 4397,
+   "alt_text": "A work made of oil on canvas."
+  },
+  "main_reference_number": "1922.4465",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1890,
+  "date_end": 1891,
+  "date_display": "1890–91",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Claude Monet (French, 1840–1926)",
+  "place_of_origin": "France",
+  "description": "<p>In July 1890, Claude Monet began four almost identically scaled canvases showing poppy fields near his home in Giverny. Although he did not consider these to be a series, like the 25 paintings of stacks of wheat that he began shortly after the harvest that same summer, the works certainly show his growing interest in developing several canvases at once. They also demonstrate a far more homogeneous touch than the freely brushed landscapes of his earlier career, with surfaces that have a tapestry-like materiality.</p>\n",
+  "short_description": "In July 1890, Claude Monet began four almost identically scaled canvases showing poppy fields near his home in Giverny. Although he did not consider these to be a series, like the 25 paintings of stacks of wheat that he began that same summer, the works certainly show his growing interest in developing several canvases simultaneously. They also demonstrate more uniform brushwork than his earlier landscapes.",
+  "dimensions": "61.2 × 93.4 cm (24 1/16 × 36 3/4 in.); Framed: 77.5 × 109.3 × 7 cm (30 1/2 × 43 × 2 3/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 93,
+    "height": 61,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 7,
+    "width": 109,
+    "height": 77,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": "Inscribed lower right: Claude Monet 91",
+  "credit_line": "Mr. and Mrs. W. W. Kimball Collection",
+  "catalogue_display": "<p>Wildenstein, Claude Monet, biographie et catalogue raisonné, 1979 1253</p>",
+  "publication_history": "American Fine Arts Society, Catalogue: Loan Exhibition, exh. cat. (Fine Arts Society Building, 1893), p. 39, cat. 40. \n\nDurand-Ruel Galleries, New York, Exposition of Forty Paintings by Claude Monet, exh. cat. (Durand-Ruel, 1895), cat. 3. \n\nPossibly St. Botolph Club, Exhibition of Paintings by Claude Monet, exh. cat. (St. Botolph Club, 1895), cat. 25. \n\nGeorges Clemenceau, “Révolution de cathédrales,” La justice, May 20, 1895, p. 1. \n\nGeorges Clemenceau, Le grand Pan (Charpentier, 1896), p. 431. \n\nBuffalo, N.Y., Society of Artists, Catalogue of the Fifth Annual Exhibition, exh. cat. (Buffalo Society of Artists, 1896), p. 15, cat. 57 (ill.). \n\nPossibly Carnegie Institute, Pittsburgh, Second Annual Exhibition, exh. cat. (Carnegie Art Galleries, 1898), cat. 156.\n\nPossibly Trans-Mississippi and International Exposition, Official Catalogue of Fine Arts Exhibit, Illustrated, exh. cat. (Klopp & Bartlett Co., 1898), p. 88, cat. 378. \n\nArt Institute of Chicago, Handbook of Sculpture, Architecture, Paintings, and Drawings, pt. 2, Paintings and Drawings (Art Institute of Chicago, 1920), p. 60, cat. 762.\n\nArt Institute of Chicago, “Accessions and Loans,” Bulletin of the Art Institute of Chicago 16, 7  (Dec. 1922), p. 98.\n\nM. C., “Monets in the Art Institute,” Bulletin of the Art Institute of Chicago19, 2 (Feb. 1925), p. 19.\n\nGeorges Clemenceau, Claude Monet, les Nympheas (Librairie Plon, 1928), p. 85. \n\nArt Institute of Chicago, A Guide to the Paintings in the Permanent Collection (Art Institute of Chicago, 1932), p. 164, cat. 22.4465.\n\nOscar Reuterswärd, Monet: En konstnärshistorik (Bonniers, 1948), p. 289.\n\nArt Institute of Chicago, “Catalogue,” Art Institute of Chicago Quarterly 51, 2 (Apr. 1, 1957), pp. 33.\n\nArt Institute of Chicago, Paintings in the Art Institute of Chicago: A Catalogue of the Picture Collection (Art Institute of Chicago, 1961), p. 321.\n\nSusan Wise, ed., Paintings by Monet, exh. cat. (Art Institute of Chicago, 1975), p. 141, cat. 84 (ill.).\n\nDaniel Wildenstein, Claude Monet: Biographie et catalogue raisonné, vol. 3, Peintures, 1887–1898  (Bibliothèque des Arts, 1979), p. 132; 133, cat. 1253 (ill.).\n\nRobert Herbert, “Method and Meaning in Monet,” Art in America 67, 5 (Sept. 1979), pp. 98, 102.\n\nMusée Toulouse-Lautrec and Art Institute of Chicago, Trésors impressionnistes du Musée de Chicago, exh. cat. (Musée Toulouse-Lautrec, 1980), pp. 33, cat. 12 (ill.); 67.\n\nAndrea P. A. Belloli, ed., A Day in the Country: Impressionism and the French Landscape, exh. cat. (Los Angeles County Museum of Art, 1984), p. 365.\n\nRichard Brettell, “The Fields of France,” in A Day in the Country: Impressionism and the French Landscape, ed. Andrea P. A. Belloli, exh. cat. (Los Angeles County Museum of Art, 1984), pp. 256; 260; 261, no. 103 (ill.).\n\nRichard Brettell, “La champagne française,” in Réunion des Musées Nationaux, L’impressionnisme et le paysage français, exh. cat. (Réunion des Musées Nationaux, 1985), pp. 276; 278; 279, no. 102 (ill.).\n\nCharles F. Stuckey, ed., Monet: A Retrospective (Hugh Lauter Levin, 1985), pp. 176; 192, pl. 80.\n\nAuckland City Art Gallery, Claude Monet: Painter of Light, exh. cat. (Auckland City Art Gallery/NZI, 1985), pp. 80–81, cat. 30 (ill.).\n\nJohn House, Monet: Nature into Art (Yale University Press, 1986), pp. 197–98; 199, fig. 251.\n\nRichard R. Brettell, French Impressionists (Art Institute of Chicago/Abrams, 1987), pp. 82 (ill.), 83, 118.\n\nPaul Hayes Tucker, Monet in the ’90s: The Series Paintings, exh. cat. (Museum of Fine Arts, Boston/Yale University Press, 1989), pp. 71; 76, pl. 19; 273, n. 12; 295, cat. 12.\n\nAnna Barskaïa and Evguenia Gueorguievskaïa, Claude Monet: Tableaux des musées d’URSS, introduction by Nina Kalitina, trans. Dominique Maliarevitch-Millot and Olga Mandryka (Cercle d’Art, 1990), p. 112.\n\nDaniel Wildenstein, Claude Monet: Biographie et catalogue raisonné, vol. 5, Supplément aux peintures: Dessins; Pastels; Index (Wildenstein Institute, 1991), p. 200, letter 2837.\n\nSylvie Patin, Monet: “Un oeil . . . mais, bon Dieu, quel oeil!” (Gallimard/Réunion des Musées Nationaux, 1991), pp. 102 (ill.), 103 (detail), 172. Translated by Anthony Roberts as Monet: The Ultimate Impressionist (Abrams, 1993), pp. 102 (ill.), 103 (detail), 171.\n\nAndrew Forge, Monet, Artists in Focus (Art Institute of Chicago, 1995), pp. 43–44; 85, pl. 14; 108.\n\nCharles F. Stuckey, with the assistance of Sophia Shaw, Claude Monet, 1840–1926, exh. cat. (Art Institute of Chicago/Thames & Hudson, 1995), pp. 116, cat. 95 (ill.); 226; 227.\n\nDaniel Wildenstein, Monet, or The Triumph of Impressionism, cat. rais., vol. 1 (Taschen/Wildenstein Institute, 1996), pp. 262 (ill.), 273.\n\nDaniel Wildenstein, Monet: Catalogue raisonné/Werkverzeichnis, vol. 3, Nos. 969–1595 (Taschen/Wildenstein Institute, 1996), pp. 477, cat. 1253 (ill.); 478.\n\nHeide Michels, Monet’s House: An Impressionist Interior, trans. Helen Ivor (Clarkson Potter, 1997), pp. 80–81 (ill.).\n\nChristopher Burbach, “Joslyn Show: Art of 1898 Expo,” Morning World-Herald, June 2, 1998, pp. 35, 37.\n\nSimonella Condemi and Andrew Forge, Claude Monet: La poesia della luce; Sette capolavori dell’Art Institute di Chicago a Palazzo Pitti, exh. cat. (Giunti Gruppo, 1999), pp. 32, 33 (ill.).\n\nArt Institute of Chicago, Impressionism and Post-Impressionism in the Art Institute of Chicago, selected by James N. Wood (Art Institute of Chicago/Hudson Hills, 2000), p. 131 (ill.).\n\nSusan G. Larkin, American Impressionism: The Beauty of Work, with entries by Susan G. Larkin and Arlene Katz Nichols, exh. cat. (Bruce Museum of Arts and Science, 2005), p. 46, fig. 37.\n\nChristofer Conrad, “From Impression to Organization of the Picture,” in Christian von Holst and Christofer Conrad, with contributions by Roman Zieglgänsberger and Katja Matauschek, Claude Monet: Fields in Spring, exh. cat. (Staatsgalerie Stuttgart/Hatje Cantz, 2006), pp. 96–97, fig. 70; 100. \n\nChristian von Holst, “Travel Impressions,” in Christian von Holst and Christofer Conrad, with contributions by Roman Zieglgänsberger and Katja Matauschek, Claude Monet: Fields in Spring, exh. cat. (Staatsgalerie Stuttgart/Hatje Cantz, 2006), pp. 38; 41, fig. 18. \n\nChristian von Holst and Christofer Conrad, with contributions by Roman Zieglgänsberger and Katja Matauschek, Claude Monet: Fields in Spring, exh. cat. (Staatsgalerie Stuttgart/Hatje Cantz, 2006), pp. 116–17 (detail); 157, cat. 30; 163. \n\nKatherine M. Bourguignon, ed., Impressionist Giverny: A Colony of Artists, 1885–1915, exh. cat. (Terra Foundation for American Art/Musée d’Art Américain Giverny/University of Chicago Press, 2007), pp. 77, 89 (ill).\n\nMargaret Werth, “‘A Long Entwined Effort’: Colonizing Giverny,” in Impressionist Giverny: A Colony of Artists, 1885–1915, ed. Katherine M. Bourguignon, exh. cat. (Terra Foundation for American Art/Musée d’Art Américain Giverny/University of Chicago Press, 2007), p. 59.\n\nEric M. Zafran, “Monet in America,” in Wildenstein and Co., Claude Monet (1840–1926): A Tribute to Daniel Wildenstein and Katia Granoff, exh. cat. (Wildenstein and Co., 2007), p. 104.\n\nGloria Groom and Douglas Druick, with the assistance of Dorota Chudzicka and Jill Shaw, The Impressionists: Master Paintings from the Art Institute of Chicago, exh. cat. (Art Institute of Chicago/Kimbell Art Museum, 2008), pp. 22; 154 (detail); 155, cat. 74 (ill.). Simultaneously published as Gloria Groom and Douglas Druick, with the assistance of Dorota Chudzicka and Jill Shaw, The Age of Impressionism at the Art Institute of Chicago (Art Institute of Chicago/Yale University Press, 2008), pp. 22; 154 (detail); 155, cat. 74 (ill.). \n\n“Cat. 26: Poppy Field (Giverny), 1890/91,” in Monet Paintings and Drawings at the Art Institute of Chicago, ed. Gloria Groom and Jill Shaw (Art Institute of Chicago, 2014), <a href=\"https://publications.artic.edu/monet/reader/paintingsanddrawings/section/135470\n\">https://publications.artic.edu/monet/reader/paintingsanddrawings/section/135470\n</a>.\n\nGloria Groom, et. al. Monet and Chicago, exh. Cat. (Chicago: Art Institute, 2020), 20, 31, 92 (detail ill.), 93 cat. 51, 137.",
+  "exhibition_history": "New York, Fine Arts Society Building, Loan Exhibition, Feb. 1893, cat. 40, as Champ des Coquelicots, Lent by Mr. Durand-Ruel. \n\nNew York, Durand-Ruel Galleries, Exposition of Forty Paintings by Claude Monet, Jan. 12–27, 1895, cat. 3, as Coquelicots. 1891.\n\nPossibly Boston, St. Botolph Club, Exhibition of Paintings by Claude Monet, Feb. 4–16, 1895, cat. 25, as Coquelicots. 1891. \n\nBuffalo (N.Y.), Library Building, Buffalo Society of Artists, Fifth Annual Exhibition, Mar. 23–Apr. 11, 1896, cat. 57 (ill.), as Landscape, Durand-Ruel. \n\nPossibly Pittsburgh, Carnegie Institute, Second Annual Exhibition, Nov. 4, 1897–Jan. 1, 1898, cat. 156, as Red Poppies. \n\nPossibly Omaha, Neb., Trans–Mississippi and International Exposition, Fine Arts Exhibit, June 1–Nov. 1, 1898, cat. 378, as Coquelicots. Loaned by Durand–Ruel, Paris. \n\nArt Institute of Chicago, The Paintings of Claude Monet, Apr. 1–June 15, 1957, no cat. no. \n\nArt Institute of Chicago, Paintings by Monet, Mar. 15–May 11, 1975, cat. 84 (ill.). \n\nAlbi, Musée Toulouse-Lautrec, Trésors impressionnistes du Musée de Chicago, June 27–Aug. 31, 1980, cat. 13 (ill.).\n\nLos Angeles County Museum of Art, A Day in the Country: Impressionism and the French Landscape, June 28–Sept. 16, 1984, cat. 103 (ill.); Art Institute of Chicago, Oct. 23, 1984–Jan. 6, 1985; Paris, Galeries Nationales d’Exposition du Grand Palais, as L’impressionnisme et le paysage français, Feb. 4–Apr. 22, 1985, cat. 102 (ill.).\n\nAuckland City Art Gallery, Claude Monet: Painter of Light, Apr. 29–June 9, 1985, cat. 20 (ill.); Sydney, Art Gallery of New South Wales, June 21–Aug. 4, 1985; Melbourne, National Gallery of Victoria, Aug. 14–Sept. 29, 1985.\n\nBoston, Museum of Fine Arts, Monet in the ’90s: The Series Paintings, February 7–April 29, 1990, cat. 12 (ill.); Art Institute of Chicago, May 19–August 12, 1990; London, Royal Academy of Arts, September 7–December 9, 1990.\n\nArt Institute of Chicago, Claude Monet, 1840–1926, July 22–Nov. 26, 1995, cat. 95 (ill.). \n\nOmaha, Neb., Joslyn Art Museum, On View to the World: Paintings at the Trans-Mississippi Exposition, 1898, May 30–Aug. 16, 1998, no cat.\n\nFlorence, Sala Bianca di Palazzo Pitti, Claude Monet: La poesia della luce; Sette capolavori dell’Art Institute di Chicago a Palazzo Pitti, June 2–Aug. 29, 1999, no cat. no. (ill.).\n\nStaatsgalerie Stuttgart, Claude Monet: Effet de soleil—Felder im Frühling, May 20–Sept. 24, 2006, cat. 30 (ill.). \n\nMusée d’Art Américain Giverny/Terra Foundation for American Art, Impressionist Giverny: A Colony of Artists, 1885–1915, Apr. 1–July 1, 2007, no. cat. no. (ill.); San Diego Museum of Art, July 22–Oct. 1, 2007 (Giverny only).\n\nFort Worth, Tex., Kimbell Art Museum, The Impressionists: Master Paintings from the Art Institute of Chicago, June 29–Nov. 2, 2008, cat. 74 (ill.).\n\nArt Institute of Chicago, John Singer Sargent and Chicago's Gilded Age, June 27-Septembet 30, 2018.\n\nArt Institute of Chicago, Monet and Chicago, September 5, 2020-June 14, 2021, cat. 51.",
+  "provenance_text": "The artist (d. 1926); possibly sold to Hamman, Paris, as agent for Knoedler and Company, New York, Sept. 1891 [per Wildenstein 1996)]. Potter Palmer (d. 1902), Chicago, by January 24, 1893 [per Durand-Ruel, New York, stock book for 1894–1905 (no. 1015, as Coquelicots), as confirmed by Paul-Louis Durand-Ruel and Flavie Durand-Ruel, Durand-Ruel Archives, to the Art Institute of Chicago, Feb. 5, 2013, curatorial object file]; on deposit with Durand-Ruel, New York, by Jan. 24, 1893 [per  Durand-Ruel, New York, deposit book for 1888–93 (no. 5041, as Champ de coquelicots), as confirmed by Paul-Louis Durand-Ruel and Flavie Durand-Ruel, Durand-Ruel Archives, to the Art Institute of Chicago, Feb. 5, 2013, curatorial object file]; sold to Durand-Ruel, New York, Jan. 24, 1893, for 5,000 francs [this and the following per  Durand-Ruel, New York, stock book for 1894–1905 (no. 1015 as Coquelicots), as confirmed by Paul-Louis Durand-Ruel and Flavie Durand-Ruel, Durand-Ruel Archives, to the Art Institute of Chicago, Feb. 5, 2013, curatorial object file]; sold to William W. Kimball (d. 1904), Chicago, Apr. 16, 1901, for $3,200; by descent to Mrs. Evaline M. Kimball (née Cone, d. 1921); bequeathed to the Art Institute of Chicago, 1922.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1923,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": true,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 39.028,
+  "color": {
+   "h": 215,
+   "l": 57,
+   "s": 41,
+   "percentage": 0.7043704363930509,
+   "population": 3248
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": true,
+  "on_loan_display": null,
+  "gallery_title": "Gallery 240",
+  "gallery_id": 2147478672,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 35809,
+  "artist_title": "Claude Monet",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   35809
+  ],
+  "artist_titles": [
+   "Claude Monet"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "oil on canvas",
+   "oil painting",
+   "Impressionism",
+   "landscapes",
+   "oil paint (paint)",
+   "trees",
+   "sky",
+   "red (color)",
+   "Poppies",
+   "mountains",
+   "mountain",
+   "green (color)",
+   "flowers",
+   "blue (color)",
+   "nineteenth century",
+   "19th century",
+   "painting techniques",
+   "painting (image making)",
+   "painting",
+   "painting",
+   "paint",
+   "canvas",
+   "paint",
+   "oil paintings (visual works)",
+   "french",
+   "France",
+   "painting",
+   "european painting",
+   "weather/seasons"
+  ],
+  "style_id": "TM-7543",
+  "style_title": "Impressionism",
+  "alt_style_ids": [
+   "TM-15636",
+   "TM-13203"
+  ],
+  "style_ids": [
+   "TM-7543",
+   "TM-15636",
+   "TM-13203"
+  ],
+  "style_titles": [
+   "Impressionism",
+   "nineteenth century",
+   "19th century"
+  ],
+  "classification_id": "TM-66",
+  "classification_title": "oil on canvas",
+  "alt_classification_ids": [
+   "TM-10387",
+   "TM-78",
+   "TM-14976",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-66",
+   "TM-10387",
+   "TM-78",
+   "TM-14976",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "oil on canvas",
+   "paint",
+   "oil paintings (visual works)",
+   "french",
+   "painting",
+   "european painting"
+  ],
+  "subject_id": "TM-8657",
+  "alt_subject_ids": [
+   "TM-11205",
+   "TM-12468",
+   "TM-11851",
+   "TM-15360",
+   "TM-12351",
+   "TM-14169",
+   "TM-11849",
+   "TM-10482",
+   "TM-11843",
+   "TM-12288",
+   "TM-10095"
+  ],
+  "subject_ids": [
+   "TM-8657",
+   "TM-11205",
+   "TM-12468",
+   "TM-11851",
+   "TM-15360",
+   "TM-12351",
+   "TM-14169",
+   "TM-11849",
+   "TM-10482",
+   "TM-11843",
+   "TM-12288",
+   "TM-10095"
+  ],
+  "subject_titles": [
+   "landscapes",
+   "trees",
+   "sky",
+   "red (color)",
+   "Poppies",
+   "mountains",
+   "mountain",
+   "green (color)",
+   "flowers",
+   "blue (color)",
+   "France",
+   "weather/seasons"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-13502",
+   "TM-2577",
+   "TM-3124"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-13502",
+   "TM-2577",
+   "TM-3124"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "painting",
+   "paint",
+   "canvas"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-3971",
+   "TM-3891",
+   "TM-14210"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-3971",
+   "TM-3891",
+   "TM-14210"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting techniques",
+   "painting (image making)",
+   "painting"
+  ],
+  "theme_titles": [],
+  "image_id": "db94c894-a24c-c2e0-9db9-0506567a0152",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [
+   36729714628
+  ],
+  "section_titles": [
+   "Cat. 26  Poppy Field (Giverny), 1890-91"
+  ],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1922.4465"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Poppy Field (Giverny)"
+    ],
+    "weight": 20039,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-07-28T15:48:11-05:00",
+  "updated_at": "2026-12-07T23:27:01-06:00",
+  "timestamp": "2026-12-08T06:35:45-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

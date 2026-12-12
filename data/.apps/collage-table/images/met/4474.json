@@ -1,0 +1,80 @@
+{
+ "objectID": 4474,
+ "isHighlight": false,
+ "accessionNumber": "11.87.42",
+ "accessionYear": "1911",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP251394.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP251394.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/ad/original/DP251397.jpg"
+ ],
+ "constituents": null,
+ "department": "The American Wing",
+ "objectName": "Jar",
+ "title": "Jar",
+ "culture": "Mexican",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 1840",
+ "objectBeginDate": 1835,
+ "objectEndDate": 1845,
+ "medium": "Tin-glazed earthenware",
+ "dimensions": "H. 17 7/8 in. (45.4 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 45.4
+   }
+  }
+ ],
+ "creditLine": "Gift of Mrs. Robert W. de Forest, 1911",
+ "geographyType": "Made in",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "Mexico",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-08-05T04:49:31.513Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/4474",
+ "tags": [
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  },
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116366876",
+ "isTimelineWork": false,
+ "GalleryNumber": "705"
+}

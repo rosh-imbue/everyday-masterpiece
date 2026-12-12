@@ -1,0 +1,141 @@
+{
+ "id": "1170022684_object",
+ "created": "2020-03-21T12:40:03Z",
+ "modified": "2025-07-11T17:36:00Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1749-01-01T00:00:00Z",
+ "acquisition_date_precision": "1848-12-31",
+ "dimensions": [
+  {
+   "notes": "732 x 942 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "73.2"
+  },
+  {
+   "notes": "732 x 942 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "94.2"
+  },
+  {
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "195.5"
+  },
+  {
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "116.7"
+  },
+  {
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "6.8"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Blomster og verdenssyn",
+   "author": "Sven Bjerkhof",
+   "notes": "Omt. p. 65-66, afb. p. 66",
+   "shelfmark": "C 55132",
+   "year_of_publication": "2013"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Blomster og verdenssyn",
+   "date_start": "2013-03-21T00:00:00.000Z",
+   "date_end": "2013-10-19T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Flowers and World Views",
+   "date_start": "2014-05-23T00:00:00.000Z",
+   "date_end": "2014-10-24T00:00:00.000Z",
+   "venue": "Schloss Gottorf"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Tamm, Franz Werner",
+   "creator_forename": "Franz Werner",
+   "creator_surname": "Tamm",
+   "creator_date_of_birth": "1658-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1724-01-01T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "MALE",
+   "creator_lref": "1974_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1673-01-01T00:00:00.000Z",
+   "end": "1724-12-31T00:00:00.000Z",
+   "period": "1673-1724"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Flower Bowl",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSst183",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSst183",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSst183",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSst183",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSst183",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSst183",
+ "production_dates_notes": [
+  "Værkdatering"
+ ],
+ "work_status": [
+  "pendant"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1243,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/ae672568-177e-4b4d-8802-9eb4b40ddafd.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/ae672568-177e-4b4d-8802-9eb4b40ddafd.jpg",
+ "colors": [
+  "#111111",
+  "#222222",
+  "#555555"
+ ],
+ "suggested_bg_color": [
+  "#555555"
+ ],
+ "entropy": 9.634622,
+ "contrast": 1.9716847,
+ "saturation": 1.3083409,
+ "colortemp": 3.2910569,
+ "brightness": 2.7027972,
+ "artist": [
+  "Franz Werner Tamm"
+ ]
+}

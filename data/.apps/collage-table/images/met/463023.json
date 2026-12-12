@@ -1,0 +1,93 @@
+{
+ "objectID": 463023,
+ "isHighlight": false,
+ "accessionNumber": "07.243.4",
+ "accessionYear": "1907",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/md/original/sf07-243-4s1a.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/md/web-large/sf07-243-4s1a.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/md/original/sf07-243-4s1b.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/sf07-243-4oas1.jpg"
+ ],
+ "constituents": null,
+ "department": "Medieval Art",
+ "objectName": "Textile",
+ "title": "Brocade Textile",
+ "culture": "Italian",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "14th century",
+ "objectBeginDate": 1300,
+ "objectEndDate": 1399,
+ "medium": "Silk, gold thread",
+ "dimensions": "Overall (actual textile): 6 11/16 × 9 15/16 in. (17 × 25.2 cm)\r\nOverall (including reconstruction): 18 11/16 × 13 3/16 in. (47.5 × 33.5 cm)\r\nStorage (mat): 27 × 20 in. (68.6 × 50.8 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "actual textile",
+   "elementMeasurements": {
+    "Height": 17,
+    "Width": 25.2
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": "including reconstruction",
+   "elementMeasurements": {
+    "Height": 47.5,
+    "Width": 33.5
+   }
+  },
+  {
+   "elementName": "Storage",
+   "elementDescription": "Mat",
+   "elementMeasurements": {
+    "Height": 68.58014,
+    "Width": 50.800102
+   }
+  }
+ ],
+ "creditLine": "Rogers Fund, 1907",
+ "geographyType": "Made in",
+ "city": "Lucca",
+ "state": "",
+ "county": "",
+ "country": "Italy",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Woven-Brocade",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-31T04:54:36.6Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/463023",
+ "tags": [
+  {
+   "term": "Deer",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300250308",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q685795"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

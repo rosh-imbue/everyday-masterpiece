@@ -1,0 +1,1391 @@
+{
+ "id": 149414,
+ "accession_number": "1978.67",
+ "share_license_status": "CC0",
+ "tombstone": "Garden for Solitary Enjoyment (獨樂園), 1515–52. Qiu Ying (Chinese, 1494–1552). Handscroll; ink and light color on silk; painting: 28 x 518.5 cm (11 x 204 1/8 in.); overall: 32 x 1290.2 cm (12 5/8 x 507 15/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1978.67",
+ "current_location": null,
+ "title": "Garden for Solitary Enjoyment",
+ "title_in_original_language": "獨樂園",
+ "creation_date": "1515–52",
+ "creation_date_earliest": 1515,
+ "creation_date_latest": 1552,
+ "artists_tags": [
+  "male"
+ ],
+ "culture": [
+  "China, Ming dynasty (1368–1644)"
+ ],
+ "technique": "Handscroll; ink and light color on silk",
+ "support_materials": [],
+ "department": "Chinese Art",
+ "collection": "ASIAN - Handscroll",
+ "type": "Painting",
+ "measurements": "Painting: 28 x 518.5 cm (11 x 204 1/8 in.); Overall: 32 x 1290.2 cm (12 5/8 x 507 15/16 in.)",
+ "dimensions": {
+  "painting": {
+   "height": 0.28,
+   "height_inch": 11,
+   "height_inch_fraction": 0.0,
+   "width": 5.185,
+   "width_inch": 204,
+   "width_inch_fraction": 0.125
+  },
+  "overall": {
+   "height": 0.32,
+   "height_inch": 12,
+   "height_inch_fraction": 0.625,
+   "width": 12.902,
+   "width_inch": 507,
+   "width_inch_fraction": 0.9375
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [
+  {
+   "inscription": "Accompanying text of an essay together with seven poems of Sima Guang (1019–1086) and one poem of Su Shi (1037–1101) written by Wen Zhengming (1470–1559) in 1558.",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": 1
+  },
+  {
+   "inscription": "2 colophons and 82 seals:  4 seals of Wen Zhengming 文徵明 (1470–1559); 59 seals of Xiang Yuanbian 項元汴 (1525–1590); 1 colophon, dated 1644, and 7 seals of Xiang Yukui 項禹揆 (c. late 1500s–1659); 1 colophon, dated 1880, and 2 seals of Weng Tonghe 翁同龢 (1830–1904); 2 seals of Ch'eng Chen-i (19th c.); 1 seal of Han Ch'ung (19th c.); 4 seals of Wan-go H. C. Weng 翁萬戈 (1918–2020); 3 seals unidentified.",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": 2
+  },
+  {
+   "inscription": "Colophon by Xiang Yukui 項禹揆 (c. late 1500s–1659):\n\nThe painting of The Garden for Self-enjoyment on the right by Shih-chou, Mr. Qiu [Qiu Ying] is in the style of Li Lung-mien.  Its mood is peaceful, as if meeting the ancient gentlemen face to face among the brushes and silk;  it lifts one above the sordid bustle of life.  Formerly, my late father handed me this scroll which had only the painting without the written essay.  I considered asking a good calligrapher to write the essay to add to it but was afraid that the quality of the writing would not match the painting.  Several years later, I saw at a friend's house this essay and poems (of Ssu-ma Kuang] written by Hengshan [Wen Zhengming], once owned by my grandfather; so I spared no expense to obtain it.  I rejoiced at this and said:  \"The divine swords are finally united.  How things are pre-destined!\"  Now my friend Chang Kung-chao's technique for mounting [painting and calligraphy] is excellent.  Therefore by daring to take them out and join them together, I can preserve this beautiful story of singular reunion.\n\nXiang Yukui  recorded at Hai-yeh-t'ang [hall] two days before New Year's Eve in the jiasheng year of the Chongzhen era [1644].  \n\n(translatin by LYSL/HK/WKH)",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": 3
+  }
+ ],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 304286,
+    "title": "Year in Review: 1978",
+    "description": "<i>Year in Review: 1978</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 13-March 18, 1979).",
+    "opening_date": "1979-02-13T05:00:00"
+   },
+   {
+    "id": 304561,
+    "title": "Visions of Landscape: East and West",
+    "description": "<i>Visions of Landscape: East and West</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 17-March 21, 1982).",
+    "opening_date": "1982-02-17T05:00:00"
+   },
+   {
+    "id": 232365,
+    "title": "Wu School Painting Series:  The Art of Qiu Ying",
+    "description": "<i>Wu School Painting Series:  The Art of Qiu Ying</i>. Suzhou Museum, Suzhou, China (organizer) (November 10-December 20, 2015).",
+    "opening_date": "2015-11-10T00:00:00"
+   },
+   {
+    "id": 338308,
+    "title": "Where the Truth Lies: The Art of Qiu Ying",
+    "description": "<i>Where the Truth Lies: The Art of Qiu Ying</i>. Los Angeles County Museum of Art, Los Angeles, CA (organizer) (February 9-May 17, 2020) https://www.lacma.org/art/exhibition/where-truth-lies-art-qiu-ying.",
+    "opening_date": "2020-02-09T05:00:00"
+   },
+   {
+    "id": 395234,
+    "title": "China’s Southern Paradise: Treasures from the Lower Yangzi Delta",
+    "description": "<i>China’s Southern Paradise: Treasures from the Lower Yangzi Delta</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10, 2023-January 7, 2024).",
+    "opening_date": "2023-09-10T04:00:00"
+   },
+   {
+    "id": 538196,
+    "title": "Pacific Standard Time: Growing and Knowing in the Gardens of China",
+    "description": "<i>Pacific Standard Time: Growing and Knowing in the Gardens of China</i>. The Huntington Library, Art Collections and Botanical Gardens, San Marino, CA (organizer) (September 14, 2024-January 6, 2025) https://huntington.org/exhibition/duotiangong-growing-and-knowing-gardens-china.",
+    "opening_date": "2024-09-14T04:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>Gardens in Chinese Art from Private and Museum Collections</em>. China House Gallery, New York, NY (March 21-May 26, 1968)",
+    "opening_date": "1968-03-21T05:00:00Z"
+   },
+   {
+    "description": "<em>Eight Dynasties of Chinese Painting</em>. The Cleveland Museum of Art, Cleveland, OH (February 11-March 29, 1981)",
+    "opening_date": "1981-02-11T05:00:00Z"
+   },
+   {
+    "description": "<em>Main Asian Rotation (Gallery 122)</em>. The Cleveland Museum of Art, Cleveland, OH (March 27-June 25, 2001).",
+    "opening_date": "2001-03-27T05:00:00Z"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "Xiang Yuanbian 項元汴 [1525–1590], Jiaxing, China, by descent to his grandson, Xiang Yukui",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->59 seals of Hsiang Yüan-pien [Xiang Yuanbian 項元汴].</div>"
+   ],
+   "date": null,
+   "sortorder": 1
+  },
+  {
+   "description": "Xiang Yukui 項禹揆 [c. late 1500s–1659]",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->1 colophon dated 1644 and 7 seals by Hsiang Yü-k'uei [Xiang Yukui 項元汴].</div>"
+   ],
+   "date": "by 1644",
+   "sortorder": 2
+  },
+  {
+   "description": "Weng Tonghe 翁同龢 [1830–1904], Beijing, China, by descent to his family",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->1 colophon, dated 1880, and 2 seals of Weng Tonghe.</div>"
+   ],
+   "date": "by 1880–1904",
+   "sortorder": 3
+  },
+  {
+   "description": "(Wan-go H. C. Weng 翁萬戈 [1918–2020], Lyme, NH, sold to the Cleveland Museum of Art)",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->4 seals of Weng Wan-go</div>"
+   ],
+   "date": "?–1978",
+   "sortorder": 4
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "1978–",
+   "sortorder": 5
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "Sima Guang completed his monumental survey of Chinese history, <em>Zizhi tongjian</em>, in the garden depicted in this painting.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "<em>Garden of Solitary Enjoyment </em>refers to a site built in 1073 by the statesman Sima Guang (1019–1086) after he had retired to Luoyang, Henan province. Every spring, visitors would flock to his garden. Each of its seven structures references a historic figure. Sima wrote: <em>I channel streams [like Du Mu], to water flowers [like Bai Juyi], or trim bamboo [like Wang Huizhi]. . . . I know of no joy between heaven and earth that could take its place</em>. <br><br>Qiu Ying’s painting, created after an 11th-century version of the same theme, must have appealed to garden owners of the Ming dynasty, since it became the template for numerous Suzhou workshop copies",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q60473595"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1978.67-the-garden-for-solit",
+   "https://archive.org/details/clevelandart-1978.67-garden-for-solitary"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "Weng, Wango H. C. <em>Gardens in Chinese Art from Private and Museum Collections</em>. New York: China Institute in America, 1968.",
+   "page_number": "Reproduced: cat. no. 6, figs. 6,8",
+   "url": null
+  },
+  {
+   "citation": "Lee, Sherman E. “The Year in Review for 1978.” <em>The Bulletin of the Cleveland Museum of Art</em> 66, no. 1 (January 1979): 3–47.",
+   "page_number": "Reproduced: p. 34; Mentioned: p. 46, no. 139",
+   "url": "http://www.jstor.org/stable/25159613"
+  },
+  {
+   "citation": "Ho, Wai-kam, Sherman E. Lee, Laurence Sickman and Marc F. Wilson. <em>Eight Dynasties of Chinese Painting: The Collections of the Nelson Gallery-Atkins Museum, Kansas City, and the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, in cooperation with Indiana University Press, 1980.",
+   "page_number": "Mentioned and Reproduced: cat. no. 166, pp. 206–209",
+   "url": null
+  },
+  {
+   "citation": "Cunningham, Michael R., Stanislaw J. Czuma, Anne E. Wardwell, and J. Keith Wilson. <em>Masterworks of Asian Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1998.",
+   "page_number": "Mentioned and Reproduced: pp. 90–91",
+   "url": ""
+  },
+  {
+   "citation": "Tanenbaum, Mary. <em>Fishing on the Terrace: A Collection of Writings,</em> edited by Heather Parks. [Redwood City, CA]: Stanford University Press, 2018.",
+   "page_number": "Reproduced: pp. 44–45",
+   "url": null
+  },
+  {
+   "citation": "Whiteman, Stephen H. <em>Where Dragon Veins Meet: The Kangxi Emperor and His Estate at Rehe.</em> Seattle [Washington]: University of Washington Press, 2020.",
+   "page_number": "Mentioned and Reproduced: pp. 202–203, fig. 6.6",
+   "url": null
+  },
+  {
+   "citation": "Griswold, William, Xiaofei Tian, Richard Von Glahn, Feng Zhao, S. J. Vainker, Masaaki Itakura, Jiang Wu, et al. <em>China’s Southern Paradise: Treasures from the Lower Yangzi Delta</em>. Edited by Clarissa von Spee. Cleveland, OH: The Cleveland Museum of Art, 2023.",
+   "page_number": "Mentioned and Reproduced: pp. 256–257, no. 116",
+   "url": ""
+  },
+  {
+   "citation": "Campbell, Duncan M., Bo Zheng, Kathleen M. Ryor, Carla Nappi, Georges Metailie, Shanshan Liu, Huang Xiao, and Sarah Chen Huang. <em>Growing and Knowing in the Gardens of China</em>. Edited by Michelle Bailey, Nicholas K. Menzies, and Phillip E. Bloom. San Marino: The Huntington Library, Art Museum, and Botanical Gardens, 2024.",
+   "page_number": "Mentioned and Reproduced: cat. no. 6, and cat. no. 9, pp. 92–95",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1978.67",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_web.jpg",
+   "width": "900",
+   "height": "21",
+   "filesize": "44018",
+   "filename": "1978.67_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_print.jpg",
+   "width": "3400",
+   "height": "80",
+   "filesize": "120607",
+   "filename": "1978.67_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_full.tif",
+   "width": "120000",
+   "height": "2834",
+   "filesize": "1020278620",
+   "filename": "1978.67_full.tif"
+  }
+ },
+ "alternate_images": [
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt0_web.jpg",
+    "width": "900",
+    "height": "690",
+    "filesize": "280244"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt0_print.jpg",
+    "width": "3400",
+    "height": "2608",
+    "filesize": "4009933"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt0_full.tif",
+    "width": "6101",
+    "height": "4679",
+    "filesize": "85674148"
+   },
+   "date_created": "2010-04-01T18:54:41",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt1_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "213471"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt1_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "3397811"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt1_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564424"
+   },
+   "date_created": "2010-04-01T18:55:08",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt2_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "121182"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt2_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2305909"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt2_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92562388"
+   },
+   "date_created": "2010-04-01T18:55:36",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt3_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "114349"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt3_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2019613"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt3_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92562140"
+   },
+   "date_created": "2010-04-01T18:56:04",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt4_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "114279"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt4_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2006328"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt4_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92562064"
+   },
+   "date_created": "2010-04-01T18:56:31",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt5_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "154619"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt5_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2742212"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt5_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92562792"
+   },
+   "date_created": "2010-04-01T18:56:59",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt6_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "188541"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt6_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "3010670"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt6_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564240"
+   },
+   "date_created": "2010-04-01T18:57:27",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt7_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "202657"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt7_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "3014046"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt7_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564248"
+   },
+   "date_created": "2010-04-01T18:57:55",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt8_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "188525"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt8_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2887106"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt8_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564884"
+   },
+   "date_created": "2010-04-01T18:58:22",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt9_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "195154"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt9_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2951767"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt9_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564584"
+   },
+   "date_created": "2010-04-01T18:58:50",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt10_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "190150"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt10_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2872957"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt10_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564560"
+   },
+   "date_created": "2010-04-01T18:59:18",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt11_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "173814"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt11_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2745382"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt11_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564208"
+   },
+   "date_created": "2010-04-01T18:59:46",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt12_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "209575"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt12_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "3050050"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt12_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92565388"
+   },
+   "date_created": "2010-04-01T19:00:14",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt13_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "226097"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt13_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "3142441"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt13_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92565188"
+   },
+   "date_created": "2010-04-01T19:00:41",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt14_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "211521"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt14_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "3048043"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt14_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92565552"
+   },
+   "date_created": "2010-04-01T19:01:08",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt15_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "194775"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt15_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2923845"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt15_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564628"
+   },
+   "date_created": "2010-04-01T19:01:36",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt16_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "209302"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt16_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "3080519"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt16_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564952"
+   },
+   "date_created": "2010-04-01T19:02:04",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt17_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "195222"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt17_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2987101"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt17_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564744"
+   },
+   "date_created": "2010-04-01T19:02:32",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt18_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "182169"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt18_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2879517"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt18_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564672"
+   },
+   "date_created": "2010-04-01T19:03:00",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt19_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "157742"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt19_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2690646"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt19_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92563624"
+   },
+   "date_created": "2010-04-01T19:03:27",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt20_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "110761"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt20_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2375390"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt20_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92562756"
+   },
+   "date_created": "2010-04-01T19:03:55",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt21_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "111403"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt21_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2370151"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt21_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92562408"
+   },
+   "date_created": "2010-04-01T19:04:23",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt22_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "135575"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt22_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2572504"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt22_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92563300"
+   },
+   "date_created": "2010-04-01T19:04:51",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt23_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "158967"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt23_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2987882"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt23_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92563064"
+   },
+   "date_created": "2010-04-01T19:05:19",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt24_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "163010"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt24_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2461004"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt24_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564792"
+   },
+   "date_created": "2010-04-01T19:05:47",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt25_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "191907"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt25_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2254757"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt25_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92566916"
+   },
+   "date_created": "2010-04-01T19:06:15",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt26_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "190609"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt26_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2226485"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt26_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92567476"
+   },
+   "date_created": "2010-04-01T19:06:42",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt27_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "192923"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt27_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2265410"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt27_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92566856"
+   },
+   "date_created": "2010-04-01T19:07:11",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt28_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "191852"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt28_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2286962"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt28_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92566808"
+   },
+   "date_created": "2010-04-01T19:07:38",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt29_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "192088"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt29_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2307662"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt29_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92566848"
+   },
+   "date_created": "2010-04-01T19:08:06",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt30_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "187075"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt30_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2283352"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt30_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92566912"
+   },
+   "date_created": "2010-04-01T19:08:34",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt31_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "178029"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt31_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2258702"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt31_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92565916"
+   },
+   "date_created": "2010-04-01T19:09:02",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt32_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "181722"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt32_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2280434"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt32_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92566696"
+   },
+   "date_created": "2010-04-01T19:09:30",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt33_web.jpg",
+    "width": "900",
+    "height": "628",
+    "filesize": "183047"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt33_print.jpg",
+    "width": "3400",
+    "height": "2374",
+    "filesize": "2289632"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt33_full.tif",
+    "width": "6656",
+    "height": "4648",
+    "filesize": "92845868"
+   },
+   "date_created": "2010-04-01T19:09:58",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt34_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "187784"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt34_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2296750"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt34_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92566680"
+   },
+   "date_created": "2010-04-01T19:10:25",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt35_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "187575"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt35_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2284083"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt35_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92566760"
+   },
+   "date_created": "2010-04-01T19:10:53",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt36_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "148116"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt36_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2129195"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt36_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564368"
+   },
+   "date_created": "2010-04-01T19:11:21",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt37_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "146406"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt37_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2138105"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt37_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92563628"
+   },
+   "date_created": "2010-04-01T19:11:49",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt38_web.jpg",
+    "width": "900",
+    "height": "627",
+    "filesize": "157307"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt38_print.jpg",
+    "width": "3400",
+    "height": "2367",
+    "filesize": "2223324"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt38_full.tif",
+    "width": "6656",
+    "height": "4634",
+    "filesize": "92564984"
+   },
+   "date_created": "2010-04-01T19:12:17",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt39_web.jpg",
+    "width": "412",
+    "height": "900",
+    "filesize": "133814"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt39_print.jpg",
+    "width": "1558",
+    "height": "3400",
+    "filesize": "1333658"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt39_full.tif",
+    "width": "2652",
+    "height": "5789",
+    "filesize": "46086360"
+   },
+   "date_created": "2010-03-24T15:22:03",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt40_web.jpg",
+    "width": "900",
+    "height": "193",
+    "filesize": "43662"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt40_print.jpg",
+    "width": "3400",
+    "height": "730",
+    "filesize": "346620"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt40_full.tif",
+    "width": "9900",
+    "height": "2126",
+    "filesize": "63163448"
+   },
+   "date_created": "2009-11-13T15:40:00",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt41_web.jpg",
+    "width": "900",
+    "height": "192",
+    "filesize": "68517"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt41_print.jpg",
+    "width": "3400",
+    "height": "725",
+    "filesize": "635326"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt41_full.tif",
+    "width": "9900",
+    "height": "2110",
+    "filesize": "62689120"
+   },
+   "date_created": "2009-11-13T15:40:15",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt42_web.jpg",
+    "width": "900",
+    "height": "192",
+    "filesize": "74534"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt42_print.jpg",
+    "width": "3400",
+    "height": "727",
+    "filesize": "689461"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt42_full.tif",
+    "width": "9900",
+    "height": "2118",
+    "filesize": "62926720"
+   },
+   "date_created": "2009-11-13T15:40:28",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt43_web.jpg",
+    "width": "900",
+    "height": "192",
+    "filesize": "73857"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt43_print.jpg",
+    "width": "3400",
+    "height": "725",
+    "filesize": "674956"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt43_full.tif",
+    "width": "9900",
+    "height": "2110",
+    "filesize": "62689200"
+   },
+   "date_created": "2009-11-13T15:40:41",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt44_web.jpg",
+    "width": "900",
+    "height": "193",
+    "filesize": "54535"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt44_print.jpg",
+    "width": "3400",
+    "height": "730",
+    "filesize": "436710"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt44_full.tif",
+    "width": "9900",
+    "height": "2126",
+    "filesize": "63163812"
+   },
+   "date_created": "2009-11-13T15:40:54",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt45_web.jpg",
+    "width": "900",
+    "height": "192",
+    "filesize": "68986"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt45_print.jpg",
+    "width": "3400",
+    "height": "727",
+    "filesize": "514111"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt45_full.tif",
+    "width": "9900",
+    "height": "2118",
+    "filesize": "62926484"
+   },
+   "date_created": "2009-11-13T15:41:07",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt46_web.jpg",
+    "width": "900",
+    "height": "194",
+    "filesize": "83781"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt46_print.jpg",
+    "width": "3400",
+    "height": "733",
+    "filesize": "585996"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt46_full.tif",
+    "width": "9900",
+    "height": "2134",
+    "filesize": "63401872"
+   },
+   "date_created": "2009-11-13T15:41:21",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt47_web.jpg",
+    "width": "900",
+    "height": "190",
+    "filesize": "76612"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt47_print.jpg",
+    "width": "3400",
+    "height": "719",
+    "filesize": "539824"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt47_full.tif",
+    "width": "9900",
+    "height": "2094",
+    "filesize": "62213896"
+   },
+   "date_created": "2009-11-13T15:41:34",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt48_web.jpg",
+    "width": "900",
+    "height": "192",
+    "filesize": "67028"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt48_print.jpg",
+    "width": "3400",
+    "height": "725",
+    "filesize": "487114"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt48_full.tif",
+    "width": "9900",
+    "height": "2110",
+    "filesize": "62688812"
+   },
+   "date_created": "2009-11-13T15:41:48",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt49_web.jpg",
+    "width": "900",
+    "height": "240",
+    "filesize": "56187"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt49_print.jpg",
+    "width": "3400",
+    "height": "908",
+    "filesize": "431426"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_alt49_full.tif",
+    "width": "7903",
+    "height": "2110",
+    "filesize": "50047544"
+   },
+   "date_created": "2009-11-13T15:42:02",
+   "annotation": ""
+  }
+ ],
+ "creditline": "John L. Severance Fund",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 149414,
+ "creators": [
+  {
+   "id": 22786,
+   "description": "Qiu Ying (Chinese, 1494–1552)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": "仇英",
+   "birth_year": "1494",
+   "death_year": "1552",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1978-11-20T00:00:00",
+ "sortable_date": 1515,
+ "date_added_to_oa": null,
+ "date_text": "1515–52",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [
+  "The Garden for Solitary Enjoyment"
+ ],
+ "is_highlight": false,
+ "updated_at": "2026-07-25 11:42:21.202000"
+}

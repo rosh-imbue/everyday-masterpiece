@@ -1,0 +1,115 @@
+{
+ "objectID": 282010,
+ "isHighlight": false,
+ "accessionNumber": "1997.382.6",
+ "accessionYear": "1997",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ph/original/DP167355.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ph/web-large/DP167355.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 58471,
+   "role": "Artist",
+   "name": "Attributed to Robert Hunt",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500075850",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q7345712",
+   "gender": ""
+  }
+ ],
+ "department": "Photographs",
+ "objectName": "Negatives; Photographs",
+ "title": "[Botanical Specimens]",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "Attributed to",
+ "artistDisplayName": "Robert Hunt",
+ "artistDisplayBio": "British, 1807–1887",
+ "artistSuffix": "",
+ "artistAlphaSort": "Hunt, Robert",
+ "artistNationality": "British",
+ "artistBeginDate": "1807",
+ "artistEndDate": "1887",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q7345712",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500075850",
+ "objectDate": "ca. 1841",
+ "objectBeginDate": 1839,
+ "objectEndDate": 1843,
+ "medium": "Salted paper and fabric prints",
+ "dimensions": "Sheet: 11 1/8 × 11 5/16 in. (28.2 × 28.8 cm), album page\r\nTop Left Image: 4 1/8 × 3 15/16 in. (10.5 × 10 cm), irregularly trimmed\r\nTop Right Image: 4 1/2 × 3 11/16 in. (11.4 × 9.4 cm), irregularly trimmed\r\nBottom Left Image: 1 7/8 × 3 3/8 in. (4.8 × 8.6 cm)\r\nBottom Right Image: 2 9/16 × 3 11/16 in. (6.5 × 9.3 cm), irregularly trimmed",
+ "measurements": [
+  {
+   "elementName": "Image",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 11.4,
+    "Width": 9.4
+   }
+  },
+  {
+   "elementName": "Image",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 10.5,
+    "Width": 10
+   }
+  },
+  {
+   "elementName": "Sheet",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 28.2,
+    "Width": 28.8
+   }
+  },
+  {
+   "elementName": "Image",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 6.5,
+    "Width": 9.3
+   }
+  },
+  {
+   "elementName": "Image",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 4.8,
+    "Width": 8.6
+   }
+  }
+ ],
+ "creditLine": "The Rubel Collection, Purchase, Anonymous Gift, 1997",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Negatives",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/282010",
+ "tags": [
+  {
+   "term": "Leaves",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300011892",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q33971"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

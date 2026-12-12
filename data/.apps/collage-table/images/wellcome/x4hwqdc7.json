@@ -1,0 +1,157 @@
+{
+ "production": [
+  {
+   "label": "1760-1769",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1760-1769",
+     "type": "Period"
+    }
+   ],
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "No place, unknown, or undetermined",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 painting (album page 43, painting number 43) : ink and watercolour ; image and border 21.1 x 12.9 cm",
+ "subjects": [
+  {
+   "label": "Hamilton, William, Sir, 1730-1803 Archaeological collections.",
+   "concepts": [
+    {
+     "id": "x4rd354p",
+     "label": "Hamilton, William, Sir, 1730-1803",
+     "type": "Person"
+    },
+    {
+     "label": "Archaeological collections.",
+     "type": "Concept"
+    }
+   ],
+   "id": "facrwf8a",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "locations": [
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0050080FA/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0050080FA/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "x4hwqdc7",
+ "genres": [
+  {
+   "label": "Watercolors",
+   "concepts": [
+    {
+     "id": "ay8fy8p4",
+     "label": "Watercolor painting",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "Above, black ground two-handled red-coloured Greek cup (kylix) decorated with an owl; below, black-figured Greek cup with horizontal handles and a narrow stand, decorated with two figures, a sphinx and a pattern of stylised foliage. Watercolour by A. Dahlsteen, 176- (?).",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "vdnqqvq9",
+    "label": "Dahlsteen, Augustin, 1720-1769.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "exrau9jx",
+    "label": "William Hamilton",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "565685i"
+}

@@ -1,0 +1,87 @@
+{
+ "objectID": 828794,
+ "isHighlight": false,
+ "accessionNumber": "17.6.27",
+ "accessionYear": "1917",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP886902.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP886902.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/dp/original/DP886902.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 75153,
+   "role": "Artist",
+   "name": "Jules-Ferdinand Jacquemart",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500006882",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1711718",
+   "gender": ""
+  }
+ ],
+ "department": "Drawings and Prints",
+ "objectName": "Print",
+ "title": "Lapis Lazuli Cup",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "Gems and Jewels of the Crown",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Jules-Ferdinand Jacquemart",
+ "artistDisplayBio": "French, Paris 1837–1880 Paris",
+ "artistSuffix": "",
+ "artistAlphaSort": "Jacquemart, Jules-Ferdinand",
+ "artistNationality": "French",
+ "artistBeginDate": "1837",
+ "artistEndDate": "1880",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1711718",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500006882",
+ "objectDate": "1868",
+ "objectBeginDate": 1868,
+ "objectEndDate": 1868,
+ "medium": "Etching, third state of three (Gonse)",
+ "dimensions": "Sheet: 19 11/16 × 14 9/16 in. (50 × 37 cm)\r\nPlate: 15 3/8 × 11 7/16 in. (39 × 29 cm)",
+ "measurements": [
+  {
+   "elementName": "Plate",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 39,
+    "Width": 29
+   }
+  },
+  {
+   "elementName": "Sheet",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 50,
+    "Width": 37
+   }
+  }
+ ],
+ "creditLine": "Gift of Howard Mansfield, 1917",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Prints",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-07-23T04:54:57.013Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/828794",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

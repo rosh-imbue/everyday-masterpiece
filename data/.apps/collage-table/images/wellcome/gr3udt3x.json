@@ -1,0 +1,199 @@
+{
+ "production": [
+  {
+   "label": "[Paris] :",
+   "agents": [],
+   "dates": [],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[Paris]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : wood engraving",
+ "subjects": [
+  {
+   "label": "Furniture",
+   "concepts": [
+    {
+     "id": "nwazjj4m",
+     "label": "Furniture",
+     "type": "Concept"
+    }
+   ],
+   "id": "nwazjj4m",
+   "type": "Subject"
+  },
+  {
+   "label": "Tapestry",
+   "concepts": [
+    {
+     "id": "nvnuucdk",
+     "label": "Tapestry",
+     "type": "Concept"
+    }
+   ],
+   "id": "nvnuucdk",
+   "type": "Subject"
+  },
+  {
+   "label": "Music",
+   "concepts": [
+    {
+     "id": "p3z68rrs",
+     "label": "Music",
+     "type": "Concept"
+    }
+   ],
+   "id": "p3z68rrs",
+   "type": "Subject"
+  },
+  {
+   "label": "Woodwork",
+   "concepts": [
+    {
+     "id": "vtz3pr9t",
+     "label": "Woodwork",
+     "type": "Concept"
+    }
+   ],
+   "id": "vtz3pr9t",
+   "type": "Subject"
+  },
+  {
+   "label": "Paris",
+   "concepts": [
+    {
+     "id": "pmxn76xq",
+     "label": "Paris",
+     "type": "Place"
+    }
+   ],
+   "id": "pmxn76xq",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "quxftwxt",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0023943/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0023943/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "gr3udt3x",
+ "genres": [
+  {
+   "label": "Wood engravings",
+   "concepts": [
+    {
+     "id": "hjzzh4gd",
+     "label": "Wood engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Métier parisien. Pupitre du Métier parisien.",
+ "title": "Cabinet-making: a tapestry frame (top), and a music-stand (below). Wood engraving.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "41341i"
+}

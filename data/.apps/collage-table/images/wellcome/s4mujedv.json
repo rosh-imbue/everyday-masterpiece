@@ -1,0 +1,217 @@
+{
+ "production": [
+  {
+   "label": "[London (22 Great Mary le Bone Street)] : [Thomson], [1 December 1793]",
+   "agents": [
+    {
+     "label": "[Thomson]",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "[1 December 1793]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London (22 Great Mary le Bone Street)]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : etching and aquatint, printed in sepia with watercolour.",
+ "subjects": [
+  {
+   "label": "India",
+   "concepts": [
+    {
+     "id": "zt9hvd9x",
+     "label": "India",
+     "type": "Place"
+    }
+   ],
+   "id": "zt9hvd9x",
+   "type": "Subject"
+  },
+  {
+   "label": "Karnataka",
+   "concepts": [
+    {
+     "id": "b2h4ghut",
+     "label": "Karnataka",
+     "type": "Place"
+    }
+   ],
+   "id": "b2h4ghut",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Ramgiri, between Mysore and Goa? Or the Ramagiri hills in Andhra Pradesh?</p>",
+ "items": [
+  {
+   "id": "h9qg7zuj",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0050507/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0050507/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "s4mujedv",
+ "genres": [
+  {
+   "label": "Landscape prints",
+   "concepts": [
+    {
+     "id": "k6rfqwv8",
+     "label": "Landscape prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Aquatints",
+   "concepts": [
+    {
+     "id": "uvwmd743",
+     "label": "Aquatint",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "West view of Ramgherrry ; drawn on the spot by R.H. Colebrooke ; Engrav<e>d by J.W. Edy",
+ "title": "Mountains at Ramagiri, near Mysore, Karnataka. Coloured aquatint by John William Edy after Robert H. Colebrooke, c. 1794.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "xhydsebf",
+    "label": "Colebrooke, Robert H., active 1794.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "cpncjzsf",
+    "label": "John William Edy",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "29805i"
+}

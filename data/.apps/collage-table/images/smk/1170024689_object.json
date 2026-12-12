@@ -1,0 +1,196 @@
+{
+ "id": "1170024689_object",
+ "created": "2020-03-21T13:09:07Z",
+ "modified": "2026-09-03T10:47:23Z",
+ "content_description": [
+  "Würtz 30.9.1997: Sml. akvareller med motivet \"La danse\" fra 1905 og 1906, samt maleriet \"La danse\", 1906 (Kellermann, nr.374, afb. kat.Derain 1994, nr.192-194 og 55)."
+ ],
+ "acquisition_date": "1934-01-01T00:00:00Z",
+ "acquisition_date_precision": "1934-12-31",
+ "dimensions": [
+  {
+   "notes": "438 x 546 mm",
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "438"
+  },
+  {
+   "notes": "438 x 546 mm",
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "546"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "French drawings and watercolours 19th - 20th centuries. French Drawings in the Department of Prints and Drawings, Statens Museum for Kunst",
+   "author": "Jan Würtz Frandsen",
+   "notes": "nr. 335",
+   "shelfmark": "C 25932",
+   "year_of_publication": "2002"
+  },
+  {
+   "title": "Udstilling af franske Haandtegninger fra det 19. og. 20: Aarhundrede i Statens Museum for Kunst. Maj 1939",
+   "author": "Ubekendt",
+   "notes": "nr. 37.",
+   "shelfmark": "14587",
+   "year_of_publication": "1939"
+  },
+  {
+   "title": "Hyldest til fransk kunst: fra Courbet til Soulages",
+   "author": "Hanne Finsen",
+   "notes": "nr. 88.",
+   "shelfmark": "40508",
+   "year_of_publication": "1967"
+  },
+  {
+   "title": "Prints and drawings: a pictorial history",
+   "author": "Gottfried Lindemann",
+   "notes": "s.363, 468, afb.s.351.",
+   "shelfmark": "42066",
+   "year_of_publication": "1970"
+  },
+  {
+   "title": "André Derain: le peintre du \"trouble moderne\"",
+   "author": "Ubekendt",
+   "notes": "nr. 195, afb.p.296.",
+   "shelfmark": "94-826",
+   "year_of_publication": "cop 1994"
+  },
+  {
+   "title": "André Derain: outsider i fransk kunst",
+   "author": "Ubekendt",
+   "notes": "Omt. og afb. p. 211",
+   "shelfmark": "C 33088 B",
+   "year_of_publication": "2007"
+  },
+  {
+   "title": "André Derain. 1904-1914, la décennie radicale",
+   "author": "Cécile Debray",
+   "notes": "afb. p. 101, omt. p. 91-105",
+   "year_of_publication": "2017"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Andre Derain, 1904-1914. The Radical Decade",
+   "date_start": "2017-10-04T00:00:00.000Z",
+   "date_end": "2018-01-29T00:00:00.000Z",
+   "venue": "Centre Pompidou"
+  },
+  {
+   "exhibition": "Rejsen fra Paris",
+   "date_start": "2025-08-30T00:00:00.000Z",
+   "date_end": "2025-11-02T00:00:00.000Z",
+   "venue": "SMK Thy"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "F.n.t.h. med blyant: \"a derain\"",
+   "type": "signature"
+  },
+  {
+   "content": "Midtfor med blyant: \"Rump / Inv. Nr./ 158\"",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "vellum paper"
+ ],
+ "object_names": [
+  {
+   "name": "Watercolour"
+  },
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Derain, André",
+   "creator_forename": "André",
+   "creator_surname": "Derain",
+   "creator_date_of_birth": "1880-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1954-01-01T00:00:00.000Z",
+   "creator_nationality": "French",
+   "creator_gender": "MALE",
+   "creator_lref": "1622_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1904-01-01T00:00:00.000Z",
+   "end": "1907-12-31T00:00:00.000Z",
+   "period": "1904-1907"
+  }
+ ],
+ "titles": [
+  {
+   "title": "Two Dancers",
+   "type": "museum title",
+   "language": "engelsk"
+  }
+ ],
+ "notes": [
+  "Litt. og udst.:\r\n-Udst. Foreningen Fransk Kunsts Udstilling, København marts-juni 1931, nr.60"
+ ],
+ "number_of_parts": 1,
+ "object_history_note": [
+  "Galerie Paul Guillaume, Paris; solgt 1919 til Christian Tetzen-Lund; dennes auktion, 19. maj 1925, nr. 123 (ikke solgt); købt mellem maj 1925 og juni 1927 af Aage Jacobæus (1883-1962); dennes auktion, Winkel & Magnussen, København, 22. februar 1934, nr. 7; købt herfra med tilskud fra Ingeniør J. Rump og hustrus Fond."
+ ],
+ "object_number": "KKSr158",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSr158",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSr158",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSr158",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSr158",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSr158",
+ "production_dates_notes": [
+  "Værkdatering: ca. 1906"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/c534fp042_kksr158_.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/c534fp042_kksr158_.tif.jp2/info.json",
+   "width": 3814,
+   "height": 3299,
+   "size": 13024647.586206896,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/c534fp042_kksr158_.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/c534fp042_kksr158_.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/1c18dj95x_kksr158_-_.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/1c18dj95x_kksr158_-_.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 3682,
+ "image_height": 2957,
+ "image_size": 6981693,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/1c18dj95x_kksr158_-_.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xYzE4ZGo5NXhfa2tzcjE1OF8tXy50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTcjE1OCIsIm51bSI6IiJ9XQ==/KKSr158.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#ffcfa5"
+ ],
+ "suggested_bg_color": [
+  "#111111"
+ ],
+ "entropy": 8.764053,
+ "contrast": 2.166307,
+ "saturation": 3.3272095,
+ "colortemp": 4.26643,
+ "brightness": 8.27232,
+ "artist": [
+  "André Derain"
+ ]
+}

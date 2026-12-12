@@ -1,0 +1,254 @@
+{
+ "production": [],
+ "physicalDescription": "1 print : line engraving with etching ; platemark 23.9 x 15.4 cm",
+ "subjects": [
+  {
+   "label": "Amulets",
+   "concepts": [
+    {
+     "id": "am28s7jx",
+     "label": "Amulets",
+     "type": "Concept"
+    }
+   ],
+   "id": "am28s7jx",
+   "type": "Subject"
+  },
+  {
+   "label": "Superstitions",
+   "concepts": [
+    {
+     "id": "b94jw4y3",
+     "label": "Superstitions",
+     "type": "Concept"
+    }
+   ],
+   "id": "b94jw4y3",
+   "type": "Subject"
+  },
+  {
+   "label": "Gold",
+   "concepts": [
+    {
+     "id": "a7q688bp",
+     "label": "Gold",
+     "type": "Concept"
+    }
+   ],
+   "id": "a7q688bp",
+   "type": "Subject"
+  },
+  {
+   "label": "Goldwork",
+   "concepts": [
+    {
+     "id": "wfr8jsr6",
+     "label": "Goldwork",
+     "type": "Concept"
+    }
+   ],
+   "id": "wfr8jsr6",
+   "type": "Subject"
+  },
+  {
+   "label": "Gold jewelry",
+   "concepts": [
+    {
+     "id": "hzgxqkhj",
+     "label": "Gold jewelry",
+     "type": "Concept"
+    }
+   ],
+   "id": "hzgxqkhj",
+   "type": "Subject"
+  },
+  {
+   "label": "Necklaces",
+   "concepts": [
+    {
+     "id": "bwfbahva",
+     "label": "Necklaces",
+     "type": "Concept"
+    }
+   ],
+   "id": "bwfbahva",
+   "type": "Subject"
+  },
+  {
+   "label": "Bracelets",
+   "concepts": [
+    {
+     "id": "y9t64v7j",
+     "label": "Bracelets",
+     "type": "Concept"
+    }
+   ],
+   "id": "y9t64v7j",
+   "type": "Subject"
+  },
+  {
+   "label": "Ornamental combs",
+   "concepts": [
+    {
+     "id": "na4mym9v",
+     "label": "Ornamental combs",
+     "type": "Concept"
+    }
+   ],
+   "id": "na4mym9v",
+   "type": "Subject"
+  },
+  {
+   "label": "Stools",
+   "concepts": [
+    {
+     "id": "jqf5xutb",
+     "label": "Stools",
+     "type": "Concept"
+    }
+   ],
+   "id": "jqf5xutb",
+   "type": "Subject"
+  },
+  {
+   "label": "Pots",
+   "concepts": [
+    {
+     "id": "bh6xmwhb",
+     "label": "Pots",
+     "type": "Concept"
+    }
+   ],
+   "id": "bh6xmwhb",
+   "type": "Subject"
+  },
+  {
+   "label": "Scales (Weighing instruments)",
+   "concepts": [
+    {
+     "id": "gacvrqz8",
+     "label": "Scales (Weighing instruments)",
+     "type": "Concept"
+    }
+   ],
+   "id": "gacvrqz8",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "qdfqs97y",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0016592/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0016592/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "q9vaz7gt",
+ "genres": [
+  {
+   "label": "Intaglio prints",
+   "concepts": [
+    {
+     "id": "d4z7y4ct",
+     "label": "Intaglio prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Gold trinkets worn as spells. ...\n\nLettering continues: \"Plate 168, no. 96, vol. 2, p. 364.\"\n\nAll of the items within the print has accompanying text",
+ "title": "Various gold trinkets, pieces of gold jewelry, gold amulets, stools, gold nuggets and scales for measuring gold. Engraving.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "18416i"
+}

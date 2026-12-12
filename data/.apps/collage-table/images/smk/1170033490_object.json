@@ -1,0 +1,128 @@
+{
+ "id": "1170033490_object",
+ "created": "2020-03-21T14:58:46Z",
+ "modified": "2026-01-19T11:12:12Z",
+ "acquisition_date": "1944-01-01T00:00:00Z",
+ "acquisition_date_precision": "1944-12-31",
+ "dimensions": [
+  {
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "135"
+  },
+  {
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "215"
+  },
+  {
+   "part": "plademaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "110"
+  },
+  {
+   "part": "plademaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "180"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Copper engraving"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Winstrup, O.",
+   "creator_forename": "O.",
+   "creator_surname": "Winstrup",
+   "creator_date_of_birth": "1800-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1800-01-01T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "UNKNOWN",
+   "creator_lref": "35362_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1800-01-01T00:00:00.000Z",
+   "end": "1849-12-31T00:00:00.000Z",
+   "period": "1800-1849"
+  }
+ ],
+ "techniques": [
+  "Copper engraving"
+ ],
+ "object_number": "KKS16535",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKS16535",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKS16535",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKS16535",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKS16535",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKS16535",
+ "production_dates_notes": [
+  "Værkdatering: 1. halvdel af 1800-tallet",
+  "Værket er udateret, se kunstnerens leveår"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "alternative_images": [
+  {
+   "mime_type": "image/tiff",
+   "iiif_id": "https://iip.smk.dk/iiif/jp2/3f462768p_kks16535.tif.jp2",
+   "iiif_info": "https://iip.smk.dk/iiif/jp2/3f462768p_kks16535.tif.jp2/info.json",
+   "width": 4692,
+   "height": 3013,
+   "size": 14631732.75862069,
+   "thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/3f462768p_kks16535.tif.jp2/full/!1024,/0/default.jpg",
+   "native": "https://iip.smk.dk/iiif/jp2/3f462768p_kks16535.tif.jp2/full/full/0/native.jpg",
+   "orientation": "landscape"
+  }
+ ],
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/vh53wx95f_kks16535.tif.reconstructed.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/vh53wx95f_kks16535.tif.reconstructed.tif.jp2/info.json",
+ "image_width": 4692,
+ "image_height": 3013,
+ "image_size": 7849425,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/vh53wx95f_kks16535.tif.reconstructed.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi92aDUzd3g5NWZfa2tzMTY1MzUudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktLUzE2NTM1IiwibnVtIjoiIn1d/KKS16535.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#fee1dc",
+  "#dddddd",
+  "#77733d",
+  "#777777",
+  "#555555"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9.107453,
+ "contrast": 3.5916455,
+ "saturation": 1.3540815,
+ "colortemp": 3.4418538,
+ "brightness": 7.8686423,
+ "has_text": true,
+ "titles": [
+  {
+   "title": "Prøve af Winstrups liniermaskine",
+   "type": "beskrivelse",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "O. Winstrup"
+ ]
+}

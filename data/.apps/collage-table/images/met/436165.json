@@ -1,0 +1,110 @@
+{
+ "objectID": 436165,
+ "isHighlight": false,
+ "accessionNumber": "29.100.187",
+ "accessionYear": "1929",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DT250756.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DT250756.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 161821,
+   "role": "Artist",
+   "name": "Edgar Degas",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+   "gender": ""
+  }
+ ],
+ "department": "European Paintings",
+ "objectName": "Drawing",
+ "title": "Two Dancers",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Edgar Degas",
+ "artistDisplayBio": "French, Paris 1834–1917 Paris",
+ "artistSuffix": "",
+ "artistAlphaSort": "Degas, Edgar",
+ "artistNationality": "French",
+ "artistBeginDate": "1834",
+ "artistEndDate": "1917",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+ "objectDate": "1873",
+ "objectBeginDate": 1873,
+ "objectEndDate": 1873,
+ "medium": "Dark brown wash and white gouache on bright pink commercially coated wove paper, now faded to pale pink",
+ "dimensions": "24 1/8 x 15 1/2 in. (61.3 x 39.4 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 61.3,
+    "Width": 39.4
+   }
+  },
+  {
+   "elementName": "Framed",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Depth": 3.8100076,
+    "Height": 72.390144,
+    "Width": 50.4826
+   }
+  },
+  {
+   "elementName": "Other",
+   "elementDescription": "plexi",
+   "elementMeasurements": {
+    "Height": 62.547626,
+    "Width": 40.322582
+   }
+  }
+ ],
+ "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Drawings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-30T04:54:21.21Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/436165",
+ "tags": [
+  {
+   "term": "Women",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+  },
+  {
+   "term": "Dancers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025653",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q5716684"
+  },
+  {
+   "term": "Ballet",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300054145",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q41425"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19913218",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

@@ -1,0 +1,296 @@
+{
+ "id": 155860,
+ "accession_number": "1991.163",
+ "share_license_status": "CC0",
+ "tombstone": "The Young Eastern Woman, 1838. Friedrich Amerling (Austrian, 1803–1887). Oil on fabric; framed: 106.5 x 90.5 x 9 cm (41 15/16 x 35 5/8 x 3 9/16 in.); unframed: 88.5 x 71.5 cm (34 13/16 x 28 1/8 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1991.163",
+ "current_location": "219 19th Century European",
+ "title": "The Young Eastern Woman",
+ "creation_date": "1838",
+ "creation_date_earliest": 1838,
+ "creation_date_latest": 1838,
+ "artists_tags": [
+  "male"
+ ],
+ "culture": [
+  "Austria"
+ ],
+ "technique": "oil on fabric",
+ "support_materials": [],
+ "department": "Modern European Painting and Sculpture",
+ "collection": "Mod Euro - Painting 1800-1960",
+ "type": "Painting",
+ "measurements": "Framed: 106.5 x 90.5 x 9 cm (41 15/16 x 35 5/8 x 3 9/16 in.); Unframed: 88.5 x 71.5 cm (34 13/16 x 28 1/8 in.)",
+ "dimensions": {
+  "framed": {
+   "height": 1.065,
+   "height_inch": 41,
+   "height_inch_fraction": 0.9375,
+   "width": 0.905,
+   "width_inch": 35,
+   "width_inch_fraction": 0.625,
+   "depth": 0.09,
+   "depth_inch": 3,
+   "depth_inch_fraction": 0.5625
+  },
+  "unframed": {
+   "height": 0.885,
+   "height_inch": 34,
+   "height_inch_fraction": 0.8125,
+   "width": 0.715,
+   "width_inch": 28,
+   "width_inch_fraction": 0.125
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 221840,
+    "title": "Friedrich von Amerling (1803-1887)",
+    "description": "<i>Friedrich von Amerling (1803-1887)</i>. Belvedere, Wien, Austria (organizer) (March 26-June 22, 2003).",
+    "opening_date": "2003-03-26T00:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "Vienna, kk Akademie der Bildenden Künste. Wiener Kunstaustellung zu St. Anna (1838), no. 282.",
+    "opening_date": null
+   },
+   {
+    "description": "Osterreichische Galerie Belvedere, Vienna (3/26/2003 - 6/22/2003):  \"Friedrich von Amerling (1803-1887),\" exh.cat. no. 69, p. 219.",
+    "opening_date": "2003-03-26T00:00:00"
+   },
+   {
+    "description": "Wien: Wien Museum Hermesvilla.  Orientalische Reise: Malerei Und Exotick Im Spaten 19. Jahrhundert. Oct. 16, 2003 - April 12, 2004.  Exh. cat. fig. 8, p. 43.",
+    "opening_date": "2003-10-16T00:00:00"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, Ohio",
+   "citations": [],
+   "footnotes": null,
+   "date": "1991-",
+   "sortorder": 1
+  },
+  {
+   "description": "(Galerie Sanct Lucas, Vienna, sold to the Cleveland Museum of Art)",
+   "citations": [],
+   "footnotes": null,
+   "date": "1971-1991",
+   "sortorder": 2
+  },
+  {
+   "description": "Heirs of Franz Wertheim, United States, sold to the Galerie Sanct Lucas",
+   "citations": [],
+   "footnotes": null,
+   "date": "Probably 1883-1971",
+   "sortorder": 3
+  },
+  {
+   "description": "Baron Franz Wertheim [1814-1883], Vienna, by descent to his heirs",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->Gunther Probszt’s 1927 book on Amerling situates the painting in the collection of Baron Franz Wertheim.&nbsp; Because Wertheim died in 1883, it is possible that Probszt meant to indicate that the painting was formerly with Wertheim, or that the painting was currently with Wertheim’s heirs, perhaps Franz von Wertheim, Jr., who was born in 1865.</div>"
+   ],
+   "date": "Date description:",
+   "sortorder": 4
+  },
+  {
+   "description": "Löscher, Vienna",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->Löscher was a Viennese dealer active in the 1870s.</div>"
+   ],
+   "date": "1871-",
+   "sortorder": 5
+  },
+  {
+   "description": "(P. Kaeser, Vienna, Fellner sale, Dec. 14-15, 1871, lot 9, as \"Die Morgenländerin,\" sold to Löscher)",
+   "citations": [],
+   "footnotes": null,
+   "date": "1871",
+   "sortorder": 6
+  },
+  {
+   "description": "Jakob Fellner, Vienna",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->Fellner bought most of the Feldmüller collection shortly after 1852.</div>"
+   ],
+   "date": "c. 1852-1871",
+   "sortorder": 7
+  },
+  {
+   "description": "Mathias Feldmüller (the Younger), Vienna, sold to Jakob Fellne",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->According to Amerling's account book, the painting was sold to Feldmüller, a wood merchant, for 80 ducats.&nbsp; The painting may have been paired with Amerling's \"Bathing Woman\" (now lost).&nbsp; Feldmüller also purchased works from Amerling in 1836, 1840, and 1850.</div>"
+   ],
+   "date": "1838-c. 1852",
+   "sortorder": 8
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "One can see in Amerling's sensitive and beautiful portrayal why he was well known and admired for his portraits.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "Although the artist provocatively titled this painting Young Eastern Woman, it is obvious that the model is not Asian, but merely wears a Turkish costume. The rich fabrics and glowing light create an exotic atmosphere, revealing a Western fascination with \"Oriental\" images and themes.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q60476663"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1991.163-the-young-eastern-wo"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "Galerie Sanct Lucas, invoice, March 1, 1992, in CMA curatorial file",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Galerie Sanct Lucas, invoice, March 1, 1992, in CMA curatorial file.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Galerie Sanct Lucas, invoice, March 1, 1992, in CMA curatorial file.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "P. Kaeser.  <em>Tabl. 120. </em> Dec. 14-15, 1871.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "<br>P. Kaeser.  <em>Tabl. 120. </em> Dec. 14-15, 1871.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Galerie Sanct Lucas, invoice, March 1, 1992, in CMA curatorial file.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Galerie Sanct Lucas, invoice, March 1, 1992, in CMA curatorial file.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "P. Kaeser.  <em>Tabl. 120. </em> Dec. 14-15, 1871.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Galerie Sanct Lucas, invoice, March 1, 1992, in CMA curatorial file.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Turner, Evan H. \"Selected 1991 Acquisitions.\" <em>The Bulletin of the Cleveland Museum of Art</em> 79, no. 2 (1992): 63-83.",
+   "page_number": "Mentioned: p. 65, 76; Reproduced: p. 70",
+   "url": "https://www.jstor.org/stable/25161350"
+  },
+  {
+   "citation": "Lurie, Ann Tzeutschler. “Ferdinand Georg Waldmüller in the Cleveland Museum of Art: Portrait of Crescentia, Countess Zichy (later Countess Széchenyi) with a Parrot and a Camellia in a Mountainous Landscape.” <em>The Bulletin of the Cleveland Museum of Art</em> 81, no. 1 (1994): 3-17.",
+   "page_number": "Mentioned: p. 16",
+   "url": "https://www.jstor.org/stable/25161437"
+  },
+  {
+   "citation": "Grabner, Sabine. \"Art for the Bourgeoisie in Imperial Vienna.\" In<em> Is That Biedermeier?: Amerling, Waldmüller, and More. </em>Ferdinand Georg Waldmüller, 14-25. München: Hirmer Verlag; Vienna: Belvedere, 2016.",
+   "page_number": "Reproduced: p. 22 Mentioned: p. 21-22",
+   "url": null
+  },
+  {
+   "citation": "Argencourt, Louise d', and Roger Diederen. <em>Catalogue of Paintings</em>. <em>Pt. 4. European Paintings of the 19th Century</em>. Cleveland: Cleveland Museum of Art, 1974.",
+   "page_number": "Mentioned and reproduced: P. 12-15, Vol. I, no. 4",
+   "url": ""
+  },
+  {
+   "citation": "Ware, Zaria. Blk Art: The Audacious Legacy of Black Artists and Models in Western Art.  New York, NY : Harper Design, an imprint of HarperCollinsPublishers, 2023.",
+   "page_number": "Reproduced: p. 60-61",
+   "url": ""
+  },
+  {
+   "citation": "<em>Friedrich von Amerling: Werkverzeichnis Der Gemälde = Catalogue Raisonné of the Paintings.</em> Edited by Stella Rollig and Luisa Ziaja. Berlin: Deutscher Kunstverlag, 2025.",
+   "page_number": "Mentioned and Reproduced: p. 149-150, no. 470",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1991.163",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1991.163/1991.163_web.jpg",
+   "width": "719",
+   "height": "893",
+   "filesize": "382243",
+   "filename": "1991.163_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1991.163/1991.163_print.jpg",
+   "width": "2737",
+   "height": "3400",
+   "filesize": "5453852",
+   "filename": "1991.163_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1991.163/1991.163_full.tif",
+   "width": "4830",
+   "height": "6000",
+   "filesize": "86972208",
+   "filename": "1991.163_full.tif"
+  }
+ },
+ "alternate_images": [],
+ "creditline": "Mr. and Mrs. William H. Marlatt Fund",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": "Norma and Alfred Lerner Gallery",
+ "athena_id": 155860,
+ "creators": [
+  {
+   "id": 2879,
+   "description": "Friedrich Amerling (Austrian, 1803–1887)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": "Friedrich Amerling grew up in a poor working-class milieu and started his career illuminating maps and prints before attending the Vienna academy from 1815 until 1824. The following two years he studied at the academy in Prague, until his sojourn in London from 1827 through 1828. Amerling went to London primarily to meet the portraitist Thomas Lawrence (1769-1830), whose fame had spread throughout Europe and whose work, together with that of Joshua Reynolds (1723-1792), would form an important influence on Amerling's art. After a brief stay in Paris, during which Amerling met Vernet (q.v.), he went on to Rome. Back in Vienna he painted the life-size portrait of Emperor Franz I (1832/33, Kunsthistorisches Museum, Vienna), which, despite its mixed reviews, estab-lished his reputation as the foremost portrait painter in Vienna. From then on he received many portrait commissions from the Viennese aristocracy and bourgeoisie (see Waldmüller, Countess Széchenyi, fig. 223b). In 1833 Amerling traveled to the Netherlands and, upon his return, visited the artistic centers of Munich and Düsseldorf, where he met the influential academy director Friedrich Wilhelm von Schadow (1788-1862). Amerling's career reached its height from the 1830s through the 1850s. In the early 1840s he traveled to Rome where he worked with Leopold Pollak (1806-1880) and August Riedel (1799-1883), who influenced his work with their depictions of Italian beauties. Besides painting formal portraits, Amerling developed a painting category that remained close to portraiture but crossed over to a slightly sentimental type of genre or character painting, mostly depicting single women in coquettish poses. Although Amerling retained a certain popularity throughout his long career-he was knighted in 1879-he failed to adapt to changing artistic developments and was eventually overshadowed by artists such as Hans Makart (1840-1884).",
+   "name_in_original_language": null,
+   "birth_year": "1803",
+   "death_year": "1887",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1991-12-16T00:00:00",
+ "sortable_date": 1838,
+ "date_added_to_oa": null,
+ "date_text": "1838",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": true,
+ "impression": null,
+ "alternate_titles": [],
+ "is_highlight": false,
+ "updated_at": "2026-05-29 08:05:58.756000"
+}

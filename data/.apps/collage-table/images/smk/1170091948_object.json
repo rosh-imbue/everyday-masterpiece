@@ -1,0 +1,149 @@
+{
+ "id": "1170091948_object",
+ "created": "2020-03-22T02:10:40Z",
+ "modified": "2025-07-11T18:10:09Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1761-01-01T00:00:00Z",
+ "acquisition_date_precision": "1761-12-31",
+ "dimensions": [
+  {
+   "notes": "1010 x 1505 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "101"
+  },
+  {
+   "notes": "1010 x 1505 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "150.5"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Allart van Everdingen, 1621-1675: first painter of Scandinavian landscape",
+   "author": "Alice I. Davies",
+   "notes": "pp. 79, 88-90, 216 kat. 30 afb. planche 29",
+   "shelfmark": "2001-278",
+   "year_of_publication": "2001"
+  },
+  {
+   "title": "Allart van Everdingen",
+   "author": "Alice I. Davies",
+   "notes": "pp. 123-24, kat. 30, afb. fig. 100",
+   "shelfmark": "63027",
+   "year_of_publication": "1978"
+  },
+  {
+   "title": "Christian IV og Europa: den 19. Europarådsudstilling, Danmark 1988",
+   "author": "Steffen Heiberg",
+   "notes": "Olaf Koester, Christian IV og billedkunstens Europa, p. 318, kat.nr. 1027",
+   "shelfmark": "88-222",
+   "year_of_publication": "1988"
+  },
+  {
+   "title": "Allart van Everingen och hans \"norska\" Landskap: Det gamla Julita och Wurmbrandts Kanoner. Ett Par Undersökningar",
+   "author": "Oluf Granberg",
+   "notes": "nr. 9",
+   "shelfmark": "C 1247 mb",
+   "year_of_publication": "1902"
+  },
+  {
+   "title": "Die Alte Gemäldegaleri in Kopenhagen",
+   "author": "Hans Vollmer",
+   "notes": "p. 558 (om Everdingens malerier i København)"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Christian IV og Europa : den 19. Europarådsudstilling",
+   "date_start": "1988-03-30T00:00:00.000Z",
+   "date_end": "1988-09-25T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "ALLART. VAN EVERDINGEN 1648",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Everdingen, Allaert van",
+   "creator_forename": "Allaert van",
+   "creator_surname": "Everdingen",
+   "creator_date_of_birth": "1621-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1675-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_lref": "291_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1648-01-01T00:00:00.000Z",
+   "end": "1648-12-31T00:00:00.000Z",
+   "period": "1648"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Mountain Landscape with Waterfall",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSsp515",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSsp515",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSsp515",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSsp515",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSsp515",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSsp515",
+ "production_dates_notes": [
+  "Værkdatering: 1648"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1167,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/dd76b484-e691-4043-b35b-82016828a56c.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/dd76b484-e691-4043-b35b-82016828a56c.jpg",
+ "colors": [
+  "#140604",
+  "#170e06",
+  "#777777",
+  "#33140c",
+  "#657b42",
+  "#795025"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9.77768,
+ "contrast": 3.9042974,
+ "saturation": 6.1870384,
+ "colortemp": 4.446115,
+ "brightness": 3.4614973,
+ "artist": [
+  "Allaert van Everdingen"
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "1170090532_object",
+ "created": "2020-03-22T01:46:03Z",
+ "modified": "2025-07-11T18:09:17Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1690-01-01T00:00:00Z",
+ "acquisition_date_precision": "1737-01-01",
+ "dimensions": [
+  {
+   "notes": "1420 x 1950 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "142"
+  },
+  {
+   "notes": "1420 x 1950 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "195"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Barok. 1600-tallets kunst i SMK's samlinger",
+   "author": "Eva de la Fuente Pedersen",
+   "notes": "omt. p. 18, 22, afb. (farve) p.19-21, katalog p. 208",
+   "year_of_publication": "2023"
+  },
+  {
+   "title": "Italian paintings and sculpture in Denmark",
+   "author": "Harald Olsen",
+   "notes": "p. 98, afb. planche XLVIIIa (tilskrevet Valentin de Boulogne)",
+   "shelfmark": "28349",
+   "year_of_publication": "1961"
+  },
+  {
+   "title": "Valentin et les Caravagesque français",
+   "author": "Italo Faldi",
+   "notes": "p. 144 (sub nr. 44): kopi efter Valentin. Originalen er maleriet i Strasbourg,",
+   "shelfmark": "38568",
+   "year_of_publication": "1974"
+  },
+  {
+   "title": "Caravaggio und die französische Malerei des 17. Jahrhunderts",
+   "author": "Margot Klütsch",
+   "notes": "p. 417, kat. 7 (\"um 1623?\")",
+   "shelfmark": "61988",
+   "year_of_publication": "1974"
+  },
+  {
+   "title": "Caravaggism in Europe",
+   "author": "Benedict Nicolson",
+   "notes": "vol. I: p. 204 (katalogtekst). To andre versioner nævnes: i hhv. Musée de Beaux-Arts, Strassbourg, \"Badly preserved\", og hos Alex Wengraf, London.",
+   "shelfmark": "91-353",
+   "year_of_publication": "1990"
+  },
+  {
+   "title": "Fransk guldalder: Poussin og Claude og maleriet i det 17. århundredes Frankrig",
+   "author": "Humphrey Wine",
+   "notes": "p. 26-27 (om tilskrivningen til Valentin), afb. p.27 fig.2 (s/h)",
+   "shelfmark": "92-116",
+   "year_of_publication": "[1992]"
+  },
+  {
+   "title": "Valentin de Boulogne",
+   "author": "Marina Mojana",
+   "notes": "p. 221, kat. 107 (kopi), s/h ill. Anføres som en god kopi efter Valentins original i Strasbourg (kat. 34, ill. p. 120).",
+   "shelfmark": "C 18116 B",
+   "year_of_publication": "1989"
+  },
+  {
+   "title": "Die Alte Gemäldegaleri in Kopenhagen",
+   "author": "Hans Vollmer",
+   "notes": "p. 551"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Barok - Ud af mørket",
+   "date_start": "2023-05-27T00:00:00.000Z",
+   "date_end": "2023-11-05T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Boulogne, Valentin de",
+   "creator_forename": "Valentin de",
+   "creator_surname": "Boulogne",
+   "creator_date_of_birth": "1594-01-03T00:00:00.000Z",
+   "creator_date_of_death": "1632-01-01T00:00:00.000Z",
+   "creator_nationality": "French",
+   "creator_gender": "MALE",
+   "creator_role": "follower of",
+   "creator_lref": "38002_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1626-01-01T00:00:00.000Z",
+   "end": "1626-01-01T00:00:00.000Z",
+   "start_prec": "Ca.",
+   "period": "1626"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Musicians and Soldiers",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSsp97",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSsp97",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSsp97",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSsp97",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSsp97",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSsp97",
+ "production_dates_notes": [
+  "Værkdatering: Ca. 1626",
+  "Påbegyndt: fagligt skøn afsluttet: fagligt skøn"
+ ],
+ "work_status": [
+  "pendant"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1187,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/5fbe416f-a19a-4fe0-aab9-506012e77d25.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/5fbe416f-a19a-4fe0-aab9-506012e77d25.jpg",
+ "colors": [
+  "#111111",
+  "#222222",
+  "#77733d",
+  "#5a5527"
+ ],
+ "suggested_bg_color": [
+  "#77733d"
+ ],
+ "entropy": 9.500661,
+ "contrast": 2.9270756,
+ "saturation": 1.6500765,
+ "colortemp": 3.851476,
+ "brightness": 2.235294,
+ "artist": [
+  "Unknown"
+ ]
+}

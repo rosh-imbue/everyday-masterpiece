@@ -1,0 +1,80 @@
+{
+ "objectID": 452398,
+ "isHighlight": false,
+ "accessionNumber": "1972.120.1",
+ "accessionYear": "1972",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/AR183.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/AR183.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/203413.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/ad-1972.120.1.JPG"
+ ],
+ "constituents": null,
+ "department": "Islamic Art",
+ "objectName": "Carpet fragment",
+ "title": "Carpet Fragment",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "probably 14th century",
+ "objectBeginDate": 1300,
+ "objectEndDate": 1399,
+ "medium": "Wool (warp, weft, and pile); single-warp (Spanish) knotted pile",
+ "dimensions": "Textile: \r\n            Max. H. 4 3/4 in. (12.1 cm)\r\n            Max. w. 4 3/4 in. (12.1 cm)\r\nMount: \r\n            H. 12 in. (30.5 cm)\r\n            W. 9 in. (22.9 cm)\r\n            W. 1/4 in. (0.6 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "Textile",
+   "elementMeasurements": {
+    "Height": 12.065,
+    "Width": 12.065
+   }
+  },
+  {
+   "elementName": "Other",
+   "elementDescription": "Mount",
+   "elementMeasurements": {
+    "Depth": 0.635,
+    "Height": 30.4801,
+    "Width": 22.86
+   }
+  }
+ ],
+ "creditLine": "Rogers Fund, 1972",
+ "geographyType": "Attributed to",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "Spain",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Rugs",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-01-30T04:54:21.21Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/452398",
+ "tags": null,
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

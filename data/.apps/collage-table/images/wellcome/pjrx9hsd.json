@@ -1,0 +1,250 @@
+{
+ "production": [],
+ "physicalDescription": "1 print : engraving ; platemark 28.6 x 41.8 cm",
+ "subjects": [
+  {
+   "label": "Botany",
+   "concepts": [
+    {
+     "id": "x9jeq24f",
+     "label": "Botany",
+     "type": "Concept"
+    }
+   ],
+   "id": "x9jeq24f",
+   "type": "Subject"
+  },
+  {
+   "label": "Plants",
+   "concepts": [
+    {
+     "id": "wyjyu7gv",
+     "label": "Plants",
+     "type": "Concept"
+    }
+   ],
+   "id": "wyjyu7gv",
+   "type": "Subject"
+  },
+  {
+   "label": "Fruit",
+   "concepts": [
+    {
+     "id": "sjgczgzj",
+     "label": "Fruit",
+     "type": "Concept"
+    }
+   ],
+   "id": "sjgczgzj",
+   "type": "Subject"
+  },
+  {
+   "label": "Gourds",
+   "concepts": [
+    {
+     "id": "hpz2mwrz",
+     "label": "Gourds",
+     "type": "Concept"
+    }
+   ],
+   "id": "hpz2mwrz",
+   "type": "Subject"
+  },
+  {
+   "label": "Cucumis sativus",
+   "concepts": [
+    {
+     "id": "vrz7ws4f",
+     "label": "Cucumis sativus",
+     "type": "Concept"
+    }
+   ],
+   "id": "vrz7ws4f",
+   "type": "Subject"
+  },
+  {
+   "label": "Fig",
+   "concepts": [
+    {
+     "id": "xgm3nmbr",
+     "label": "Fig",
+     "type": "Concept"
+    }
+   ],
+   "id": "xgm3nmbr",
+   "type": "Subject"
+  },
+  {
+   "label": "Grapes",
+   "concepts": [
+    {
+     "id": "rra2vtyf",
+     "label": "Grapes",
+     "type": "Concept"
+    }
+   ],
+   "id": "rra2vtyf",
+   "type": "Subject"
+  },
+  {
+   "label": "Tropical fruit",
+   "concepts": [
+    {
+     "id": "xt57k9yp",
+     "label": "Tropical fruit",
+     "type": "Concept"
+    }
+   ],
+   "id": "xt57k9yp",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "wx7j79px",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0043087/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0043087/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "pjrx9hsd",
+ "genres": [
+  {
+   "label": "Still lifes",
+   "concepts": [
+    {
+     "id": "xzvc6rc3",
+     "label": "Still lifes",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Etchings",
+   "concepts": [
+    {
+     "id": "esk9t6nc",
+     "label": "Etching",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Peint d'ápres nature á Rome par Boisseau. Haussard sculp.\n\nLettering in reverse\n\nBears number: 37",
+ "title": "Still life of fruits, including gourds, cucumbers, figs and grapes. Engraving by J-B Haussard after Boisseau.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "ga2mjmv5",
+    "label": "Boisseau.",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "y4ynhnwv",
+    "label": "Jean Baptiste Haussard",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "20396i"
+}

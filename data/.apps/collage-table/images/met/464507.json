@@ -1,0 +1,90 @@
+{
+ "objectID": 464507,
+ "isHighlight": false,
+ "accessionNumber": "17.190.611a",
+ "accessionYear": "1917",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/md/original/DP116164.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/md/web-large/DP116164.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/md/original/sf17-190-611as1.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/sf17-190-611as2.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/sf17-190-611as6.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/sf17-190-611as5.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/sf17-190-611as4.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/sf17-190-611as3.jpg"
+ ],
+ "constituents": null,
+ "department": "Medieval Art",
+ "objectName": "Cup",
+ "title": "Cup with Gilded-Silver Mounts",
+ "culture": "French or Italian",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "1375–1400",
+ "objectBeginDate": 1375,
+ "objectEndDate": 1400,
+ "medium": "Rock crystal, silver, and gilded silver mounts",
+ "dimensions": "Overall: 5 9/16 x 6 1/2 x 4 7/16 in. (14.1 x 16.5 x 11.3 cm)\r\nDiameter of rim: 3 3/8 in. (8.6 cm)\r\nBase: 3 9/16 in. (9.1 cm)",
+ "measurements": [
+  {
+   "elementName": "Other",
+   "elementDescription": "Diameter of rim",
+   "elementMeasurements": {
+    "Diameter": 8.6
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Depth": 11.3,
+    "Height": 14.1,
+    "Width": 16.5
+   }
+  },
+  {
+   "elementName": "Base",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Diameter": 9.1
+   }
+  }
+ ],
+ "creditLine": "Gift of J. Pierpont Morgan, 1917",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Lapidary Work-Crystal",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-05-19T09:33:43.64Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/464507",
+ "tags": null,
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116236476",
+ "isTimelineWork": false,
+ "GalleryNumber": "306"
+}

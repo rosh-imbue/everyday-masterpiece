@@ -1,0 +1,211 @@
+{
+ "production": [
+  {
+   "label": "1831",
+   "agents": [],
+   "dates": [
+    {
+     "label": "1831",
+     "type": "Period"
+    }
+   ],
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "Germany",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : lithograph ; image 44 x 62.7 cm",
+ "subjects": [
+  {
+   "label": "Alumni and alumnae",
+   "concepts": [
+    {
+     "id": "tmgvvtk7",
+     "label": "Alumni and alumnae",
+     "type": "Concept"
+    }
+   ],
+   "id": "tmgvvtk7",
+   "type": "Subject"
+  },
+  {
+   "label": "College students",
+   "concepts": [
+    {
+     "id": "jxjeg2qm",
+     "label": "College students",
+     "type": "Concept"
+    }
+   ],
+   "id": "jxjeg2qm",
+   "type": "Subject"
+  },
+  {
+   "label": "Bonn",
+   "concepts": [
+    {
+     "id": "w9eqh7cx",
+     "label": "Bonn",
+     "type": "Place"
+    }
+   ],
+   "id": "w9eqh7cx",
+   "type": "Subject"
+  },
+  {
+   "label": "Rhine River",
+   "concepts": [
+    {
+     "id": "arefedm2",
+     "label": "Rhine River",
+     "type": "Place"
+    }
+   ],
+   "id": "arefedm2",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>If the event was in Bonn, the river is presumably the Rhine. \"Palatia sei's Panier\" should be the motto of a student organization in the Palatinate, but Bonn appears never to have been in Rheinland-Pfalz. The organization and the individual students remain to be identified</p>",
+ "items": [
+  {
+   "id": "vt2trt6r",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0048414/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0048414/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "jprc7xxn",
+ "genres": [
+  {
+   "label": "Lithographs",
+   "concepts": [
+    {
+     "id": "fmydsuw2",
+     "label": "Lithography",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Portrait prints",
+   "concepts": [
+    {
+     "id": "dhgr6mj5",
+     "label": "Portrait prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Group portraits",
+   "concepts": [
+    {
+     "id": "fnmpvt78",
+     "label": "Portraits, Group",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Palatia sei's Panier ... 18 Bonn 31\n\nThe date is indistinct and may be 1831 or 1851. Lettering in pencil on the impression catalogued identifies the sitters indistinctly: the two figures seated in the centre are named as A. Noack and W. von Normann. A first attempt (probably mostly incorrect) at interpreting the other names: 1. Czwallina. 2. Fischer (?). 3. v. Ledebur. 4. Hilt. 5. Heyden. 6. Stockhausen. 7. Schulz. 8. Graeff. 9. Weiss. 10. Sartorius (?). (xx) x H. Keller. 12. Teichers. 13. Nucker (?). 14. Hiegemann. 15. Westermann. 16. Steiner (?). 17. Wirte (?). 18. Petersen. 19. Hartmann (?). 20. Poll (?). 21 Plessing. 22. Ryll. 23. Lucke (Sante). 24. Brennsfeldt (?). (25. Cora). Some of the names are followed by the letter x, or by other sigla",
+ "title": "Members of a German students' and alumni organization (Studentenverbindung) standing outdoors, drinking beer; a mountainous river landscape in the background. Lithograph, ca. 1831.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "579862i"
+}

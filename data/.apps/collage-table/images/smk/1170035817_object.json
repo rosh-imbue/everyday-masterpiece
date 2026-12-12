@@ -1,0 +1,99 @@
+{
+ "id": "1170035817_object",
+ "created": "2020-03-21T15:29:55Z",
+ "modified": "2026-03-18T08:32:56Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1787-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887",
+ "documentation": [
+  {
+   "title": "Central Italian drawings: schools of Florence, Siena, the Marches and Umbria. Italian Drawings in the Department of Prints and Drawings, Statens Museum for Kunst",
+   "author": "Chris Fischer",
+   "notes": "nr. 16, p. 62-63, afb. p.63",
+   "shelfmark": "k2002-001",
+   "year_of_publication": "2001"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Centralitalienske tegninger",
+   "date_start": "2003-05-17T00:00:00.000Z",
+   "date_end": "2003-08-31T00:00:00.000Z",
+   "venue": "SMK København"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Inden for billedfeltet med pen og gråbrunt blæk, egenhændigt, navnene på de vigtigste protagonister: \"Nestere\", \"Diomede\", \"Ulisse\", og på rammefeltet, f.o.t.h. med samme hånd og blæk: \"sl./Savg..\", begge fragmenteret; i rammefeltet, f.n.t.h. med anden 16.årh.s. hånd: \"E da notare di mettere Ulisse in armj e figurarlo al di sopra di minor persona et Diomede/ e Nestere con barba\"; på bagsiden af opklæbningen med blyant, muligvis i sen 19.årh.s hånd: \"Francesco Salviati Fiorent/scolare di Andr del Sarto\"",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Straet, Jan van der",
+   "creator_forename": "Jan van der",
+   "creator_surname": "Straet",
+   "creator_date_of_birth": "1523-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1605-01-01T00:00:00.000Z",
+   "creator_nationality": "Flemish, Italian",
+   "creator_gender": "MALE",
+   "creator_lref": "22791_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1523-01-01T00:00:00.000Z",
+   "end": "1605-12-31T00:00:00.000Z",
+   "period": "1523-1605"
+  }
+ ],
+ "titles": [
+  {
+   "title": "Drawing for a tapestry with the story of Ulysses and Diomedes",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KKSgb4660",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb4660",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb4660",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb4660",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb4660",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb4660",
+ "production_dates_notes": [
+  "Værkdatering: 1523-1605",
+  "Dateringen følger kunstnerens leveår, da værket er udateret"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 1325,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/22cbafcf-7037-4318-9059-649cd96d52b2.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/22cbafcf-7037-4318-9059-649cd96d52b2.jpg",
+ "colors": [
+  "#b7ac3e",
+  "#908d41",
+  "#999999"
+ ],
+ "suggested_bg_color": [
+  "#908d41"
+ ],
+ "entropy": 9.790644,
+ "contrast": 1.6929582,
+ "saturation": 3.9542243,
+ "colortemp": 4.6214547,
+ "brightness": 7.038384,
+ "artist": [
+  "Jan van der Straet"
+ ]
+}

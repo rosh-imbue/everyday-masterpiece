@@ -1,0 +1,240 @@
+{
+ "data": {
+  "id": 145840,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/145840",
+  "is_boosted": false,
+  "title": "Cheval Turk",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAF5YU2BcWXp1dHl7dXx9eYN/fpKRlJ6enpqeoaOkp6eqrK2wsrW1uLm7vr+/v8DAvMzNzNTU0eDg3uXl4wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAUR4HIoSAMUCSMEBjQQjvREUwgAOw==",
+   "width": 1836,
+   "height": 2250,
+   "alt_text": "A work made of bronze."
+  },
+  "main_reference_number": "1996.602",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1850,
+  "date_end": 1900,
+  "date_display": "1850–1900",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Antoine Louis Barye (French, 1795–1875)",
+  "place_of_origin": "France",
+  "description": null,
+  "short_description": null,
+  "dimensions": "27.9 × 45.1 cm (11 × 17 3/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 45,
+    "height": 27,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Bronze",
+  "inscriptions": null,
+  "credit_line": "Bequest of Arthur Rubloff",
+  "catalogue_display": null,
+  "publication_history": "American Art Galleries, The Collection of a Connoisseur: Art Treasures Collected by the Late Cyrus J. Lawrence, Esq. (New York: American Art Galleries, 1910), no. 321 (65).\n\nJeanne L. Wasserman, Sculpture by Antoine-Louis Barye in the Collection of the Fogg Art Museum (Cambridge: Fogg Art Museum Handbooks, 1982), pp. 52-55.\n\nGlenn F. Benge, Antoine-Louis Barye: Sculptor of Romantic Realism (University Park: Pennsylvania State University Press, 1984), p. 93, fig. 82.\n\nElizabeth W. Harter and Laurence Pamer, “Individuality:  Barye’s Aesthetic of the Particular,” in Antoine-Louis Barye: The Corcoran Collection, edited by Lilien F. Robinson and Edward J. Nygren (Washington, D.C.: Corcoran Gallery of Art, 1988), p. 19.\n\nMichel Poletti and Alain Richarme, Barye: Catalogue raisonné des sculptures (Paris: Gallimard, 2000), pp. 267-69, cat. A129 or A130.",
+  "exhibition_history": null,
+  "provenance_text": "Arthur Rubloff (d. 1986), Chicago, by 1986; bequeathed to the Art Institute, 1988; accessioned by the Art Institute, 1996.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1997,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 6.1881,
+  "color": {
+   "h": 214,
+   "l": 65,
+   "s": 2,
+   "percentage": 0.273076264987328,
+   "population": 2378
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Sculpture",
+  "artwork_type_id": 3,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 33541,
+  "artist_title": "Antoine Louis Barye",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   33541
+  ],
+  "artist_titles": [
+   "Antoine Louis Barye"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "statuette",
+   "horse",
+   "nineteenth century",
+   "casting (process)",
+   "bronze",
+   "horses",
+   "animals",
+   "19th century",
+   "sculpting",
+   "firing (heating)",
+   "french",
+   "copper alloy",
+   "nonferrous metal",
+   "metal",
+   "inorganic material",
+   "sculpture"
+  ],
+  "style_id": "TM-15636",
+  "style_title": "nineteenth century",
+  "alt_style_ids": [
+   "TM-13203"
+  ],
+  "style_ids": [
+   "TM-15636",
+   "TM-13203"
+  ],
+  "style_titles": [
+   "nineteenth century",
+   "19th century"
+  ],
+  "classification_id": "TM-114",
+  "classification_title": "statuette",
+  "alt_classification_ids": [
+   "TM-14976",
+   "TM-13"
+  ],
+  "classification_ids": [
+   "TM-114",
+   "TM-14976",
+   "TM-13"
+  ],
+  "classification_titles": [
+   "statuette",
+   "french",
+   "sculpture"
+  ],
+  "subject_id": "TM-14272",
+  "alt_subject_ids": [
+   "TM-8804",
+   "TM-12218"
+  ],
+  "subject_ids": [
+   "TM-14272",
+   "TM-8804",
+   "TM-12218"
+  ],
+  "subject_titles": [
+   "horse",
+   "horses",
+   "animals"
+  ],
+  "material_id": "TM-2430",
+  "alt_material_ids": [
+   "TM-2694",
+   "TM-2683",
+   "TM-2568",
+   "TM-2600"
+  ],
+  "material_ids": [
+   "TM-2430",
+   "TM-2694",
+   "TM-2683",
+   "TM-2568",
+   "TM-2600"
+  ],
+  "material_titles": [
+   "bronze",
+   "copper alloy",
+   "nonferrous metal",
+   "metal",
+   "inorganic material"
+  ],
+  "technique_id": "TM-3881",
+  "alt_technique_ids": [
+   "TM-12999",
+   "TM-4123"
+  ],
+  "technique_ids": [
+   "TM-3881",
+   "TM-12999",
+   "TM-4123"
+  ],
+  "technique_titles": [
+   "casting (process)",
+   "sculpting",
+   "firing (heating)"
+  ],
+  "theme_titles": [],
+  "image_id": "536df30f-02c0-972d-2141-9dc4542e3a8c",
+  "alt_image_ids": [
+   "5477e31c-8903-780d-f666-006d95636933"
+  ],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1996.602"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Cheval Turk"
+    ],
+    "weight": 1160,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-11-12T15:08:24-06:00",
+  "updated_at": "2026-11-12T18:12:50-06:00",
+  "timestamp": "2026-12-08T06:29:47-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

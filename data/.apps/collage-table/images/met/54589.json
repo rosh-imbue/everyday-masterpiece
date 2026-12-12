@@ -1,0 +1,88 @@
+{
+ "objectID": 54589,
+ "isHighlight": false,
+ "accessionNumber": "JP895",
+ "accessionYear": "1914",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP132833.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP132833.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 11402,
+   "role": "Artist",
+   "name": "Katsukawa Shunshō　勝川春章",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500118856",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1358636",
+   "gender": ""
+  }
+ ],
+ "department": "Asian Art",
+ "objectName": "Woodblock print (nishiki-e)",
+ "title": "The Actor 2nd Nakamura Sukegoro as a Man Bearing a Black Lacquer Letter Box",
+ "culture": "Japan",
+ "period": "Edo period (1615–1868)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Katsukawa Shunshō　勝川春章",
+ "artistDisplayBio": "Japanese, 1726–1792",
+ "artistSuffix": "",
+ "artistAlphaSort": "Katsukawa Shunshō",
+ "artistNationality": "Japanese",
+ "artistBeginDate": "1726",
+ "artistEndDate": "1792",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1358636",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500118856",
+ "objectDate": "ca. 1774",
+ "objectBeginDate": 1764,
+ "objectEndDate": 1784,
+ "medium": "Woodblock print (nishiki-e); ink and color on paper",
+ "dimensions": "H. 12 1/2 in. (31.8 cm); W. 5 7/8 in. (14.9 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 31.8,
+    "Width": 14.9
+   }
+  }
+ ],
+ "creditLine": "Gift of Estate of Samuel Isham, 1914",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Prints",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/54589",
+ "tags": [
+  {
+   "term": "Men",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+  },
+  {
+   "term": "Actors",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300025658",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q33999"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

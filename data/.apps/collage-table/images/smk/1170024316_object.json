@@ -1,0 +1,260 @@
+{
+ "id": "1170024316_object",
+ "created": "2020-03-21T13:02:57Z",
+ "modified": "2026-09-07T07:36:06Z",
+ "acquisition_date": "1928-01-01T00:00:00Z",
+ "acquisition_date_precision": "1928-12-31",
+ "dimensions": [
+  {
+   "notes": "340 x 500 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "34"
+  },
+  {
+   "notes": "340 x 500 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "50"
+  },
+  {
+   "notes": "460 x 620 x 90 mm",
+   "part": "Brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "46"
+  },
+  {
+   "notes": "460 x 620 x 90 mm",
+   "part": "Brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "62"
+  },
+  {
+   "notes": "460 x 620 x 90 mm",
+   "part": "Brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "9"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Maleren Constantin Hansen: En studie i dansk kunsthistorie",
+   "author": "Emil Hannover",
+   "notes": "Værkfortegnelse nr. 222",
+   "shelfmark": "1663",
+   "year_of_publication": "1901"
+  },
+  {
+   "title": "Paysages d'Italie: les peintres du plein air (1780-1830)",
+   "author": "Ubekendt",
+   "notes": "p. 333 kat. 207, afb. (f)",
+   "shelfmark": "2001-314",
+   "year_of_publication": "2001"
+  },
+  {
+   "title": "Turner og tidens natursyn",
+   "author": "Kasper Monrad",
+   "notes": "kat. 58, omt. p. 97-102, 245, afb. p. 104, 245",
+   "shelfmark": "2004-389",
+   "year_of_publication": "2004"
+  },
+  {
+   "title": "Dengang i Italien: H.C. Andersen og guldaldermalerne",
+   "author": "Hans Edvard Nørregård-Nielsen",
+   "notes": "omt. p. 256, 259, afb. p. 256",
+   "shelfmark": "2005-126",
+   "year_of_publication": "2005"
+  },
+  {
+   "title": "'800 danese: architettura di Roma e paesaggi di Olevano Romano",
+   "author": "Jens Peter Munk",
+   "notes": "p. 71 Fig. 30 omt. p. 54.",
+   "shelfmark": "2006-255",
+   "year_of_publication": "2006"
+  },
+  {
+   "title": "Danish painting: the golden age: a loan exhibition from the Statens Museum for Kunst, Copenhagen: The National Gallery, London, 5 September - 20 November 1984",
+   "author": "Kasper Monrad",
+   "notes": "p. 146-7, afb. s/h, kat. 32.",
+   "shelfmark": "51145",
+   "year_of_publication": "cop. 1984"
+  },
+  {
+   "title": "Danish painting: the golden age",
+   "author": "Henrik Bramsen",
+   "notes": "p. 146-7, afb. s/h, kat. 32.",
+   "shelfmark": "51145",
+   "year_of_publication": "1984"
+  },
+  {
+   "title": "Constantin Hansen 1804-1880",
+   "author": "Bjarne Jørnæs og Stig Miss",
+   "notes": "p. 51, 200-1, kat. 73, afb. farve.",
+   "shelfmark": "54331",
+   "year_of_publication": "1991"
+  },
+  {
+   "title": "Roma com'era nei dipinti degli artisti danesi dell'ottocento: un inedito e sorprendente ritratto della Città Eterna vista con gli occhi dei pittori riuniti attorno a Thorvaldsen che la conobbero, l'amarono e la immortalarono",
+   "author": "Harald Peter Olsen",
+   "notes": "p. 116.",
+   "shelfmark": "66892",
+   "year_of_publication": "1985"
+  },
+  {
+   "title": "Constantin Hansen",
+   "author": "Karl Madsen",
+   "notes": "p. 945-46.",
+   "shelfmark": "7537",
+   "year_of_publication": "1897"
+  },
+  {
+   "title": "Hverdagsbilleder: dansk guldalder",
+   "author": "Kasper Monrad",
+   "notes": "p. 175-76, fig. 162.",
+   "shelfmark": "89-586",
+   "year_of_publication": "1989"
+  },
+  {
+   "title": "Guldalderens skjulte tegninger: Tegning og undertegning i guldaldermalernes prospekter fra Italien",
+   "author": "Kasper Monrad m.fl",
+   "notes": "afb. p. 66, omt. p. 66-67",
+   "year_of_publication": "2007"
+  },
+  {
+   "title": "Ville e giardini di Roma: una Corona di Delizie",
+   "author": "Alberta Campitelli",
+   "notes": "afb. 326 (cat. 111)",
+   "year_of_publication": "2025"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Nordic Highlights",
+   "date_start": "2017-04-08T00:00:00.000Z",
+   "date_end": "2017-08-13T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Zolotoj vek datskoj zivopisi",
+   "date_start": "1989-08-10T00:00:00.000Z",
+   "date_end": "1989-09-17T00:00:00.000Z",
+   "venue": "The Pushkin Museum of Fine Arts"
+  },
+  {
+   "exhibition": "Her i Italien... H.C. Andersen og guldaldermalerne",
+   "date_start": "2005-02-12T00:00:00.000Z",
+   "date_end": "2005-06-12T00:00:00.000Z",
+   "venue": "SMK København"
+  },
+  {
+   "exhibition": "Guldalderkunst",
+   "date_start": "2013-05-18T00:00:00.000Z",
+   "date_end": "2013-10-20T00:00:00.000Z",
+   "venue": "ARoS Aarhus Kunstmuseum"
+  },
+  {
+   "exhibition": "Paysages d'Italie : les peintres du plein air (1780-1830)",
+   "date_start": "2002-05-08T00:00:00.000Z",
+   "date_end": "2002-06-09T00:00:00.000Z",
+   "venue": "Les Galeries Nationales du Grand Palais"
+  },
+  {
+   "exhibition": "Turner og tidens natursyn",
+   "date_start": "2004-09-04T00:00:00.000Z",
+   "date_end": "2005-01-09T00:00:00.000Z",
+   "venue": "SMK København",
+   "type": "Særudstilling"
+  },
+  {
+   "exhibition": "Ville e giardini di Roma: una corona di delizie",
+   "date_start": "2025-11-20T00:00:00.000Z",
+   "date_end": "2026-04-12T00:00:00.000Z",
+   "venue": "Museo di Roma - Palazzo Braschi"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Hansen, Constantin",
+   "creator_forename": "Constantin",
+   "creator_surname": "Hansen",
+   "creator_date_of_birth": "1804-11-03T00:00:00.000Z",
+   "creator_date_of_death": "1880-03-29T00:00:00.000Z",
+   "creator_nationality": "Danish",
+   "creator_gender": "MALE",
+   "creator_history": "Constantin Hansen blev født i Rom og døbt i Wien, hvor han blev opkaldt efter gudmoderen, Mozarts enke, Constance Nissen. Som barn prægedes han af faderens holdning til malerens opgaver og kald, og samtidig lærte han ham at tegne. Tolv år gammel blev han optaget på Kunstakademiets bygningsskole, for at uddanne sig som arkitekt. Disse første år påvirkede resten af hans livsværk. De blev grundlaget for hans sikre og logiske kompositioner og veldefinerede rumgengivelse, da han i 1825 skiftede til malerkunsten. Han malede adskillige portrætter under indtryk af faderen og dennes store forbillede Jens Juel, men med søstrene som motiv udviklede han allerede i 1825-27 en selvstændig sans for formens og farvens samspil. I 1828 døde forældrene og en søster af tyfus. Han selv overlevede og boede derefter sammen med Heinrich Eddelien og Jørgen Roed ved Frederiksholms Kanal, et samlingssted for bl.a. Marstrand, Købke, Gurlitt og Bindesbøll. Han knyttede sig til C.W. Eckersberg, og dennes fortrin som lærer kan umiddelbart aflæses af H.s arkitekturmalerier. I 1835 rejste han sammen med medaljør F.C. Krohn gennem Tyskland til Italien. Han besøgte I.C. Dahl i Dresden og gjorde ophold i München. H. rejste ud for at studere arkitekturmaleriet og malede under hele sit ophold i Rom motiver, inspireret af Eckersbergs veduter. Han havde stor forståelse for de arkitektoniske kvaliteter, lyset og den sydlandske atmosfære og understregede det historiske perspektiv ved at fremhæve oldtidens nærhed i den samtidige italienske hverdag. Han hjemsendte i 1838 Et selskab af danske kunstnere i Rom. Motivet repræsenterer flere genrer, både gruppe- og venskabsportrættet og en figurkomposition, som antyder, at han trods erfaringerne fra guldmedaljekonkurrencerne ikke havde opgivet at komponere og male mere krævende opgaver. I Pæstum malede han nogle studier, der peger frem mod friluftsmaleriet i slutningen af det 19. århundrede. Under opholdet i Napoli oplevede han de solbrune fiskerdrenge som levende eksempler på antikke skulpturer, og mens han studerede pompejanske vægmalerier med Hilker og tog til Capri med Købke, forberedte han sin hidtil mest ambitiøse komposition, Scene fra Molo'en ved Napoli. I Rom havde H. og Hilker udarbejdet et forslag til udsmykningen af Københavns Universitets forhal. Det blev approberet i 1843, og i de følgende ti år skabte Hilker og H. den mest helstøbte al fresko udsmykning i Norden i nyere tid, både hvad angår indhold og form. H. sikrede, at den arkitektoniske ramme, Bissens skulpturer og den malede udsmyknings billeder og dekoration indgik i et harmonisk hele. Her demonstrerede han i praksis den ideelle fordring, han senere beskrev i artiklen om De \"skjönne\" Kunsters Enhed. Udsmykningen er aldrig blevet værdsat efter fortjeneste, bl.a. fordi interessen for de græske guder veg til fordel for de nordiske, som han også selv var optaget af. H. malede et stort antal portrætter, mange af høj kvalitet, fordi han formåede at tilpasse sin sikre formsans og farveholdning til sin fortolkning af de personlige karaktertræk. I Den grundlovgivende rigsforsamling kombinerede han gruppeportrættet med figurkompositionen, udført i historiemaleriets format med alle forgrundens personer i mere end naturlig størrelse, for at udtrykke forventningen til det danske demokrati. H. var alsidigt orienteret og som sådan arvtager af N.J. Abildgaards nyklassicistiske idealer, men han dyrkede også de uprætentiøse motiver fra hjemmet. Med følsomhed ophøjede han kærligheden mellem moder og barn til indbegrebet af den jordiske og himmelske kærlighed. Disse små billeder er karakteristiske for hele hans virke, idet det var hans mål at tydeliggøre den indre sandhed ved hjælp af den ydre virkelighed.",
+   "creator_lref": "181_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1841-01-01T00:00:00.000Z",
+   "end": "1841-12-31T00:00:00.000Z",
+   "period": "1841"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "In the Gardens of the Villa Albani, Rome",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS3843a",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS3843a",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS3843a",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS3843a",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS3843a",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS3843a",
+ "production_dates_notes": [
+  "Værkdatering: (1841)",
+  "afsluttet: dokumenteret"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/000004854_KMS3843a.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/000004854_KMS3843a.tif.jp2/info.json",
+ "image_width": 13887,
+ "image_height": 9467,
+ "image_size": 136010571,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/000004854_KMS3843a.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8wMDAwMDQ4NTRfS01TMzg0M2EudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNUzM4NDNhIiwibnVtIjoiIn1d/KMS3843a.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#999999",
+  "#956830",
+  "#191909",
+  "#b97438"
+ ],
+ "suggested_bg_color": [
+  "#b97438"
+ ],
+ "entropy": 9.790446,
+ "contrast": 3.017267,
+ "saturation": 3.4478173,
+ "colortemp": 4.1583734,
+ "brightness": 6.281135,
+ "artist": [
+  "Constantin Hansen"
+ ]
+}

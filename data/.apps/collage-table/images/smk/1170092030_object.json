@@ -1,0 +1,149 @@
+{
+ "id": "1170092030_object",
+ "created": "2020-03-22T02:12:28Z",
+ "modified": "2026-11-06T08:23:36Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1759-01-01T00:00:00Z",
+ "acquisition_date_precision": "1759-12-31",
+ "dimensions": [
+  {
+   "notes": "1245 x 1005 mm",
+   "type": "height",
+   "unit": "cm",
+   "value": "124.5"
+  },
+  {
+   "notes": "1245 x 1005 mm",
+   "type": "width",
+   "unit": "cm",
+   "value": "100.5"
+  },
+  {
+   "type": "height",
+   "unit": "cm",
+   "value": "149"
+  },
+  {
+   "type": "width",
+   "unit": "cm",
+   "value": "123.5"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Holländische und flämische Maler des XVII. Jahrhunderts",
+   "author": "Eduard Plietzsch",
+   "notes": "p. 180",
+   "shelfmark": "27381",
+   "year_of_publication": "1960"
+  },
+  {
+   "title": "Ferdinand Bol 1616-1680: Rembrandt's pupil",
+   "author": "Albert Blankert",
+   "notes": "64, 138 kat. 124, Planche 133",
+   "shelfmark": "64809",
+   "year_of_publication": "1982"
+  },
+  {
+   "title": "Rembrandt and his school: a critical study of the master and his pupils with a new assignment of their pictures",
+   "author": "John C. van Dyke",
+   "notes": "p. 51",
+   "shelfmark": "8316",
+   "year_of_publication": "1923"
+  },
+  {
+   "title": "Billeder af Rembrandt og hans Elever i den kgl. Malerisamling København",
+   "author": "Karl Madsen",
+   "notes": "p. 98",
+   "shelfmark": "C 1627 mb",
+   "year_of_publication": "1911"
+  },
+  {
+   "title": "Voyage de deux Francais",
+   "author": "Alphonse-Toussant Fortia de Piles",
+   "notes": "p. 98",
+   "year_of_publication": "1796"
+  }
+ ],
+ "inscriptions": [
+  {
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "canvas"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Bol, Ferdinand",
+   "creator_forename": "Ferdinand",
+   "creator_surname": "Bol",
+   "creator_date_of_birth": "1616-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1680-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_lref": "1494_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1656-01-01T00:00:00.000Z",
+   "end": "1656-12-31T00:00:00.000Z",
+   "period": "1656"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Portrait of a Woman",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSsp428",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSsp428",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSsp428",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSsp428",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSsp428",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSsp428",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_width": 807,
+ "image_height": 999,
+ "image_size": 23035292,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/kmssp428.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/kmssp428.jpg",
+ "image_orientation": "na",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#111111",
+  "#230b09",
+  "#ffe7c9",
+  "#fefcdf",
+  "#666666"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 9.657033,
+ "contrast": 3.264155,
+ "saturation": 3.1069953,
+ "colortemp": 4.4498434,
+ "brightness": 1.5726382,
+ "artist": [
+  "Ferdinand Bol"
+ ]
+}

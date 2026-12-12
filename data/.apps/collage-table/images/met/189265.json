@@ -1,0 +1,93 @@
+{
+ "objectID": 189265,
+ "isHighlight": false,
+ "accessionNumber": "07.127",
+ "accessionYear": "1907",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP-13618-001.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-13618-001.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/es/original/DP-13618-002.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 162325,
+   "role": "Artist",
+   "name": "Auguste Rodin",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500016619",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q30755",
+   "gender": ""
+  },
+  {
+   "constituentID": 39712,
+   "role": "Founder",
+   "name": "Cast by Alexis Rudier",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500331542",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q56246396",
+   "gender": ""
+  }
+ ],
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Statue",
+ "title": "The Age of Bronze (L'Age d'airain)",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Auguste Rodin",
+ "artistDisplayBio": "French, Paris 1840–1917 Meudon",
+ "artistSuffix": "",
+ "artistAlphaSort": "Rodin, Auguste",
+ "artistNationality": "French",
+ "artistBeginDate": "1840",
+ "artistEndDate": "1917",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q30755",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500016619",
+ "objectDate": "modeled 1876, cast ca. 1906",
+ "objectBeginDate": 1876,
+ "objectEndDate": 1911,
+ "medium": "Bronze",
+ "dimensions": "Overall (wt. confirmed): 72 in., 275 lb. (182.9 cm, 124.7 kg)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": "wt confirmed",
+   "elementMeasurements": {
+    "Height": 182.88037,
+    "Weight": 124.73918
+   }
+  }
+ ],
+ "creditLine": "Gift of Mrs. John W. Simpson, 1907",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Sculpture-Bronze",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-10-31T08:58:03.45Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/189265",
+ "tags": [
+  {
+   "term": "Male Nudes",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300189568",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q40446"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116240839",
+ "isTimelineWork": true,
+ "GalleryNumber": "800"
+}

@@ -1,0 +1,314 @@
+{
+ "data": {
+  "id": 7896,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/7896",
+  "is_boosted": false,
+  "title": "Dinner Plate",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBQAFAPQAAIqIfJmQhZidlqObkKagl6+mm6uop6urqrKtobaupLWwrbWxrbSyr7iwqr21rLi1sb+2sby4ssa9tMe+tcS/ucC+vcfCvcvIxd3c2wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAFAAUAAAUV4ME4i/EU0qQ0gUBA1wAgFkYlURUCADs=",
+   "width": 2389,
+   "height": 2250,
+   "alt_text": "A work made of hard-paste porcelain, glaze, with enamels in colors, and gilding."
+  },
+  "main_reference_number": "1958.258",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1796,
+  "date_end": 1810,
+  "date_display": "1796–1810",
+  "date_qualifier_title": "c.",
+  "date_qualifier_id": 60,
+  "artist_display": "Artist unknown (Chinese, made for the American market)\nChina",
+  "place_of_origin": "China",
+  "description": "<p>This plate was part of a large service made for the 1796 wedding of New York politician DeWitt Clinton (1769–1828) and his bride, Maria Franklin (1775–1818). The decorative Chinese landscape is encircled by a spearhead border and depictions of the eight Chinese Immortals of the Taoist religion, a purely Chinese decoration. Only the entwined gold initials DWMC indicate that this plate was made for a foreign market.</p>\n",
+  "short_description": null,
+  "dimensions": "Diam.: 22.3 cm (8 3/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": null,
+    "height": null,
+    "diameter": 22,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Hard-paste porcelain, glaze, with enamels in colors, and gilding",
+  "inscriptions": "Monogramed recto, top-middle, on rim, in gilt: \"DWMC\".",
+  "credit_line": "Bequest of Frederick S. Colburn",
+  "catalogue_display": null,
+  "publication_history": "Vivian Scheidemantel, \"China-Trade Porcelain from the Frederick S. Colburn Collection,\" <em>The Art Institute of Chicago Quarterly</em> 51, no. 1 (Feb. 1, 1957), 4–5.",
+  "exhibition_history": "Art Institute of Chicago, <a href=\"https://www.artic.edu/exhibitions/4001/china-trade-porcelain-from-the-frederick-s-colburn-collection\"><em>China-Trade Porcelain from the Frederick S. Colburn Collection</em></a>, Feb. 1–July 31, 1957, no cat.",
+  "provenance_text": "DeWitt Clinton (1769-1828) and Maria Franklin Clinton (1775-1818; born Maria Franklin; also Mrs. DeWitt Clinton), Albany, NY [monogram on rim]. Frederick Standish Colburn (1878–1957), Evanston, IL, by Jan. 29, 1957 [incoming receipt, RX2123, Jan. 29, 1957; copy in curatorial object file]; bequeathed to the Art Institute of Chicago, 1958.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 21,
+  "fiscal_year": 1958,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 21.4486,
+  "color": {
+   "h": 55,
+   "l": 39,
+   "s": 46,
+   "percentage": 0.0013446041037317247,
+   "population": 9
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Ceramics",
+  "artwork_type_id": 36,
+  "department_title": "Arts of the Americas",
+  "department_id": "PC-3",
+  "artist_id": 107170,
+  "artist_title": "Chinese export porcelain",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   107170
+  ],
+  "artist_titles": [
+   "Chinese export porcelain"
+  ],
+  "category_ids": [
+   "PC-832",
+   "PC-3"
+  ],
+  "category_titles": [
+   "Drinking and Dining",
+   "Arts of the Americas"
+  ],
+  "term_titles": [
+   "plate (general, dish)",
+   "porcelain",
+   "Chinese (culture or style)",
+   "molding",
+   "architecture",
+   "porcelain",
+   "dish (vessel)",
+   "American market",
+   "chinese export porcelain",
+   "enamel",
+   "gilding",
+   "glaze",
+   "hard-paste porcelain",
+   "enameling",
+   "gilding",
+   "glazing",
+   "18th Century",
+   "19th century",
+   "asian",
+   "chinese export",
+   "East Asian",
+   "jiajing",
+   "qianlong",
+   "house",
+   "immortals",
+   "landscape",
+   "Monograms",
+   "art of the americas",
+   "ceramics",
+   "dining",
+   "drinking",
+   "decorative arts",
+   "pottery",
+   "Export porcelain"
+  ],
+  "style_id": "TM-4303",
+  "style_title": "Chinese (culture or style)",
+  "alt_style_ids": [
+   "TM-13379",
+   "TM-13203",
+   "TM-4694",
+   "TM-4306",
+   "TM-4695",
+   "TM-5128",
+   "TM-5136",
+   "TM-15919"
+  ],
+  "style_ids": [
+   "TM-4303",
+   "TM-13379",
+   "TM-13203",
+   "TM-4694",
+   "TM-4306",
+   "TM-4695",
+   "TM-5128",
+   "TM-5136",
+   "TM-15919"
+  ],
+  "style_titles": [
+   "Chinese (culture or style)",
+   "18th Century",
+   "19th century",
+   "asian",
+   "chinese export",
+   "East Asian",
+   "jiajing",
+   "qianlong",
+   "Export porcelain"
+  ],
+  "classification_id": "TM-11765",
+  "classification_title": "plate (general, dish)",
+  "alt_classification_ids": [
+   "TM-38",
+   "TM-11783",
+   "TM-15582",
+   "TM-1628",
+   "TM-13487",
+   "TM-46",
+   "TM-1678",
+   "TM-11127"
+  ],
+  "classification_ids": [
+   "TM-11765",
+   "TM-38",
+   "TM-11783",
+   "TM-15582",
+   "TM-1628",
+   "TM-13487",
+   "TM-46",
+   "TM-1678",
+   "TM-11127"
+  ],
+  "classification_titles": [
+   "plate (general, dish)",
+   "porcelain",
+   "dish (vessel)",
+   "American market",
+   "chinese export porcelain",
+   "art of the americas",
+   "ceramics",
+   "decorative arts",
+   "pottery"
+  ],
+  "subject_id": "TM-12085",
+  "alt_subject_ids": [
+   "TM-14552",
+   "TM-15596",
+   "TM-14145",
+   "TM-12437",
+   "TM-12076",
+   "TM-12077"
+  ],
+  "subject_ids": [
+   "TM-12085",
+   "TM-14552",
+   "TM-15596",
+   "TM-14145",
+   "TM-12437",
+   "TM-12076",
+   "TM-12077"
+  ],
+  "subject_titles": [
+   "architecture",
+   "house",
+   "immortals",
+   "landscape",
+   "Monograms",
+   "dining",
+   "drinking"
+  ],
+  "material_id": "TM-2448",
+  "alt_material_ids": [
+   "TM-2510",
+   "TM-13651",
+   "TM-3368",
+   "TM-2457"
+  ],
+  "material_ids": [
+   "TM-2448",
+   "TM-2510",
+   "TM-13651",
+   "TM-3368",
+   "TM-2457"
+  ],
+  "material_titles": [
+   "porcelain",
+   "enamel",
+   "gilding",
+   "glaze",
+   "hard-paste porcelain"
+  ],
+  "technique_id": "TM-3896",
+  "alt_technique_ids": [
+   "TM-4001",
+   "TM-3887",
+   "TM-12059"
+  ],
+  "technique_ids": [
+   "TM-3896",
+   "TM-4001",
+   "TM-3887",
+   "TM-12059"
+  ],
+  "technique_titles": [
+   "molding",
+   "enameling",
+   "gilding",
+   "glazing"
+  ],
+  "theme_titles": [
+   "Drinking and Dining"
+  ],
+  "image_id": "7597e412-18c9-0e33-0202-79f808cd43c3",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1958.258"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Dinner Plate"
+    ],
+    "weight": 3334,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-08-05T16:48:21-05:00",
+  "updated_at": "2026-10-22T16:16:32-05:00",
+  "timestamp": "2026-12-08T06:31:21-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

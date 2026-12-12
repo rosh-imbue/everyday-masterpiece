@@ -1,0 +1,170 @@
+{
+ "data": {
+  "id": 14840,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/14840",
+  "is_boosted": false,
+  "title": "Carpet",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhAwAFAPMAAEY2OFc8Ol8+O2BDPGlGP3BKOlJAQGdPQ21KQm1MQ3xSQ39TRIFRTI5VSJZeVAAAACH5BAAAAAAALAAAAAADAAUAAAQL0KRDWkFuBaaAGBEAOw==",
+   "width": 499,
+   "height": 768,
+   "alt_text": "A work made of cotton and wool, plain weave with supplementary wrapping wefts forming cut pile through a technique known as \"sehna knots\"."
+  },
+  "main_reference_number": "1962.636",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1875,
+  "date_end": 1900,
+  "date_display": "1875-1900",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "Feraghan, Persia (present-day Iran)",
+  "place_of_origin": "Persia",
+  "description": null,
+  "short_description": null,
+  "dimensions": "209.6 × 135.7 cm (82 1/2 × 53 3/8 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 135,
+    "height": 209,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Cotton and wool, plain weave with supplementary wrapping wefts forming cut pile through a technique known as \"Sehna knots\"",
+  "inscriptions": null,
+  "credit_line": "Gift of Mrs. Alfred W. Stern",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 4,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 39.6928,
+  "color": {
+   "h": 6,
+   "l": 33,
+   "s": 43,
+   "percentage": 0.1068255880209005,
+   "population": 1168
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Textile",
+  "artwork_type_id": 5,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": null,
+  "artist_title": null,
+  "alt_artist_ids": [],
+  "artist_ids": [],
+  "artist_titles": [],
+  "category_ids": [
+   "PC-14"
+  ],
+  "category_titles": [
+   "Textiles"
+  ],
+  "term_titles": [
+   "textile",
+   "weaving - carpet"
+  ],
+  "style_id": null,
+  "style_title": null,
+  "alt_style_ids": [],
+  "style_ids": [],
+  "style_titles": [],
+  "classification_id": "TM-69",
+  "classification_title": "textile",
+  "alt_classification_ids": [
+   "TM-1369"
+  ],
+  "classification_ids": [
+   "TM-69",
+   "TM-1369"
+  ],
+  "classification_titles": [
+   "textile",
+   "weaving - carpet"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": null,
+  "alt_material_ids": [],
+  "material_ids": [],
+  "material_titles": [],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "d0a5cfe0-eaa4-c1c6-04d5-cb66ee891254",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1962.636"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Carpet"
+    ],
+    "weight": 1900,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-08-20T16:04:58-05:00",
+  "updated_at": "2026-10-22T15:59:13-05:00",
+  "timestamp": "2026-12-08T06:31:32-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

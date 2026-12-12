@@ -1,54 +1,68 @@
-# Your workspace
+<p align="center">
+  <img alt="Everyday Masterpiece" src="template.svg" width="480">
+</p>
 
-This folder is your agent's home: everything it knows, everything it builds,
-and the machinery that keeps it running.
+# Everyday Masterpiece
 
-## Creations
+<p align="center">
+  <a href="https://studio.imbue.com/open?git_url=https://github.com/rosh-imbue/everyday-masterpiece"><img alt="Open in Imbue Studio" height="64" src="https://img.shields.io/badge/Open%20in%20Imbue%20Studio-D8D1C0?style=for-the-badge"></a>
+</p>
 
-Broadly, in Imbue Studio you make "creations". These can be "code" (apps, skills, and
-the services behind them) or "data" (documents, images, notes).
+Didn't work? Create a Studio workspace and paste this to your agent:
+` /use-template https://github.com/rosh-imbue/everyday-masterpiece`
 
-Imbue Studio makes this easier by defining some conventions for the common things
-you'll want to make:
+## Why you care
 
-1. an "app" - something you can open as a tab and interact with
-2. a "skill" - teaches your agent how to do work you care about. A skill that
-   is automatically run on a schedule is called an "automation": a routine
-   (see `routines/` and the Routines app; the weekly Caretaker is the
-   built-in example)
-3. some "data" - documents, images, notes, or data created by your apps and
-   skills
-4. some "customizations" - changes to any of the above. Everything in Imbue Studio
-   can be modified by you!
+A few minutes of making something with your hands, every day, without needing to
+draw. You tear up real museum art -- paintings, tapestries, botanical prints, porcelain --
+to fill in a simple outline, and end up with a small postcard you can keep or send, with
+the story of every artwork in it on the back.
 
-## What's here
+## How to use it
 
-- `apps/` - Everything you can open as a tab: the built-in apps (chat, the
-  terminal, Files, the browser, System Monitor) and the apps your agent builds for you. (A shortcut
-  to `system/apps/`.)
-- `skills/` - Everything your agent knows how to do: the built-in skills and
-  the ones it has learned for you. (A shortcut to `.agents/skills/`.)
-- `routines/` - Everything that runs on a schedule, one file each; the
-  Routines app shows them. (A shortcut to `system/routines/`.)
-- `data/` - Your workspace's data: documents and project folders, files
-  you've uploaded, your agent's memories, and each app's stored data.
-- `docs/` - Guides to this workspace: what it is, how it works, and a history
-  of where it came from.
-- `system/` - The machinery that runs the workspace: the apps themselves,
-  background services, scripts, and configuration. You can look around (every
-  folder has a README), and your agent maintains it for you.
+Open **Everyday Masterpiece** from your workspace. Then:
 
-A few housekeeping files live alongside them:
+1. **See today's picture.** The home shows today's outline on the right (everyone gets the
+   same one each day) and your month of postcards on the left.
+2. **Start today's collage.** Pick pictures from the gallery on the right: 100 museum
+   pictures chosen to suit the outline's colours. Filter by kind (landscapes, people,
+   animals, flowers, objects, textiles, patterns), hover one to see what it is, or press
+   **New 100** for a fresh set.
+3. **Drag a picture onto a numbered space.** It fills that space. Drag outward from a
+   piece's edge to tear it past the lines. Your work saves as you go, so you can leave
+   and come back.
+4. **Make a postcard.** The front is your collage; the back lists only the artworks still
+   visible in it, each linked to its museum page and the museum's full record, with a
+   stamp and a postmark. Save it as a PNG or share it.
+5. **Look back.** Each postcard lands on its day in the calendar; click one to see both
+   sides again.
 
-- `README.md` - This file.
-- `CLAUDE.md` - The standing instructions your agent follows.
-- `pyproject.toml` and `uv.lock` - The Python project definition; the tooling
-  requires them at the top level.
+It comes with a library of 668 open-licence pictures from six museums (the Met, the Art
+Institute of Chicago, the Cleveland Museum of Art, SMK, the Rijksmuseum and the Wellcome
+Collection), so it works straight away with no accounts or keys. Ask your agent to
+"gather more museum pictures for Everyday Masterpiece" to grow the library from those
+archives (this needs internet).
 
-## Where things are kept safe
+Making a postcard can take several seconds on a slow machine.
 
-The workspace is a git repository: code and configuration changes are
-committed as your agent works. Everything under `data/` is deliberately kept
-out of git (it can be large, personal, or both) and is protected by the
-workspace's continuous encrypted backup instead, along with the rest of the
-workspace. See `docs/` for details.
+## Ideas for making it yours
+
+- **Add your own outlines.** Ask for new daily pictures -- a lighthouse, your dog, a city
+  skyline -- to join the 14 that rotate.
+- **Point it at different art.** Have the gatherer search for a theme you love (Japanese
+  prints, maps, botanical plates) or only one museum.
+- **Change the postcard.** Swap the stamp, the postmark or the paper colour, or add a
+  handwritten-style note on the back.
+- **Print a monthly sheet.** Add a button that lays out a month of postcards as one page
+  to print or frame.
+
+## What this is
+
+This repository is a published **Imbue Studio template**: a clean, bootable
+snapshot of what an agent built, ready to adapt into your own. It is NOT the
+generic workspace template -- it is this specific project.
+
+[`template.md`](template.md) is the full manifest -- what it is, how it
+works, what it needs to run, and what to adapt -- with the
+machine-readable half (recipe, requirements, and the environment it needs
+installed) in [`template.toml`](template.toml).

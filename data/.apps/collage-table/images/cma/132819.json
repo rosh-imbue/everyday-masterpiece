@@ -1,0 +1,282 @@
+{
+ "id": 132819,
+ "accession_number": "1955.295",
+ "share_license_status": "CC0",
+ "tombstone": "Horse, late 600s–800. China, probably Henan province, Tang dynasty (618–907). Glazed earthenware, sancai (three-color) ware; overall: 76.8 cm (30 1/4 in.). The Cleveland Museum of Art, Anonymous Gift, 1955.295",
+ "current_location": "239 Chinese Ceramics and Metalwork",
+ "title": "Horse",
+ "creation_date": "late 600s–800",
+ "creation_date_earliest": 675,
+ "creation_date_latest": 800,
+ "artists_tags": [],
+ "culture": [
+  "China, probably Henan province, Tang dynasty (618–907)"
+ ],
+ "technique": "glazed earthenware, sancai (three-color) ware",
+ "support_materials": [],
+ "department": "Chinese Art",
+ "collection": "China - Tang Dynasty",
+ "type": "Sculpture",
+ "measurements": "Overall: 76.8 cm (30 1/4 in.)",
+ "dimensions": {
+  "overall": {
+   "height": 0.768,
+   "height_inch": 30,
+   "height_inch_fraction": 0.25,
+   "length": 0.804,
+   "length_inch": 31,
+   "length_inch_fraction": 0.625
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 302145,
+    "title": "Traditions and Revisions: Themes from the History of Sculpture",
+    "description": "<i>Traditions and Revisions: Themes from the History of Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 24-November 16, 1975).",
+    "opening_date": "1975-09-24T04:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>The World of Ceramics: Masterpieces from the Cleveland Museum of Art</em>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 30-September 5, 1982).",
+    "opening_date": "1982-06-30T00:00:00"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "M. Hosokawa, Tokyo, Japan",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": 1
+  },
+  {
+   "description": "(Howard Hollis and Co., Cleveland, OH, sold to Mrs. Dudley S. [Elizabeth Bingham] Blossom [1881–1970] as gift to the Cleveland Museum of Art)",
+   "citations": [],
+   "footnotes": null,
+   "date": "?–1955",
+   "sortorder": 2
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "1955–",
+   "sortorder": 3
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "<em>Sancai</em> (three-color) glazes in green, amber, and transparent white show the high social status of the tomb’s occupant.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "This ceramic horse was part of a set of figures depicting a procession, all of which was included in the tomb of a person of high rank. In ancient China tombs were equipped with all the items it was thought to be needed in the afterlife—including horses, as an essential mode of transportation.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q60760031"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1955.295-horse"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+   "page_number": "Mentioned and Reproduced: cat. no. 829",
+   "url": "https://archive.org/details/CMAHandbook1958/page/n147"
+  },
+  {
+   "citation": "Lee, Sherman, and Wai-Kam Ho. \"Three Hourses and Four Grooms.\" <em>The Bulletin of the Cleveland Museum of Art </em>48, no. 4 (April 1961): 66-71.",
+   "page_number": "Mentioned and Reproduced: p. 68",
+   "url": "https://www.jstor.org/stable/25142448"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+   "page_number": "Reproduced: p. 251",
+   "url": "https://archive.org/details/CMAHandbook1966/page/n275"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+   "page_number": "Reproduced: p. 251",
+   "url": "https://archive.org/details/CMAHandbook1969/page/n275"
+  },
+  {
+   "citation": "Nelson, Glenn C. <em>Ceramics: A Potter's Handbook</em>. New York: Holt, Rinehart and Winston, Inc., 1971.",
+   "page_number": "Reproduced: color pl. 1",
+   "url": ""
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+   "page_number": "Reproduced: p. 331",
+   "url": "https://archive.org/details/CMAHandbook1978/page/n351"
+  },
+  {
+   "citation": "Lee, Sherman E. <em>A History of Far Eastern Art</em>. New York: Harry N. Abrams, 1982.",
+   "page_number": "Mentioned: p. 2853; Reproduced: p. 279, color pl. 23",
+   "url": ""
+  },
+  {
+   "citation": "Neils, Jenifer.<em> The World of Ceramics: Masterpieces from the Cleveland Museum of Art</em>. Cleveland, OH: The Museum in cooperation with Indiana University Press, 1982.",
+   "page_number": "Mentioned: cat. no. 98, p. 93",
+   "url": ""
+  },
+  {
+   "citation": "Neils, Jenifer. “The Twain Shall Meet.” <em>The Bulletin of the Cleveland Museum of Art</em>, vol. 72, no. 6, 1985, pp. 326–359.",
+   "page_number": "Reproduced: p. 347, fig. 40",
+   "url": "https://www.jstor.org/stable/25159914"
+  },
+  {
+   "citation": "Carter, Ben. <em>The Complete Guide to Low-Fire Glazes for Potters and Sculptors: Techniques, Recipes, and Inspiration for Low-Temperature Firing with Big Results.</em> Beverly, MA, USA: Quarry, 2024.",
+   "page_number": "Reproduced: p. 31",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1955.295",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_web.jpg",
+   "width": "947",
+   "height": "893",
+   "filesize": "78695",
+   "filename": "1955.295_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_print.jpg",
+   "width": "3400",
+   "height": "3207",
+   "filesize": "884247",
+   "filename": "1955.295_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_full.tif",
+   "width": "6361",
+   "height": "6000",
+   "filesize": "114524500",
+   "filename": "1955.295_full.tif"
+  }
+ },
+ "alternate_images": [
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt0_web.jpg",
+    "width": "906",
+    "height": "893",
+    "filesize": "75756"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt0_print.jpg",
+    "width": "3400",
+    "height": "3352",
+    "filesize": "946029"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt0_full.tif",
+    "width": "6085",
+    "height": "6000",
+    "filesize": "109557276"
+   },
+   "date_created": "2013-03-14T15:06:54",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt1_web.jpg",
+    "width": "650",
+    "height": "893",
+    "filesize": "49075"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt1_print.jpg",
+    "width": "2474",
+    "height": "3400",
+    "filesize": "592761"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt1_full.tif",
+    "width": "4287",
+    "height": "5890",
+    "filesize": "75777008"
+   },
+   "date_created": "2013-03-14T15:33:39",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt2_web.jpg",
+    "width": "735",
+    "height": "893",
+    "filesize": "46459"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt2_print.jpg",
+    "width": "2800",
+    "height": "3400",
+    "filesize": "566268"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt2_full.tif",
+    "width": "4708",
+    "height": "5716",
+    "filesize": "80758676"
+   },
+   "date_created": "2013-03-14T15:45:15",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt3_web.jpg",
+    "width": "737",
+    "height": "893",
+    "filesize": "399871"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt3_print.jpg",
+    "width": "1267",
+    "height": "1536",
+    "filesize": "1272986"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt3_full.tif",
+    "width": "1267",
+    "height": "1536",
+    "filesize": "5840564"
+   },
+   "annotation": ""
+  }
+ ],
+ "creditline": "Anonymous Gift",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 132819,
+ "creators": [],
+ "legal_status": "accessioned",
+ "accession_date": "1955-07-08T00:00:00",
+ "sortable_date": 675,
+ "date_added_to_oa": null,
+ "date_text": "late 600s–800",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [
+  "Caparisoned Horse"
+ ],
+ "is_highlight": false,
+ "updated_at": "2026-06-17 11:19:43.861000"
+}

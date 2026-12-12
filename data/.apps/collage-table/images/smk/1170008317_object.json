@@ -1,0 +1,112 @@
+{
+ "id": "1170008317_object",
+ "created": "2020-03-21T10:00:57Z",
+ "modified": "2025-07-11T17:29:45Z",
+ "acquisition_date": "1787-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887-12-31",
+ "dimensions": [
+  {
+   "part": "bladmaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "314"
+  },
+  {
+   "part": "bladmaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "222"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Roman Drawings before 1800. Italian Drawings in the Department of Prints and Drawings, Statens Museum for Kunst",
+   "author": "Ursula Verena Fischer Pace",
+   "notes": "nr. 87",
+   "year_of_publication": "2014"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "f.n.t.h. med blyant og C.A. Jensens hånd: “Julio Romano”; og i en sen 1800-tals hånd: “74” [= portfolio I.74]",
+   "language": "English",
+   "type": "Inscription"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Drawing"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Ghezzi, Giuseppe",
+   "creator_forename": "Giuseppe",
+   "creator_surname": "Ghezzi",
+   "creator_date_of_birth": "1634-11-16T00:00:00.000Z",
+   "creator_date_of_death": "1721-11-10T00:00:00.000Z",
+   "creator_nationality": "Italian",
+   "creator_gender": "MALE",
+   "creator_role": "attributed to",
+   "creator_lref": "32118_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1634-01-01T00:00:00.000Z",
+   "end": "1721-12-31T00:00:00.000Z",
+   "period": "1634-1721"
+  }
+ ],
+ "techniques": [
+  "Black chalk"
+ ],
+ "titles": [
+  {
+   "title": "Musician angels in the sky",
+   "type": "oeuvre catalog",
+   "language": "engelsk"
+  }
+ ],
+ "object_number": "KKSgb5770 verso",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb5770 verso",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb5770 verso",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb5770 verso",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb5770 verso",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb5770 verso",
+ "production_dates_notes": [
+  "Værkdatering: 1634-1721",
+  "Dateringen følger kunstnerens leveår, da værket er udateret"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/9g54xn51d_KKSgb5770_verso.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/9g54xn51d_KKSgb5770_verso.tif.jp2/info.json",
+ "image_width": 3768,
+ "image_height": 5341,
+ "image_size": 20829877,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/9g54xn51d_KKSgb5770_verso.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi85ZzU0eG41MWRfS0tTZ2I1NzcwX3ZlcnNvLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjU3NzAgdmVyc28iLCJudW0iOiIifV0=/KKSgb5770 verso.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#ffe7c9"
+ ],
+ "suggested_bg_color": [
+  "#111111"
+ ],
+ "entropy": 9.728652,
+ "contrast": 0.7270272,
+ "saturation": 1.6944666,
+ "colortemp": 3.5597796,
+ "brightness": 8.723036,
+ "has_text": true,
+ "artist": [
+  "Giuseppe Ghezzi"
+ ]
+}

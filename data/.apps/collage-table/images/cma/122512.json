@@ -1,0 +1,196 @@
+{
+ "id": 122512,
+ "accession_number": "1942.776",
+ "share_license_status": "CC0",
+ "tombstone": "Cat, 664–30 BCE OR 664–330 BCE. Egypt, Late period (715–332 BCE), Dynasty 26 or later. Bronze and gold; overall: 9.2 x 2.3 x 5.5 cm (3 5/8 x 7/8 x 2 3/16 in.); without tang: 7.5 cm (2 15/16 in.). The Cleveland Museum of Art, Bequest of John L. Severance, 1942.776",
+ "current_location": "107 Egyptian",
+ "title": "Cat",
+ "creation_date": "664–30 BCE OR 664–330 BCE",
+ "creation_date_earliest": -664,
+ "creation_date_latest": -30,
+ "artists_tags": [],
+ "culture": [
+  "Egypt, Late period (715–332 BCE), Dynasty 26 or later"
+ ],
+ "technique": "bronze and gold",
+ "support_materials": [],
+ "department": "Egyptian and Ancient Near Eastern Art",
+ "collection": "Egypt - Late Period",
+ "type": "Sculpture",
+ "measurements": "Overall: 9.2 x 2.3 x 5.5 cm (3 5/8 x 7/8 x 2 3/16 in.); without tang: 7.5 cm (2 15/16 in.)",
+ "dimensions": {
+  "overall": {
+   "height": 0.092,
+   "height_inch": 3,
+   "height_inch_fraction": 0.625,
+   "width": 0.023,
+   "width_inch": 0,
+   "width_inch_fraction": 0.875,
+   "depth": 0.055,
+   "depth_inch": 2,
+   "depth_inch_fraction": 0.1875
+  },
+  "without tang": {
+   "height": 0.075,
+   "height_inch": 2,
+   "height_inch_fraction": 0.9375
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 335856,
+    "title": "Exhibition of the John L. Severance Collection",
+    "description": "<i>Exhibition of the John L. Severance Collection</i>. The Cleveland Museum of Art, Cleveland, OH (November 12, 1942-March 14, 1943).",
+    "opening_date": "1942-11-12T04:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "CMA 1942, no. 265",
+    "opening_date": "1942-01-01T00:00:00"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "Purchased from R.H. Blanchard, Blanchard's Egyptian Museum, Cairo, by John L. Severance",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": null
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": null,
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "Cats were the sacred animal of Bastet, Egyptian goddess of fire, cats, and protector of the home. Sitting upright in a pose characteristic of these feline figurines, this bronze cat adorned with an embossed pendant and gold earring was made as a votive offering to be deposited with the deceased.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q60763484"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1942.776-cat"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "<em>Catalogue of the John L. Severance Collection: Bequest of John L. Severance, 1936.</em> [Cleveland, Ohio]: Cleveland Museum of Art, 1942.",
+   "page_number": "Mentioned: p. 86, cat. no. 265",
+   "url": "https://archive.org/details/SeveranceBequest/page/n90"
+  },
+  {
+   "citation": "Wunderlich, Silvia. \"Department of Egyptian Art: Bronzes.\" <em>The Bulletin of the Cleveland Museum of Art </em>29, no. 9 (November 1942): 158-159",
+   "page_number": "Mentioned: p. 158",
+   "url": "https://www.jstor.org/stable/25141020"
+  },
+  {
+   "citation": "Berman, Lawrence M., and Kenneth J. Bohač.<em> Catalogue of Egyptian Art: The Cleveland Museum of Art.</em> Cleveland, OH: Cleveland Museum of Art, 1999",
+   "page_number": "Reproduced and Mentioned: p. 437",
+   "url": null
+  }
+ ],
+ "url": "https://clevelandart.org/art/1942.776",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_web.jpg",
+   "width": "915",
+   "height": "893",
+   "filesize": "351320",
+   "filename": "1942.776_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_print.jpg",
+   "width": "2221",
+   "height": "2167",
+   "filesize": "2239602",
+   "filename": "1942.776_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_full.tif",
+   "width": "2221",
+   "height": "2167",
+   "filesize": "14469512",
+   "filename": "1942.776_full.tif"
+  }
+ },
+ "alternate_images": [
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_alt0_web.jpg",
+    "width": "945",
+    "height": "893",
+    "filesize": "397445"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_alt0_print.jpg",
+    "width": "2198",
+    "height": "2076",
+    "filesize": "2309758"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_alt0_full.tif",
+    "width": "2198",
+    "height": "2076",
+    "filesize": "13720228"
+   },
+   "date_created": "2007-05-25T15:30:00",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_alt1_web.jpg",
+    "width": "893",
+    "height": "893",
+    "filesize": "331947"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_alt1_print.jpg",
+    "width": "2190",
+    "height": "2190",
+    "filesize": "2181199"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_alt1_full.tif",
+    "width": "2190",
+    "height": "2190",
+    "filesize": "14418904"
+   },
+   "date_created": "2007-05-25T16:02:27",
+   "annotation": ""
+  }
+ ],
+ "creditline": "Bequest of John L. Severance",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 122512,
+ "creators": [],
+ "legal_status": "accessioned",
+ "accession_date": "1942-07-24T00:00:00",
+ "sortable_date": -664,
+ "date_added_to_oa": null,
+ "date_text": "664–30 BCE OR 664–330 BCE",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [],
+ "is_highlight": false,
+ "updated_at": "2026-05-29 06:18:32.192000"
+}

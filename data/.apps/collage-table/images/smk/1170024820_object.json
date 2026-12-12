@@ -1,0 +1,102 @@
+{
+ "id": "1170024820_object",
+ "created": "2020-03-21T13:10:50Z",
+ "modified": "2025-07-11T17:37:02Z",
+ "acquisition_date": "2004-07-08T00:00:00Z",
+ "acquisition_date_precision": "2004-07-08",
+ "dimensions": [
+  {
+   "notes": "273 x 461 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "27.3"
+  },
+  {
+   "notes": "273 x 461 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "46.1"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "For Herbert J. Seligmann/Hartley/ H",
+   "type": "Inscription"
+  }
+ ],
+ "materials": [
+  "textile"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Hartley, Marsden",
+   "creator_forename": "Marsden",
+   "creator_surname": "Hartley",
+   "creator_date_of_birth": "1877-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1943-01-01T00:00:00.000Z",
+   "creator_nationality": "American",
+   "creator_gender": "MALE",
+   "creator_lref": "22290_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1890-01-01T00:00:00.000Z",
+   "end": "1943-12-31T00:00:00.000Z",
+   "period": "1890-1943"
+  }
+ ],
+ "techniques": [
+  "Oil on canvas"
+ ],
+ "titles": [
+  {
+   "title": "Eggplants and Pomegranates",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMS8379",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMS8379",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMS8379",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMS8379",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMS8379",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMS8379",
+ "production_dates_notes": [
+  "Værkdatering: Efter 1890"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 936,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/15bd3db1-d865-4df5-8b12-fc40301a675f.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/15bd3db1-d865-4df5-8b12-fc40301a675f.jpg",
+ "colors": [
+  "#956830",
+  "#3a351f",
+  "#444444",
+  "#b97438",
+  "#333333"
+ ],
+ "suggested_bg_color": [
+  "#b97438"
+ ],
+ "entropy": 9.792286,
+ "contrast": 2.2977202,
+ "saturation": 4.105622,
+ "colortemp": 4.771947,
+ "brightness": 5.5933013,
+ "artist": [
+  "Marsden Hartley"
+ ]
+}

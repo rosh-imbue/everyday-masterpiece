@@ -1,0 +1,285 @@
+{
+ "data": {
+  "id": 14561,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/14561",
+  "is_boosted": false,
+  "title": "The Vase of Tulips",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAFZQS2hXTFRiW1ZiWltpWWxoX1tvbGRsYm9pYmJtaXNqaWpvcGBydG9/e3aChX2OjnaPkYeXloyWmI2bnQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAURIOM8UjMkEUQYk3IIS4AUQAgAOw==",
+   "width": 7284,
+   "height": 10327,
+   "alt_text": "A work made of oil on canvas."
+  },
+  "main_reference_number": "1933.423",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1885,
+  "date_end": 1895,
+  "date_display": "c. 1890",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Paul Cezanne (French, 1839–1906)",
+  "place_of_origin": "France",
+  "description": "<p>The table in this still life of flowers and fruit appears in several of Paul Cezanne’s other paintings, although scholars do not agree about which of the artist’s residences housed this piece of furniture. As is typical of Cezanne’s work, the painting is carefully considered and the composition hard won: the traces of at least three other pieces of fruit (presumably oranges) at lower left and near the vase attest to the artist’s changing opinion as he struggled to make the arrangement work. Even in the final version, there remains a tense spatial relationship between the objects, which seem to float in the picture plane rather than being anchored to the tabletop.</p>\n",
+  "short_description": "Typical of Cezanne’s work, this painting is carefully considered and the composition hard-won: the traces of at least three other pieces of fruit at lower left attest to Cezanne's struggles to make the arrangement work. Even in the final version, there remains a tense spatial relationship between the objects, which seem to float in the picture plane rather than being anchored to the tabletop.",
+  "dimensions": "59.6 × 42.3 cm (23 1/2 × 16 5/8 in.); Framed: 84.5 × 67 × 10.2 cm (33 1/4 × 26 3/8 × 4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 42,
+    "height": 59,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 10,
+    "width": 67,
+    "height": 84,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": null,
+  "credit_line": "Mr. and Mrs. Lewis Larned Coburn Memorial Collection",
+  "catalogue_display": "<p>Rewald 719</p><p>Feilchenfeldt, Warman and Nash FWN 826</p><p>Venturi 617</p>",
+  "publication_history": "“Revue des Ventes,” Gazette de l’Hôtel Drouot (July 4, 1899), as Fleurs et Fruits.\n\nDaniel Catton Rich, “The Bequest of Mrs. L. L. Coburn,” Bulletin of The Art Institute of Chicago 26 (1932), pp. 64 (ill), 70-71.\n\nTristian-L. Klingsor, Cézanne (1924), pl. 20, as Tulips, illustrated only.\n\nGerstle Mack, Paul Cézanne (New York, 1935), pl. 26, as Nature morte: Pot de fleurs, ca. 1885 (?), illustrated only.\n\nLionello Venturi, Cézanne: son art, son oeuvre vols. 2 (Paris, 1936), no. 617 (ill.), as Vase de Tulipes, 1890-94.\n\nDaniel Catton Rich, “Midwest Art Capital,” Town and Country (March 1951), p. 72 (ill.), as The Vase of Tulips. \n\nTheodore Rousseau, Jr. “Cézanne, 1839-1906,” Journal of the American Association of University Women 46, 2 (January 1952), pp. 75-77 (ill. inside front cover). \n\nTheodore Rousseau, Jr., Paul Cézanne (1839-1906) (New York, 1953), pl. 22, as Tulips and Apples, 1890-94.\n\nThe Art Institute of Chicago, A Brief Guide to the Collections (Chicago, 1956), p. 36, as The Vase of Tulips.\n\nMayer Schapiro, Paul Cézanne (New York, 1952), pp. 86-87 (ill.), as Tulips and Apples, 1890-94, reprinted in Paul Cézanne (New York, 1988).\n\nThe Art Institute of Chicago, Paintings in The Art Institute of Chicago: A Catalogue of the Picture Collection (Chicago, 1961), p. 72, 327 (ill.), as The Vase of Tulips, 1890/94.\n\nFrederick A. Sweet, “Great Chicago Collectors,” Apollo 84 (September 1966), p. 203, as Vase of Tulips.\n\nFrank Elgar, Cezanne (New York, 1975), pl. 76, as Vase of Tulips, 1890-94. \n\nJohn Rewald, “Chocquet and Cézanne,” Gazette des Beaux-Arts (July-August 1969), p. 83, no. 13, reprinted in John Rewald, Studies in Impressionism (New York, 1985), p. 166, no. 13, as Fleurs et Fruits.\n\nJohn Maxon, The Art Institute of Chicago (New York, 1970), pp. 100, 101 (ill.), as The Vase of Tulips, 1890-94.\n\nThe Art Institute of Chicago: 100 Masterpieces (Chicago, 1978), p. 114, no. 67 (ill.), as Vase of Tulips, 1890-92.\n\nJoseph-Emile Muller, Cézanne (London, 1983), pl. 34. \n\nRichard Brettell, Post-Impressionists (Chicago, 1987), pp. 32 (ill.), 33, 117, as Vase of Tulips, c. 1890/92.\n\nRobert Kendall, Cézanne by Himself (London, 1988), p. 189 (ill.), illustrated only. \n\nHortense Anda-Bührle, Magrit Hahnlöser-Ingold, and Charles Moffett, ed., The Passionate Eye: Impressionist and Other Master Paintings From the Collection of Emil G. Bührle, Zurich, exh. cat. (Washington, National Gallery of Art, 1990), under no. 42, as Tulips and Apples, 1890-92.\n\nMartha Kapos, The Post-Impressionists: A Retrospective (New York, 1993), pl. 88, as Vase of Tulips, 1890-92, illustrated only.\n\nJohn Rewald, The Paintings of Paul Cézanne: A Catalogue Raisonné vols. 2 (New York, 1996), no. 719, as Le Vase de Tulipes, c. 1890.\n\nRichard Whelan, Impressionist Flowers: Art of the Bouquet (Chesterfield, 1998), p. 97, ill., as The Vase of Tulips, 1890-94, illustrated only.\n\nJames N. Wood, ed., Impressionism and Post-Impressionism in The Art Institute of Chicago (Chicago, 2000), p. 138 (ill.), as The Vase of Tulips, 1890/92.\n\nDerek Fell, Cezanne’s Garden (New York, 2003), p. 104, as Tulips and Apples.\n\nRichard Brettell and Stephen F. Eisenman, Nineteenth-Century Art in the Norton Simon Museum vol. 1 (Pasadena, 2006), p. 310, fig. 82b, as The Vase of Tulips, 1890-92.\n\nThe Age of Impressionism at the Art Institute of Chicago (New Haven and London, 2008), cat. 66, p. 139 (ill.)\n\nAchim Borchardt-Hume, Gloria Groom, Caitlin Haskell and Natalia Sidlina, eds., Cezanne, exh. cat. (Chicago: Art Institute of Chicago, 2022), 48, 53-59, 138 cat. 65.",
+  "exhibition_history": "Berlin, Bruno and Paul Cassirer, [Group exhibition], 1900, no cat. \n\nLondon, Grafton Gallery, Pictures by Boudin, Cézanne, Degas, Manet, Monet, Morisot, Pissarro, Renoir, Sisley, Jan. 16–Feb. 25, 1905, cat. 46, as Flowers and Fruit, 1880.\n\nParis, Galerie Durand–Ruel, Exposition de natures mortes par Monet, Cézanne, Renoir, etc., Apr. 21–May 12, 1908, cat. 15, as Fleurs et fruits, 1880.\n\nParis, Galerie Bernheim–Jeune, Cézanne, Dec. 1–18, 1920, cat. 9, as Fleurs et fruits.\n\nArt Institute of Chicago, Exhibition of the Mrs. L. L. Coburn Collection: Modern Paintings and Watercolors, Apr. 6–Oct. 9, 1932, cat. 3, as Flowers and Fruit, c. 1885.\n\nArt Institute of Chicago, A Century of Progress: Exhibition of Paintings and Sculpture, June 1–Nov. 1, 1933, cat. 310, as Flowers and Fruit, c. 1885.\n\nArt Institute of Chicago, A Century of Progress: Exhibition of Paintings and Sculpture, June 1–Nov. 1,1934, cat. 294, as Flowers and Fruit, c. 1885.\n\nPhiladelphia Museum of Art, Cézanne, Nov. 10–Dec. 10, 1934, cat. 16, as Flowers and Fruit, c. 1885.\n\nCleveland Museum of Art, The Flower in Art, Oct. 31–Dec. 1, 1935, no cat.\n\nToledo Museum of Art, Cezanne–Gauguin, Nov. 1–Dec. 13, 1936, cat. 17, as Flowers and Fruit, c. 1885.\n\nNew York, Durand–Ruel, Cézanne, Mar. 28–Apr. 19, 1938, cat. 12. \n\nSan Francisco, De Young Museum, California Palace of the Legion of Honor, Seven Centuries of Painting: A Loan Exhibition of Old and Modern Masters, Dec. 29, 1939–Jan. 28, 1940, cat. Y–105 (ill.), as Flowers and Fruit, c. 1885.\n\nNew York, Paul Rosenberg, Loan Exhibition of Paintings by Cézanne (1839–1906) for the Benefit of Fighting France, Nov. 19–Dec. 19, 1942, cat. 16 (ill.), as Vase de Tulipes (Vase of Tulips), 1890––94.\n\nBaltimore Museum of Art, Still Life and Flower Paintings, Nov. 2–Dec. 9, 1945, cat. 26, as Flowers and Fruit, c. 1885.\n\nNewark Museum, Flower Paintings by European Masters of the 19th and 20th Centuries, May 16–June 25, 1950, cat. 1 (ill.). \n\nArt Institute of Chicago, Cézanne, Paintings, Watercolors and Drawings: A Loan Exhibition, Feb. 7–Apr. 16, 1952, cat. 85 (ill.), as Still Life: Flowers and Fruit, 1890–94; New York, Metropolitan Museum of Art, Apr.4–May, 18 1952.\n\n\nNew York, Wildenstein and Co., Cézanne, Nov. 5–Dec. 5, 1959, cat. 38, as Vase de Tulipes, 1890–94.\n\nNew York, Wildenstein and Co., Olympia Progeny, Oct. 28–Nov. 27, 1965, cat. 70 (ill.), as Vase de Tulipes, 1890–94.\n\nWashington, DC, The Phillips Collection, Cézanne: An Exhibition in Honor of the Fiftieth Anniversary of the Phillips Collection, Feb. 27–Mar. 28, 1971, cat. 19 (ill.), as The Vase of Tulips, 1890–92; Art Institute of Chicago, Apr. 17–May 16, 1971; Museum of Fine Arts, Boston, June 1–July 3, 1971.\n\nTokyo, National Museum of Western Art, Paul Cézanne, Mar. 30May 19, 1974, cat. 45, as Vase de Tulipes, 1890–92; Kyoto Municipal Museum of Art, June 1–July 17, 1974 and Fukuoka Culture Center, July 24–Aug. 18, 1974.\n\nMadrid, Museo Español de Arte Contemporáneo, Paul Cezanne, Mar.–Apr. 1984, cat. 39, as Florero con tulipanes, 1890–1892.\n\nTokyo, The Seibu Museum of Art, The Impressionist Tradition: Masterpieces From The Art Institute of Chicago, Oct. 18–Dec. 17, 1985, cat. 40 (ill.), as Vase of Tulips, c. 1890–92; Fukuoka, Japan, Fukuoka Art Museum, Jan. 5–Feb. 2, 1986; Kyoto, Japan Kyoto Municipal Museum of Art, Mar. 4–Apr. 13, 1986.\n\nLeningrad [Saint Petersburg], Hermitage Museum, Ot Delakrua do Matissa: shedevry frantsuzskoĭ zhivopici XIX–nachala XX veka, iz Muieia Metropoliten v Niu–Ĭorke i Khudozhestvennogo Instituta v Chikago [From Delacroix to Matisse: Great paintings From the nineteenth century to the beginning of the twentieth century from the Metropolitan Museum of Art in New York and the Art Institute of Chicago], Mar. 15–May 19, 1988, cat. 34, as Vase of Tulips, c. 1890–92; Moscow, Pushkin State Museum of Fine Arts, June 10–July 30, 1988.\n\nNagaoka, Japan, Niiagata Prefectural Museum of Modern Art, Masterworks of Modern Art from the Art Institute of Chicago, Apr. 20–May 29, 1994, cat. 15 (ill.), as The Vase of Tulips, 1890/92; Nagoya, Japan, Aichi Prefectural Museum of Art, June 10–July 24, 1994; Yokohama, Japan, Yokohama Museum of Art, Aug. 6–Sept. 25, 1994 (Organized by Asahi Shimbun, Tokyo).\n\nFort Worth, Tex., Kimbell Museum of Art, The Impressionists: Master Paintings from the Art Institute of Chicago, June 29–Nov. 2, 2008, cat. 66 (ill.).\n\nArt Institute of Chicago, Cezanne, May 15–Sept. 5, 2022, cat. 65; London, Tate, Oct. 5, 2022–Mar. 12, 2023 [Chicago only].",
+  "provenance_text": "Victor Chocquet (1821–1891), Paris; by descent to his wife, Mme. Chocquet (née Marie Buisson; died 1899), Paris; sold, Chocquet Collection, Galerie Georges Petit, Paris, July 4–5, 1899, lot 13, as Fleur et Fruits for 1,300 francs to Durand–Ruel; Galerie Durand–Ruel, Paris and New York [see annotated sale catalogue, the Art Institute of Chicago and Gazette de l’Hôtel Drouot, 4 July 1899; Durand–Ruel stock no. 8154: Cézanne, Fleurs et Fruits 1880, based on label on reverse and information on Registrar Archival Card]. Annie S. Coburn (Mrs. Lewis L. Coburn; 1856–1932), Chicago, May 19, 1924; bequeathed to the Art Institute of Chicago, 1933.",
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 14,
+  "fiscal_year": 1940,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 0,
+  "color": {
+   "h": 175,
+   "l": 47,
+   "s": 4,
+   "percentage": 0.003340783826320293,
+   "population": 2513
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": true,
+  "on_loan_display": null,
+  "gallery_title": "Gallery 248",
+  "gallery_id": 2147479698,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 40482,
+  "artist_title": "Paul Cezanne",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   40482
+  ],
+  "artist_titles": [
+   "Paul Cezanne"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "oil on canvas",
+   "oil painting",
+   "Post-Impressionism",
+   "oil paint (paint)",
+   "Century of Progress",
+   "oil paintings (visual works)",
+   "paint",
+   "french",
+   "canvas",
+   "paint",
+   "painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "19th century",
+   "flowers",
+   "fruit",
+   "oranges",
+   "table",
+   "tulips",
+   "vase",
+   "painting",
+   "european painting",
+   "still life",
+   "world's fairs",
+   "Chicago World's Fairs"
+  ],
+  "style_id": "TM-7547",
+  "style_title": "Post-Impressionism",
+  "alt_style_ids": [
+   "TM-13203"
+  ],
+  "style_ids": [
+   "TM-7547",
+   "TM-13203"
+  ],
+  "style_titles": [
+   "Post-Impressionism",
+   "19th century"
+  ],
+  "classification_id": "TM-66",
+  "classification_title": "oil on canvas",
+  "alt_classification_ids": [
+   "TM-78",
+   "TM-10387",
+   "TM-14976",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-66",
+   "TM-78",
+   "TM-10387",
+   "TM-14976",
+   "TM-9",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "oil on canvas",
+   "oil paintings (visual works)",
+   "paint",
+   "french",
+   "painting",
+   "european painting"
+  ],
+  "subject_id": "TM-12169",
+  "alt_subject_ids": [
+   "TM-10482",
+   "TM-11204",
+   "TM-12820",
+   "TM-14175",
+   "TM-11856",
+   "TM-14155",
+   "TM-8937",
+   "TM-11299",
+   "TM-12176"
+  ],
+  "subject_ids": [
+   "TM-12169",
+   "TM-10482",
+   "TM-11204",
+   "TM-12820",
+   "TM-14175",
+   "TM-11856",
+   "TM-14155",
+   "TM-8937",
+   "TM-11299",
+   "TM-12176"
+  ],
+  "subject_titles": [
+   "Century of Progress",
+   "flowers",
+   "fruit",
+   "oranges",
+   "table",
+   "tulips",
+   "vase",
+   "still life",
+   "world's fairs",
+   "Chicago World's Fairs"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "canvas",
+   "paint",
+   "painting"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques"
+  ],
+  "theme_titles": [],
+  "image_id": "96f23681-9701-a668-5c3f-6ffa951f7ecc",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1933.423"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "The Vase of Tulips"
+    ],
+    "weight": 12546,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-09-11T17:36:09-05:00",
+  "updated_at": "2026-12-07T23:20:34-06:00",
+  "timestamp": "2026-12-08T06:31:02-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

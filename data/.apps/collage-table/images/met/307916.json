@@ -1,0 +1,81 @@
+{
+ "objectID": 307916,
+ "isHighlight": false,
+ "accessionNumber": "28.64.10",
+ "accessionYear": "1928",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/ao/original/70700.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ao/web-large/70700.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "The Michael C. Rockefeller Wing",
+ "objectName": "Textile fragment",
+ "title": "Tapestry Fragment",
+ "culture": "Peru; central coast (?)",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "10th–15th century",
+ "objectBeginDate": 900,
+ "objectEndDate": 1500,
+ "medium": "Camelid hair",
+ "dimensions": "Overall: 3 3/4 x 12 1/2 in. (9.53 x 31.75 cm)\r\nOther: 3 3/4 in. (9.53 cm)",
+ "measurements": [
+  {
+   "elementName": "Other",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Width": 9.53
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Depth": 31.75,
+    "Width": 9.53
+   }
+  }
+ ],
+ "creditLine": "Rogers Fund, 1928",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "Peru",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Woven",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2020-09-16T18:35:19.457Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/307916",
+ "tags": [
+  {
+   "term": "Animals",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300249525",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q729"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

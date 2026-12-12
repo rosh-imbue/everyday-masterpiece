@@ -1,0 +1,244 @@
+{
+ "data": {
+  "id": 39146,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/39146",
+  "is_boosted": false,
+  "title": "Windrush",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAJ6ZeKWcfaaef6mgf6qgf6SdgaeegKieg6qhg6uihK2jha6kiK+ki7Clh7Cliq+lk62nla2llq6mma6pmbCnmrOpnbSrnrisn7SupLmvpLexobqzo7q1pby1p7+2p7+3qbm0rrm1r723sQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhwJBFMqlEQJuGwuAgeDoCRKIw+HAWBwAjoBFlKJDLAxMEADs=",
+   "width": 3000,
+   "height": 2131,
+   "alt_text": "A work made of cotton, plain weave; block printed."
+  },
+  "main_reference_number": "1972.389",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1883,
+  "date_end": 1883,
+  "date_display": "Design 1883, made 1917–25",
+  "date_qualifier_title": "Copyrighted",
+  "date_qualifier_id": 18,
+  "artist_display": "Designed by William Morris (English, 1834–1896)\nProduced by Morris & Co., London (English, 1875–1940)\nMerton Abbey, London (English, 1881–1940)",
+  "place_of_origin": "England",
+  "description": null,
+  "short_description": null,
+  "dimensions": "66 × 97.1 cm (26 × 38 1/4 in.); Repeat: 57.1 × 44.5 cm (22 3/8 × 17 1/2 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 97,
+    "height": 66,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": null,
+    "width": 44,
+    "height": 57,
+    "diameter": null,
+    "clarification": "Repeat"
+   }
+  ],
+  "medium_display": "Cotton, plain weave; block printed",
+  "inscriptions": "Label (detached): MORRIS & COMPANY, DECORATORS, LTD. 17. George Street, Hanover Square, London, W.1. / No. 5975 / Windrush / Colours Green / Width 36 inches / Price 5/11 yard / PLEASE RETURN ALL PATTERNS. / 3431",
+  "credit_line": "Purchased with funds provided by Mrs. Theodore D. Tieken",
+  "catalogue_display": null,
+  "publication_history": "Martha Tedeschi, “Forward,” Art Institute of Chicago Museum Studieas, 18, 2 (1992), 108-111, fig. 2.",
+  "exhibition_history": "Art Institute of Chicago, European Decorative Arts, Gallery 50, South Wall, May 17- Sept. 13, 2002.",
+  "provenance_text": "Cora Ginsburg, LLC, New York, by Apr. 13, 1972 [Incoming receipt RX8579, Apr. 13, 1972; copy in curatorial file]; sold to the Art Institute of Chicago, 1972.",
+  "edition": null,
+  "publishing_verification_level": "Web Everything",
+  "internal_department_id": 4,
+  "fiscal_year": null,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 24.468,
+  "color": {
+   "h": 39,
+   "l": 57,
+   "s": 83,
+   "percentage": 0.0007921466580322681,
+   "population": 4
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Textile",
+  "artwork_type_id": 5,
+  "department_title": "Textiles",
+  "department_id": "PC-14",
+  "artist_id": 35845,
+  "artist_title": "William Morris",
+  "alt_artist_ids": [
+   60146,
+   86315
+  ],
+  "artist_ids": [
+   35845,
+   60146,
+   86315
+  ],
+  "artist_titles": [
+   "William Morris",
+   "Morris & Co.",
+   "Merton Abbey Works"
+  ],
+  "category_ids": [
+   "PC-14"
+  ],
+  "category_titles": [
+   "Textiles"
+  ],
+  "term_titles": [
+   "cotton (textile)",
+   "block printing",
+   "textile",
+   "Arts and Crafts Movement",
+   "foliage",
+   "weaving - printed",
+   "plain weaving",
+   "british",
+   "19th century",
+   "20th Century",
+   "British Arts and Crafts Movement",
+   "floral",
+   "botanical",
+   "natural dye"
+  ],
+  "style_id": "TM-7569",
+  "style_title": "Arts and Crafts Movement",
+  "alt_style_ids": [
+   "TM-14197",
+   "TM-13203",
+   "TM-13130",
+   "TM-14957"
+  ],
+  "style_ids": [
+   "TM-7569",
+   "TM-14197",
+   "TM-13203",
+   "TM-13130",
+   "TM-14957"
+  ],
+  "style_titles": [
+   "Arts and Crafts Movement",
+   "british",
+   "19th century",
+   "20th Century",
+   "British Arts and Crafts Movement"
+  ],
+  "classification_id": "TM-69",
+  "classification_title": "textile",
+  "alt_classification_ids": [
+   "TM-353"
+  ],
+  "classification_ids": [
+   "TM-69",
+   "TM-353"
+  ],
+  "classification_titles": [
+   "textile",
+   "weaving - printed"
+  ],
+  "subject_id": "TM-11206",
+  "alt_subject_ids": [
+   "TM-12217",
+   "TM-14978"
+  ],
+  "subject_ids": [
+   "TM-11206",
+   "TM-12217",
+   "TM-14978"
+  ],
+  "subject_titles": [
+   "foliage",
+   "floral",
+   "botanical"
+  ],
+  "material_id": "TM-2578",
+  "alt_material_ids": [
+   "TM-3407"
+  ],
+  "material_ids": [
+   "TM-2578",
+   "TM-3407"
+  ],
+  "material_titles": [
+   "cotton (textile)",
+   "natural dye"
+  ],
+  "technique_id": "TM-3942",
+  "alt_technique_ids": [
+   "TM-10513"
+  ],
+  "technique_ids": [
+   "TM-3942",
+   "TM-10513"
+  ],
+  "technique_titles": [
+   "block printing",
+   "plain weaving"
+  ],
+  "theme_titles": [],
+  "image_id": "ccbdf402-408d-5e53-ab9c-653ebab3edaf",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1972.389"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Windrush"
+    ],
+    "weight": 306,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-10-13T15:42:07-05:00",
+  "updated_at": "2026-10-22T14:35:03-05:00",
+  "timestamp": "2026-12-08T06:30:20-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "1170066891_object",
+ "created": "2020-03-21T21:21:55Z",
+ "modified": "2025-07-11T17:57:29Z",
+ "acquisition_date": "1984-01-01T00:00:00Z",
+ "acquisition_date_precision": "1984-12-31",
+ "materials": [
+  "plaster"
+ ],
+ "object_names": [
+  {
+   "name": "Statue"
+  }
+ ],
+ "techniques": [
+  "Plaster cast"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KAS2367",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KAS2367",
+ "frontend_url": "https://open.smk.dk/artwork/image/KAS2367",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KAS2367",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KAS2367",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KAS2367",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 862,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/f83c2652-d187-455f-afe2-77cd676b01e8.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/f83c2652-d187-455f-afe2-77cd676b01e8.jpg",
+ "colors": [
+  "#111111",
+  "#222222",
+  "#eeeeee",
+  "#000000",
+  "#cccccc",
+  "#666666"
+ ],
+ "suggested_bg_color": [
+  "#666666"
+ ],
+ "entropy": 8.998267,
+ "contrast": 5.4557314,
+ "colortemp": 3.1102805,
+ "brightness": 3.5077806,
+ "titles": [
+  {
+   "title": "Venstre arm af Den borghesiske Fægter",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Unknown"
+ ],
+ "original": [
+  {
+   "object_number": "ORIG3509",
+   "titles": [
+    ""
+   ],
+   "technique": [
+    "Marble"
+   ],
+   "notes": [
+    "Se KAS 499 for litt."
+   ],
+   "object_history_note": [
+    "Italien, Anzio, begyndelsen af 17. årh. Ex Borghese 1808"
+   ],
+   "production_date_notes": [
+    "Ca. 100 f.Kr.",
+    "Græsk, hellenistisk",
+    "Romersk kopi ?"
+   ]
+  }
+ ]
+}

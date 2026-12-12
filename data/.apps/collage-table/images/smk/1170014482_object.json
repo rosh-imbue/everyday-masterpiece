@@ -1,0 +1,130 @@
+{
+ "id": "1170014482_object",
+ "created": "2020-03-21T11:13:36Z",
+ "modified": "2026-09-03T10:47:10Z",
+ "acquisition_date": "1662-01-01T00:00:00Z",
+ "acquisition_date_precision": "1887-12-31",
+ "dimensions": [
+  {
+   "part": "plademaal",
+   "type": "height",
+   "unit": "mm",
+   "value": "456"
+  },
+  {
+   "part": "plademaal",
+   "type": "width",
+   "unit": "mm",
+   "value": "276"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "The Illustrated Bartsch 45, Italian Masters of the Seventeenth Century, Capitelli, Bassiano, Podesta, Carpioni, Gimignani, Testa m.fl.",
+   "author": "Mark Carter Leach",
+   "notes": "5",
+   "shelfmark": "C 36229",
+   "year_of_publication": "1982"
+  },
+  {
+   "title": "The Illustrated Bartsch 45, Commentary, Italian Masters of the Seventeenth Century",
+   "author": "Paolo Bellini",
+   "notes": ".005 S2",
+   "shelfmark": "C 36230",
+   "year_of_publication": "1990"
+  },
+  {
+   "title": "The etchings of Salvator Rosa",
+   "author": "Richard W. Wallace",
+   "notes": "103",
+   "shelfmark": "47360",
+   "year_of_publication": "1979"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "\"Salvator Rosa. Inu. Scul.\"",
+   "type": "signature"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Engraving"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Rosa, Salvator",
+   "creator_forename": "Salvator",
+   "creator_surname": "Rosa",
+   "creator_date_of_birth": "1615-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1673-03-15T00:00:00.000Z",
+   "creator_nationality": "Italian",
+   "creator_gender": "MALE",
+   "creator_lref": "1893_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1661-01-01T00:00:00.000Z",
+   "end": "1662-01-01T00:00:00.000Z",
+   "period": "1661-1662"
+  }
+ ],
+ "related_objects": [
+  {
+   "notes": "Reproduceret efter museets maleri fra 1651 (KMS4113)"
+  }
+ ],
+ "techniques": [
+  "Etching and dry point"
+ ],
+ "titles": [
+  {
+   "title": "Diogenes casting away his bowl",
+   "language": "engelsk"
+  }
+ ],
+ "object_number": "KKSgb13525",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKSgb13525",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKSgb13525",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKSgb13525",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKSgb13525",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKSgb13525",
+ "print_state": [
+  "II"
+ ],
+ "production_dates_notes": [
+  "Værkdatering: 1661-1662"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1048,
+ "image_height": 1600,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/f57ef058-e52e-4dc0-a3b1-537292d48a81.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/f57ef058-e52e-4dc0-a3b1-537292d48a81.jpg",
+ "colors": [
+  "#ffe7c9",
+  "#bed69f",
+  "#777777",
+  "#888888"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 9.792211,
+ "contrast": 3.2386842,
+ "saturation": 1.856362,
+ "colortemp": 3.5912058,
+ "brightness": 7.310744,
+ "has_text": true,
+ "artist": [
+  "Salvator Rosa"
+ ]
+}

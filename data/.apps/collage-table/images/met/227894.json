@@ -1,0 +1,94 @@
+{
+ "objectID": 227894,
+ "isHighlight": false,
+ "accessionNumber": "56.54.4",
+ "accessionYear": "1956",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/161172.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/161172.jpg",
+ "additionalImages": [],
+ "constituents": null,
+ "department": "European Sculpture and Decorative Arts",
+ "objectName": "Tapestry",
+ "title": "Verdure with animals and landscapes",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "",
+ "artistPrefix": "",
+ "artistDisplayName": "",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "ca. 1600",
+ "objectBeginDate": 1595,
+ "objectEndDate": 1605,
+ "medium": "Wool (9-11 warps per inch, 4-5 per cm.)",
+ "dimensions": "H. 86 x W. 85 inches (218.4 x 215.9 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 218.4,
+    "Width": 215.9
+   }
+  }
+ ],
+ "creditLine": "Gift of Lady Maud E. Marriot, Mrs. Margaret D. Ryan, Roger W. Kahn and Gilbert W. Kahn, children of the late Otto H. Kahn and Addie W. Kahn, 1956",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Tapestries",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2021-04-06T04:41:04.967Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/227894",
+ "tags": [
+  {
+   "term": "Birds",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+  },
+  {
+   "term": "Dragons",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300375726",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q7559"
+  },
+  {
+   "term": "Foxes",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300266520",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8331"
+  },
+  {
+   "term": "Leopards",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300310390",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q34706"
+  },
+  {
+   "term": "Lions",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300310388",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q140"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

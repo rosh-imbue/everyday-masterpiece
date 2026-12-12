@@ -1,0 +1,290 @@
+{
+ "id": 93239,
+ "accession_number": "1926.1664",
+ "share_license_status": "CC0",
+ "tombstone": "Still Life, c. 1924. Preston Dickinson (American, 1891–1930). Oil on canvas; framed: 75.5 x 91 x 5.5 cm (29 3/4 x 35 13/16 x 2 3/16 in.); unframed: 61.2 x 76.5 cm (24 1/8 x 30 1/8 in.). The Cleveland Museum of Art, Hinman B. Hurlbut Collection, 1926.1664",
+ "current_location": null,
+ "title": "Still Life",
+ "creation_date": "c. 1924",
+ "creation_date_earliest": 1919,
+ "creation_date_latest": 1929,
+ "artists_tags": [
+  "LGBTQ+ (after 1900)",
+  "male"
+ ],
+ "culture": [
+  "United States"
+ ],
+ "technique": "oil on canvas",
+ "support_materials": [],
+ "department": "American Painting and Sculpture",
+ "collection": "American - Painting",
+ "type": "Painting",
+ "measurements": "Framed: 75.5 x 91 x 5.5 cm (29 3/4 x 35 13/16 x 2 3/16 in.); Unframed: 61.2 x 76.5 cm (24 1/8 x 30 1/8 in.)",
+ "dimensions": {
+  "framed": {
+   "height": 0.755,
+   "height_inch": 29,
+   "height_inch_fraction": 0.75,
+   "width": 0.91,
+   "width_inch": 35,
+   "width_inch_fraction": 0.8125,
+   "depth": 0.055,
+   "depth_inch": 2,
+   "depth_inch_fraction": 0.1875
+  },
+  "unframed": {
+   "height": 0.612,
+   "height_inch": 24,
+   "height_inch_fraction": 0.125,
+   "width": 0.765,
+   "width_inch": 30,
+   "width_inch_fraction": 0.125
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [
+  {
+   "inscription": "signed lower right:  P. Dickinson",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 312517,
+    "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+    "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+    "opening_date": "1936-06-26T04:00:00"
+   },
+   {
+    "id": 312462,
+    "title": "Exhibition of American Painting from 1860 Until Today",
+    "description": "<i>Exhibition of American Painting from 1860 Until Today</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-October 4, 1937).",
+    "opening_date": "1937-06-23T04:00:00"
+   },
+   {
+    "id": 312341,
+    "title": "The Silver Jubilee Exhibition",
+    "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+    "opening_date": "1941-06-23T04:00:00"
+   },
+   {
+    "id": 311898,
+    "title": "35th Anniversary Exhibition",
+    "description": "<i>35th Anniversary Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-September 30, 1951).",
+    "opening_date": "1951-06-20T04:00:00"
+   },
+   {
+    "id": 310012,
+    "title": "The Magic of Still Life",
+    "description": "<i>The Magic of Still Life</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 4, 1986-February 1, 1987).",
+    "opening_date": "1986-11-04T05:00:00"
+   },
+   {
+    "id": 310243,
+    "title": "The Precisionist Aesthetic in American Art",
+    "description": "<i>The Precisionist Aesthetic in American Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 24-April 9, 1989).",
+    "opening_date": "1989-01-24T05:00:00"
+   },
+   {
+    "id": 311444,
+    "title": "Object Lessons: Cleveland Creates an Art Museum",
+    "description": "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+    "opening_date": "1991-06-07T04:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "Cleveland, OH, Cleveland Museum of Art, Sixth Exhibition of Contemporary American Painting (1926); no cat., see Bulletin of The Cleveland Museum of Art (June 1926).",
+    "opening_date": "1926-06-01T00:00:00"
+   },
+   {
+    "description": "New York, NY, Museum of Modern Art, Second Exhibition of Modern Art (1929); NOTE: another Still Life was reproduced as belonging to the CMA in a review of the show in Art News 28 (Part I, 14 December 1929), p. 7.",
+    "opening_date": "1929-12-01T00:00:00"
+   },
+   {
+    "description": "Cleveland, OH, Cleveland Museum of Art, 20th Anniversary Exhibition (1936), no. 353.",
+    "opening_date": "1936-01-01T00:00:00"
+   },
+   {
+    "description": "Cleveland, OH, Cleveland Museum of Art, Exhibition of American Painting from 1860 Until Today (1937), no. 49.",
+    "opening_date": "1937-01-01T00:00:00"
+   },
+   {
+    "description": "Akron, OH, Akron Art Institute, 40 American Painters (December 1945), cat. no. 35, ill. no. 35.",
+    "opening_date": "1945-12-01T00:00:00"
+   },
+   {
+    "description": "CMA:  Works from the Contemporary Collection, July 1-mid-October, 1969",
+    "opening_date": "1969-10-01T00:00:00"
+   },
+   {
+    "description": "Cleveland, OH, Cleveland Museum of Art, The Magic of Still Life (21 October 1986 - 8 March 1987), no catalogue; Gallery A.",
+    "opening_date": "1986-10-21T00:00:00"
+   },
+   {
+    "description": "Cleveland, OH, Cleveland Museum of Art, Fraernite: Artistic Relations Between France and America (21 July - 18 October 1987), no cat; Gallery A.",
+    "opening_date": "1987-07-21T00:00:00"
+   },
+   {
+    "description": "Cleveland, OH, Cleveland Museum of Art, Precisionist Aesthetic in American Art (24 January - 9 April 1989), Gallery J.",
+    "opening_date": "1989-01-24T00:00:00"
+   },
+   {
+    "description": "Cleveland, OH, Cleveland Museum of Art, Object Lessons: Cleveland Creates an Art Museum (7 June - 8 September 1991).",
+    "opening_date": "1991-06-07T00:00:00"
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "(Daniel Gallery, New York, bought by the Museum, 1926).",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [
+  "1603.1926",
+  "1664.1926"
+ ],
+ "did_you_know": "Commonly thought to be vegetables, eggplants are technically berries.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "Preston Dickinson’s composition presents a seemingly casual arrangement of eggplants and lemons amid a tabletop setting with a bowl, knife, and napkins. A loosely corked bottled beverage stands at left, and a lightly sketched chairback occupies an otherwise empty background.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q107563694",
+   "https://www.wikidata.org/wiki/Q60502133"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1926.1664-still-life"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "Milliken, William M. \"The Sixth Exhibition of Contemporary American Painting.\" <em>The Bulletin of the Cleveland Museum of Art.</em> 13:6 (June, 1926): 144-55.",
+   "page_number": "Reproduced: p. 146; Mentioned: pp. 149, 150",
+   "url": null
+  },
+  {
+   "citation": "G. U. \"Two Recent American Paintings Acquired for the Hinman B. Hurlbut Collection.\" <em>The Bulletin of the Cleveland Museum of Art.</em> 14:1 (January 1927): 9-11, 15.",
+   "page_number": "Mentioned: p. 10; Reproduced: p. 15",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+   "page_number": "Mentioned and Reproduced: cat. no. 552",
+   "url": "https://archive.org/details/CMAHandbook1958/page/n103"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+   "page_number": "Reproduced: p. 190",
+   "url": "https://archive.org/details/CMAHandbook1966/page/n214"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+   "page_number": "Reproduced: p. 190",
+   "url": "https://archive.org/details/CMAHandbook1969/page/n214"
+  },
+  {
+   "citation": "Hall, Jacqueline. \"Modern Art Debut in America Rocked Professionals, Public.\" <em>Columbus Dispatch,</em> 6 June 1973.",
+   "page_number": "Reproduced",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+   "page_number": "Reproduced: p. 237",
+   "url": "https://archive.org/details/CMAHandbook1978/page/n257"
+  },
+  {
+   "citation": "Cloudman, Ruth H. <em>Preston Dickinson, 1889-1930</em>. Lincoln, NE: Nebraska Art Association, 1979.",
+   "page_number": "Reproduced: p. 29, fig. 6",
+   "url": null
+  },
+  {
+   "citation": "Cleveland Museum of Art. <em>Handbook of The Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 1991.",
+   "page_number": "Reproduced: p. 148",
+   "url": null
+  },
+  {
+   "citation": "Chong, Alan. <em>European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue</em>. Cleveland, OH: Cleveland Museum of Art, 1993.",
+   "page_number": "Reproduced: p. 64",
+   "url": null
+  }
+ ],
+ "url": "https://clevelandart.org/art/1926.1664",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1926.1664/1926.1664_web.jpg",
+   "width": "1121",
+   "height": "893",
+   "filesize": "723892",
+   "filename": "1926.1664_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1926.1664/1926.1664_print.jpg",
+   "width": "3400",
+   "height": "2709",
+   "filesize": "5796196",
+   "filename": "1926.1664_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1926.1664/1926.1664_full.tif",
+   "width": "4690",
+   "height": "3738",
+   "filesize": "52630572",
+   "filename": "1926.1664_full.tif"
+  }
+ },
+ "alternate_images": [],
+ "creditline": "Hinman B. Hurlbut Collection",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 93239,
+ "creators": [
+  {
+   "id": 4007,
+   "description": "Preston Dickinson (American, 1891–1930)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1891",
+   "death_year": "1930",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1926-07-07T00:00:00",
+ "sortable_date": 1919,
+ "date_added_to_oa": 20261117,
+ "date_text": "c. 1924",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [],
+ "is_highlight": false,
+ "updated_at": "2026-11-17 12:58:01.534000"
+}

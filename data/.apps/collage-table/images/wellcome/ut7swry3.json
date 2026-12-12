@@ -1,0 +1,228 @@
+{
+ "production": [
+  {
+   "label": "London (106 Great Russell St.) : Atchley & Co., January 31st 1852.",
+   "agents": [
+    {
+     "label": "Atchley & Co.",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "January 31st 1852",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Production",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "London (106 Great Russell St.)",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : lithograph.",
+ "subjects": [
+  {
+   "label": "Steam",
+   "concepts": [
+    {
+     "id": "pprapann",
+     "label": "Steam",
+     "type": "Concept"
+    }
+   ],
+   "id": "pprapann",
+   "type": "Subject"
+  },
+  {
+   "label": "Clay",
+   "concepts": [
+    {
+     "id": "tqn99dzd",
+     "label": "Clay",
+     "type": "Concept"
+    }
+   ],
+   "id": "tqn99dzd",
+   "type": "Subject"
+  },
+  {
+   "label": "Tiles",
+   "concepts": [
+    {
+     "id": "gbsmvpqy",
+     "label": "Tiles",
+     "type": "Concept"
+    }
+   ],
+   "id": "gbsmvpqy",
+   "type": "Subject"
+  },
+  {
+   "label": "Bricks",
+   "concepts": [
+    {
+     "id": "whhzc3ry",
+     "label": "Bricks",
+     "type": "Concept"
+    }
+   ],
+   "id": "whhzc3ry",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>A steam-driven fireclay pug mill and extruding machine.</p>",
+ "items": [
+  {
+   "id": "qbz75zpd",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0024666EL/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0024666EL/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "ut7swry3",
+ "genres": [
+  {
+   "label": "Lithographs",
+   "concepts": [
+    {
+     "id": "fmydsuw2",
+     "label": "Lithography",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "title": "Clayton's patent tile, brick and pipe machine.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "fzhdhhbg",
+    "label": "Martin & Hood",
+    "type": "Organisation"
+   },
+   "roles": [
+    {
+     "label": "lithographer",
+     "type": "ContributionRole"
+    }
+   ],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "q5u3bpk9",
+    "label": "Light, Charles Julian, ca. 1833-1911",
+    "type": "Person"
+   },
+   "roles": [
+    {
+     "label": "artist",
+     "type": "ContributionRole"
+    }
+   ],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "46113i"
+}

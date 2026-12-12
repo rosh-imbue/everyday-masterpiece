@@ -1,0 +1,236 @@
+{
+ "production": [
+  {
+   "label": "[London], [1793?]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[1793?]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Production",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London],",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 drawing : pencil",
+ "subjects": [
+  {
+   "label": "Physiognomy",
+   "concepts": [
+    {
+     "id": "nwwg5mn3",
+     "label": "Physiognomy",
+     "type": "Concept"
+    }
+   ],
+   "id": "nwwg5mn3",
+   "type": "Subject"
+  },
+  {
+   "label": "Characters and characteristics",
+   "concepts": [
+    {
+     "id": "pncywd32",
+     "label": "Characters and characteristics",
+     "type": "Concept"
+    }
+   ],
+   "id": "pncywd32",
+   "type": "Subject"
+  },
+  {
+   "label": "Posture",
+   "concepts": [
+    {
+     "id": "ajsxqmh6",
+     "label": "Posture",
+     "type": "Concept"
+    }
+   ],
+   "id": "ajsxqmh6",
+   "type": "Subject"
+  },
+  {
+   "label": "Vases",
+   "concepts": [
+    {
+     "id": "cmkee5t3",
+     "label": "Vases",
+     "type": "Concept"
+    }
+   ],
+   "id": "cmkee5t3",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Thomas Holloway (1748-1827) supervised the artwork for the English version of the book. This included re-engraving many of the works from the original German and French publications. This series of designs (frame nos. 9326T-9551) are mostly preparations for the English version</p>\n<p>Connected with preparatory drawings for the English translation of J.C. Lavater's Essays on physiognomy, trans. H. Hunter, London: 1789-1798. This design has not been recognised among the published engravings</p>",
+ "items": [
+  {
+   "id": "vssrman7",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0009300ER/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0009300ER/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "us5hqba2",
+ "genres": [
+  {
+   "label": "Sketches",
+   "concepts": [
+    {
+     "id": "g6z838dd",
+     "label": "Sketches",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Pencil works",
+   "concepts": [
+    {
+     "id": "pu6yx4yp",
+     "label": "Pencil works",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Drawings",
+   "concepts": [
+    {
+     "id": "yf2kfvzy",
+     "label": "Drawings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Indistinct lettering on left hand side",
+ "title": "A woman kneeling, holding a vase. Drawing, c. 1793.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "mwryqb2r",
+    "label": "Johann Kaspar Lavater",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "n6cztkmx",
+    "label": "Thomas Holloway",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "31700i"
+}

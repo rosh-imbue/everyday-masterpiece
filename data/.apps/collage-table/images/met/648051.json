@@ -1,0 +1,100 @@
+{
+ "objectID": 648051,
+ "isHighlight": false,
+ "accessionNumber": "2014.257a, b",
+ "accessionYear": "2014",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP368600.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP368600.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/is/original/DP368601.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP368602.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP368603.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP358259.jpg",
+  "https://images.metmuseum.org/CRDImages/is/original/DP368599.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 134914,
+   "role": "Artist",
+   "name": "Muhammad Sadiq",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500116634",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q25344417",
+   "gender": ""
+  }
+ ],
+ "department": "Islamic Art",
+ "objectName": "Pen box",
+ "title": "Lacquer Pen Box",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Muhammad Sadiq",
+ "artistDisplayBio": "Iranian, active 1740–90s",
+ "artistSuffix": "",
+ "artistAlphaSort": "Muhammad Sadiq",
+ "artistNationality": "Iranian",
+ "artistBeginDate": "1715",
+ "artistEndDate": "1805",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q25344417",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500116634",
+ "objectDate": "probably 1793–94",
+ "objectBeginDate": 1791,
+ "objectEndDate": 1796,
+ "medium": "Papier-maché; painted and lacquered",
+ "dimensions": "H. 2 3/16 in. (5.5 cm)\r\nW. 12 3/16 in. (31 cm)\r\nD. 2 7/8 in. (7.2 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Depth": 7.2390146,
+    "Height": 5.5118113,
+    "Width": 53.848106
+   }
+  }
+ ],
+ "creditLine": "Purchase, Friends of Islamic Art Gifts, 2014",
+ "geographyType": "Country of Origin",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "Iran",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Lacquer",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-12-25T04:48:44.35Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/648051",
+ "tags": [
+  {
+   "term": "Birds",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+  },
+  {
+   "term": "Flowers",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+  },
+  {
+   "term": "Leaves",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300011892",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q33971"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

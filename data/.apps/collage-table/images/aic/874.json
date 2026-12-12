@@ -1,0 +1,292 @@
+{
+ "data": {
+  "id": 874,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/874",
+  "is_boosted": false,
+  "title": "Landscape",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBgAFAPQAADovDTgwD0c9F0g8F0E5HE1GH1JCH09GIU9EKFRFI1VGJFFJJlVJJVpIJGBRLmlYNnhkRXFkUnVnVHhqV39xXIduTIBuWIFwWYZxWYFzXoZ4Y4d4ZJGAbZ6NdwAAAAAAACH5BAAAAAAALAAAAAAGAAUAAAUYoJZFW8dRk2RhF0I4jXE8AxAISQUpBbOEADs=",
+   "width": 2829,
+   "height": 2250,
+   "alt_text": "Painting of linens drying on a fence in a field under a dark, overcast sky, a dirt road at left leading to a small village."
+  },
+  "main_reference_number": "1894.1037",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1890,
+  "date_end": 1900,
+  "date_display": "c. 1895",
+  "date_qualifier_title": null,
+  "date_qualifier_id": null,
+  "artist_display": "Jean Charles Cazin (French, 1841–1901)",
+  "place_of_origin": "France",
+  "description": null,
+  "short_description": null,
+  "dimensions": "32.4 × 41 cm (12 3/4 × 16 1/8 in.); Framed: 46.4 × 55.9 × 5.8 cm (18 1/4 × 22 × 2 1/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": null,
+    "width": 41,
+    "height": 32,
+    "diameter": null,
+    "clarification": null
+   },
+   {
+    "depth": 5,
+    "width": 55,
+    "height": 46,
+    "diameter": null,
+    "clarification": "Framed"
+   }
+  ],
+  "medium_display": "Oil on canvas",
+  "inscriptions": null,
+  "credit_line": "Henry Field Memorial Collection",
+  "catalogue_display": null,
+  "publication_history": null,
+  "exhibition_history": null,
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Basic",
+  "internal_department_id": 14,
+  "fiscal_year": 1894,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 25.6963,
+  "color": {
+   "h": 40,
+   "l": 31,
+   "s": 17,
+   "percentage": 0.03641808670686799,
+   "population": 206
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Painting",
+  "artwork_type_id": 1,
+  "department_title": "Painting and Sculpture of Europe",
+  "department_id": "PC-10",
+  "artist_id": 33896,
+  "artist_title": "Jean Charles Cazin",
+  "alt_artist_ids": [],
+  "artist_ids": [
+   33896
+  ],
+  "artist_titles": [
+   "Jean Charles Cazin"
+  ],
+  "category_ids": [
+   "PC-10"
+  ],
+  "category_titles": [
+   "Painting and Sculpture of Europe"
+  ],
+  "term_titles": [
+   "painting",
+   "oil paint (paint)",
+   "oil painting",
+   "19th century",
+   "landscape",
+   "village",
+   "french",
+   "oil on canvas",
+   "oil paintings (visual works)",
+   "paint",
+   "canvas",
+   "paint",
+   "painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "building",
+   "clothing",
+   "clouds",
+   "countryside",
+   "hills",
+   "labor",
+   "road",
+   "rocks",
+   "rural life",
+   "sky",
+   "structure",
+   "european painting"
+  ],
+  "style_id": "TM-13203",
+  "style_title": "19th century",
+  "alt_style_ids": [],
+  "style_ids": [
+   "TM-13203"
+  ],
+  "style_titles": [
+   "19th century"
+  ],
+  "classification_id": "TM-9",
+  "classification_title": "painting",
+  "alt_classification_ids": [
+   "TM-14976",
+   "TM-66",
+   "TM-78",
+   "TM-10387",
+   "TM-54"
+  ],
+  "classification_ids": [
+   "TM-9",
+   "TM-14976",
+   "TM-66",
+   "TM-78",
+   "TM-10387",
+   "TM-54"
+  ],
+  "classification_titles": [
+   "painting",
+   "french",
+   "oil on canvas",
+   "oil paintings (visual works)",
+   "paint",
+   "european painting"
+  ],
+  "subject_id": "TM-14145",
+  "alt_subject_ids": [
+   "TM-12717",
+   "TM-14683",
+   "TM-13438",
+   "TM-11222",
+   "TM-12243",
+   "TM-15366",
+   "TM-12464",
+   "TM-14244",
+   "TM-12407",
+   "TM-12814",
+   "TM-12468",
+   "TM-14996"
+  ],
+  "subject_ids": [
+   "TM-14145",
+   "TM-12717",
+   "TM-14683",
+   "TM-13438",
+   "TM-11222",
+   "TM-12243",
+   "TM-15366",
+   "TM-12464",
+   "TM-14244",
+   "TM-12407",
+   "TM-12814",
+   "TM-12468",
+   "TM-14996"
+  ],
+  "subject_titles": [
+   "landscape",
+   "village",
+   "building",
+   "clothing",
+   "clouds",
+   "countryside",
+   "hills",
+   "labor",
+   "road",
+   "rocks",
+   "rural life",
+   "sky",
+   "structure"
+  ],
+  "material_id": "TM-2451",
+  "alt_material_ids": [
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_ids": [
+   "TM-2451",
+   "TM-3124",
+   "TM-2577",
+   "TM-13502"
+  ],
+  "material_titles": [
+   "oil paint (paint)",
+   "canvas",
+   "paint",
+   "painting"
+  ],
+  "technique_id": "TM-4273",
+  "alt_technique_ids": [
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_ids": [
+   "TM-4273",
+   "TM-14210",
+   "TM-3891",
+   "TM-3971"
+  ],
+  "technique_titles": [
+   "oil painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques"
+  ],
+  "theme_titles": [],
+  "image_id": "3a34f988-f779-2e96-1786-8945b6b9c87d",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1894.1037"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Landscape"
+    ],
+    "weight": 89523,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-08-07T16:01:29-05:00",
+  "updated_at": "2026-10-22T16:04:32-05:00",
+  "timestamp": "2026-12-08T06:35:38-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

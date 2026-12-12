@@ -1,0 +1,83 @@
+{
+ "objectID": 387359,
+ "isHighlight": false,
+ "accessionNumber": "66.630.70",
+ "accessionYear": "1966",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP800846.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800846.jpg",
+ "additionalImages": [],
+ "constituents": [
+  {
+   "constituentID": 73914,
+   "role": "Artist",
+   "name": "Anonymous, French, 19th century",
+   "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500397994",
+   "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q4233718",
+   "gender": ""
+  }
+ ],
+ "department": "Drawings and Prints",
+ "objectName": "Drawing",
+ "title": "Two Carved-Wood Armchairs",
+ "culture": "",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Anonymous, French, 19th century",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "Anonymous, French, 19th century",
+ "artistNationality": "French",
+ "artistBeginDate": "1800",
+ "artistEndDate": "1900",
+ "artistGender": "",
+ "artistWikidata_URL": "https://www.wikidata.org/wiki/Q4233718",
+ "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500397994",
+ "objectDate": "19th century",
+ "objectBeginDate": 1800,
+ "objectEndDate": 1900,
+ "medium": "Pen and ink, wash and watercolor, with traces of graphite on laid paper",
+ "dimensions": "sheet: 8 1/4 x 10 3/4 in. (21 x 27.3 cm)",
+ "measurements": [
+  {
+   "elementName": "Sheet",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 21,
+    "Width": 27.3
+   }
+  }
+ ],
+ "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1966",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Drawings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-03-06T04:54:30Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/387359",
+ "tags": [
+  {
+   "term": "Chairs",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300037772",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q15026"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

@@ -1,0 +1,109 @@
+{
+ "id": "1170067900_object",
+ "created": "2020-03-21T21:29:42Z",
+ "modified": "2025-07-11T17:57:52Z",
+ "acquisition_date": "1907-01-01T00:00:00Z",
+ "acquisition_date_precision": "1907-12-31",
+ "dimensions": [
+  {
+   "notes": "750 x 1890 mm",
+   "part": "brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "75"
+  },
+  {
+   "notes": "750 x 1890 mm",
+   "part": "brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "189"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Alt dandser, tro mit Ord!",
+   "date_start": "2005-03-15T00:00:00.000Z",
+   "date_end": "2005-06-12T00:00:00.000Z",
+   "venue": "Thorvaldsens Museum"
+  },
+  {
+   "exhibition": "Alt dandser, tro mit Ord!",
+   "date_start": "2005-07-07T00:00:00.000Z",
+   "date_end": "2005-10-30T00:00:00.000Z",
+   "venue": "Fyns Kunstmuseum"
+  }
+ ],
+ "materials": [
+  "plaster"
+ ],
+ "object_names": [
+  {
+   "name": "Relief"
+  }
+ ],
+ "techniques": [
+  "Plaster cast"
+ ],
+ "titles": [
+  {
+   "title": "Borghese Dancers",
+   "language": "engelsk"
+  }
+ ],
+ "notes": [
+  "1924 deponeret i Statens Gymnastik Institut. Retur"
+ ],
+ "number_of_parts": 1,
+ "object_number": "KAS1429",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KAS1429",
+ "frontend_url": "https://open.smk.dk/artwork/image/KAS1429",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KAS1429",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KAS1429",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KAS1429",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "has_3d_file": false,
+ "has_image": true,
+ "image_width": 1600,
+ "image_height": 746,
+ "image_thumbnail": "https://api.smk.dk/api/v1/thumbnail/c7d26477-c150-4779-ad8f-2a722a1e70e0.jpg",
+ "image_native": "https://api.smk.dk/api/v1/thumbnail/c7d26477-c150-4779-ad8f-2a722a1e70e0.jpg",
+ "colors": [
+  "#999999",
+  "#888888"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 8.955389,
+ "contrast": 2.4669383,
+ "colortemp": 3.1102805,
+ "brightness": 6.0984497,
+ "artist": [
+  "Unknown"
+ ],
+ "original": [
+  {
+   "object_number": "ORIG637",
+   "titles": [
+    ""
+   ],
+   "technique": [
+    "Marble"
+   ],
+   "notes": [
+    "Hauser 1889, 46. - Cat. Sommaire des Marbres Antiques, Louvre, 1922, 85. - Charbonneaux 1963, 96. - Enc.Photo.de l'Art III fig. 256 A. - Bonn 1981 nr. 683. - Haskell & Penny 1982 nr. 29. - Bober & Rubinstein 1987 nr. 59a."
+   ],
+   "object_history_note": [
+    "Italien? Ex Borghese Coll. 1807"
+   ],
+   "production_date_notes": [
+    "199-001 f.Kr.",
+    "Græsk, hellenistisk",
+    "Romersk kopi"
+   ]
+  }
+ ]
+}

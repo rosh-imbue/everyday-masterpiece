@@ -1,0 +1,133 @@
+{
+ "id": "1170003041_object",
+ "created": "2020-03-21T08:57:21Z",
+ "modified": "2025-07-11T17:26:52Z",
+ "acquisition_date": "1903-01-01T00:00:00Z",
+ "acquisition_date_precision": "1903-12-31",
+ "dimensions": [
+  {
+   "part": "bladmaal",
+   "type": "diameter",
+   "unit": "mm",
+   "value": "108"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "The Illustrated Bartsch 8, Early German Artists, Master E.S., Schongauer, Monogrammists",
+   "author": "Jane C. Hutchison",
+   "notes": "9",
+   "shelfmark": "C 36174",
+   "year_of_publication": "1980"
+  },
+  {
+   "title": "Les marques de collections de dessins & d'estampes: marques estampillées et écrites de collections particulières et publiques",
+   "author": "Frits Lugt",
+   "notes": "906",
+   "shelfmark": "7027",
+   "year_of_publication": "1921-1956"
+  },
+  {
+   "title": "Hollstein's German engravings, etchings and woodcuts 1400-1700 (vol. XLIX), Ludwig Schongauer to Martin Schongauer",
+   "author": "Lothar Schmitt",
+   "notes": "19 copies n",
+   "shelfmark": "k1999-317",
+   "year_of_publication": "2000"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "Eduard Schultze ( - 1900), Lugt 906",
+   "language": "Danish",
+   "type": "collector's mark"
+  }
+ ],
+ "object_names": [
+  {
+   "name": "Copper engraving"
+  },
+  {
+   "name": "Print"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Schongauer, Martin",
+   "creator_forename": "Martin",
+   "creator_surname": "Schongauer",
+   "creator_date_of_birth": "1428-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1491-01-01T00:00:00.000Z",
+   "creator_nationality": "German",
+   "creator_gender": "MALE",
+   "creator_role": "copy after",
+   "creator_lref": "12502_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1480-01-01T00:00:00.000Z",
+   "end": "1500-01-01T00:00:00.000Z",
+   "period": "1480-1500"
+  }
+ ],
+ "techniques": [
+  "Copper engraving"
+ ],
+ "object_number": "KKS4730",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KKS4730",
+ "frontend_url": "https://open.smk.dk/artwork/image/KKS4730",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KKS4730",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KKS4730",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KKS4730",
+ "production_dates_notes": [
+  "Værkdatering: ca. 1480-1500?"
+ ],
+ "work_status": [
+  "part of a series"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/kh04dv062_kks4730.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/kh04dv062_kks4730.tif.jp2/info.json",
+ "image_width": 4772,
+ "image_height": 4671,
+ "image_size": 23068415,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/kh04dv062_kks4730.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9raDA0ZHYwNjJfa2tzNDczMC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTNDczMCIsIm51bSI6IiJ9XQ==/KKS4730.jpg",
+ "image_cropped": true,
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#ffffff",
+  "#999999",
+  "#555555",
+  "#444444"
+ ],
+ "suggested_bg_color": [
+  "#555555"
+ ],
+ "entropy": 8.644373,
+ "contrast": 4.444406,
+ "saturation": 0.71007,
+ "colortemp": 3.2603557,
+ "brightness": 7.326267,
+ "titles": [
+  {
+   "title": "Kristus i Getsemane have",
+   "type": "beskrivelse",
+   "language": "dansk"
+  },
+  {
+   "title": "Passionen",
+   "type": "serietitel",
+   "language": "dansk"
+  }
+ ],
+ "artist": [
+  "Unknown"
+ ]
+}

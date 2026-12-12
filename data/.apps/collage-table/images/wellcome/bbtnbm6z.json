@@ -1,0 +1,228 @@
+{
+ "production": [
+  {
+   "label": "[London (20 Threadneedle Street)] : [F.G. Moon], [1843]",
+   "agents": [
+    {
+     "label": "[F.G. Moon]",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "[1843]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "[London (20 Threadneedle Street)]",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : lithograph with tint plate, with watercolour and gum arabic.",
+ "subjects": [
+  {
+   "label": "Costume",
+   "concepts": [
+    {
+     "id": "ecudd397",
+     "label": "Costume",
+     "type": "Concept"
+    }
+   ],
+   "id": "ecudd397",
+   "type": "Subject"
+  },
+  {
+   "label": "Mountains",
+   "concepts": [
+    {
+     "id": "yauaqdpg",
+     "label": "Mountains",
+     "type": "Concept"
+    }
+   ],
+   "id": "yauaqdpg",
+   "type": "Subject"
+  },
+  {
+   "label": "Monasteries",
+   "concepts": [
+    {
+     "id": "denvexus",
+     "label": "Monasteries",
+     "type": "Concept"
+    }
+   ],
+   "id": "denvexus",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "xe9w43d9",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0049462/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0049462/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "bbtnbm6z",
+ "genres": [
+  {
+   "label": "Landscape prints",
+   "concepts": [
+    {
+     "id": "k6rfqwv8",
+     "label": "Landscape prints",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Travel sketches",
+   "concepts": [
+    {
+     "id": "yy9fbbba",
+     "label": "Travel sketches",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Lithographs",
+   "concepts": [
+    {
+     "id": "fmydsuw2",
+     "label": "Lithography",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Convent of St. Saba. April 4th 1839 ; David Roberts R.A.\n\nBears number in pencil  : 51",
+ "title": "Mountains with the monastery of St. Saba. Coloured lithograph by Louis Haghe after David Roberts, 1843.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "hrarn4db",
+    "label": "David Roberts",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": true,
+   "type": "Contributor"
+  },
+  {
+   "agent": {
+    "id": "ew37nmst",
+    "label": "Louis Haghe",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "36347i"
+}

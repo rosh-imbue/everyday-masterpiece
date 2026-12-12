@@ -1,0 +1,138 @@
+{
+ "id": "1170091857_object",
+ "created": "2020-03-22T02:08:29Z",
+ "modified": "2026-10-09T08:25:16Z",
+ "collection": [
+  ""
+ ],
+ "acquisition_date": "1763-01-01T00:00:00Z",
+ "acquisition_date_precision": "1763-12-31",
+ "dimensions": [
+  {
+   "notes": "225 x 165 mm",
+   "part": "Netto",
+   "type": "height",
+   "unit": "cm",
+   "value": "22.5"
+  },
+  {
+   "notes": "225 x 165 mm",
+   "part": "Netto",
+   "type": "width",
+   "unit": "cm",
+   "value": "16.5"
+  }
+ ],
+ "documentation": [
+  {
+   "title": "Beschreibendes und kritisches Verzeichnis der Werke der hervorragendsten Holländischen Maler des XVII Jahrhunderts",
+   "author": "Cornelis Hofstede de Groot",
+   "notes": "vol. X (1928): nr. 314",
+   "shelfmark": "2119",
+   "year_of_publication": "1907-28"
+  },
+  {
+   "title": "Frans van Mieris (1635-1681) The Elder",
+   "author": "Otto Naumann",
+   "notes": "vol. II: kat. B16: \"Possibly by Eglon van der Neer\"",
+   "shelfmark": "64584",
+   "year_of_publication": "cop. 1981"
+  }
+ ],
+ "inscriptions": [
+  {
+   "content": "[Ifgl. gammel opgivelse, på cornichen:] F v Mieris",
+   "type": "signature"
+  }
+ ],
+ "materials": [
+  "copper"
+ ],
+ "object_names": [
+  {
+   "name": "Painting"
+  }
+ ],
+ "production": [
+  {
+   "creator": "Mieris (I), Frans van",
+   "creator_forename": "Frans van",
+   "creator_surname": "Mieris (I)",
+   "creator_date_of_birth": "1635-01-01T00:00:00.000Z",
+   "creator_date_of_death": "1681-01-01T00:00:00.000Z",
+   "creator_nationality": "Dutch",
+   "creator_gender": "MALE",
+   "creator_lref": "922_person"
+  }
+ ],
+ "production_date": [
+  {
+   "start": "1650-01-01T00:00:00.000Z",
+   "end": "1681-12-31T00:00:00.000Z",
+   "period": "1650-1681"
+  }
+ ],
+ "techniques": [
+  "Oil on copper"
+ ],
+ "titles": [
+  {
+   "title": "Portrait of a Lady",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KMSsp563",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KMSsp563",
+ "frontend_url": "https://open.smk.dk/artwork/image/KMSsp563",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KMSsp563",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KMSsp563",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KMSsp563",
+ "production_dates_notes": [
+  "Værkdatering"
+ ],
+ "work_status": [
+  "pendant"
+ ],
+ "shape": [
+  "rounded"
+ ],
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/5d86p362q_kmssp563.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/5d86p362q_kmssp563.tif.jp2/info.json",
+ "image_width": 4724,
+ "image_height": 6193,
+ "image_size": 30273313,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/5d86p362q_kmssp563.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi81ZDg2cDM2MnFfa21zc3A1NjMudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNU3NwNTYzIiwibnVtIjoiIn1d/KMSsp563.jpg",
+ "image_cropped": true,
+ "image_orientation": "portrait",
+ "image_hq": true,
+ "has_3d_file": false,
+ "has_image": true,
+ "colors": [
+  "#140604",
+  "#111111",
+  "#080614",
+  "#77733d",
+  "#593d1c",
+  "#9abe5e",
+  "#fcaa6b",
+  "#795025",
+  "#777777"
+ ],
+ "suggested_bg_color": [
+  "#777777"
+ ],
+ "entropy": 9.296174,
+ "contrast": 3.40388,
+ "saturation": 2.8238616,
+ "colortemp": 4.755792,
+ "brightness": 3.3935559,
+ "artist": [
+  "Frans van Mieris (I)"
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "objectID": 49001,
+ "isHighlight": false,
+ "accessionNumber": "1984.347",
+ "accessionYear": "1984",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP-36542-002.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP-36542-002.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/as/original/DP-36542-001.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 216662,
+   "role": "Artist",
+   "name": "Painted and inscribed by Rai San’yō 頼山陽",
+   "constituentULAN_URL": "",
+   "constituentWikidata_URL": "",
+   "gender": ""
+  }
+ ],
+ "department": "Asian Art",
+ "objectName": "Hanging scroll",
+ "title": "Cherry Blossoms at Yoshino",
+ "culture": "Japan",
+ "period": "Edo period (1615–1868)",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "Painted and inscribed by",
+ "artistDisplayName": "Rai San’yō 頼山陽",
+ "artistDisplayBio": "Japanese, 1780–1832",
+ "artistSuffix": "",
+ "artistAlphaSort": "Rai San’yō 頼山陽",
+ "artistNationality": "Japanese",
+ "artistBeginDate": "1780",
+ "artistEndDate": "1832",
+ "artistGender": "",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "19th century",
+ "objectBeginDate": 1800,
+ "objectEndDate": 1832,
+ "medium": "Hanging scroll; ink on paper",
+ "dimensions": "18 1/2 x 11 5/16 in. (47 x 28.7 cm)",
+ "measurements": [
+  {
+   "elementName": "Other",
+   "elementDescription": "Entire scroll",
+   "elementMeasurements": {
+    "Height": 154.3,
+    "Width": 38.9
+   }
+  },
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 47,
+    "Width": 28.7
+   }
+  }
+ ],
+ "creditLine": "Purchase, Bequest of John L. Cadwalader, Gift of Mrs. Russell Sage, and Charles Stewart Smith Collection, Gift of Mrs. Charles Stewart Smith, Charles Stewart Smith Jr., and Howard Caswell Smith, in memory of Charles Stewart Smith, by exchange, 1984",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Paintings",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2026-02-28T04:58:01.027Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/49001",
+ "tags": [
+  {
+   "term": "Mountains",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300008795",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q8502"
+  },
+  {
+   "term": "Landscapes",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163"
+  }
+ ],
+ "objectWikidata_URL": "https://www.wikidata.org/wiki/Q78831599",
+ "isTimelineWork": false,
+ "GalleryNumber": ""
+}

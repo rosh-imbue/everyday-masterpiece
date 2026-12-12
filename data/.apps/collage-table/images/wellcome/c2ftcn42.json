@@ -1,0 +1,269 @@
+{
+ "production": [
+  {
+   "label": "London (53 Fleet Street) : Robt. Sayer, 10 April 1787.",
+   "agents": [
+    {
+     "label": "Robt. Sayer",
+     "type": "Agent"
+    }
+   ],
+   "dates": [
+    {
+     "label": "10 April 1787",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "London (53 Fleet Street)",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : mezzotint ; platemark 35.2 x 25 cm",
+ "subjects": [
+  {
+   "label": "History, 18th Century",
+   "concepts": [
+    {
+     "id": "nhvtuf2z",
+     "label": "History, 18th Century",
+     "type": "Period"
+    }
+   ],
+   "id": "nhvtuf2z",
+   "type": "Subject"
+  },
+  {
+   "label": "Physicians, Women",
+   "concepts": [
+    {
+     "id": "uvxv6mq4",
+     "label": "Physicians, Women",
+     "type": "Concept"
+    }
+   ],
+   "id": "uvxv6mq4",
+   "type": "Subject"
+  },
+  {
+   "label": "Medicine, Rural",
+   "concepts": [
+    {
+     "id": "xeakkr3p",
+     "label": "Medicine, Rural",
+     "type": "Concept"
+    }
+   ],
+   "id": "xeakkr3p",
+   "type": "Subject"
+  },
+  {
+   "label": "Costume",
+   "concepts": [
+    {
+     "id": "ecudd397",
+     "label": "Costume",
+     "type": "Concept"
+    }
+   ],
+   "id": "ecudd397",
+   "type": "Subject"
+  },
+  {
+   "label": "Crutches",
+   "concepts": [
+    {
+     "id": "v8kbmcuq",
+     "label": "Crutches",
+     "type": "Concept"
+    }
+   ],
+   "id": "v8kbmcuq",
+   "type": "Subject"
+  },
+  {
+   "label": "Cats",
+   "concepts": [
+    {
+     "id": "tyf8xts4",
+     "label": "Cats",
+     "type": "Concept"
+    }
+   ],
+   "id": "tyf8xts4",
+   "type": "Subject"
+  },
+  {
+   "label": "Bandages",
+   "concepts": [
+    {
+     "id": "b797eb27",
+     "label": "Bandages",
+     "type": "Concept"
+    }
+   ],
+   "id": "b797eb27",
+   "type": "Subject"
+  },
+  {
+   "label": "Medicine bottles",
+   "concepts": [
+    {
+     "id": "crkps99c",
+     "label": "Medicine bottles",
+     "type": "Concept"
+    }
+   ],
+   "id": "crkps99c",
+   "type": "Subject"
+  },
+  {
+   "label": "Eyeglasses",
+   "concepts": [
+    {
+     "id": "cefb6csx",
+     "label": "Eyeglasses",
+     "type": "Concept"
+    }
+   ],
+   "id": "cefb6csx",
+   "type": "Subject"
+  },
+  {
+   "label": "Great Britain",
+   "concepts": [
+    {
+     "id": "yqx3n2rz",
+     "label": "Great Britain",
+     "type": "Place"
+    }
+   ],
+   "id": "yqx3n2rz",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "uwchmfd3",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0016021/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0016021/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "c2ftcn42",
+ "genres": [
+  {
+   "label": "Mezzotints",
+   "concepts": [
+    {
+     "id": "kayu55xf",
+     "label": "Mezzotint engraving",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "The village doctress.\n\nBears number lower right : 218",
+ "title": "A woman doctor bandaging a young woman's hand. Mezzotint, 1787.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "21590i"
+}

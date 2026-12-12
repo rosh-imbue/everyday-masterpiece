@@ -1,0 +1,229 @@
+{
+ "production": [],
+ "physicalDescription": "1 drawing : gouache, with gold",
+ "subjects": [
+  {
+   "label": "Dancers",
+   "concepts": [
+    {
+     "id": "vmd437bm",
+     "label": "Dancers",
+     "type": "Concept"
+    }
+   ],
+   "id": "vmd437bm",
+   "type": "Subject"
+  },
+  {
+   "label": "Dancing",
+   "concepts": [
+    {
+     "id": "y224sdp9",
+     "label": "Dancing",
+     "type": "Concept"
+    }
+   ],
+   "id": "y224sdp9",
+   "type": "Subject"
+  },
+  {
+   "label": "Entertainers",
+   "concepts": [
+    {
+     "id": "nhgsv6gx",
+     "label": "Entertainers",
+     "type": "Concept"
+    }
+   ],
+   "id": "nhgsv6gx",
+   "type": "Subject"
+  },
+  {
+   "label": "Musical instruments",
+   "concepts": [
+    {
+     "id": "jpxds7v8",
+     "label": "Musical instruments",
+     "type": "Concept"
+    }
+   ],
+   "id": "jpxds7v8",
+   "type": "Subject"
+  },
+  {
+   "label": "Music",
+   "concepts": [
+    {
+     "id": "p3z68rrs",
+     "label": "Music",
+     "type": "Concept"
+    }
+   ],
+   "id": "p3z68rrs",
+   "type": "Subject"
+  },
+  {
+   "label": "Costume",
+   "concepts": [
+    {
+     "id": "ecudd397",
+     "label": "Costume",
+     "type": "Concept"
+    }
+   ],
+   "id": "ecudd397",
+   "type": "Subject"
+  },
+  {
+   "label": "Caste",
+   "concepts": [
+    {
+     "id": "pdw6wqn4",
+     "label": "Caste",
+     "type": "Concept"
+    }
+   ],
+   "id": "pdw6wqn4",
+   "type": "Subject"
+  },
+  {
+   "label": "India",
+   "concepts": [
+    {
+     "id": "zt9hvd9x",
+     "label": "India",
+     "type": "Place"
+    }
+   ],
+   "id": "zt9hvd9x",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "d97t3g5u",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0045292/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0045292/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "kush2fs9",
+ "genres": [
+  {
+   "label": "Gouaches",
+   "concepts": [
+    {
+     "id": "rs4dpxyv",
+     "label": "Gouaches",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Dancers.",
+ "title": "Dancers possibly Marathas. Gouache drawing.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "28729i"
+}

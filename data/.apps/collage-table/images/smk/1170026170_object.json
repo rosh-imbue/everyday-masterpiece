@@ -1,0 +1,142 @@
+{
+ "id": "1170026170_object",
+ "created": "2020-03-21T13:28:41Z",
+ "modified": "2025-09-26T10:19:32Z",
+ "acquisition_date": "1897-01-01T00:00:00Z",
+ "acquisition_date_precision": "1897-12-31",
+ "dimensions": [
+  {
+   "notes": "2320 x 1030 x 1260 mm",
+   "part": "brutto",
+   "type": "height",
+   "unit": "cm",
+   "value": "232"
+  },
+  {
+   "notes": "2320 x 1030 x 1260 mm",
+   "part": "brutto",
+   "type": "width",
+   "unit": "cm",
+   "value": "103"
+  },
+  {
+   "notes": "2320 x 1030 x 1260 mm",
+   "part": "brutto",
+   "type": "depth",
+   "unit": "cm",
+   "value": "126"
+  }
+ ],
+ "exhibitions": [
+  {
+   "exhibition": "Fake - Som i et spejl",
+   "date_start": "2012-10-12T00:00:00.000Z",
+   "date_end": "2012-11-10T00:00:00.000Z",
+   "venue": "Galleri Susanne Ottesen"
+  }
+ ],
+ "labels": [
+  {
+   "text": "Apollo is a god of many things, including music, and a protector against evil. He is often depicted in a decidedly femininemanner, with soft curves, rounded shapes, and long hair artfully arranged. Even here, where he has just shot his deadly arrows at Python, a female monster, and usurped her temple in Delphi. Winckelmann was very taken with the figure. He believed that it was so much more perfect than all other original Greek works that it could not possibly be a Roman copy. It had to be a Greek marble original that had been moved directly to Rome. However, the draperies around Apollo’s arm do not follow the same curves on one side as on the other. The error presumably arose when a Roman workshop copied the statue in marble. The Apollo Belvedere was named after its position in the Vatican, the Cortile del Belvedere. It was admired and frequently copied for almost 400 years before falling out of fashion.",
+   "type": "CATALOGUETEXT",
+   "source": "Henrik Holm"
+  }
+ ],
+ "materials": [
+  "plaster"
+ ],
+ "object_names": [
+  {
+   "name": "Statue"
+  }
+ ],
+ "techniques": [
+  "Plaster cast"
+ ],
+ "titles": [
+  {
+   "title": "Apollo Belvedere",
+   "language": "engelsk"
+  }
+ ],
+ "number_of_parts": 1,
+ "object_number": "KAS353",
+ "object_url": "https://api.smk.dk/api/v1/art?object_number=KAS353",
+ "frontend_url": "https://open.smk.dk/artwork/image/KAS353",
+ "iiif_manifest": "https://api.smk.dk/api/v1/iiif/manifest?id=KAS353",
+ "enrichment_url": "https://enrichment.api.smk.dk/api/enrichment/KAS353",
+ "similar_images_url": "https://similar.api.smk.dk/similar/?object_number=KAS353",
+ "public_domain": true,
+ "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "on_display": false,
+ "image_mime_type": "image/tiff",
+ "image_iiif_id": "https://iip.smk.dk/iiif/jp2/zg64tq81s_KAS353_-_Apollo_Belvedere.tif.jp2",
+ "image_iiif_info": "https://iip.smk.dk/iiif/jp2/zg64tq81s_KAS353_-_Apollo_Belvedere.tif.jp2/info.json",
+ "image_width": 3500,
+ "image_height": 3500,
+ "image_size": 63141591,
+ "image_thumbnail": "https://iip-thumb.smk.dk/iiif/jp2/zg64tq81s_KAS353_-_Apollo_Belvedere.tif.jp2/full/!1024,/0/default.jpg",
+ "image_native": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi96ZzY0dHE4MXNfS0FTMzUzXy1fQXBvbGxvX0JlbHZlZGVyZS50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0FTMzUzIiwibnVtIjoiIn1d/KAS353.jpg",
+ "image_orientation": "landscape",
+ "image_hq": true,
+ "files_3D": [
+  {
+   "url": "https://api.smk.dk/api/v1/download-3d/wm117v118_smk-apollo-belvedere.stl",
+   "mime_type": "model/stl",
+   "file_size": 14512784
+  },
+  {
+   "url": "https://api.smk.dk/api/v1/download-3d/sb397d83g_KAS353_small.stl",
+   "mime_type": "model/stl",
+   "file_size": 14512784
+  }
+ ],
+ "has_3d_file": true,
+ "has_image": true,
+ "colors": [
+  "#000000",
+  "#111111",
+  "#eeeeee",
+  "#cccccc",
+  "#888888"
+ ],
+ "suggested_bg_color": [
+  "#888888"
+ ],
+ "entropy": 3.0203438,
+ "contrast": 6.045902,
+ "colortemp": 3.1102805,
+ "brightness": 2.4957194,
+ "media_3d": [
+  "{\"title\":\"KAS353: Apollon Belvedere 3d model\",\"url\":\"https://sketchfab.com/3d-models/apollo-belvedere-fe5c0cffdc2a4f3985872212c692af0c\",\"language\":\"all\"}",
+  "{\"title\":\"KAS353: Apollon Belvedere\",\"url\":\"https://www.myminifactory.com/object/viewer/582449f6094f5/smk-apollo-belvedere.stl?embedded=0\",\"language\":\"all\"}"
+ ],
+ "artist": [
+  "Unknown"
+ ],
+ "original": [
+  {
+   "object_number": "ORIG106",
+   "titles": [
+    ""
+   ],
+   "technique": [
+    "Marble"
+   ],
+   "notes": [
+    "Helbig I 1963, nr. 226: Leochares. - Tölle, JdI 81, 1966, 142. - Richter 1970, 222, fig. 784. - Havelock 1971, 124, nr. 91. - Deubner, JdI 94, 1979, 223-44. - Haskell & Penny 1981, nr. 8. - The Vatican Collections, New York 1983 nr. 20. - Bober & Rubinstein 1987 nr. 28. - Göttingen 1990, A 348."
+   ],
+   "object_history_note": [
+    "Italien, nær Antium, slutn. 15. årh. Neros Villa?"
+   ],
+   "production_date_notes": [
+    "Ca. 330 f.Kr.",
+    "Græsk, klassisk",
+    "Romersk kopi"
+   ],
+   "distinguishing_features": [
+    "Overdelen af koggeret, v. hånd, h. underarm, overdelen af træstammen, enkelte småstykker på benene og draperiet"
+   ]
+  }
+ ]
+}

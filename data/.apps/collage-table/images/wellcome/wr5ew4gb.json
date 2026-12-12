@@ -1,0 +1,251 @@
+{
+ "production": [],
+ "physicalDescription": "1 drawing : gouache, with gold and gum arabic",
+ "subjects": [
+  {
+   "label": "Musicians",
+   "concepts": [
+    {
+     "id": "b87fzqak",
+     "label": "Musicians",
+     "type": "Concept"
+    }
+   ],
+   "id": "b87fzqak",
+   "type": "Subject"
+  },
+  {
+   "label": "Drummers (Musicians)",
+   "concepts": [
+    {
+     "id": "axhy9gd8",
+     "label": "Drummers (Musicians)",
+     "type": "Concept"
+    }
+   ],
+   "id": "axhy9gd8",
+   "type": "Subject"
+  },
+  {
+   "label": "Singers",
+   "concepts": [
+    {
+     "id": "cwsnukfe",
+     "label": "Singers",
+     "type": "Concept"
+    }
+   ],
+   "id": "cwsnukfe",
+   "type": "Subject"
+  },
+  {
+   "label": "Caste",
+   "concepts": [
+    {
+     "id": "pdw6wqn4",
+     "label": "Caste",
+     "type": "Concept"
+    }
+   ],
+   "id": "pdw6wqn4",
+   "type": "Subject"
+  },
+  {
+   "label": "Wives",
+   "concepts": [
+    {
+     "id": "aphvxc59",
+     "label": "Wives",
+     "type": "Concept"
+    }
+   ],
+   "id": "aphvxc59",
+   "type": "Subject"
+  },
+  {
+   "label": "Costume",
+   "concepts": [
+    {
+     "id": "ecudd397",
+     "label": "Costume",
+     "type": "Concept"
+    }
+   ],
+   "id": "ecudd397",
+   "type": "Subject"
+  },
+  {
+   "label": "Turbans",
+   "concepts": [
+    {
+     "id": "szsu78tc",
+     "label": "Turbans",
+     "type": "Concept"
+    }
+   ],
+   "id": "szsu78tc",
+   "type": "Subject"
+  },
+  {
+   "label": "Body marking - Religious aspects - Hinduism",
+   "concepts": [
+    {
+     "id": "b6fy4bg5",
+     "label": "Body marking",
+     "type": "Concept"
+    },
+    {
+     "id": "n5bybnv6",
+     "label": "Religious aspects",
+     "type": "Concept"
+    },
+    {
+     "id": "ygnf2xxk",
+     "label": "Hinduism",
+     "type": "Concept"
+    }
+   ],
+   "id": "rs3ye35n",
+   "type": "Subject"
+  },
+  {
+   "label": "India",
+   "concepts": [
+    {
+     "id": "zt9hvd9x",
+     "label": "India",
+     "type": "Place"
+    }
+   ],
+   "id": "zt9hvd9x",
+   "type": "Subject"
+  }
+ ],
+ "items": [
+  {
+   "id": "ujg4dhfu",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0045334/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0045334/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "wr5ew4gb",
+ "genres": [
+  {
+   "label": "Gouaches",
+   "concepts": [
+    {
+     "id": "rs4dpxyv",
+     "label": "Gouaches",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  },
+  {
+   "label": "Paintings",
+   "concepts": [
+    {
+     "id": "nns7bsba",
+     "label": "Paintings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Sandakaren and wife, Mahrattas, singers of Warkhi achievements, the mark of sandal & red spot.\n\nBears number: 8",
+ "title": "Indian singers and musicians. Gouache drawing.",
+ "type": "Work",
+ "contributors": [],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "32423i"
+}

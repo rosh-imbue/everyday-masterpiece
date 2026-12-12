@@ -1,0 +1,209 @@
+{
+ "production": [
+  {
+   "label": "Amsterdam : [1685]",
+   "agents": [],
+   "dates": [
+    {
+     "label": "[1685]",
+     "type": "Period"
+    }
+   ],
+   "function": {
+    "label": "Publication",
+    "type": "Concept"
+   },
+   "type": "ProductionEvent",
+   "places": [
+    {
+     "label": "Amsterdam",
+     "type": "Place"
+    }
+   ]
+  }
+ ],
+ "physicalDescription": "1 print : line engraving, with watercolour ; platemark 34.1 x 43.0 cm",
+ "subjects": [
+  {
+   "label": "Botany",
+   "concepts": [
+    {
+     "id": "x9jeq24f",
+     "label": "Botany",
+     "type": "Concept"
+    }
+   ],
+   "id": "x9jeq24f",
+   "type": "Subject"
+  },
+  {
+   "label": "Botany - Pre-Linnean works",
+   "concepts": [
+    {
+     "id": "svq6uerw",
+     "label": "Botany",
+     "type": "Concept"
+    },
+    {
+     "id": "pjzz9bu3",
+     "label": "Pre-Linnean works",
+     "type": "Concept"
+    }
+   ],
+   "id": "tfmrxxs3",
+   "type": "Subject"
+  },
+  {
+   "label": "Rhizophoraceae",
+   "concepts": [
+    {
+     "id": "jmtqsz3b",
+     "label": "Rhizophoraceae",
+     "type": "Concept"
+    }
+   ],
+   "id": "jmtqsz3b",
+   "type": "Subject"
+  },
+  {
+   "label": "India",
+   "concepts": [
+    {
+     "id": "zt9hvd9x",
+     "label": "India",
+     "type": "Place"
+    }
+   ],
+   "id": "zt9hvd9x",
+   "type": "Subject"
+  }
+ ],
+ "description": "<p>Carallia species have timber used for furniture and flooring</p>",
+ "items": [
+  {
+   "id": "caahr375",
+   "locations": [
+    {
+     "locationType": {
+      "id": "closed-stores",
+      "type": "LocationType",
+      "label": "Closed stores"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "online-request",
+        "type": "AccessMethod",
+        "label": "Online request"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "label": "Closed stores",
+     "type": "PhysicalLocation"
+    },
+    {
+     "url": "https://iiif.wellcomecollection.org/image/V0042624/info.json",
+     "credit": "Wellcome Collection",
+     "license": {
+      "id": "pdm",
+      "type": "License",
+      "label": "Public Domain Mark",
+      "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+     },
+     "accessConditions": [
+      {
+       "method": {
+        "id": "view-online",
+        "type": "AccessMethod",
+        "label": "View online"
+       },
+       "status": {
+        "id": "open",
+        "type": "AccessStatus",
+        "label": "Open"
+       },
+       "type": "AccessCondition"
+      }
+     ],
+     "locationType": {
+      "id": "iiif-image",
+      "type": "LocationType",
+      "label": "IIIF Image API"
+     },
+     "type": "DigitalLocation"
+    }
+   ],
+   "type": "Item"
+  }
+ ],
+ "workType": {
+  "id": "k",
+  "type": "Format",
+  "label": "Pictures"
+ },
+ "thumbnail": {
+  "url": "https://iiif.wellcomecollection.org/image/V0042624/full/300,/0/default.jpg",
+  "license": {
+   "id": "pdm",
+   "type": "License",
+   "label": "Public Domain Mark",
+   "url": "https://creativecommons.org/share-your-work/public-domain/pdm/"
+  },
+  "accessConditions": [],
+  "locationType": {
+   "id": "thumbnail-image",
+   "type": "LocationType",
+   "label": "Thumbnail image"
+  },
+  "type": "DigitalLocation"
+ },
+ "alternativeTitles": [],
+ "id": "npmd3wbk",
+ "genres": [
+  {
+   "label": "Engravings",
+   "concepts": [
+    {
+     "id": "pg4zm9nx",
+     "label": "Engraving and Engravings",
+     "type": "Genre"
+    }
+   ],
+   "type": "Genre"
+  }
+ ],
+ "lettering": "Kare-Kandel Lat: ... Mal: Cardelo ... Brah: ... Arab:\n\nLettering is inscribed on print in blue ink by E. Holmes: \"Carallia corymbosa Arnott 65\"\n\nTitle transcribed in Nagari, Malayalam, Arabic and Roman alphabet",
+ "title": "Carallia corymbosa Arn.: branch with flowers and fruit, separate inflorescence, fruit and seed and cross-sections of fruit and flowers.",
+ "type": "Work",
+ "contributors": [
+  {
+   "agent": {
+    "id": "j8rarvp6",
+    "label": "Hendrik van Rheede",
+    "type": "Person"
+   },
+   "roles": [],
+   "primary": false,
+   "type": "Contributor"
+  }
+ ],
+ "availabilities": [
+  {
+   "id": "closed-stores",
+   "type": "Availability",
+   "label": "Closed stores"
+  },
+  {
+   "id": "online",
+   "type": "Availability",
+   "label": "Online"
+  }
+ ],
+ "referenceNumber": "16006i"
+}

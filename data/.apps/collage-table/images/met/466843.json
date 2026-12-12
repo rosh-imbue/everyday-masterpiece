@@ -1,0 +1,121 @@
+{
+ "objectID": 466843,
+ "isHighlight": false,
+ "accessionNumber": "29.87",
+ "accessionYear": "1929",
+ "isPublicDomain": true,
+ "primaryImage": "https://images.metmuseum.org/CRDImages/md/original/DP110869.jpg",
+ "primaryImageSmall": "https://images.metmuseum.org/CRDImages/md/web-large/DP110869.jpg",
+ "additionalImages": [
+  "https://images.metmuseum.org/CRDImages/md/original/DP110870.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110871.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110872.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110873.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110874.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110875.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110876.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110877.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110878.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110879.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110879.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110881.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110882.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110883.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110884.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110887.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110888.jpg",
+  "https://images.metmuseum.org/CRDImages/md/original/DP110889.jpg"
+ ],
+ "constituents": [
+  {
+   "constituentID": 138856,
+   "role": "Artist",
+   "name": "Sophia, Hadewigis, and Lucardis",
+   "constituentULAN_URL": "",
+   "constituentWikidata_URL": "",
+   "gender": "Female"
+  }
+ ],
+ "department": "Medieval Art",
+ "objectName": "Altarcloth",
+ "title": "Altarcloth",
+ "culture": "German",
+ "period": "",
+ "dynasty": "",
+ "reign": "",
+ "portfolio": "",
+ "artistRole": "Artist",
+ "artistPrefix": "",
+ "artistDisplayName": "Sophia, Hadewigis, and Lucardis",
+ "artistDisplayBio": "",
+ "artistSuffix": "",
+ "artistAlphaSort": "SOPHIA, HADEWIGIS, AND LUCARDIS",
+ "artistNationality": "",
+ "artistBeginDate": "",
+ "artistEndDate": "",
+ "artistGender": "Female",
+ "artistWikidata_URL": "",
+ "artistULAN_URL": "",
+ "objectDate": "second half 14th century",
+ "objectBeginDate": 1350,
+ "objectEndDate": 1399,
+ "medium": "Linen embroidered with satin, chain, chevron, and Roumanian stitches",
+ "dimensions": "Overall: 47 1/2 x 156 in. (120.7 x 396.2 cm)\r\nStorage (Rolled and boxed): 9 3/4 × 75 1/4 × 11 in. (24.8 × 191.1 × 27.9 cm)",
+ "measurements": [
+  {
+   "elementName": "Overall",
+   "elementDescription": null,
+   "elementMeasurements": {
+    "Height": 120.6502,
+    "Length": 396.2408
+   }
+  },
+  {
+   "elementName": "Storage",
+   "elementDescription": "Rolled and boxed",
+   "elementMeasurements": {
+    "Depth": 27.940056,
+    "Height": 24.765049,
+    "Width": 191.13538
+   }
+  }
+ ],
+ "creditLine": "Fletcher Fund, 1929",
+ "geographyType": "",
+ "city": "",
+ "state": "",
+ "county": "",
+ "country": "",
+ "region": "",
+ "subregion": "",
+ "locale": "",
+ "locus": "",
+ "excavation": "",
+ "river": "",
+ "classification": "Textiles-Embroidered",
+ "rightsAndReproduction": "",
+ "linkResource": "",
+ "metadataDate": "2025-12-18T09:36:43.22Z",
+ "repository": "Metropolitan Museum of Art, New York, NY",
+ "objectURL": "https://www.metmuseum.org/art/collection/search/466843",
+ "tags": [
+  {
+   "term": "Jesus",
+   "AAT_URL": "http://vocab.getty.edu/page/ia/901000087",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q302"
+  },
+  {
+   "term": "Adoration of the Magi",
+   "AAT_URL": "http://vocab.getty.edu/page/ia/901000083",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q488841"
+  },
+  {
+   "term": "Saints",
+   "AAT_URL": "http://vocab.getty.edu/page/aat/300150555",
+   "Wikidata_URL": "https://www.wikidata.org/wiki/Q43115"
+  }
+ ],
+ "objectWikidata_URL": "",
+ "isTimelineWork": true,
+ "GalleryNumber": ""
+}

@@ -1,0 +1,556 @@
+{
+ "id": 130391,
+ "accession_number": "1953.155",
+ "share_license_status": "CC0",
+ "tombstone": "Spring Flowers, 1864. Claude Monet (French, 1840–1926). Oil on canvas; framed: 144.5 x 117.2 x 12.1 cm (56 7/8 x 46 1/8 x 4 3/4 in.); unframed: 116.8 x 90.5 cm (46 x 35 5/8 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1953.155",
+ "current_location": "222 Impressionism & Post-Impressionism",
+ "title": "Spring Flowers",
+ "creation_date": "1864",
+ "creation_date_earliest": 1864,
+ "creation_date_latest": 1864,
+ "artists_tags": [
+  "male"
+ ],
+ "culture": [
+  "France"
+ ],
+ "technique": "oil on canvas",
+ "support_materials": [],
+ "department": "Modern European Painting and Sculpture",
+ "collection": "Mod Euro - Painting 1800-1960",
+ "type": "Painting",
+ "measurements": "Framed: 144.5 x 117.2 x 12.1 cm (56 7/8 x 46 1/8 x 4 3/4 in.); Unframed: 116.8 x 90.5 cm (46 x 35 5/8 in.)",
+ "dimensions": {
+  "framed": {
+   "height": 1.445,
+   "height_inch": 56,
+   "height_inch_fraction": 0.875,
+   "width": 1.172,
+   "width_inch": 46,
+   "width_inch_fraction": 0.125,
+   "depth": 0.121,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.75
+  },
+  "unframed": {
+   "height": 1.168,
+   "height_inch": 46,
+   "height_inch_fraction": 0.0,
+   "width": 0.905,
+   "width_inch": 35,
+   "width_inch_fraction": 0.625
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [
+  {
+   "inscription": "Signed upper right corner: Monet 64\r\n",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 338512,
+    "title": "Two Sides of the Medal: French Painting from Gérôme to Gauguin",
+    "description": "<i>Two Sides of the Medal: French Painting from Gérôme to Gauguin</i>. The Detroit Institute of Arts, Detroit, MI (organizer) (September 28-November 6, 1954).",
+    "opening_date": "1954-09-28T05:00:00"
+   },
+   {
+    "id": 300822,
+    "title": "Horticulture Motifs in Art",
+    "description": "<i>Horticulture Motifs in Art</i>. The Cleveland Museum of Art, Cleveland, OH (March 9-April 24, 1955).",
+    "opening_date": "1955-03-09T05:00:00"
+   },
+   {
+    "id": 338130,
+    "title": "Claude Monet: a loan exhibition",
+    "description": "<i>Claude Monet: a loan exhibition</i>. Saint Louis Art Museum (organizer) (September 25-October 22, 1957); Minneapolis Institute of Art (November 1-December 1, 1957).",
+    "opening_date": "1957-09-25T04:00:00"
+   },
+   {
+    "id": 301477,
+    "title": "In Memoriam: Leonard C. Hanna, Jr.",
+    "description": "<i>In Memoriam: Leonard C. Hanna, Jr.</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-April 7, 1958).",
+    "opening_date": "1958-03-04T05:00:00"
+   },
+   {
+    "id": 338825,
+    "title": "A World of Flowers",
+    "description": "<i>A World of Flowers</i>. Philadelphia Museum of Art, Philadelphia, PA (organizer) (May 1-June 9, 1963).",
+    "opening_date": "1963-05-01T04:00:00"
+   },
+   {
+    "id": 520190,
+    "title": "A World of Flowers",
+    "description": "<i>A World of Flowers</i>. Philadelphia Museum of Art, Philadelphia, PA (organizer) (May 2-June 9, 1963).",
+    "opening_date": "1963-05-02T04:00:00"
+   },
+   {
+    "id": 338832,
+    "title": "Paintings by Monet",
+    "description": "<i>Paintings by Monet</i>. The Art Institute of Chicago, Chicago, IL (organizer) (March 15-May 11, 1975).",
+    "opening_date": "1975-03-15T04:00:00"
+   },
+   {
+    "id": 338409,
+    "title": "L'Art en France Sours Le Second Empire (Art in France Under the Second Empire)",
+    "description": "<i>L'Art en France Sours Le Second Empire (Art in France Under the Second Empire)</i>. Philadelphia Museum of Art, Philadelphia, PA (organizer) (October 1-November 26, 1978); The Detroit Institute of Arts, Detroit, MI (January 28-March 18, 1979); Galeries Nationales du Grand Palais, 75008 Paris, France (May 11-August 13, 1979).",
+    "opening_date": "1978-10-01T04:00:00"
+   },
+   {
+    "id": 310025,
+    "title": "Creativity in Art and Science, 1860-1960",
+    "description": "<i>Creativity in Art and Science, 1860-1960</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 16-November 8, 1987).",
+    "opening_date": "1987-09-16T04:00:00"
+   },
+   {
+    "id": 338402,
+    "title": "Les Origines de l'Impressionnisme",
+    "description": "<i>Les Origines de l'Impressionnisme</i>. Galeries Nationales du Grand Palais, 75008 Paris, France (April 19-August 8, 1994); The Metropolitan Museum of Art, New York, NY (September 19, 1994-January 8, 1995).",
+    "opening_date": "1994-04-19T04:00:00"
+   },
+   {
+    "id": 213916,
+    "title": "Impressionist and Post-Impressionist Still Life Painting",
+    "description": "<i>Impressionist and Post-Impressionist Still Life Painting</i>. The Phillips Collection, Washington, DC (organizer) (September 22, 2001-January 13, 2002); Museum of Fine Arts, Boston, Boston, MA (February 17-June 9, 2002).",
+    "opening_date": "2001-09-22T00:00:00"
+   },
+   {
+    "id": 227545,
+    "title": "Monet's Garden",
+    "description": "<i>Monet's Garden</i>. Kunsthaus Zürich, CH-8024 Zürich, Switzerland (organizer) (October 29, 2004-March 13, 2005).",
+    "opening_date": "2004-10-29T00:00:00"
+   },
+   {
+    "id": 182153,
+    "title": "Monet to Dalí: Modern Masters from the Cleveland Museum of Art",
+    "description": "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+    "opening_date": "2006-05-27T00:00:00"
+   },
+   {
+    "id": 201332,
+    "title": "Painting the Modern Garden: Monet to Matisse",
+    "description": "<i>Painting the Modern Garden: Monet to Matisse</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 6, 2015-January 5, 2016); Royal Academy of Arts, London, United Kingdom of Great Britain and Northern Ireland (January 30-April 20, 2016).",
+    "opening_date": "2015-10-06T00:00:00"
+   },
+   {
+    "id": 220692,
+    "title": "Frédéric Bazille and the Birth of Impressionism",
+    "description": "<i>Frédéric Bazille and the Birth of Impressionism</i>. Musée Fabre, Montpellier, France (June 25-October 16, 2016); Musée d'Orsay, Paris, France (organizer) (November 14, 2016-February 26, 2017); National Gallery of Art, Landover, MD (April 9-July 9, 2017).",
+    "opening_date": "2016-06-25T00:00:00"
+   },
+   {
+    "id": 380542,
+    "title": "At the Source of Monet's Water Lilies: The Impressionists Décor",
+    "description": "<i>At the Source of Monet's Water Lilies: The Impressionists Décor</i>. Musée de l'Orangerie, Paris, France (March 1-July 11, 2022).",
+    "opening_date": "2022-03-01T05:00:00"
+   },
+   {
+    "id": 691572,
+    "title": "Monet in Le Havre",
+    "description": "<i>Monet in Le Havre</i>. Musée d'art moderne André Malraux, 76600 Le Havre, France (organizer) (June 5-September 27, 2026) https://www.muma-lehavre.fr/fr/expositions/monet-au-havre.",
+    "opening_date": "2026-06-05T04:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>La vingtième exposition municipale des beaux-arts.</em> Probably Musée de Rouen, Rouen, France (1864).",
+    "opening_date": null
+   }
+  ]
+ },
+ "provenance": [
+  {
+   "description": "The artist's elder brother, Léon Pascal Monet [1836-1917], Rouen, France",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": null
+  },
+  {
+   "description": "(Wildenstein & Col., New York, NY, April 17, 1953, sold to the Cleveland Museum of Art)",
+   "citations": [],
+   "footnotes": [],
+   "date": "?-1953",
+   "sortorder": 2
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": [],
+   "date": "1953-",
+   "sortorder": 3
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "Monet is quoted as saying, \"I perhaps owe having become a painter to flowers<em>.</em>\" He painted this work in 1864, the first productive year of his career.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "This early work reveals Claude Monet's fascination with capturing the transitory effects that became the primary focus of his later innovations. Painted with almost scientific accuracy, this still life has a freshness and immediacy derived partly from its composition. Isolated against a dark background, the fully mature peonies, potted hydrangeas, and basketed lilacs spill downward and outward from the geraniums at the rear. At the same time, Monet's energetic brushwork conveys the sparkling play of light on leaves and petals.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q50807788"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1953.155-spring-flowers"
+  ]
+ },
+ "citations": [
+  {
+   "citation": "Dumas, Ann, William H. Robinson, Clare A. P. Willsdon, Monty Don, James Priest, Heather Lemonedes, and Lucy I. Zimmerman. Painting the Modern Garden: Monet to Matisse. 2015. catalogue no. 3",
+   "page_number": "90",
+   "url": null
+  },
+  {
+   "citation": "Bazille, Frédéric, Michel Hilaire, and Paul Perrin. Frédéric Bazille (1841-1870) and the Birth of Impressionism. 2016. catalogue no. 52",
+   "page_number": "95",
+   "url": null
+  },
+  {
+   "citation": "Venturi, Lionello, and Paul Durand-Ruel. <em>Les archives de l'impressionnisme. Lettres de Renoir, Monet, Pissaro, Sisley et autres. Mémoires de Paul Durand-Ruel</em>. <em>Documents</em>. Paris, France: Durand-Ruel, 1939.",
+   "page_number": "Mentioned: v. 1, p. 20",
+   "url": null
+  },
+  {
+   "citation": "Francis, Henry S. \"Spring Flowers.\" <em>The Bulletin of the Cleveland Museum</em> <em>of Art XLI, </em>no. 2 (February, 1954)<em>: </em>23-24.",
+   "page_number": "Reproduced: on cover",
+   "url": null
+  },
+  {
+   "citation": "\"Accessions of American and Canadian Museums.\" <em>The Art Quarterly </em>XVII, no. 1 (Spring 1954): 63-75",
+   "page_number": "Reproduced: p. 68",
+   "url": null
+  },
+  {
+   "citation": "Detroit Institute of Arts. <em>The Two Sides of the Medal; French Painting from Gérôme to Gauguin</em>. 1954.",
+   "page_number": "Mentioned: cat. no. 43, p 32, Reproduced: p. 36",
+   "url": null
+  },
+  {
+   "citation": "<em>The Bulletin of the Cleveland Museum</em> <em>of Art XLII, </em>no. 6 (June,1955).",
+   "page_number": "Reproduced: on cover",
+   "url": null
+  },
+  {
+   "citation": "City Art Museum of St. Louis. <em>Claude Monet, a Loan Exhibition</em>. 1957.",
+   "page_number": "Mentioned and Reproduced: no. 1, 23, 27",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>In Memoriam Leonard C. Hanna, Jr.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+   "page_number": "Reproduced: no. 66",
+   "url": null
+  },
+  {
+   "citation": "William Mathewson Milliken. <em>The Cleveland Museum of Art</em>. New York: H.N. Abrams, 1958.",
+   "page_number": "Reproduced: no. 52",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+   "page_number": "Mentioned and Reproduced: cat. no. 502",
+   "url": "https://archive.org/details/CMAHandbook1958/page/n92"
+  },
+  {
+   "citation": "<em>ARTnews </em>LVII, no. 1 (March 1958): 1.",
+   "page_number": "Reproduced: p. 1",
+   "url": null
+  },
+  {
+   "citation": "Rewald, John. <em>The History of Impressionism</em>. New York, NY: Museum of Modern Art, 1961.",
+   "page_number": "Reproduced: p. 112",
+   "url": null
+  },
+  {
+   "citation": "Tate Gallery, and John Hay Whitney. <em>The John Hay Whitney Collection</em>. Exh. Cat. London, UK: Tate Gallery, 1961.",
+   "page_number": "p. 9, 14",
+   "url": null
+  },
+  {
+   "citation": "Clifford, Henry, and Carl Zigrosser. \"A World of Flowers: Paintings and Prints.\" <em>Philadelphia Museum of Art Bulletin</em> 58, no. 277 (1963): 93-243. doi:10.2307/3795158.",
+   "page_number": null,
+   "url": "https://www.jstor.org/stable/3795158"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+   "page_number": "Reproduced: p. 174",
+   "url": "https://archive.org/details/CMAHandbook1966/page/n198"
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+   "page_number": "Reproduced: p. 174",
+   "url": "https://archive.org/details/CMAHandbook1969/page/n198"
+  },
+  {
+   "citation": "Wildenstein, Daniel, and Aurora Colloridi. <em>Claude Monet</em>. Milan, Italy: Fratelli Fabbri, 1971.",
+   "page_number": "Reproduced: p. 75",
+   "url": null
+  },
+  {
+   "citation": "Wildenstein, Daniel, <em>Claude Monet: biographie et catalogue raisonné.</em> Lausanne. Switzerland: La Bibliothèque des arts, 1974.",
+   "page_number": "Reproduced: vol.1, no. 20",
+   "url": null
+  },
+  {
+   "citation": "Monet, Claude, and Susan Wise. <em>Paintings by Monet: [Exhibition] March 15 Through May 11, 1975, the Art Institute of Chicago</em>. Chicago: Art Institute of Chicago, 1975.",
+   "page_number": "Mentioned and Reproduced: cat. no. 3, p. 56-57",
+   "url": null
+  },
+  {
+   "citation": "Monneret, Sophie. L'impressionnisme et son époque: dictionnaire international illustré. Paris, France: Denoël, 1978.",
+   "page_number": "Mentioned: v. 2, p. 57; v. 2 p. 77",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+   "page_number": "Reproduced: p. 216",
+   "url": "https://archive.org/details/CMAHandbook1978/page/n236"
+  },
+  {
+   "citation": "Philadelphia Museum of Art, Detroit Institute of Arts, and Galeries nationales du Grand Palais (France). <em>The Second Empire, 1852-1870: Art in France Under Napoleon III</em>. Philadelphia: The Museum, 1978.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Stuckey, Charles F. <em>Monet: A Retrospective</em>. New York, NY, 1985.",
+   "page_number": "Reproduced: p. 272",
+   "url": null
+  },
+  {
+   "citation": "Renoir, Auguste. <em>Renoir: Hayward Gallery, London, 30 January-21 April 1985, Galeries Nationales Du Grand Palais, Paris, 14 May-2 September 1985, Museum of Fine Arts, Boston, 9 October 1985-5 January 1986</em>. [London]: Arts Council of Great Britain, 1985.",
+   "page_number": "Mentioned and Reproduced: p. 183",
+   "url": null
+  },
+  {
+   "citation": "Henning, Edward B. <em>Creativity in Art and Science, 1860-196</em>0. [Cleveland, Ohio]: Published by the Cleveland Museum of Art in cooperation with Indiana University Press, 1987.",
+   "page_number": "Mentioned and reproduced: P. 95, no. 1",
+   "url": ""
+  },
+  {
+   "citation": "Kendall, Richard. <em>Monet by Himself: Paintings, Drawings, Pastels, Letters</em>. London, United Kingdom: Macdonald Orbis, 1989.",
+   "page_number": "Reproduced: p. 35",
+   "url": null
+  },
+  {
+   "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1991.",
+   "page_number": "Reproduced: p. 158",
+   "url": null
+  },
+  {
+   "citation": "Bajou-Charpentreau, Valérie, and Frédéric Bazille. <em>Frédéric Bazille, 1841-1870</em>. La Calade, Aix-en-Provence, France: Edisud, 1993.",
+   "page_number": "Reproduced: p. 121",
+   "url": null
+  },
+  {
+   "citation": "Denvir, Bernard. <em>The Chronicle of Impressionism: An Intimate Diary of the Lives and World of the Great Artists. </em>London, UK: Thames and Hudson, 1993.",
+   "page_number": "Reproduced: p. 32-33",
+   "url": null
+  },
+  {
+   "citation": "Grandjean, Gilles. <em>Rouen, les Cathédrales de Monet</em>: Exh. Cat. Rouen, France: Musée des Beaux Arts, 1994.",
+   "page_number": "Reproduced: p. 30",
+   "url": null
+  },
+  {
+   "citation": "Tucker, Paul Hayes. <em>Mone ten =</em> <em>Monet, a retrospective</em>. Exh. Cat. Nagoya-sh, Japan: Chūnichi Shinbunsha, 1994.",
+   "page_number": "Reproduced: p. 82",
+   "url": null
+  },
+  {
+   "citation": "Tinterow, Gary, and Henri Loyrette. <em>Origins of Impressionism</em>. 1994.",
+   "page_number": "Mentioned: cat. no. 115, p. 177, Reproduced: 179",
+   "url": null
+  },
+  {
+   "citation": "Stuckey, Charles F., Claude Monet, Sophia Shaw, and James N. Wood. <em>Claude Monet: 1840-1926</em>. Exh. Cat. New York, NY: Thames and Hudson, 1995.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Wildenstein, Daniel, <em>Monet: Catalogue Raisonne, </em>4 volumes. Köln, Germany: Taschen, 1996.",
+   "page_number": null,
+   "url": null
+  },
+  {
+   "citation": "Wildenstein, Daniel. <em>Monet</em>. Köln, Germany: Taschen, 1996.",
+   "page_number": "Reproduced: Vol. 2, p. 16",
+   "url": null
+  },
+  {
+   "citation": "Pitman, Dianne W. <em>Bazille: Purity, Pose, and Painting in the 1860s. </em>University Park, PA: Pennsylvania State University, 1998.",
+   "page_number": "Reproduced: p. 80,  Figure: 48",
+   "url": null
+  },
+  {
+   "citation": "D' Argencourt, Louise and Roger Diederen.<em> The Cleveland Museum of Art: Catalogue of Paintings, Part II. European Paintings of the 19th Century. </em>Cleveland, OH: Cleveland Museum of Art,1999.",
+   "page_number": "Reproduced: p. 447",
+   "url": null
+  },
+  {
+   "citation": "Rathbone, Eliza E., and George T. M. Shackelford. <em>Impressionist Still Life</em>. New York, NY: H.N. Abrams, 2001.",
+   "page_number": "Reproduced: p. 63, Plate 9",
+   "url": null
+  },
+  {
+   "citation": "Becker, Christoph. <em>Monet's garden</em>. Ostfildern-Ruit, Germany: Hatje Cantz, 2004.",
+   "page_number": "Reproduced: p. 15, Figure 1",
+   "url": null
+  },
+  {
+   "citation": "Willsdon, Clare A. P. <em>In the Gardens of Impressionism</em>. New York, NY: Vendome Press, 2004.",
+   "page_number": "Reproduced: p. 40, fig. 39",
+   "url": null
+  },
+  {
+   "citation": "Willsdon, Clare A. P. I<em>mpressionist Gardens</em>. Exh. Cat. Edinburgh, Scotland: National Galleries of Scotland, 2010.",
+   "page_number": "Reproduced: p. 24, Figure 16",
+   "url": null
+  },
+  {
+   "citation": "Willsdon, Clare A. P. <em>Jardines impresionistas</em>. Exh. Cat. Madrid, Spain: Museo Thyssen-Bornemisza, 2010.",
+   "page_number": "Reproduced: p. 55, Figure 19",
+   "url": null
+  },
+  {
+   "citation": "Dumas, Ann, William H. Robinson, Clare A. P. Willsdon, Monty Don, James Priest, and Heather Lemonedes. <em>Painting the Modern Garden: Monet to Matisse</em>. 2015.",
+   "page_number": "Mentioned: cat. no. 3, p. 90",
+   "url": null
+  },
+  {
+   "citation": "Willsdon, Clare A. P. <em>In the Gardens of Impressionism.</em> London: Thames and Hudson, 2016.",
+   "page_number": "Reproduced: P. 40, fig. 39; Mentioned: P. 42",
+   "url": null
+  },
+  {
+   "citation": "Shackelford, George T. M., et. al. <em>Monet: The Early Years.</em> Fort Worth, TX: Kimball Art Museum, 2016.",
+   "page_number": "Reproduced: p. 72, fig. 75",
+   "url": null
+  },
+  {
+   "citation": "Hilaire, Michel and Paul Perrin, eds. <em>Frédéric Bazille (1841-1870) and the birth of impressionism.</em> Paris: Flammarion, 2016.",
+   "page_number": "Reproduced: P. 95, fig. 52, cat. 110",
+   "url": null
+  },
+  {
+   "citation": "Amiot-Saulnier, Emmanuelle. \"Le Jardin de Monet a Matisse.\" <em>L'Estampille, l'objet d'art</em> 521, (Mar. 2016): 28-35.",
+   "page_number": "Reproduced: p. 32",
+   "url": null
+  },
+  {
+   "citation": "Patry, Sylvie, and Anne Robbins. <em>Le Décor Impressionniste: Aux Sources des Nymphéas.</em> Vanves: Hazan; Paris: Musée de l'Orangerie, 2022.",
+   "page_number": "Reproduced: P. 52, no. 20",
+   "url": ""
+  },
+  {
+   "citation": "Lefebvre, Géraldine, ed. \"Collection Léon Monet. Œuvres.\" In <em>Léon Monet: Frère de l'Artiste et Collectionneur, </em>112-151. Paris: RMN - Grand Palais, 2023.",
+   "page_number": "Reproduced: P. 121",
+   "url": ""
+  },
+  {
+   "citation": "David, Jeanne-Marie. \"Monet a Rouen: Peindre les Cathedrales.\" In <em>Claude Monet: Portail de La Cathédrale de Rouen, Temps Gris, e</em>dited by Jeanne-Marie David, 9-23. Cinisello Balsamo, Milano: Silvana Editoriale, 2024.",
+   "page_number": "Mentioned and reproduced: p. 9-10, fig.1",
+   "url": ""
+  },
+  {
+   "citation": "Lefebvre, Géraldine. \"Claude Monet et la nature morte.\" In <em>Monet Au Havre, </em>133-149. Oissel: Octopus éditions, 2026.",
+   "page_number": "Mentioned: p. 146; Reproduced: p. 145, cat. 98",
+   "url": ""
+  }
+ ],
+ "url": "https://clevelandart.org/art/1953.155",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1953.155/1953.155_web.jpg",
+   "width": "685",
+   "height": "900",
+   "filesize": "215454",
+   "filename": "1953.155_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1953.155/1953.155_print.jpg",
+   "width": "2589",
+   "height": "3400",
+   "filesize": "2740556",
+   "filename": "1953.155_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1953.155/1953.155_full.tif",
+   "width": "11304",
+   "height": "14845",
+   "filesize": "503456588",
+   "filename": "1953.155_full.tif"
+  }
+ },
+ "alternate_images": [
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.155/1953.155_alt0_web.jpg",
+    "width": "681",
+    "height": "893",
+    "filesize": "463728"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.155/1953.155_alt0_print.jpg",
+    "width": "2593",
+    "height": "3400",
+    "filesize": "5908134"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.155/1953.155_alt0_full.tif",
+    "width": "3575",
+    "height": "4687",
+    "filesize": "50300540"
+   },
+   "date_created": "2005-09-26T17:54:49",
+   "annotation": ""
+  }
+ ],
+ "creditline": "Gift of the Hanna Fund",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": "Nancy F. and Joseph P. Keithley Gallery",
+ "athena_id": 130391,
+ "creators": [
+  {
+   "id": 1844,
+   "description": "Claude Monet (French, 1840–1926)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": "Claude Monet spent his youth in Le Havre in Normandy, where his father worked as a wholesale grocer. By the age of sixteen, he had exhibited some of his caricatures in an art supply store, leading to his acquaintance with Boudin (q.v.). It was Boudin who first encouraged him to paint out of doors. In 1859 Monet traveled to Paris, where he saw Boudin's salon debut and met Constant Troyon (1810-1865). A year later he joined the Académie Suisse, where he was introduced to Pissarro (q.v.), but his studies were interrupted in 1861 when he was drafted for a seven-year stint in the military. His family would pay for his release from military duties only if he gave up painting. Finding this unacceptable, Monet served for one year in Algeria before an early return to France to convalesce after a severe illness. In 1862 he met Jongkind (q.v.), another important influence on the young painter's development. Monet's father then allowed him to pursue his art career in Paris, where he entered the studio of the Swiss painter Charles Gleyre (1806-1874). He studied with Gleyre until 1864 and befriended Frédéric Bazille (1841-1870), Renoir (q.v.), and Sisley (q.v.), with whom he painted in the forest of Fontainebleau (Déjeuner sur l'herbe, 1865, two fragments in Musée d'Orsay, Paris). Monet first exhibited at the Salon of 1865 and would do so again in 1866, 1868, and 1880. In 1868 he shared a studio with Bazille and Renoir but was soon forced to leave Paris to escape his creditors. He took his mistress, Camille Doncieux, and their son, Jean, to Fécamp, then Étretat, and finally Saint-Michel. There Renoir provided hospitality, and the two also painted at the boating and bathing center of La Grenouillère on the Seine. In 1870 Monet married Camille and, to escape the Franco-Prussian War, left for London, where he remained for nine months and met Durand-Ruel, his first dealer. In the summer of 1871 he visited the Netherlands and then settled in Argenteuil, to the west of Paris. He converted a boat into a studio, as Daubigny (q.v.) had done before him, allowing him to explore different viewpoints for his landscapes. He assisted in the organization of the First Impressionist Exhibition in 1874, partly because Durand-Ruel's worsened business situation had prevented the dealer from buying his art. The following year he participated in the Hôtel Drouot sale with Morisot (q.v.), Renoir, and Sisley. In 1878 Monet and his wife moved to Vétheuil with the Hoschedés, who had previously commissioned some works. Camille died the following year, and, while Ernest Hoschedé spent most of his time in Paris trying to settle his precarious financial situation, Monet stayed behind with Ernest's wife, Alice. In 1881 he moved with her and her children to Poissy and within two years was living at Giverny, where he would remain for the rest of his life. He painted some of his famous scenes-the haystack and poplar series, for example- in 1890-91. Ernest Hoschedé died in 1891, and Monet married Alice the following year. At Giverny, Monet explored the themes of his garden and water lilies. He continued to travel, going to Norway in 1895, making three trips to London from 1899 through 1901, and taking Alice to Venice in 1908. The final years of his life were mainly spent working on his Great Decorations, large paintings of a water lily pond designed for two oval rooms at the Paris Orangerie. Monet is generally considered the most typical exponent of impressionism.",
+   "name_in_original_language": null,
+   "birth_year": "1840",
+   "death_year": "1926",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "legal_status": "accessioned",
+ "accession_date": "1953-04-17T00:00:00",
+ "sortable_date": 1864,
+ "date_added_to_oa": null,
+ "date_text": "1864",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "object",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": null,
+ "is_nazi_era_provenance": true,
+ "impression": null,
+ "alternate_titles": [],
+ "is_highlight": false,
+ "updated_at": "2026-12-07 22:33:33.909000"
+}

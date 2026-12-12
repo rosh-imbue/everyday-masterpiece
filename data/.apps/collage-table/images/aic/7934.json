@@ -1,0 +1,222 @@
+{
+ "data": {
+  "id": 7934,
+  "api_model": "artworks",
+  "api_link": "https://api.artic.edu/api/v1/artworks/7934",
+  "is_boosted": false,
+  "title": "Platter",
+  "alt_titles": [],
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAAwLDBUUEyQjIyUkIygnJSkoJk1MTVhYWl9eXGFgXmZnZ25tZ2tra3BvaXl5fIJ/enx+goaGg5COi52amLKup7SwqbW2rLu4sru5tLm/uLzAutDTyd7d1N3f1d3e1uPg2OPi2eHi2urp4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhQECh8VgQAoMKxwOiCBCfjEUjShgunU0Ic3AwJJOIAhIEADs=",
+   "width": 3000,
+   "height": 2239,
+   "alt_text": "Porcelain oval platter with molded scalloped edge lavishly decorated with white floral pattern with colorful elements. The central scene depicts an elephant with a rider flanked by brightly-colored flowers."
+  },
+  "main_reference_number": "1958.269",
+  "has_not_been_viewed_much": false,
+  "boost_rank": null,
+  "date_start": 1795,
+  "date_end": 1805,
+  "date_display": "c. 1760–c. 1800",
+  "date_qualifier_title": "Made",
+  "date_qualifier_id": 4,
+  "artist_display": "China",
+  "place_of_origin": "Jingdezhen",
+  "description": null,
+  "short_description": null,
+  "dimensions": "5.1 × 40.1 × 29.9 cm (2 × 15 3/4 × 11 3/4 in.)",
+  "dimensions_detail": [
+   {
+    "depth": 29,
+    "width": 40,
+    "height": 5,
+    "diameter": null,
+    "clarification": null
+   }
+  ],
+  "medium_display": "Hard-paste porcelain with polychrome enamels and gilding",
+  "inscriptions": null,
+  "credit_line": "Bequest of Frederick S. Colburn",
+  "catalogue_display": null,
+  "publication_history": "Vivian Scheidemantel, \"China-Trade Porcelain from the Frederick S. Colburn Collection,\" <em>The Art Institute of Chicago Quarterly</em> 51, no. 1 (Feb. 1, 1957), 4–5.",
+  "exhibition_history": "Art Institute of Chicago, <a href=\"https://www.artic.edu/exhibitions/4001/china-trade-porcelain-from-the-frederick-s-colburn-collection\"><em>China-Trade Porcelain from the Frederick S. Colburn Collection</em></a>, Feb. 1–July 31, 1957, no cat.",
+  "provenance_text": null,
+  "edition": null,
+  "publishing_verification_level": "Web Cataloged",
+  "internal_department_id": 6,
+  "fiscal_year": 1958,
+  "fiscal_year_deaccession": null,
+  "is_public_domain": true,
+  "is_zoomable": true,
+  "max_zoom_window_size": -1,
+  "copyright_notice": null,
+  "has_multimedia_resources": false,
+  "has_educational_resources": false,
+  "has_advanced_imaging": false,
+  "colorfulness": 14.9415,
+  "color": {
+   "h": 2,
+   "l": 38,
+   "s": 57,
+   "percentage": 0.002263096255141472,
+   "population": 12
+  },
+  "latitude": null,
+  "longitude": null,
+  "latlon": null,
+  "is_on_view": false,
+  "on_loan_display": null,
+  "gallery_title": null,
+  "gallery_id": null,
+  "nomisma_id": null,
+  "artwork_type_title": "Ceramics",
+  "artwork_type_id": 36,
+  "department_title": "Applied Arts of Europe",
+  "department_id": "PC-9",
+  "artist_id": null,
+  "artist_title": null,
+  "alt_artist_ids": [],
+  "artist_ids": [],
+  "artist_titles": [],
+  "category_ids": [
+   "PC-9"
+  ],
+  "category_titles": [
+   "Applied Arts of Europe"
+  ],
+  "term_titles": [
+   "vessel for serving food",
+   "hard-paste porcelain",
+   "chinese export",
+   "dish (vessel)",
+   "chinese export porcelain",
+   "porcelain",
+   "ceramic",
+   "inorganic material",
+   "Chinese (culture or style)",
+   "East Asian",
+   "asian",
+   "porcelain",
+   "european decorative arts",
+   "ceramics"
+  ],
+  "style_id": "TM-4306",
+  "style_title": "chinese export",
+  "alt_style_ids": [
+   "TM-4303",
+   "TM-4695",
+   "TM-4694"
+  ],
+  "style_ids": [
+   "TM-4306",
+   "TM-4303",
+   "TM-4695",
+   "TM-4694"
+  ],
+  "style_titles": [
+   "chinese export",
+   "Chinese (culture or style)",
+   "East Asian",
+   "asian"
+  ],
+  "classification_id": "TM-11798",
+  "classification_title": "vessel for serving food",
+  "alt_classification_ids": [
+   "TM-11783",
+   "TM-1628",
+   "TM-38",
+   "TM-1394",
+   "TM-46"
+  ],
+  "classification_ids": [
+   "TM-11798",
+   "TM-11783",
+   "TM-1628",
+   "TM-38",
+   "TM-1394",
+   "TM-46"
+  ],
+  "classification_titles": [
+   "vessel for serving food",
+   "dish (vessel)",
+   "chinese export porcelain",
+   "porcelain",
+   "european decorative arts",
+   "ceramics"
+  ],
+  "subject_id": null,
+  "alt_subject_ids": [],
+  "subject_ids": [],
+  "subject_titles": [],
+  "material_id": "TM-2457",
+  "alt_material_ids": [
+   "TM-2448",
+   "TM-2432",
+   "TM-2600"
+  ],
+  "material_ids": [
+   "TM-2457",
+   "TM-2448",
+   "TM-2432",
+   "TM-2600"
+  ],
+  "material_titles": [
+   "hard-paste porcelain",
+   "porcelain",
+   "ceramic",
+   "inorganic material"
+  ],
+  "technique_id": null,
+  "alt_technique_ids": [],
+  "technique_ids": [],
+  "technique_titles": [],
+  "theme_titles": [],
+  "image_id": "9794ffdb-e20e-9275-20fc-4204f0e06405",
+  "alt_image_ids": [],
+  "document_ids": [],
+  "sound_ids": [],
+  "video_ids": [],
+  "text_ids": [],
+  "section_ids": [],
+  "section_titles": [],
+  "site_ids": [],
+  "suggest_autocomplete_all": [
+   {
+    "input": [
+     "1958.269"
+    ],
+    "contexts": {
+     "groupings": [
+      "accession"
+     ]
+    }
+   },
+   {
+    "input": [
+     "Platter"
+    ],
+    "weight": 25997,
+    "contexts": {
+     "groupings": [
+      "title"
+     ]
+    }
+   }
+  ],
+  "source_updated_at": "2026-12-04T15:04:58-06:00",
+  "updated_at": "2026-12-04T18:06:06-06:00",
+  "timestamp": "2026-12-08T06:30:57-06:00"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}
